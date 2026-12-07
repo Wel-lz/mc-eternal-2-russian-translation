@@ -1,0 +1,17 @@
+{
+  "name": "Биодизель",
+  "icon": "pneumaticcraft:biodiesel_bucket",
+  "category": "pneumaticcraft:renewables",
+  "advancement": "pneumaticcraft:ethanol",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Биодизель/$ можно получить в $(l:manufacturing/fluid_mixer)смешивателе жидкостей/$ из $(l:renewables/ethanol)этанола/$ и $(l:renewables/vegetable_oil)растительного масла/$. Это такое же хорошее топливо, как обычный $(thing)дизель/$, но с преимуществом: оно возобновляемо.$(p)Биодизель также можно использовать для создания $(l:components/plastic)пластика/$ и $(l:components/lubricant)смазки/$ в $(thing)термопневматическом обрабатывающем заводе/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:biodiesel_bucket",
+      "text": "Топливо из еды? Что тут может не нравиться?"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Обзор логистики",
+  "icon": "pneumaticcraft:logistics_configurator",
+  "category": "pneumaticcraft:logistics",
+  "advancement": "pneumaticcraft:root",
+  "priority": "true",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Логистическая система/$ в $(pncr) — интересный способ перемещать предметы и жидкости и поддерживать запасы в инвентарях и баках.$(p)Инвентари и баки можно пометить с помощью $(l:logistics/frames)логистических рамок/$ — прикрепляемых устройств, которые определяют, как предметы и жидкости должны перемещаться в эти блоки и из них."
+    },
+    {
+      "type": "text",
+      "text": "Затем эти инвентари соединяются с помощью $(l:logistics/logistics_drone)дронов-логистиков/$ или $(l:tubes/pressure_tubes)напорных труб/$ с прикреплёнными $(l:tubes/logistics_module)модулями логистики/$.$(p)$(thing)Логистическая система/$ в значительной мере вдохновлена $(l:https://wiki.factorio.com/Logistic_network)Factorio/$, и если ты играл в эту игру, понятия тебе будут знакомы. Главное отличие в том, что этот мод предоставляет $(l:logistics/frames)рамки/$, которые прикрепляются к существующим инвентарям/бакам, а не отдельные логистические сундуки."
+    },
+    {
+      "type": "relations",
+      "entries": [
+        "pneumaticcraft:logistics/frames",
+        "pneumaticcraft:logistics/logistics_drone",
+        "pneumaticcraft:tubes/logistics_module"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "tool": "tcompat:glaive",
+  "text": [
+    {
+      "text": "Глефа — алебарда с большим радиусом и увеличенной дальностью. Хороша для борьбы с толпами и для далёких целей."
+    }
+  ],
+  "properties": [
+    "+3 Attack Damage",
+    "1.0 Attack Speed",
+    "150% Durability",
+    "150% Attack Damage",
+    "25% Mining Speed",
+    "Reach II",
+    "Silky Shears",
+    "2 Upgrade Slots",
+    "1 Ability Slot"
+  ]
+}

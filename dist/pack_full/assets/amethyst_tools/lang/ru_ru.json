@@ -1,0 +1,22 @@
+{
+  "block.amethyst_tools.amethyst_lantern": "§dАметистовый фонарь",
+  "block.amethyst_tools.amethyst_torch": "§dАметистовый факел",
+  "item.amethyst_tools.amethyst_apple": "§dЗачарованное аметистовое яблоко",
+  "item.amethyst_tools.amethyst_arrow": "§dАметистовая стрела",
+  "item.amethyst_tools.amethyst_axe": "§dАметистовый топор",
+  "item.amethyst_tools.amethyst_boots": "§dАметистовые ботинки",
+  "item.amethyst_tools.amethyst_bow": "§dАметистовый лук",
+  "item.amethyst_tools.amethyst_carrot": "§dЗачарованная аметистовая морковь",
+  "item.amethyst_tools.amethyst_chestplate": "§dАметистовый нагрудник",
+  "item.amethyst_tools.amethyst_goat_horn": "§dАметистовый козий рог",
+  "item.amethyst_tools.amethyst_helmet": "§dАметистовый шлем",
+  "item.amethyst_tools.amethyst_hoe": "§dАметистовая мотыга",
+  "item.amethyst_tools.amethyst_leggings": "§dАметистовые поножи",
+  "item.amethyst_tools.amethyst_pickaxe": "§dАметистовая кирка",
+  "item.amethyst_tools.amethyst_shears": "§dАметистовые ножницы",
+  "item.amethyst_tools.amethyst_shovel": "§dАметистовая лопата",
+  "item.amethyst_tools.amethyst_sword": "§dАметистовый меч",
+  "item.amethyst_tools.dwarven_goat_horn": "§6Дварфиский козий рог",
+  "item.amethyst_tools.enchanted_alloy": "§dЗачарованный сплав",
+  "item.amethyst_tools.enchanted_alloy_nugget": "§dСамородок зачарованного сплава"
+}

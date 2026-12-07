@@ -1,0 +1,14 @@
+{
+  "block.ratatouille.aerator": "Аэратор",
+  "block.ratatouille.cake_batter": "Тесто для торта",
+  "block.ratatouille.egg_yolk": "Яичный желток",
+  "block.ratatouille.fishpond_block": "Блок рыбного пруда",
+  "block.ratatouille.melon_juice_fluid": "Арбузный сок (жидкость)",
+  "block.ratatouille.mince_meat": "Мясной фарш",
+  "item.ratatouille.cake_batter_bucket": "Ведро теста для торта",
+  "item.ratatouille.egg_yolk_bucket": "Ведро яичного желтка",
+  "item.ratatouille.fish_feed": "Корм для рыб",
+  "item.ratatouille.melon_juice_fluid_bucket": "Ведро арбузного сока",
+  "item.ratatouille.mince_meat_bucket": "Ведро мясного фарша",
+  "ratatouille.gui.goggles.current_layer_fluid_output": "Выход жидкости текущего слоя"
+}

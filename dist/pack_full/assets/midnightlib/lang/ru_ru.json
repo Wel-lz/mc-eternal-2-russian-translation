@@ -1,0 +1,11 @@
+{
+  "midnightlib.midnightconfig.background_texture": "Текстура фона экранов настроек",
+  "midnightlib.midnightconfig.config_screen_list": "Включить список экранов настроек",
+  "midnightlib.midnightconfig.enum.ConfigButton.FALSE": "§cНет",
+  "midnightlib.midnightconfig.enum.ConfigButton.TRUE": "§aДа",
+  "midnightlib.midnightconfig.title": "Настройки MidnightLib",
+  "midnightlib.overview.title": "Обзор MidnightConfig",
+  "midnightlib.wiki": "Вики",
+  "modmenu.descriptionTranslation.midnightlib": "Общая библиотека для модов Team MidnightDust.\nПредоставляет API настроек, автоматическую интеграцию с другими модами, общие утилиты и косметику.",
+  "modmenu.summaryTranslation.midnightlib": "Общая библиотека для модов Team MidnightDust."
+}

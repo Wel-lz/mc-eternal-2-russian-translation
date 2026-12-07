@@ -1,0 +1,9 @@
+{
+  "entity.bossrifts.boss_rift": "Разлом",
+  "subtitles.bossrifts.entity.boss_rift.close": "Разлом закрывается",
+  "subtitles.bossrifts.entity.boss_rift.expire": "Разлом исчезает",
+  "subtitles.bossrifts.entity.boss_rift.open": "Разлом открывается",
+  "subtitles.bossrifts.entity.boss_rift.rev_up": "Разлом разгоняется",
+  "subtitles.bossrifts.entity.boss_rift.spawn": "Появляется разлом",
+  "subtitles.bossrifts.entity.boss_rift.warp": "Разлом искажает пространство"
+}

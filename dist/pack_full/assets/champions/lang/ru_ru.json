@@ -1,0 +1,9 @@
+{
+  "argument.champions.affix.unknown": "Неизвестный аффикс %s",
+  "command.champions.egg.unknown_entity": "Неизвестная сущность",
+  "config.jade.plugin_champions.enable_affix_compact": "Включить компактные аффиксы Нефрита",
+  "death.attack.enkindling_bullet": "%1$s был поражён пламенем",
+  "death.attack.enkindling_bullet.player": "%1$s был поражён пламенем в бою с %2$s",
+  "entity.champions.arctic_bullet": "Арктическая пуля",
+  "entity.champions.enkindling_bullet": "Воспламеняющая пуля"
+}

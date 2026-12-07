@@ -1,0 +1,15 @@
+{
+  "name": "Ремонтная замазка",
+  "icon": "goety:repair_putty",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Чудесное вещество, которое можно нанести на живой конструкт или голема из любого материала и починить его, пока владелец держит молот во второй руке."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:repair_putty"
+    }
+  ]
+}

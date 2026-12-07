@@ -1,0 +1,13 @@
+{
+  "config.darkemodeeverywhere.button_position_x": "Пикселей от левого края интерфейса по оси X",
+  "config.darkemodeeverywhere.button_position_y": "Пикселей от нижнего края интерфейса по оси Y",
+  "config.darkemodeeverywhere.method_shader_blacklist": "Список строк class:method (методов отрисовки), к которым не будет применяться тёмный шейдер.\\nКаждая строка состоит из класса и метода (или любой его подстроки), для которых блокируется тёмный шейдер.\\nНапример, «renderHunger» достаточно, чтобы заблокировать «net.minecraftforge.client.gui.overlay.ForgeGui:renderFood» (подойдёт любое из них)",
+  "config.darkemodeeverywhere.method_shader_dump": "Если включено, каждые 5 секунд будет выводиться список методов, которые использовались для отрисовки интерфейсов с применённым тёмным шейдером\\nСписок состоит из строк class:method, например «net.minecraftforge.client.gui.overlay.ForgeGui:renderFood»\\nИспользуйте это, чтобы найти строки методов отрисовки интерфейсов, которые хотите внести в чёрный список.",
+  "config.darkmodeeverywhere.enabled": "Включены",
+  "gui.darkmodeeverywhere.dark_mode": "Тёмный режим",
+  "gui.darkmodeeverywhere.less_perfect_dark": "Менее идеальная тьма",
+  "gui.darkmodeeverywhere.light_mode": "Светлый режим",
+  "gui.darkmodeeverywhere.perfect_dark": "Идеальная тьма",
+  "gui.darkmodeeverywhere.toasted_light": "Поджаренный светлый режим",
+  "gui.tooltip.darkmodeeverywhere.shader_switch_tooltip": " * Нажмите Shift, чтобы перейти к светлому режиму"
+}

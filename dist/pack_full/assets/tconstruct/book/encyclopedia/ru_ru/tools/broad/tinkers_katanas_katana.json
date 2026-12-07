@@ -1,0 +1,15 @@
+{
+  "tool": "tinkers_katanas:katana",
+  "text": [
+    {
+      "text": "Катана — быстрое оружие, созданное для размашистых атак по нескольким противникам."
+    }
+  ],
+  "properties": [
+    "+1 Attack Damage",
+    "75% Attack Modifier",
+    "1.8 Attack Speed",
+    "115% Durability",
+    "Sweeping"
+  ]
+}

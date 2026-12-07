@@ -1,0 +1,35 @@
+{
+  "name": "Работа с жидкостями",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "minecraft:water_bucket",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Гаджеты умеют взаимодействовать с жидкостями! Чтобы выбирать жидкость через Shift + ПКМ, включи $(l:buildinggadgets2:mech_raytrace_fluids)трассировку жидкостей$(/l). $(br2)Чтобы поставить жидкость в мир, нужно ведро с нужной жидкостью. $(br2)Либо можно использовать моды с баками (например, Mekanism): жидкость будет забираться из баков и закачиваться в них."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Работа с жидкостями",
+      "images": [
+        "buildinggadgets2:textures/book/images/fluidhandling1.png",
+        "buildinggadgets2:textures/book/images/fluidhandling2.png"
+      ],
+      "border": true,
+      "text": "Переключай картинки выше, чтобы увидеть разные варианты"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Гаджет копирования и вставки, разумеется, тоже умеет работать с жидкостями!$(br2)При отмене или обмене жидкостей гаджет попытается найти, куда их положить (например, пустое ведро или бак), а если такого места нет, жидкость будет уничтожена."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Работа с жидкостями",
+      "images": [
+        "buildinggadgets2:textures/book/images/fluidhandling3.png"
+      ],
+      "border": true,
+      "text": "Копирование жидкостей"
+    }
+  ]
+}

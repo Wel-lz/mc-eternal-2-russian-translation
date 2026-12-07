@@ -1,0 +1,19 @@
+{
+  "name": "Баржа для автоматической рыбалки",
+  "icon": "littlelogistics:fishing_barge",
+  "category": "littlelogistics:vessels",
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "littlelogistics:fishing_barge",
+      "scale": 0.6,
+      "offset": 0.5,
+      "text": "Ловит рыбу пассивно, используя ванильную таблицу добычи удочки."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:fishing_barge",
+      "text": "Для развёртывания сетей нужна открытая вода. Используй на длинных маршрутах в открытом океане, чтобы избежать штрафов за «мелководье» и «перелов». Подключи баржу с сундуком позади баржи для автоматической рыбалки, так как у баржи для автоматической рыбалки нет собственного инвентаря."
+    }
+  ]
+}

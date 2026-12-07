@@ -1,0 +1,18 @@
+{
+  "tool": "tinkers_advanced:ionized_cannon",
+  "text": [
+    {
+      "text": "Ионизированная пушка — оружие ближнего боя, стреляющее плазменным лучом и расходующее жидкости. Если у жидкости есть эффекты для существ, урон увеличивается на 300%."
+    },
+    {
+      "text": "Уровень эффекта жидкости определяется уроном. Можно усилить модификатором «Расширение». Дальность атаки влияет на длину луча.",
+      "paragraph": false
+    }
+  ],
+  "properties": [
+    "+3 Attack Damage",
+    "1.0 Attack Speed",
+    "Charge Duration = 2 Seconds ÷ Attack Speed",
+    "Core part made by casting molten material on Echo Shard"
+  ]
+}

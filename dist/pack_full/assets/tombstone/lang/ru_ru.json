@@ -1,0 +1,7 @@
+{
+  "tombstone.command.tbreadable.usage": "Выдаёт копию уже полученных свитков из повествования\n/tbreadable <narrative>",
+  "tombstone.message.no_scroll_found": "Вы не нашли ни одного свитка для этого повествования",
+  "tombstone.message.readable.success": "Вы получили ранее найденные свитки истории %1$s: %2$s/%3$s",
+  "tombstone.message.unknown_narrative": "Неизвестное повествование: %s",
+  "tombstone.perk.memento_mori": "Помни о смерти"
+}

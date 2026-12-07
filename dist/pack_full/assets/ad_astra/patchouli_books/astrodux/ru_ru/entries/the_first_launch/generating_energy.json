@@ -1,0 +1,18 @@
+{
+  "name": "Выработка энергии",
+  "icon": "ad_astra:coal_generator",
+  "sortnum": 0,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Угольный генератор",
+      "item": "ad_astra:coal_generator",
+      "text": "Энергия — основной ресурс Ad Astra. Она используется во всех механизмах и нужна для всего. Энергию можно вырабатывать разными способами, самый простой — угольный генератор. Он сжигает горючие ресурсы вроде дерева или угля и вырабатывает энергию."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:coal_generator"
+    }
+  ]
+}

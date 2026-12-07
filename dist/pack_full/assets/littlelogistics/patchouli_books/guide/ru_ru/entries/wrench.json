@@ -1,0 +1,16 @@
+{
+  "name": "Гаечный ключ проводника",
+  "icon": "littlelogistics:conductors_wrench",
+  "category": "littlelogistics:items",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:conductors_wrench",
+      "text": "Если держать в руке, гаечный ключ проводника показывает расположение зарегистрированных на данный момент локомотивов и буксиров."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ по любым рельсам переключает их по разным формам."
+    }
+  ]
+}

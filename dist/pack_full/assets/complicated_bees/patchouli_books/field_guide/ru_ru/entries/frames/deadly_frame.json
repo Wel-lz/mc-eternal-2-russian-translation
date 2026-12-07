@@ -1,0 +1,16 @@
+{
+  "name": "Мёртвая Рамка",
+  "icon": "complicated_bees:deadly_frame",
+  "category": "complicated_bees:frames",
+  "advancement": "complicated_bees:frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Чистая некромантическая аура, исходящая от этой рамки, убивает большинство пчёл на месте — очень полезно для ускорения твоих селекционных программ."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:deadly_frame"
+    }
+  ]
+}

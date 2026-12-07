@@ -1,0 +1,21 @@
+{
+  "faewulf_lib.config.cancel": "Выйти без сохранения",
+  "faewulf_lib.config.cancel.tooltip": "Выйти из экрана настроек без сохранения изменений.",
+  "faewulf_lib.config.default.tooltip": "Сбросить это поле до значения по умолчанию.",
+  "faewulf_lib.config.exit": "Назад",
+  "faewulf_lib.config.exit.tooltip": "Выйти из экрана настроек.",
+  "faewulf_lib.config.require_restart": "⚠ Для применения изменений этой функции требуется перезапуск игры.",
+  "faewulf_lib.config.reset": "Сброс",
+  "faewulf_lib.config.reset.tooltip": "Сбросить все параметры до значений по умолчанию; это можно отменить.",
+  "faewulf_lib.config.save": "Сохранить",
+  "faewulf_lib.config.save.tooltip": "Сохранить все изменения.",
+  "faewulf_lib.config.searchbar.hint": "Поиск...",
+  "faewulf_lib.config.title": "Настройки",
+  "faewulf_lib.config.undo": "Отменить",
+  "faewulf_lib.config.undo.tooltip": "Вернуть все параметры к состоянию до редактирования.",
+  "faewulf_lib.info.configurations": "Настройки",
+  "faewulf_lib.info.discord.tooltip": "Перейти на Discord-сервер мода",
+  "faewulf_lib.info.github.tooltip": "Перейти на GitHub мода",
+  "faewulf_lib.info.kofi.tooltip": "Перейти на Ko-fi автора",
+  "faewulf_lib.info.website.tooltip": "Перейти на сайт мода"
+}

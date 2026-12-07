@@ -1,0 +1,6 @@
+{
+  "category.createrailwaysnavigator.crn": "Create Railways: Навигатор",
+  "gui.createrailwaysnavigator.journey_info.train": "%s (%s) до %s",
+  "gui.createrailwaysnavigator.navigator.title": "Create Railways: Навигатор",
+  "gui.createrailwaysnavigator.route_overview.train_details": "от %s до %s"
+}

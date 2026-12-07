@@ -1,0 +1,13 @@
+{
+  "modifier_id": "tinkersjewelry:polish",
+  "text": [
+    {
+      "text": "Даёт +1 слот улучшения."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Одноразовый",
+    "Slotless"
+  ]
+}

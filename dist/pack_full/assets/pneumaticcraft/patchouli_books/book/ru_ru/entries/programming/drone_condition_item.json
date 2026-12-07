@@ -1,0 +1,19 @@
+{
+  "name": "Виджет «Условие дрона: предмет»",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_drone_inventory_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Виджет $(thing)«Условие дрона: предмет»/$ позволяет проверить в инвентаре этого $(l:tools/drone)дрона/$ наличие определённого количества предметов. Он подсчитывает все подходящие предметы (задаются подключённым $(l:programming/item_filter)предметным фильтром/$, а без фильтра считаются все предметы)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_drone_inventory_piece.png"
+      ],
+      "text": "$(italic)Виджет «Условие дрона: предмет»/$"
+    }
+  ]
+}

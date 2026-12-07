@@ -1,0 +1,22 @@
+{
+  "name": "Grid",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/grid.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Режим «Сетка» ставит блоки сеткой! Полезно для факелов, светокамня и так далее. С ростом дальности блоки отдаляются друг от друга, а потом просто увеличивается область. $(br2)Это также режим обмена, позволяющий заменять блоки сеткой."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Режим сетки",
+      "images": [
+        "buildinggadgets2:textures/book/images/mode_grid.png",
+        "buildinggadgets2:textures/book/images/mode_grid2.png"
+      ],
+      "border": true,
+      "text": "Переключай картинки выше, чтобы увидеть разные варианты"
+    }
+  ]
+}

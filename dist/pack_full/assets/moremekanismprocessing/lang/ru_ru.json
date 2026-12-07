@@ -1,0 +1,9 @@
+{
+  "statedMaterial.moremekanismprocessing._comment1": "===== Правило =====",
+  "statedMaterial.moremekanismprocessing._comment3": "%s — тип материала (например, Кобальт, Серебро)",
+  "statedMaterial.moremekanismprocessing._comment4": "    из materialType.xxxxx",
+  "statedMaterial.moremekanismprocessing._comment6": "Предметы могут переопределить это правило, если объявить перевод для этого предмета",
+  "statedMaterial.moremekanismprocessing._comment7": "    напр.) 'item.moremekanismprocessing.cobalt_ingot' : 'Синий металл'",
+  "statedMaterial.moremekanismprocessing._comment8": "То же и для шлама",
+  "statedMaterial.moremekanismprocessing._comment9": "    напр.) 'slurry.moremekanismprocessing.clean_cobalt' : 'Очищенный шлам синего металла'"
+}

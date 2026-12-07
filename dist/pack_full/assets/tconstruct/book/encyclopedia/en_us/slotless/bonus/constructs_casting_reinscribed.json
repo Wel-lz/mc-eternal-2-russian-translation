@@ -1,0 +1,13 @@
+{
+  "modifier_id": "constructs_casting:reinscribed",
+  "text": [
+    {
+      "text": "Даёт +1 слот улучшения."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Одноразовый",
+    "Slotless"
+  ]
+}

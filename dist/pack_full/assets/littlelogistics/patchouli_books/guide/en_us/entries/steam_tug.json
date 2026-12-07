@@ -1,0 +1,19 @@
+{
+  "name": "Паровой буксир",
+  "icon": "littlelogistics:tug",
+  "category": "littlelogistics:vessels",
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "littlelogistics:tug",
+      "scale": 0.4,
+      "offset": 0.5,
+      "text": "Простой буксир, который работает на любом топливе для печи."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:tug",
+      "text": "Топливо можно загружать воронками, поставленными на причалы буксиров."
+    }
+  ]
+}

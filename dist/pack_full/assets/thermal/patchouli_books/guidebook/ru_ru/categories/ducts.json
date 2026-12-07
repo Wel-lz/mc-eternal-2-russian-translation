@@ -1,0 +1,8 @@
+{
+  "name": "Трубопроводы",
+  "description": "Как мне переместить <thing>?",
+  "icon": "thermal:energy_duct",
+  "parent": "thermal:storage_and_transport",
+  "flag": "mod:thermal_dynamics",
+  "sortnum": 2
+}

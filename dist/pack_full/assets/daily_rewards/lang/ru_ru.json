@@ -1,0 +1,13 @@
+{
+  "item.daily_rewards.hidden_reward": "Скрытая награда",
+  "text.daily_rewards.daily_rewards.title": "Награды (%1$s)",
+  "text.daily_rewards.hidden_reward.description": "Эта награда скрыта, вы не сможете получить её, пока не откроете.",
+  "text.daily_rewards.next_special_reward.in": "Следующее ежедневное печенье через %1$s",
+  "text.daily_rewards.next_special_reward.reload": "Перезагрузите, чтобы получить особую награду!",
+  "text.daily_rewards.open_default_reward_screen.info": "✔ Откройте экран обычных наград!",
+  "text.daily_rewards.open_special_reward_screen.info": "✔ Откройте экран особых наград!",
+  "text.daily_rewards.reward_screen_none": "Ежедневные награды",
+  "text.daily_rewards.special_rewards.title": "Ежедневное печенье (%1$s)",
+  "text.daily_rewards.unclaimed_special_rewarded_item": "%1$s у вас есть неполученные особые ежедневные награды, обязательно заберите их в течение %2$s дн.!",
+  "text.daily_rewards.unclaimed_special_rewarded_item_today": "%1$s у вас есть неполученные особые ежедневные награды, обязательно заберите их сегодня!!!"
+}

@@ -1,0 +1,17 @@
+{
+  "tool": "tinkers_advanced:matter_manipulator",
+  "text": [
+    {
+      "text": "Манипулятор материи — мощный добывающий инструмент. При использовании стреляет добывающим лазером. Способен добывать или применять эффекты жидкостей."
+    },
+    {
+      "text": "В режиме добычи скорость копания повышается в зависимости от температуры жидкости и эффекта блока. Применяются зачарования от жидкости.",
+      "paragraph": false
+    }
+  ],
+  "properties": [
+    "Infinite durability",
+    "Come with 3*3 AOE mining",
+    "Core part made by casting molten material on Disintegrate Crystal"
+  ]
+}

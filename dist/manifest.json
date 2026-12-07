@@ -1,7 +1,7 @@
 {
   "resource_pack": {
     "file": "MCE2-RU-Localization.zip",
-    "sha256": "a97a2f0773842335eb0d41cb5bcf8b164ae4d025999424fc6a216cbef5bb7a22"
+    "sha256": "aa040c66074f5a8bd7f169288d269741af81b5724ef8f40a13a55aa5d6beaa8b"
   },
   "overrides": {
     "config/ftbquests/quests/chapters/4lthe_end.snbt": "fe40d5cff87592833873b781ee90548764437a2685ae542ef14e82e217abcee5",
@@ -67,5 +67,6 @@
     "kubejs/data/totw_modded/advancements/jungle_tower.json": "77adaa5a60160fd6d765377d3b3dfa34fb9f80eec1d5a98224883b0c50dcd434",
     "kubejs/data/totw_modded/advancements/regular_tower.json": "7048b0b6b1687140e69044b0386c96ca1a35452604b307f2601a8c0d1b37cfca",
     "kubejs/data/totw_modded/advancements/root.json": "3cb10f6c4711c339552df06beece984353a24feded61b47c3b88dbefedd7a2fd"
-  }
+  },
+  "language": "en_us"
 }

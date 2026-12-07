@@ -1,0 +1,19 @@
+{
+  "ae2ct.openscreen.plannull": "Ожидание завершения расчёта подтверждения создания",
+  "ae2ct.screenshot.exception": "Не удалось сделать скриншоты, причина: %s",
+  "ae2ct.screenshot.noready": "Скриншот ещё не готов, повторите попытку позже",
+  "gui.ae2ct.CraftingAmount": "крафт: %s",
+  "gui.ae2ct.CraftingTreeSettingTitle": "Настройка",
+  "gui.ae2ct.CraftingTreeTitle": "Дерево крафта",
+  "gui.ae2ct.Info": "Информация:",
+  "gui.ae2ct.InputAmount": "нужно: %s",
+  "gui.ae2ct.MiddenAmount": "использовать: %s",
+  "gui.ae2ct.MissingAmount": "не хватает: %s",
+  "gui.ae2ct.OutputAmount": "крафт: %s",
+  "gui.ae2ct.ScreenShotShowCountCheckbox": "показывать количество на снимке экрана",
+  "gui.ae2ct.Screenshot": "Снимок экрана",
+  "gui.ae2ct.Setting": "Настройка",
+  "gui.ae2ct.ShowTree": "Показать дерево крафта",
+  "gui.ae2ct.StoredAmount": "хранится: %s",
+  "gui.ae2ct.UseCompactTreeCheckbox": "компактное дерево крафта (бета)"
+}

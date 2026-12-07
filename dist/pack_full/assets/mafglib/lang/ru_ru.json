@@ -1,0 +1,7 @@
+{
+  "malilib.gui.title.color_list_edit": "Изменить список цветов для «%s»",
+  "malilib.hover.color_indicator.open_color_editor": "Открыть редактор цвета",
+  "malilib.label.message_output_type.actionbar": "Панель действий",
+  "malilib.label.message_output_type.message": "Сообщение",
+  "malilib.label.message_output_type.none": "Пустой"
+}

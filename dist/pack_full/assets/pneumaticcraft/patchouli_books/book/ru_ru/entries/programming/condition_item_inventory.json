@@ -1,0 +1,19 @@
+{
+  "name": "Виджет «Условие: предметы»",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_item_inventory_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)«Условие»/$.$(p)Виджет $(thing)«Условие: предметы»/$ проверяет в инвентаре наличие определённого количества предметов. Он подсчитывает все подходящие предметы (задаются подключённым $(l:programming/item_filter)предметным фильтром/$; без фильтра считаются все предметы)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_item_inventory_piece.png"
+      ],
+      "text": "$(italic)Виджет «Условие: предметы»/$"
+    }
+  ]
+}

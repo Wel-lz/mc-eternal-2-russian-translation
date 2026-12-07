@@ -1,0 +1,13 @@
+{
+  "modifier_id": "tconstruct:sweeping_edge",
+  "text": [
+    {
+      "text": "Разящий клинок повышает урон дуги, создаваемой электронным настройщиком."
+    },
+    {
+      "text": "Каждый уровень +25%."
+    }
+  ],
+  "more_text_space": true,
+  "effects": []
+}

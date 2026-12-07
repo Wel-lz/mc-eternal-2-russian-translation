@@ -1,0 +1,20 @@
+{
+  "gui.fluxnetworks.button.batchselect": "Выбрать предметы",
+  "gui.fluxnetworks.config_copied": "Настройка скопирована",
+  "gui.fluxnetworks.config_pasted": "Настройка вставлена",
+  "gui.fluxnetworks.flux.nonwirelessnetwork": "Беспроводная зарядка неэффективна",
+  "gui.fluxnetworks.flux.wirelessnetwork": "Беспроводная зарядка эффективна",
+  "gui.fluxnetworks.jei.creatingfluxrecipe": "Создание Flux",
+  "gui.fluxnetworks.jei.leftclickhelp": "ЛКМ по %s",
+  "gui.fluxnetworks.label.clickabove": "Нажмите %s выше",
+  "gui.fluxnetworks.label.detailedview": "Подробный вид сети",
+  "gui.fluxnetworks.label.editingconnections": "Редактирование подключений: %d",
+  "gui.fluxnetworks.label.playersnetwork": "Сеть игрока %s",
+  "gui.fluxnetworks.label.setadmin": "Назначить администратором",
+  "gui.fluxnetworks.label.setuser": "Назначить пользователем",
+  "gui.fluxnetworks.security.private": "Частный",
+  "gui.fluxnetworks.slot.curios": "Слоты для бижутерии",
+  "gui.fluxnetworks.slot.mainhand": "Ведущая рука",
+  "gui.fluxnetworks.slot.offhand": "Вторая рука",
+  "tooltip.fluxnetworks.flux_storage_2": "Вместимость энергии: %s"
+}

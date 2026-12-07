@@ -1,0 +1,39 @@
+[
+  {
+    "ctx": "assets/ae2/ae2guide/items-blocks-machines/charger.md",
+    "names": {
+      "villager": "Крестьянин"
+    }
+  },
+  {
+    "ctx": "assets/ae2/ae2guide/items-blocks-machines/fluix_tools.md",
+    "names": {
+      "enchanting table": "Чародейский стол"
+    }
+  },
+  {
+    "ctx": "assets/ae2/ae2guide/items-blocks-machines/matter_cannon.md",
+    "names": {
+      "gold nuggets": "Кусочек золота"
+    }
+  },
+  {
+    "ctx": "assets/ae2/ae2guide/items-blocks-machines/spatial_cells.md",
+    "names": {
+      "Spatial Storage": "Пространственное хранилище"
+    }
+  },
+  {
+    "ctx": "assets/cloudstorage/book/guide_book/en_us/balloon_salesman.txt",
+    "names": {
+      "villager": "Крестьянин",
+      "villagers": "Крестьянин"
+    }
+  },
+  {
+    "ctx": "assets/cloudstorage/book/guide_book/en_us/bloviator.txt",
+    "names": {
+      "jump boost": "Прыгучесть"
+    }
+  }
+]

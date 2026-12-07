@@ -1,0 +1,16 @@
+{
+  "name": "Горячая Рамка",
+  "icon": "complicated_bees:hot_frame",
+  "category": "complicated_bees:frames",
+  "advancement": "complicated_bees:frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Блок магмы может нагревать воздух внутри пасек ценой более короткой продолжительности жизни."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:hot_frame"
+    }
+  ]
+}

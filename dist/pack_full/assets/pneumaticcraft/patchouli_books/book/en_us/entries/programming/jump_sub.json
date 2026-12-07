@@ -1,0 +1,19 @@
+{
+  "name": "Виджет «Переход к подпрограмме»",
+  "icon": "pneumaticcraft:textures/progwidgets/jump_sub_piece.png",
+  "category": "pneumaticcraft:widget_flow",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот виджет ведёт себя как $(thing)«Переход»/$, но когда подпрограмма завершена, выполнение продолжается в виджете, подключённом к низу виджета $(thing)«Переход к подпрограмме»/$. Виджет $(thing)«Переход к подпрограмме»/$ полезен для повторного использования общего кода и вызова подпрограмм с произвольными аргументами: переменным присваиваются значения до перехода к подпрограмме."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/jump_sub_piece.png"
+      ],
+      "text": "$(italic)Виджет «Переход к подпрограмме»/$"
+    }
+  ]
+}

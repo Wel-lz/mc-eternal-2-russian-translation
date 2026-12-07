@@ -1,0 +1,15 @@
+{
+  "text.autoconfig.smoothboot.option.threadCount": "Количество потоков",
+  "text.autoconfig.smoothboot.option.threadCount.bootstrap": "Количество рабочих потоков загрузки",
+  "text.autoconfig.smoothboot.option.threadCount.bootstrap.@Tooltip[0]": "Примечание: известно, что увеличение снижает производительность.",
+  "text.autoconfig.smoothboot.option.threadCount.bootstrap.@Tooltip[1]": "Лучше оставить 1.",
+  "text.autoconfig.smoothboot.option.threadCount.main": "Количество основных рабочих потоков",
+  "text.autoconfig.smoothboot.option.threadCount.main.@Tooltip[0]": "Это значение сильно влияет на время загрузки.",
+  "text.autoconfig.smoothboot.option.threadCount.main.@Tooltip[1]": "Также может влиять на производительность в игре.",
+  "text.autoconfig.smoothboot.option.threadPriority": "Приоритет потоков",
+  "text.autoconfig.smoothboot.option.threadPriority.bootstrap": "Приоритет рабочих потоков загрузки",
+  "text.autoconfig.smoothboot.option.threadPriority.game": "Приоритет игрового потока",
+  "text.autoconfig.smoothboot.option.threadPriority.integratedServer": "Приоритет потока встроенного сервера",
+  "text.autoconfig.smoothboot.option.threadPriority.io": "Приоритет потоков ввода-вывода",
+  "text.autoconfig.smoothboot.option.threadPriority.main": "Приоритет основных рабочих потоков"
+}

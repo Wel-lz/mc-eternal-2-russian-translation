@@ -1,0 +1,5921 @@
+{
+  "rejected": [],
+  "warned": [
+    {
+      "id": "x1_n1_00008",
+      "en": "Cataclysm",
+      "ru": "Cataclysm",
+      "warn": [
+        "Latin text left: ['Cataclysm']"
+      ]
+    },
+    {
+      "id": "x1_n1_00014",
+      "en": "Thermal Series",
+      "ru": "Серия Thermal",
+      "warn": [
+        "Latin text left: ['Thermal']"
+      ]
+    },
+    {
+      "id": "x1_n1_03923",
+      "en": "Owo Carved Pumpkin",
+      "ru": "Вырезанная тыква с лицом OwO",
+      "warn": [
+        "Latin text left: ['OwO']"
+      ]
+    },
+    {
+      "id": "x1_n1_03924",
+      "en": "Owo Jack O Lantern",
+      "ru": "Светильник Джека с лицом OwO",
+      "warn": [
+        "Latin text left: ['OwO']"
+      ]
+    },
+    {
+      "id": "x1_n1_07294",
+      "en": "§aKrakenKru §rPlushie",
+      "ru": "§aKrakenKru §rИгрушка",
+      "warn": [
+        "Latin text left: ['KrakenKru']"
+      ]
+    },
+    {
+      "id": "x1_n1_07295",
+      "en": "§aNightHeron §rPlushie",
+      "ru": "§aNightHeron §rИгрушка",
+      "warn": [
+        "Latin text left: ['NightHeron']"
+      ]
+    },
+    {
+      "id": "x1_n1_07296",
+      "en": "§6The D6 §rPlushie",
+      "ru": "§6The D6 §rИгрушка",
+      "warn": [
+        "Latin text left: ['The']"
+      ]
+    },
+    {
+      "id": "x1_n1_07297",
+      "en": "§aSPDish §rPlushie",
+      "ru": "§aSPDish §rИгрушка",
+      "warn": [
+        "Latin text left: ['SPDish']"
+      ]
+    },
+    {
+      "id": "x1_n1_07298",
+      "en": "§aCona1r §rPlushie",
+      "ru": "§aCona1r §rИгрушка",
+      "warn": [
+        "Latin text left: ['Cona']"
+      ]
+    },
+    {
+      "id": "x1_n1_07299",
+      "en": "§6Pantman687 §rPlushie",
+      "ru": "§6Pantman687 §rИгрушка",
+      "warn": [
+        "Latin text left: ['Pantman']"
+      ]
+    },
+    {
+      "id": "x1_n1_07303",
+      "en": "Statue of §aNedeak",
+      "ru": "Статуэтка §aNedeak",
+      "warn": [
+        "Latin text left: ['Nedeak']"
+      ]
+    },
+    {
+      "id": "x1_n1_07304",
+      "en": "Statue of §aMrdrewlego",
+      "ru": "Статуэтка §aMrdrewlego",
+      "warn": [
+        "Latin text left: ['Mrdrewlego']"
+      ]
+    },
+    {
+      "id": "x1_n1_07305",
+      "en": "Statue of §aCodatower",
+      "ru": "Статуэтка §aCodatower",
+      "warn": [
+        "Latin text left: ['Codatower']"
+      ]
+    },
+    {
+      "id": "x1_n1_07307",
+      "en": "Statue of §aKrakenKru",
+      "ru": "Статуэтка §aKrakenKru",
+      "warn": [
+        "Latin text left: ['KrakenKru']"
+      ]
+    },
+    {
+      "id": "x1_n1_07308",
+      "en": "Statue of §aNightHeron",
+      "ru": "Статуэтка §aNightHeron",
+      "warn": [
+        "Latin text left: ['NightHeron']"
+      ]
+    },
+    {
+      "id": "x1_n1_07309",
+      "en": "Statue of §aSPDish",
+      "ru": "Статуэтка §aSPDish",
+      "warn": [
+        "Latin text left: ['SPDish']"
+      ]
+    },
+    {
+      "id": "x1_n1_07310",
+      "en": "Statue of §aCona1r",
+      "ru": "Статуэтка §aCona1r",
+      "warn": [
+        "Latin text left: ['Cona']"
+      ]
+    },
+    {
+      "id": "x1_n1_10584",
+      "en": "Limited %s%sBarrel III",
+      "ru": "Ограниченная %s%sбочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "x1_n1_10588",
+      "en": "Limited %s%sCopper Barrel III",
+      "ru": "Ограниченная %s%sмедная бочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "x1_n1_10592",
+      "en": "Limited %s%sDiamond Barrel III",
+      "ru": "Ограниченная %s%sалмазная бочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "x1_n1_10596",
+      "en": "Limited %s%sGold Barrel III",
+      "ru": "Ограниченная %s%sзолотая бочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "x1_n1_10600",
+      "en": "Limited %s%sIron Barrel III",
+      "ru": "Ограниченная %s%sжелезная бочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "x1_n1_10604",
+      "en": "Limited %s%sNetherite Barrel III",
+      "ru": "Ограниченная %s%sнезеритовая бочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "x1_n1_10758",
+      "en": "XIII",
+      "ru": "XIII",
+      "warn": [
+        "Latin text left: ['XIII']"
+      ]
+    },
+    {
+      "id": "x1_n1_10759",
+      "en": "XVI",
+      "ru": "XVI",
+      "warn": [
+        "Latin text left: ['XVI']"
+      ]
+    },
+    {
+      "id": "x1_n1_10771",
+      "en": "Connected Glass",
+      "ru": "Connected Glass",
+      "warn": [
+        "Latin text left: ['Connected', 'Glass']"
+      ]
+    },
+    {
+      "id": "x1_n1_10772",
+      "en": "Mekanism: Generators",
+      "ru": "Mekanism: Генераторы",
+      "warn": [
+        "Latin text left: ['Mekanism']"
+      ]
+    },
+    {
+      "id": "x1_n1_10783",
+      "en": "Complicated Bees: Genetic Industry",
+      "ru": "Complicated Bees: Genetic Industry",
+      "warn": [
+        "Latin text left: ['Complicated', 'Bees', 'Genetic', 'Industry']"
+      ]
+    },
+    {
+      "id": "x1_n1_10842",
+      "en": "IPS Software",
+      "ru": "ПО IPS",
+      "warn": [
+        "Latin text left: ['IPS']"
+      ]
+    },
+    {
+      "id": "x1_n1_10898",
+      "en": "Elytra Trims",
+      "ru": "Elytra Trims",
+      "warn": [
+        "Latin text left: ['Elytra', 'Trims']"
+      ]
+    },
+    {
+      "id": "x1_n1_10910",
+      "en": "III",
+      "ru": "III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "x1_n1_10913",
+      "en": "VII",
+      "ru": "VII",
+      "warn": [
+        "Latin text left: ['VII']"
+      ]
+    },
+    {
+      "id": "x1_n1_10914",
+      "en": "VIII",
+      "ru": "VIII",
+      "warn": [
+        "Latin text left: ['VIII']"
+      ]
+    },
+    {
+      "id": "x1_n1_10916",
+      "en": "XXXI",
+      "ru": "XXXI",
+      "warn": [
+        "Latin text left: ['XXXI']"
+      ]
+    },
+    {
+      "id": "x1_n1_11072",
+      "en": "SipsCo. Employee",
+      "ru": "Сотрудник SipsCo.",
+      "warn": [
+        "Latin text left: ['SipsCo']"
+      ]
+    },
+    {
+      "id": "x1_n1_11266",
+      "en": "Ars Ocultas",
+      "ru": "Ars Ocultas",
+      "warn": [
+        "Latin text left: ['Ars', 'Ocultas']"
+      ]
+    },
+    {
+      "id": "x1_n1_11268",
+      "en": "&7Hexcasting",
+      "ru": "&7Hexcasting",
+      "warn": [
+        "Latin text left: ['Hexcasting']"
+      ]
+    },
+    {
+      "id": "x1_n1_11491",
+      "en": "Citadel Book",
+      "ru": "Книга Citadel",
+      "warn": [
+        "Latin text left: ['Citadel']"
+      ]
+    },
+    {
+      "id": "x1_n1_11492",
+      "en": "Citadel Debugger",
+      "ru": "Отладчик Citadel",
+      "warn": [
+        "Latin text left: ['Citadel']"
+      ]
+    },
+    {
+      "id": "x1_n1_11681",
+      "en": "Redstone XNOR Filter",
+      "ru": "Редстоунный фильтр «XNOR»",
+      "warn": [
+        "Latin text left: ['XNOR']"
+      ]
+    },
+    {
+      "id": "x1_n1_11682",
+      "en": "Redstone XOR Filter",
+      "ru": "Редстоунный фильтр «XOR»",
+      "warn": [
+        "Latin text left: ['XOR']"
+      ]
+    },
+    {
+      "id": "x1_n1_11683",
+      "en": "Refined Storage Conduit",
+      "ru": "Проводник Refined Storage",
+      "warn": [
+        "Latin text left: ['Refined', 'Storage']"
+      ]
+    },
+    {
+      "id": "x1_n1_11781",
+      "en": "Hexcasting",
+      "ru": "Hexcasting",
+      "warn": [
+        "Latin text left: ['Hexcasting']"
+      ]
+    },
+    {
+      "id": "x1_n1_11799",
+      "en": "Apple AirPods",
+      "ru": "Яблочные AirPods",
+      "warn": [
+        "Latin text left: ['AirPods']"
+      ]
+    },
+    {
+      "id": "x1_n1_11800",
+      "en": "Weezer",
+      "ru": "Weezer",
+      "warn": [
+        "Latin text left: ['Weezer']"
+      ]
+    },
+    {
+      "id": "x1_n1_12238",
+      "en": "SCAN_%s",
+      "ru": "SCAN_%s",
+      "warn": [
+        "Latin text left: ['SCAN']"
+      ]
+    },
+    {
+      "id": "x1_n1_12761",
+      "en": "Biomes We've Gone",
+      "ru": "Biomes We've Gone",
+      "warn": [
+        "Latin text left: ['Biomes', \"We've\", 'Gone']"
+      ]
+    },
+    {
+      "id": "x1_n1_12793",
+      "en": "Geckolib Examples",
+      "ru": "Geckolib Examples",
+      "warn": [
+        "Latin text left: ['Geckolib', 'Examples']"
+      ]
+    },
+    {
+      "id": "x1_n1_12825",
+      "en": "Tinkers' Integrations Items",
+      "ru": "Tinkers' Integrations: предметы",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Integrations']"
+      ]
+    },
+    {
+      "id": "x1_n1_12826",
+      "en": "Tinkers' Integrations Tools",
+      "ru": "Tinkers' Integrations: инструменты",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Integrations']"
+      ]
+    },
+    {
+      "id": "x1_n1_12827",
+      "en": "Tinkers' Integrations World",
+      "ru": "Tinkers' Integrations: мир",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Integrations']"
+      ]
+    },
+    {
+      "id": "x1_n1_12836",
+      "en": "Tinker's Jewelry",
+      "ru": "Tinker's Jewelry",
+      "warn": [
+        "Latin text left: [\"Tinker's\", 'Jewelry']"
+      ]
+    },
+    {
+      "id": "x1_n1_12845",
+      "en": "Stow stack in hand into ME System",
+      "ru": "Убрать стопку из руки в ME-систему",
+      "warn": [
+        "Latin text left: ['ME-']"
+      ]
+    },
+    {
+      "id": "x1_n1_12848",
+      "en": "Cataclysm Key Category",
+      "ru": "Клавиши Cataclysm",
+      "warn": [
+        "Latin text left: ['Cataclysm']"
+      ]
+    },
+    {
+      "id": "x1_n1_12851",
+      "en": "Crafting Tweaks",
+      "ru": "Crafting Tweaks",
+      "warn": [
+        "Latin text left: ['Crafting', 'Tweaks']"
+      ]
+    },
+    {
+      "id": "x1_n1_12856",
+      "en": "GTBC's SpellLib/API",
+      "ru": "GTBC's SpellLib/API",
+      "warn": [
+        "Latin text left: [\"GTBC's\", 'SpellLib', 'API']"
+      ]
+    },
+    {
+      "id": "x1_n1_12857",
+      "en": "Create Jetpack",
+      "ru": "Create: реактивный ранец",
+      "warn": [
+        "Latin text left: ['Create']"
+      ]
+    },
+    {
+      "id": "x1_n1_12864",
+      "en": "What's Your Build?",
+      "ru": "What's Your Build?",
+      "warn": [
+        "Latin text left: [\"What's\", 'Your', 'Build']"
+      ]
+    },
+    {
+      "id": "x1_n1_12876",
+      "en": "Find Me",
+      "ru": "Find Me",
+      "warn": [
+        "Latin text left: ['Find']"
+      ]
+    },
+    {
+      "id": "x1_n1_12885",
+      "en": "Backspace",
+      "ru": "Backspace",
+      "warn": [
+        "Latin text left: ['Backspace']"
+      ]
+    },
+    {
+      "id": "x1_n1_12886",
+      "en": "End",
+      "ru": "End",
+      "warn": [
+        "Latin text left: ['End']"
+      ]
+    },
+    {
+      "id": "x1_n1_12887",
+      "en": "Escape",
+      "ru": "Escape",
+      "warn": [
+        "Latin text left: ['Escape']"
+      ]
+    },
+    {
+      "id": "x1_n1_12888",
+      "en": "Insert",
+      "ru": "Insert",
+      "warn": [
+        "Latin text left: ['Insert']"
+      ]
+    },
+    {
+      "id": "x1_n1_12889",
+      "en": "Pause",
+      "ru": "Pause",
+      "warn": [
+        "Latin text left: ['Pause']"
+      ]
+    },
+    {
+      "id": "x1_n1_13019",
+      "en": "Alt + %s",
+      "ru": "Alt + %s",
+      "warn": [
+        "Latin text left: ['Alt']"
+      ]
+    },
+    {
+      "id": "x1_n1_13020",
+      "en": "Ctrl + %s",
+      "ru": "Ctrl + %s",
+      "warn": [
+        "Latin text left: ['Ctrl']"
+      ]
+    },
+    {
+      "id": "x1_n1_13021",
+      "en": "Shift + %s",
+      "ru": "Shift + %s",
+      "warn": [
+        "Latin text left: ['Shift']"
+      ]
+    },
+    {
+      "id": "x1_n1_13329",
+      "en": "Thermal Foundation",
+      "ru": "Thermal Foundation",
+      "warn": [
+        "Latin text left: ['Thermal', 'Foundation']"
+      ]
+    },
+    {
+      "id": "x1_n1_13342",
+      "en": "Kiwi Library",
+      "ru": "Kiwi Library",
+      "warn": [
+        "Latin text left: ['Kiwi', 'Library']"
+      ]
+    },
+    {
+      "id": "x1_n1_13351",
+      "en": "Some Assembly Required",
+      "ru": "Some Assembly Required",
+      "warn": [
+        "Latin text left: ['Some', 'Assembly', 'Required']"
+      ]
+    },
+    {
+      "id": "x1_u1_00000",
+      "en": "Golden Shower fits better but whatever...",
+      "ru": "Golden Shower подошло бы лучше, но ладно...",
+      "warn": [
+        "Latin text left: ['Golden', 'Shower']"
+      ]
+    },
+    {
+      "id": "x1_u1_00004",
+      "en": "Tooltips, [Localising Tools] can be used here",
+      "ru": "Подсказки; здесь можно использовать [Localising Tools]",
+      "warn": [
+        "Latin text left: ['Localising', 'Tools']"
+      ]
+    },
+    {
+      "id": "x1_u1_00006",
+      "en": "eof",
+      "ru": "eof",
+      "warn": [
+        "Latin text left: ['eof']"
+      ]
+    },
+    {
+      "id": "x1_u1_00013",
+      "en": "The format is quark.config.[(category).]+.(name).<name|desc>",
+      "ru": "Формат: quark.config.[(категория).]+.(имя).<name|desc>",
+      "warn": [
+        "Latin text left: ['quark', 'config']"
+      ]
+    },
+    {
+      "id": "x1_u1_00024",
+      "en": "Applied Energistics",
+      "ru": "Applied Energistics",
+      "warn": [
+        "Latin text left: ['Applied', 'Energistics']"
+      ]
+    },
+    {
+      "id": "x1_u1_00039",
+      "en": "Crafting² Writer",
+      "ru": "Писец Crafting²",
+      "warn": [
+        "Latin text left: ['Crafting']"
+      ]
+    },
+    {
+      "id": "x1_u1_00051",
+      "en": "Ctrl+C, Ctrl+V",
+      "ru": "Ctrl+C, Ctrl+V",
+      "warn": [
+        "Latin text left: ['Ctrl', 'Ctrl']"
+      ]
+    },
+    {
+      "id": "x1_u1_00052",
+      "en": "www.github.com/TelepathicGrunt/Bumblezone/wiki",
+      "ru": "www.github.com/TelepathicGrunt/Bumblezone/wiki",
+      "warn": [
+        "Latin text left: ['www', 'github', 'com', 'TelepathicGrunt', 'Bumblezone', 'wiki']"
+      ]
+    },
+    {
+      "id": "x1_u1_00067",
+      "en": "¡La Cucaracha!",
+      "ru": "¡La Cucaracha!",
+      "warn": [
+        "Latin text left: ['Cucaracha']"
+      ]
+    },
+    {
+      "id": "x1_u1_00068",
+      "en": "Daze",
+      "ru": "Daze",
+      "warn": [
+        "Latin text left: ['Daze']"
+      ]
+    },
+    {
+      "id": "x1_u1_00069",
+      "en": "Thime",
+      "ru": "Thime",
+      "warn": [
+        "Latin text left: ['Thime']"
+      ]
+    },
+    {
+      "id": "x1_u1_00070",
+      "en": "Wormboss",
+      "ru": "Wormboss",
+      "warn": [
+        "Latin text left: ['Wormboss']"
+      ]
+    },
+    {
+      "id": "x1_u1_00073",
+      "en": "[SHIFT]",
+      "ru": "[SHIFT]",
+      "warn": [
+        "Latin text left: ['SHIFT']"
+      ]
+    },
+    {
+      "id": "x1_u1_00227",
+      "en": "Is Tesla Handler",
+      "ru": "Является обработчиком Tesla",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00228",
+      "en": "Can Extract Tesla",
+      "ru": "Можно извлечь Tesla",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00229",
+      "en": "Can Insert Tesla",
+      "ru": "Можно вставить Tesla",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00230",
+      "en": "Is Tesla Buffer Empty",
+      "ru": "Буфер Tesla пуст",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00231",
+      "en": "Is Tesla Buffer Full",
+      "ru": "Буфер Tesla полон",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00232",
+      "en": "Is Tesla Buffer Not Empty",
+      "ru": "Буфер Tesla не пуст",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00233",
+      "en": "Is Tesla Provider",
+      "ru": "Является источником Tesla",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00234",
+      "en": "Is Tesla Receiver",
+      "ru": "Является приёмником Tesla",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00256",
+      "en": "Tesla Fill Ratio",
+      "ru": "Степень заполнения Tesla",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00315",
+      "en": "Stored Tesla",
+      "ru": "Хранимая энергия Tesla",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00316",
+      "en": "Tesla Capacity",
+      "ru": "Вместимость Tesla",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_00547",
+      "en": "patchouli.gui.lexicon.shapeless->i18n",
+      "ru": "patchouli.gui.lexicon.shapeless->i18n",
+      "warn": [
+        "Latin text left: ['patchouli', 'gui', 'lexicon', 'shapeless-']"
+      ]
+    },
+    {
+      "id": "x1_u1_00578",
+      "en": "$(n)#input#/$ → $(n)#output#/$",
+      "ru": "$(n)#input#/$ → $(n)#output#/$",
+      "warn": [
+        "Latin text left: ['input', 'output']"
+      ]
+    },
+    {
+      "id": "x1_u1_00590",
+      "en": "Immersive Engineering",
+      "ru": "Immersive Engineering",
+      "warn": [
+        "Latin text left: ['Immersive', 'Engineering']"
+      ]
+    },
+    {
+      "id": "x1_u1_00592",
+      "en": "Open Computers",
+      "ru": "Open Computers",
+      "warn": [
+        "Latin text left: ['Open', 'Computers']"
+      ]
+    },
+    {
+      "id": "x1_u1_00603",
+      "en": "abortAction()",
+      "ru": "abortAction()",
+      "warn": [
+        "Latin text left: ['abortAction']"
+      ]
+    },
+    {
+      "id": "x1_u1_00604",
+      "en": "addArea()",
+      "ru": "addArea()",
+      "warn": [
+        "Latin text left: ['addArea']"
+      ]
+    },
+    {
+      "id": "x1_u1_00605",
+      "en": "addBlacklistItemFilter()",
+      "ru": "addBlacklistItemFilter()",
+      "warn": [
+        "Latin text left: ['addBlacklistItemFilter']"
+      ]
+    },
+    {
+      "id": "x1_u1_00606",
+      "en": "addBlacklistLiquidFilter()",
+      "ru": "addBlacklistLiquidFilter()",
+      "warn": [
+        "Latin text left: ['addBlacklistLiquidFilter']"
+      ]
+    },
+    {
+      "id": "x1_u1_00607",
+      "en": "addBlacklistText()",
+      "ru": "addBlacklistText()",
+      "warn": [
+        "Latin text left: ['addBlacklistText']"
+      ]
+    },
+    {
+      "id": "x1_u1_00608",
+      "en": "addWhitelistItemFilter()",
+      "ru": "addWhitelistItemFilter()",
+      "warn": [
+        "Latin text left: ['addWhitelistItemFilter']"
+      ]
+    },
+    {
+      "id": "x1_u1_00609",
+      "en": "addWhitelistLiquidFilter()",
+      "ru": "addWhitelistLiquidFilter()",
+      "warn": [
+        "Latin text left: ['addWhitelistLiquidFilter']"
+      ]
+    },
+    {
+      "id": "x1_u1_00610",
+      "en": "addWhitelistText()",
+      "ru": "addWhitelistText()",
+      "warn": [
+        "Latin text left: ['addWhitelistText']"
+      ]
+    },
+    {
+      "id": "x1_u1_00611",
+      "en": "clearArea()",
+      "ru": "clearArea()",
+      "warn": [
+        "Latin text left: ['clearArea']"
+      ]
+    },
+    {
+      "id": "x1_u1_00612",
+      "en": "clearBlacklistItemFilter()",
+      "ru": "clearBlacklistItemFilter()",
+      "warn": [
+        "Latin text left: ['clearBlacklistItemFilter']"
+      ]
+    },
+    {
+      "id": "x1_u1_00613",
+      "en": "clearBlacklistLiquidFilter()",
+      "ru": "clearBlacklistLiquidFilter()",
+      "warn": [
+        "Latin text left: ['clearBlacklistLiquidFilter']"
+      ]
+    },
+    {
+      "id": "x1_u1_00614",
+      "en": "clearBlacklistText()",
+      "ru": "clearBlacklistText()",
+      "warn": [
+        "Latin text left: ['clearBlacklistText']"
+      ]
+    },
+    {
+      "id": "x1_u1_00615",
+      "en": "clearWhitelistItemFilter()",
+      "ru": "clearWhitelistItemFilter()",
+      "warn": [
+        "Latin text left: ['clearWhitelistItemFilter']"
+      ]
+    },
+    {
+      "id": "x1_u1_00616",
+      "en": "clearWhitelistLiquidFilter()",
+      "ru": "clearWhitelistLiquidFilter()",
+      "warn": [
+        "Latin text left: ['clearWhitelistLiquidFilter']"
+      ]
+    },
+    {
+      "id": "x1_u1_00617",
+      "en": "clearWhitelistText()",
+      "ru": "clearWhitelistText()",
+      "warn": [
+        "Latin text left: ['clearWhitelistText']"
+      ]
+    },
+    {
+      "id": "x1_u1_00618",
+      "en": "evaluateCondition()",
+      "ru": "evaluateCondition()",
+      "warn": [
+        "Latin text left: ['evaluateCondition']"
+      ]
+    },
+    {
+      "id": "x1_u1_00619",
+      "en": "exitPiece()",
+      "ru": "exitPiece()",
+      "warn": [
+        "Latin text left: ['exitPiece']"
+      ]
+    },
+    {
+      "id": "x1_u1_00620",
+      "en": "forgetTarget()",
+      "ru": "forgetTarget()",
+      "warn": [
+        "Latin text left: ['forgetTarget']"
+      ]
+    },
+    {
+      "id": "x1_u1_00621",
+      "en": "getAction()",
+      "ru": "getAction()",
+      "warn": [
+        "Latin text left: ['getAction']"
+      ]
+    },
+    {
+      "id": "x1_u1_00622",
+      "en": "getAllActions()",
+      "ru": "getAllActions()",
+      "warn": [
+        "Latin text left: ['getAllActions']"
+      ]
+    },
+    {
+      "id": "x1_u1_00623",
+      "en": "getAreaTypes()",
+      "ru": "getAreaTypes()",
+      "warn": [
+        "Latin text left: ['getAreaTypes']"
+      ]
+    },
+    {
+      "id": "x1_u1_00624",
+      "en": "getDronePosition()",
+      "ru": "getDronePosition()",
+      "warn": [
+        "Latin text left: ['getDronePosition']"
+      ]
+    },
+    {
+      "id": "x1_u1_00625",
+      "en": "getDronePositionVec()",
+      "ru": "getDronePositionVec()",
+      "warn": [
+        "Latin text left: ['getDronePositionVec']"
+      ]
+    },
+    {
+      "id": "x1_u1_00626",
+      "en": "getUpgrades()",
+      "ru": "getUpgrades()",
+      "warn": [
+        "Latin text left: ['getUpgrades']"
+      ]
+    },
+    {
+      "id": "x1_u1_00627",
+      "en": "getVariable()",
+      "ru": "getVariable()",
+      "warn": [
+        "Latin text left: ['getVariable']"
+      ]
+    },
+    {
+      "id": "x1_u1_00628",
+      "en": "hideArea()",
+      "ru": "hideArea()",
+      "warn": [
+        "Latin text left: ['hideArea']"
+      ]
+    },
+    {
+      "id": "x1_u1_00629",
+      "en": "isActionDone()",
+      "ru": "isActionDone()",
+      "warn": [
+        "Latin text left: ['isActionDone']"
+      ]
+    },
+    {
+      "id": "x1_u1_00630",
+      "en": "isConnectedToDrone()",
+      "ru": "isConnectedToDrone()",
+      "warn": [
+        "Latin text left: ['isConnectedToDrone']"
+      ]
+    },
+    {
+      "id": "x1_u1_00631",
+      "en": "removeArea()",
+      "ru": "removeArea()",
+      "warn": [
+        "Latin text left: ['removeArea']"
+      ]
+    },
+    {
+      "id": "x1_u1_00632",
+      "en": "setAction()",
+      "ru": "setAction()",
+      "warn": [
+        "Latin text left: ['setAction']"
+      ]
+    },
+    {
+      "id": "x1_u1_00633",
+      "en": "setBlockOrder()",
+      "ru": "setBlockOrder()",
+      "warn": [
+        "Latin text left: ['setBlockOrder']"
+      ]
+    },
+    {
+      "id": "x1_u1_00634",
+      "en": "setCanSteal()",
+      "ru": "setCanSteal()",
+      "warn": [
+        "Latin text left: ['setCanSteal']"
+      ]
+    },
+    {
+      "id": "x1_u1_00635",
+      "en": "setCheckLineOfSight()",
+      "ru": "setCheckLineOfSight()",
+      "warn": [
+        "Latin text left: ['setCheckLineOfSight']"
+      ]
+    },
+    {
+      "id": "x1_u1_00636",
+      "en": "setCount()",
+      "ru": "setCount()",
+      "warn": [
+        "Latin text left: ['setCount']"
+      ]
+    },
+    {
+      "id": "x1_u1_00637",
+      "en": "setCraftingGrid()",
+      "ru": "setCraftingGrid()",
+      "warn": [
+        "Latin text left: ['setCraftingGrid']"
+      ]
+    },
+    {
+      "id": "x1_u1_00638",
+      "en": "setDropStraight()",
+      "ru": "setDropStraight()",
+      "warn": [
+        "Latin text left: ['setDropStraight']"
+      ]
+    },
+    {
+      "id": "x1_u1_00639",
+      "en": "setEmittingRedstone()",
+      "ru": "setEmittingRedstone()",
+      "warn": [
+        "Latin text left: ['setEmittingRedstone']"
+      ]
+    },
+    {
+      "id": "x1_u1_00640",
+      "en": "setIsAndFunction()",
+      "ru": "setIsAndFunction()",
+      "warn": [
+        "Latin text left: ['setIsAndFunction']"
+      ]
+    },
+    {
+      "id": "x1_u1_00641",
+      "en": "setMaxActions()",
+      "ru": "setMaxActions()",
+      "warn": [
+        "Latin text left: ['setMaxActions']"
+      ]
+    },
+    {
+      "id": "x1_u1_00642",
+      "en": "setOperator()",
+      "ru": "setOperator()",
+      "warn": [
+        "Latin text left: ['setOperator']"
+      ]
+    },
+    {
+      "id": "x1_u1_00643",
+      "en": "setPlaceFluidBlocks()",
+      "ru": "setPlaceFluidBlocks()",
+      "warn": [
+        "Latin text left: ['setPlaceFluidBlocks']"
+      ]
+    },
+    {
+      "id": "x1_u1_00644",
+      "en": "setRenameString()",
+      "ru": "setRenameString()",
+      "warn": [
+        "Latin text left: ['setRenameString']"
+      ]
+    },
+    {
+      "id": "x1_u1_00645",
+      "en": "setRequiresTool()",
+      "ru": "setRequiresTool()",
+      "warn": [
+        "Latin text left: ['setRequiresTool']"
+      ]
+    },
+    {
+      "id": "x1_u1_00646",
+      "en": "setRightClickType()",
+      "ru": "setRightClickType()",
+      "warn": [
+        "Latin text left: ['setRightClickType']"
+      ]
+    },
+    {
+      "id": "x1_u1_00647",
+      "en": "setSide()",
+      "ru": "setSide()",
+      "warn": [
+        "Latin text left: ['setSide']"
+      ]
+    },
+    {
+      "id": "x1_u1_00648",
+      "en": "setSides()",
+      "ru": "setSides()",
+      "warn": [
+        "Latin text left: ['setSides']"
+      ]
+    },
+    {
+      "id": "x1_u1_00649",
+      "en": "setSignText()",
+      "ru": "setSignText()",
+      "warn": [
+        "Latin text left: ['setSignText']"
+      ]
+    },
+    {
+      "id": "x1_u1_00650",
+      "en": "setSneaking()",
+      "ru": "setSneaking()",
+      "warn": [
+        "Latin text left: ['setSneaking']"
+      ]
+    },
+    {
+      "id": "x1_u1_00651",
+      "en": "setUseCount()",
+      "ru": "setUseCount()",
+      "warn": [
+        "Latin text left: ['setUseCount']"
+      ]
+    },
+    {
+      "id": "x1_u1_00652",
+      "en": "setUseMaxActions()",
+      "ru": "setUseMaxActions()",
+      "warn": [
+        "Latin text left: ['setUseMaxActions']"
+      ]
+    },
+    {
+      "id": "x1_u1_00653",
+      "en": "setVariable()",
+      "ru": "setVariable()",
+      "warn": [
+        "Latin text left: ['setVariable']"
+      ]
+    },
+    {
+      "id": "x1_u1_00654",
+      "en": "showArea()",
+      "ru": "showArea()",
+      "warn": [
+        "Latin text left: ['showArea']"
+      ]
+    },
+    {
+      "id": "x1_u1_00690",
+      "en": "Tinker Tank",
+      "ru": "Резервуар Tinker",
+      "warn": [
+        "Latin text left: ['Tinker']"
+      ]
+    },
+    {
+      "id": "x1_u1_00695",
+      "en": "˙uʍop-ǝpᴉsdn ʞooq ǝɥʇ ƃuᴉploɥ ǝɹɐ noʎ ǝǝƃ llǝM",
+      "ru": "˙uʍop-ǝpᴉsdn ʞooq ǝɥʇ ƃuᴉploɥ ǝɹɐ noʎ ǝǝƃ llǝM",
+      "warn": [
+        "Latin text left: ['op-', 'sdn', 'ooq', 'plo']"
+      ]
+    },
+    {
+      "id": "x1_u1_00697",
+      "en": "Tinkers' Advanced-Mods",
+      "ru": "Tinkers' Advanced-Mods",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Advanced-Mods']"
+      ]
+    },
+    {
+      "id": "x1_u1_01649",
+      "en": "Hlzfss - Pancake Music",
+      "ru": "Hlzfss - Музыка блинчиков",
+      "warn": [
+        "Latin text left: ['Hlzfss']"
+      ]
+    },
+    {
+      "id": "x1_u1_01714",
+      "en": "$(o)Grandola Vila Morena$()...",
+      "ru": "$(o)Grandola Vila Morena$()...",
+      "warn": [
+        "Latin text left: ['Grandola', 'Vila', 'Morena']"
+      ]
+    },
+    {
+      "id": "x1_u1_01715",
+      "en": "$(o)CellCraft^2$().",
+      "ru": "$(o)CellCraft^2$().",
+      "warn": [
+        "Latin text left: ['CellCraft']"
+      ]
+    },
+    {
+      "id": "x1_u1_01723",
+      "en": "XII",
+      "ru": "XII",
+      "warn": [
+        "Latin text left: ['XII']"
+      ]
+    },
+    {
+      "id": "x1_u1_01724",
+      "en": "XIV",
+      "ru": "XIV",
+      "warn": [
+        "Latin text left: ['XIV']"
+      ]
+    },
+    {
+      "id": "x1_u1_01726",
+      "en": "XVII",
+      "ru": "XVII",
+      "warn": [
+        "Latin text left: ['XVII']"
+      ]
+    },
+    {
+      "id": "x1_u1_01727",
+      "en": "XVIII",
+      "ru": "XVIII",
+      "warn": [
+        "Latin text left: ['XVIII']"
+      ]
+    },
+    {
+      "id": "x1_u1_01728",
+      "en": "XIX",
+      "ru": "XIX",
+      "warn": [
+        "Latin text left: ['XIX']"
+      ]
+    },
+    {
+      "id": "x1_u1_01730",
+      "en": "XXI",
+      "ru": "XXI",
+      "warn": [
+        "Latin text left: ['XXI']"
+      ]
+    },
+    {
+      "id": "x1_u1_01731",
+      "en": "XXII",
+      "ru": "XXII",
+      "warn": [
+        "Latin text left: ['XXII']"
+      ]
+    },
+    {
+      "id": "x1_u1_01732",
+      "en": "XXIII",
+      "ru": "XXIII",
+      "warn": [
+        "Latin text left: ['XXIII']"
+      ]
+    },
+    {
+      "id": "x1_u1_01733",
+      "en": "XXIV",
+      "ru": "XXIV",
+      "warn": [
+        "Latin text left: ['XXIV']"
+      ]
+    },
+    {
+      "id": "x1_u1_01734",
+      "en": "XXV",
+      "ru": "XXV",
+      "warn": [
+        "Latin text left: ['XXV']"
+      ]
+    },
+    {
+      "id": "x1_u1_01735",
+      "en": "XXVI",
+      "ru": "XXVI",
+      "warn": [
+        "Latin text left: ['XXVI']"
+      ]
+    },
+    {
+      "id": "x1_u1_01736",
+      "en": "XXVII",
+      "ru": "XXVII",
+      "warn": [
+        "Latin text left: ['XXVII']"
+      ]
+    },
+    {
+      "id": "x1_u1_01737",
+      "en": "XXVIII",
+      "ru": "XXVIII",
+      "warn": [
+        "Latin text left: ['XXVIII']"
+      ]
+    },
+    {
+      "id": "x1_u1_01738",
+      "en": "XXIX",
+      "ru": "XXIX",
+      "warn": [
+        "Latin text left: ['XXIX']"
+      ]
+    },
+    {
+      "id": "x1_u1_01739",
+      "en": "XXX",
+      "ru": "XXX",
+      "warn": [
+        "Latin text left: ['XXX']"
+      ]
+    },
+    {
+      "id": "x1_u1_01740",
+      "en": "O-oooooooooo AAAAE-A-A-I-A-U-JO-oooooooooooo AAE-O-A-A-U-U-A-E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAA O-oooooooooo AAAAE-A-A-I-A-U-JO-oooooooooooo AAE-O-A-A-U-U-A-E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAA O-oooooooooo AAAAE-A-A-I-A-U-JO-oooooooooooo AAE-O-A-A-U-U-A-E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAA",
+      "ru": "O-oooooooooo AAAAE-A-A-I-A-U-JO-oooooooooooo AAE-O-A-A-U-U-A-E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAA O-oooooooooo AAAAE-A-A-I-A-U-JO-oooooooooooo AAE-O-A-A-U-U-A-E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAA O-oooooooooo AAAAE-A-A-I-A-U-JO-oooooooooooo AAE-O-A-A-U-U-A-E-eee-ee-eee AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo EEEEO-A-AAA-AAAA",
+      "warn": [
+        "Latin text left: ['O-oooooooooo', 'AAAAE-A-A-I-A-U-JO-oooooooooooo', 'AAE-O-A-A-U-U-A-E-eee-ee-eee', 'AAAAE-A-E-I-E-A-JO-ooo-oo-oo-oo', 'EEEEO-A-AAA-AAAA', 'O-oooooooooo']"
+      ]
+    },
+    {
+      "id": "x1_u1_01821",
+      "en": "MehVahdJukaar - 67",
+      "ru": "MehVahdJukaar - 67",
+      "warn": [
+        "Latin text left: ['MehVahdJukaar']"
+      ]
+    },
+    {
+      "id": "x1_u1_01823",
+      "en": "ArcanePigeon - Evil Barry",
+      "ru": "ArcanePigeon - Злой Барри",
+      "warn": [
+        "Latin text left: ['ArcanePigeon']"
+      ]
+    },
+    {
+      "id": "x1_u1_01824",
+      "en": "Plantkillable - Block Wave",
+      "ru": "Plantkillable - Блочная волна",
+      "warn": [
+        "Latin text left: ['Plantkillable']"
+      ]
+    },
+    {
+      "id": "x1_u1_01825",
+      "en": "MehVahdJukaar - Bounce",
+      "ru": "MehVahdJukaar - Отскок",
+      "warn": [
+        "Latin text left: ['MehVahdJukaar']"
+      ]
+    },
+    {
+      "id": "x1_u1_01826",
+      "en": "Plantkillable - Channel 2",
+      "ru": "Plantkillable - Канал 2",
+      "warn": [
+        "Latin text left: ['Plantkillable']"
+      ]
+    },
+    {
+      "id": "x1_u1_01828",
+      "en": "Plantkillable - Mc 98",
+      "ru": "Plantkillable - Mc 98",
+      "warn": [
+        "Latin text left: ['Plantkillable']"
+      ]
+    },
+    {
+      "id": "x1_u1_01829",
+      "en": "Plantkillable - Nature",
+      "ru": "Plantkillable - Природа",
+      "warn": [
+        "Latin text left: ['Plantkillable']"
+      ]
+    },
+    {
+      "id": "x1_u1_01830",
+      "en": "ArcanePigeon - Not Soon TM",
+      "ru": "ArcanePigeon - Не скоро TM",
+      "warn": [
+        "Latin text left: ['ArcanePigeon']"
+      ]
+    },
+    {
+      "id": "x1_u1_01831",
+      "en": "MehVahdJukaar - Us",
+      "ru": "MehVahdJukaar - Мы",
+      "warn": [
+        "Latin text left: ['MehVahdJukaar']"
+      ]
+    },
+    {
+      "id": "x1_u1_01910",
+      "en": "You may request Colorwheel support to the shader pack developer. You may also enable the %1$s for fully automatic support. There WILL BE graphical issues and extensive support WON'T be provided.",
+      "ru": "Вы можете попросить разработчика набора шейдеров добавить поддержку Colorwheel. Также можно включить %1$s для полностью автоматической поддержки. Графические проблемы БУДУТ, а полноценная поддержка оказываться НЕ БУДЕТ.",
+      "warn": [
+        "Latin text left: ['Colorwheel']"
+      ]
+    },
+    {
+      "id": "x1_u1_01938",
+      "en": "Hold CTRL if you really want to paste \"%s\" into the scanner for \"%s\".",
+      "ru": "Удерживайте CTRL, если действительно хотите вставить «%s» в сканер для «%s».",
+      "warn": [
+        "Latin text left: ['CTRL']"
+      ]
+    },
+    {
+      "id": "x1_u1_01963",
+      "en": "Tried to read tagPos data from invalid anchor TE",
+      "ru": "Попытка прочитать данные tagPos из недопустимой блок-сущности якоря",
+      "warn": [
+        "Latin text left: ['tagPos']"
+      ]
+    },
+    {
+      "id": "x1_u1_01964",
+      "en": "Tried to save tagPos data to invalid anchor tile entity",
+      "ru": "Попытка сохранить данные tagPos в недопустимую блок-сущность якоря",
+      "warn": [
+        "Latin text left: ['tagPos']"
+      ]
+    },
+    {
+      "id": "x1_u1_01987",
+      "en": "RTM",
+      "ru": "RTM",
+      "warn": [
+        "Latin text left: ['RTM']"
+      ]
+    },
+    {
+      "id": "x1_u1_01994",
+      "en": "Press ESC to leave the GUI to inspect the preview",
+      "ru": "Нажмите ESC, чтобы закрыть окно и осмотреть предпросмотр",
+      "warn": [
+        "Latin text left: ['ESC']"
+      ]
+    },
+    {
+      "id": "x1_u1_02022",
+      "en": "This is the command from the coremod FutureLibrary.  This mod has many java features to support mods; and sub-commands to support projects such as modpacks",
+      "ru": "Это команда коремода FutureLibrary. В этом моде много Java-функций для поддержки других модов и подкоманды для поддержки таких проектов, как сборки модов",
+      "warn": [
+        "Latin text left: ['FutureLibrary', 'Java-']"
+      ]
+    },
+    {
+      "id": "x1_u1_02055",
+      "en": "Successfully added '%s' to %s tag '%s'. Run /reload to activate pack at %s.",
+      "ru": "«%s» успешно добавлено в тег %s «%s». Выполните /reload, чтобы активировать пакет в %s.",
+      "warn": [
+        "Latin text left: ['reload']"
+      ]
+    },
+    {
+      "id": "x1_u1_02056",
+      "en": "Successfully cleared %s tag '%s'. Run /reload to activate pack at %s.",
+      "ru": "Тег %s «%s» успешно очищен. Выполните /reload, чтобы активировать пакет в %s.",
+      "warn": [
+        "Latin text left: ['reload']"
+      ]
+    },
+    {
+      "id": "x1_u1_02057",
+      "en": "Successfully removed '%s' from %s tag '%s'. Run /reload to activate pack at %s.",
+      "ru": "«%s» успешно удалено из тега %s «%s». Выполните /reload, чтобы активировать пакет в %s.",
+      "warn": [
+        "Latin text left: ['reload']"
+      ]
+    },
+    {
+      "id": "x1_u1_02060",
+      "en": "Successfully removed biome modifier '%s' in %s seconds. Run /reload to activate pack at %s",
+      "ru": "Модификатор биомов «%s» успешно удалён за %s с. Выполните /reload, чтобы активировать пакет в %s",
+      "warn": [
+        "Latin text left: ['reload']"
+      ]
+    },
+    {
+      "id": "x1_u1_02061",
+      "en": "Successfully emptied structure set '%s' in %s seconds. Run /reload to activate pack at %s",
+      "ru": "Набор структур «%s» успешно опустошён за %s с. Выполните /reload, чтобы активировать пакет в %s",
+      "warn": [
+        "Latin text left: ['reload']"
+      ]
+    },
+    {
+      "id": "x1_u1_02062",
+      "en": "Successfully removed %s recipes in %s seconds. Run /reload to activate pack at %s",
+      "ru": "Успешно удалено рецептов: %s за %s с. Выполните /reload, чтобы активировать пакет в %s",
+      "warn": [
+        "Latin text left: ['reload']"
+      ]
+    },
+    {
+      "id": "x1_u1_02161",
+      "en": "Config %s already exists. Delete file or add \"override\" to command to proceed.",
+      "ru": "Настройка %s уже существует. Удалите файл или добавьте в команду «override», чтобы продолжить.",
+      "warn": [
+        "Latin text left: ['override']"
+      ]
+    },
+    {
+      "id": "x1_u1_02174",
+      "en": "Configuration %s is not found or not provided by Kiwi.",
+      "ru": "Конфигурация %s не найдена или не предоставлена Kiwi.",
+      "warn": [
+        "Latin text left: ['Kiwi']"
+      ]
+    },
+    {
+      "id": "x1_u1_02177",
+      "en": "Nickname must be 3-16 characters long, and include only the characters [a-zA-Z0-9_]",
+      "ru": "Ник должен содержать от 3 до 16 символов и состоять только из символов [a-zA-Z0-9_]",
+      "warn": [
+        "Latin text left: ['a-zA-Z']"
+      ]
+    },
+    {
+      "id": "x1_u1_02185",
+      "en": "Unable to choose 'contributor' or 'starting' title award types",
+      "ru": "Нельзя выбрать типы наград за титулы «contributor» или «starting»",
+      "warn": [
+        "Latin text left: ['contributor', 'starting']"
+      ]
+    },
+    {
+      "id": "x1_u1_02189",
+      "en": "/titles <add|remove> <player> <titleKey>",
+      "ru": "/titles <add|remove> <player> <titleKey>",
+      "warn": [
+        "Latin text left: ['titles']"
+      ]
+    },
+    {
+      "id": "x1_u1_02235",
+      "en": "PneumaticCraft",
+      "ru": "PneumaticCraft",
+      "warn": [
+        "Latin text left: ['PneumaticCraft']"
+      ]
+    },
+    {
+      "id": "x1_u1_02243",
+      "en": "Toasting toasted bread again will turn into charcoal (only if no other mod adding toast is present). Set to false to disable.",
+      "ru": "Повторное поджаривание поджаренного хлеба превратит его в древесный уголь (только если нет другого мода с тостами). Установите false, чтобы отключить.",
+      "warn": [
+        "Latin text left: ['false']"
+      ]
+    },
+    {
+      "id": "x1_u1_02245",
+      "en": "Ex Compressum compatibility. Multiplier applied to the milk per tick for Compressed Cow in a Jar.",
+      "ru": "Совместимость с Ex Compressum. Множитель молока за такт для сжатой коровы в банке.",
+      "warn": [
+        "Latin text left: ['Compressum']"
+      ]
+    },
+    {
+      "id": "x1_u1_02251",
+      "en": "Set this to true if you'd like to disallow automation of the oven (pipes and such won't be able to insert/extract)",
+      "ru": "Установите true, если хотите запретить автоматизацию духовки (трубы и прочее не смогут загружать и извлекать предметы)",
+      "warn": [
+        "Latin text left: ['true']"
+      ]
+    },
+    {
+      "id": "x1_u1_02259",
+      "en": "Set this to true if you'd like the oven to only accept cooking oil as fuel (requires Pam's Harvestcraft)",
+      "ru": "Установите true, если хотите, чтобы духовка принимала в качестве топлива только кулинарное масло (требуется Pam's Harvestcraft)",
+      "warn": [
+        "Latin text left: ['true', \"Pam's\", 'Harvestcraft']"
+      ]
+    },
+    {
+      "id": "x1_u1_02261",
+      "en": "Set to false if you don't want ingredients to be marked with a special icon in the recipe book.",
+      "ru": "Установите false, если не хотите, чтобы ингредиенты отмечались особым значком в книге рецептов.",
+      "warn": [
+        "Latin text left: ['false']"
+      ]
+    },
+    {
+      "id": "x1_u1_02263",
+      "en": "Set this to true if you'd like the sink to require water to be piped in, instead of providing infinite of it.",
+      "ru": "Установите true, если хотите, чтобы воду в раковину нужно было подводить трубами, а не получать бесконечно.",
+      "warn": [
+        "Latin text left: ['true']"
+      ]
+    },
+    {
+      "id": "x1_u1_02268",
+      "en": "Add mod ids here of mods that you wish to disable Crafting Tweaks support for.",
+      "ru": "Добавьте сюда id модов, для которых нужно отключить поддержку Crafting Tweaks.",
+      "warn": [
+        "Latin text left: ['Crafting', 'Tweaks']"
+      ]
+    },
+    {
+      "id": "x1_u1_02271",
+      "en": "Set to 'DEFAULT' to enable both buttons and hotkeys. Set to 'BUTTONS' to enable buttons only. Set to 'HOTKEYS' to enable hotkeys only. Set to 'DISABLED' to disable completely.",
+      "ru": "Значение «DEFAULT» включает и кнопки, и горячие клавиши. «BUTTONS» — только кнопки. «HOTKEYS» — только горячие клавиши. «DISABLED» — полностью отключает.",
+      "warn": [
+        "Latin text left: ['DEFAULT', 'BUTTONS', 'HOTKEYS', 'DISABLED']"
+      ]
+    },
+    {
+      "id": "x1_u1_02275",
+      "en": "A list of modid:name entries that will not be crafted by the compress key.",
+      "ru": "Список записей вида modid:name, которые не будут создаваться клавишей сжатия.",
+      "warn": [
+        "Latin text left: ['modid', 'name']"
+      ]
+    },
+    {
+      "id": "x1_u1_02277",
+      "en": "Set this to false if you want the (de)compress feature to work outside of crafting GUIs (only works if installed on server while in the player inventory)",
+      "ru": "Установите false, если хотите, чтобы функция сжатия/распаковки работала вне интерфейсов крафта (работает, только если мод установлен на сервере и открыт инвентарь игрока)",
+      "warn": [
+        "Latin text left: ['false']"
+      ]
+    },
+    {
+      "id": "x1_u1_02280",
+      "en": "A list of class:method strings (render methods) that the dark shader will not be applied to.\\nEach string consists of the class and the method (or any substring) to block the dark shader.\\nFor example, 'renderHunger' is sufficient to block 'net.minecraftforge.client.gui.overlay.ForgeGui:renderFood' (either will work)",
+      "ru": "Список строк class:method (методов отрисовки), к которым не будет применяться тёмный шейдер.\\nКаждая строка состоит из класса и метода (или любой его подстроки), для которых блокируется тёмный шейдер.\\nНапример, «renderHunger» достаточно, чтобы заблокировать «net.minecraftforge.client.gui.overlay.ForgeGui:renderFood» (подойдёт любое из них)",
+      "warn": [
+        "Latin text left: ['class', 'method', 'renderHunger', 'net', 'minecraftforge', 'client']"
+      ]
+    },
+    {
+      "id": "x1_u1_02281",
+      "en": "Enabling this config will (every 5 seconds) dump which methods were used to render GUIs that the dark shader was applied to\\nThe dump will consist of a list of class:method strings, e.g. 'net.minecraftforge.client.gui.overlay.ForgeGui:renderFood'\\nUse this feature to help find the render method strings of GUIs you would like to blacklist.",
+      "ru": "Если включено, каждые 5 секунд будет выводиться список методов, которые использовались для отрисовки интерфейсов с применённым тёмным шейдером\\nСписок состоит из строк class:method, например «net.minecraftforge.client.gui.overlay.ForgeGui:renderFood»\\nИспользуйте это, чтобы найти строки методов отрисовки интерфейсов, которые хотите внести в чёрный список.",
+      "warn": [
+        "Latin text left: ['class', 'method', 'net', 'minecraftforge', 'client', 'gui']"
+      ]
+    },
+    {
+      "id": "x1_u1_02285",
+      "en": "Set to true if the difficulty for new world's should be locked to the specific default. This cannot be unlocked by players without external tools! Probably a bad idea. I don't recommend. Why am I adding this option?",
+      "ru": "Установите true, если сложность новых миров должна быть зафиксирована на значении по умолчанию. Игроки не смогут снять блокировку без внешних инструментов! Наверное, плохая идея. Не рекомендую. Зачем я вообще добавил эту опцию?",
+      "warn": [
+        "Latin text left: ['true']"
+      ]
+    },
+    {
+      "id": "x1_u1_02286",
+      "en": "Configs for ding to trigger when the game loads",
+      "ru": "Настройки срабатывания ding при загрузке игры",
+      "warn": [
+        "Latin text left: ['ding']"
+      ]
+    },
+    {
+      "id": "x1_u1_02288",
+      "en": "Configs for ding to trigger when resources are reloaded",
+      "ru": "Настройки срабатывания ding при перезагрузке ресурсов",
+      "warn": [
+        "Latin text left: ['ding']"
+      ]
+    },
+    {
+      "id": "x1_u1_02290",
+      "en": "Configs for ding to trigger when the world loads after connecting to a server",
+      "ru": "Настройки срабатывания ding при загрузке мира после подключения к серверу",
+      "warn": [
+        "Latin text left: ['ding']"
+      ]
+    },
+    {
+      "id": "x1_u1_02320",
+      "en": "1: [item:diamond_sword] 1.5: [item!diamond_sword] 2: [item+diamond_sword] Prevent large renders from blocking your chat",
+      "ru": "1: [item:diamond_sword] 1.5: [item!diamond_sword] 2: [item+diamond_sword] Не даёт крупным изображениям заслонять чат",
+      "warn": [
+        "Latin text left: ['item', 'diamond', 'sword', 'item', 'diamond', 'sword']"
+      ]
+    },
+    {
+      "id": "x1_u1_02321",
+      "en": "Create [mod:create] Display Board Interop",
+      "ru": "Совместимость с механическим табло Create [mod:create]",
+      "warn": [
+        "Latin text left: ['Create', 'mod', 'create']"
+      ]
+    },
+    {
+      "id": "x1_u1_02324",
+      "en": "Adds mod icons next to mod names in item tooltips, usually added by jei/emi",
+      "ru": "Добавляет значки модов рядом с названиями модов в подсказках предметов; обычно их добавляет jei/emi",
+      "warn": [
+        "Latin text left: ['jei', 'emi']"
+      ]
+    },
+    {
+      "id": "x1_u1_02335",
+      "en": "tab,playerlist",
+      "ru": "tab,список игроков",
+      "warn": [
+        "Latin text left: ['tab']"
+      ]
+    },
+    {
+      "id": "x1_u1_02337",
+      "en": "modid",
+      "ru": "modid",
+      "warn": [
+        "Latin text left: ['modid']"
+      ]
+    },
+    {
+      "id": "x1_u1_02352",
+      "en": "Jade Core",
+      "ru": "Ядро Jade",
+      "warn": [
+        "Latin text left: ['Jade']"
+      ]
+    },
+    {
+      "id": "x1_u1_02357",
+      "en": "namespace,modid",
+      "ru": "пространство имён,modid",
+      "warn": [
+        "Latin text left: ['modid']"
+      ]
+    },
+    {
+      "id": "x1_u1_02373",
+      "en": "Warn player of special TNT that ignites when hit.",
+      "ru": "Предупреждать игрока об особом TNT, который воспламеняется при ударе.",
+      "warn": [
+        "Latin text left: ['TNT']"
+      ]
+    },
+    {
+      "id": "x1_u1_02384",
+      "en": "tts,narration,narrate,press,toggle",
+      "ru": "tts,озвучивание,озвучить,нажатие,переключение",
+      "warn": [
+        "Latin text left: ['tts']"
+      ]
+    },
+    {
+      "id": "x1_u1_02396",
+      "en": "If enabled, JourneyMap waypoints will be created for each activated waystone.",
+      "ru": "Если включено, для каждого активированного путеводного камня будут создаваться метки JourneyMap.",
+      "warn": [
+        "Latin text left: ['JourneyMap']"
+      ]
+    },
+    {
+      "id": "x1_u1_02397",
+      "en": "Prefer 'JourneyMap Integration' mod",
+      "ru": "Предпочитать мод «JourneyMap Integration»",
+      "warn": [
+        "Latin text left: ['JourneyMap', 'Integration']"
+      ]
+    },
+    {
+      "id": "x1_u1_02398",
+      "en": "If enabled, JourneyMap waypoints will only be created if the mod 'JourneyMap Integration' is not installed.",
+      "ru": "Если включено, метки JourneyMap будут создаваться, только если не установлен мод «JourneyMap Integration».",
+      "warn": [
+        "Latin text left: ['JourneyMap', 'JourneyMap', 'Integration']"
+      ]
+    },
+    {
+      "id": "x1_u1_02407",
+      "en": "Set to 'NONE' for no inventory button. Set to 'NEAREST' for an inventory button that teleports to the nearest waystone. Set to 'ANY' for an inventory button that opens the waystone selection menu. Set to a waystone name for an inventory button that teleports to a specifically named waystone.",
+      "ru": "Значение «NONE» — без кнопки в инвентаре. «NEAREST» — кнопка телепортирует к ближайшему путеводному камню. «ANY» — кнопка открывает меню выбора путеводного камня. Название путеводного камня — кнопка телепортирует к путеводному камню с этим названием.",
+      "warn": [
+        "Latin text left: ['NONE', 'NEAREST', 'ANY']"
+      ]
+    },
+    {
+      "id": "x1_u1_02410",
+      "en": "Set to true if players should be able to teleport between waystones by simply right-clicking a waystone.",
+      "ru": "Установите true, если игроки должны иметь возможность телепортироваться между путеводными камнями простым щелчком ПКМ по камню.",
+      "warn": [
+        "Latin text left: ['true']"
+      ]
+    },
+    {
+      "id": "x1_u1_02411",
+      "en": "Set to 'ALLOW' to allow dimensional warp in general. Set to 'GLOBAL_ONLY' to restrict dimensional warp to global waystones. Set to 'DENY' to disallow all dimensional warps.",
+      "ru": "Значение «ALLOW» разрешает перемещение между измерениями в целом. «GLOBAL_ONLY» ограничивает его глобальными путеводными камнями. «DENY» запрещает любые перемещения между измерениями.",
+      "warn": [
+        "Latin text left: ['ALLOW', 'GLOBAL', 'ONLY', 'DENY']"
+      ]
+    },
+    {
+      "id": "x1_u1_02412",
+      "en": "List of dimensions that players are allowed to warp cross-dimension from and to. If left empty, all dimensions except those in dimensionalWarpDenyList are allowed.",
+      "ru": "Список измерений, из которых и в которые игрокам разрешено перемещаться между измерениями. Если пуст, разрешены все измерения, кроме указанных в dimensionalWarpDenyList.",
+      "warn": [
+        "Latin text left: ['dimensionalWarpDenyList']"
+      ]
+    },
+    {
+      "id": "x1_u1_02413",
+      "en": "List of dimensions that players are not allowed to warp cross-dimension from and to. Only used if dimensionalWarpAllowList is empty.",
+      "ru": "Список измерений, из которых и в которые игрокам запрещено перемещаться между измерениями. Используется, только если dimensionalWarpAllowList пуст.",
+      "warn": [
+        "Latin text left: ['dimensionalWarpAllowList']"
+      ]
+    },
+    {
+      "id": "x1_u1_02415",
+      "en": "Set to false to allow non-creative players to make waystones globally activated for all players.",
+      "ru": "Установите false, чтобы игроки не в творческом режиме могли делать путеводные камни глобально активированными для всех игроков.",
+      "warn": [
+        "Latin text left: ['false']"
+      ]
+    },
+    {
+      "id": "x1_u1_02421",
+      "en": "These names will be used for the PRESET name generation mode. See the nameGenerationMode option for more info.",
+      "ru": "Эти названия используются в режиме генерации названий PRESET. Подробнее см. опцию nameGenerationMode.",
+      "warn": [
+        "Latin text left: ['PRESET', 'nameGenerationMode']"
+      ]
+    },
+    {
+      "id": "x1_u1_02422",
+      "en": "List of dimensions that waystones are allowed to spawn in through world gen. If left empty, all dimensions except those in worldGenDimensionDenyList are used.",
+      "ru": "Список измерений, в которых путеводные камни могут появляться при генерации мира. Если пуст, используются все измерения, кроме указанных в worldGenDimensionDenyList.",
+      "warn": [
+        "Latin text left: ['worldGenDimensionDenyList']"
+      ]
+    },
+    {
+      "id": "x1_u1_02423",
+      "en": "List of dimensions that waystones are not allowed to spawn in through world gen. Only used if worldGenDimensionAllowList is empty.",
+      "ru": "Список измерений, в которых путеводные камни не могут появляться при генерации мира. Используется, только если worldGenDimensionAllowList пуст.",
+      "warn": [
+        "Latin text left: ['worldGenDimensionAllowList']"
+      ]
+    },
+    {
+      "id": "x1_u1_02426",
+      "en": "Set to 'PRESET_FIRST' to first use names from the custom names list. Set to 'PRESET_ONLY' to use only those custom names. Set to 'MIXED' to have some waystones use custom names, and others random names.",
+      "ru": "Значение «PRESET_FIRST» — сначала использовать названия из списка пользовательских названий. «PRESET_ONLY» — использовать только их. «MIXED» — часть путеводных камней получает пользовательские названия, остальные — случайные.",
+      "warn": [
+        "Latin text left: ['PRESET', 'FIRST', 'PRESET', 'ONLY', 'MIXED']"
+      ]
+    },
+    {
+      "id": "x1_u1_02427",
+      "en": "Set to true if waystones should be added to the generation of villages. Some villages may still spawn without a waystone.",
+      "ru": "Установите true, если путеводные камни должны добавляться в генерацию деревень. Некоторые деревни всё равно могут появиться без путеводного камня.",
+      "warn": [
+        "Latin text left: ['true']"
+      ]
+    },
+    {
+      "id": "x1_u1_02428",
+      "en": "Set to 'DEFAULT' to only generate the normally textured waystones. Set to 'MOSSY' or 'SANDY' to generate all as that variant. Set to 'BIOME' to make the style depend on the biome it is generated in.",
+      "ru": "Значение «DEFAULT» — создавать только путеводные камни с обычной текстурой. «MOSSY» или «SANDY» — создавать все в этом варианте. «BIOME» — стиль зависит от биома, в котором камень создан.",
+      "warn": [
+        "Latin text left: ['DEFAULT', 'MOSSY', 'SANDY', 'BIOME']"
+      ]
+    },
+    {
+      "id": "x1_u1_02433",
+      "en": "Set to true if experience cost should be inverted, meaning the shorter the distance, the more expensive. Can be used to encourage other methods for short-distance travel.",
+      "ru": "Установите true, чтобы стоимость опыта была обратной: чем короче расстояние, тем дороже. Можно использовать, чтобы поощрять другие способы передвижения на короткие расстояния.",
+      "warn": [
+        "Latin text left: ['true']"
+      ]
+    },
+    {
+      "id": "x1_u1_02453",
+      "en": "This menu was dynamically generated by Configured. Click here to open the CurseForge page for this mod!",
+      "ru": "Это меню было создано автоматически модом Configured. Нажмите здесь, чтобы открыть страницу мода на CurseForge!",
+      "warn": [
+        "Latin text left: ['Configured', 'CurseForge']"
+      ]
+    },
+    {
+      "id": "x1_u1_02488",
+      "en": "MinecraftForge",
+      "ru": "MinecraftForge",
+      "warn": [
+        "Latin text left: ['MinecraftForge']"
+      ]
+    },
+    {
+      "id": "x1_u1_02489",
+      "en": "IndustrialCraft",
+      "ru": "IndustrialCraft",
+      "warn": [
+        "Latin text left: ['IndustrialCraft']"
+      ]
+    },
+    {
+      "id": "x1_u1_02490",
+      "en": "Broken tags in Mekanism recipes detected, please check server logs for details. You will be missing some recipes and machines may not accept expected inputs.",
+      "ru": "Обнаружены неработающие теги в рецептах Mekanism, подробности смотрите в журналах сервера. Часть рецептов будет недоступна, а механизмы могут не принимать ожидаемые ресурсы.",
+      "warn": [
+        "Latin text left: ['Mekanism']"
+      ]
+    },
+    {
+      "id": "x1_u1_02556",
+      "en": "GameCube",
+      "ru": "GameCube",
+      "warn": [
+        "Latin text left: ['GameCube']"
+      ]
+    },
+    {
+      "id": "x1_u1_02557",
+      "en": "Playstation 3",
+      "ru": "Playstation 3",
+      "warn": [
+        "Latin text left: ['Playstation']"
+      ]
+    },
+    {
+      "id": "x1_u1_02558",
+      "en": "Playstation 4",
+      "ru": "Playstation 4",
+      "warn": [
+        "Latin text left: ['Playstation']"
+      ]
+    },
+    {
+      "id": "x1_u1_02559",
+      "en": "Playstation 5",
+      "ru": "Playstation 5",
+      "warn": [
+        "Latin text left: ['Playstation']"
+      ]
+    },
+    {
+      "id": "x1_u1_02560",
+      "en": "Switch Controller",
+      "ru": "Контроллер Switch",
+      "warn": [
+        "Latin text left: ['Switch']"
+      ]
+    },
+    {
+      "id": "x1_u1_02561",
+      "en": "Switch Joycons",
+      "ru": "Joy-Con для Switch",
+      "warn": [
+        "Latin text left: ['Joy-Con', 'Switch']"
+      ]
+    },
+    {
+      "id": "x1_u1_02562",
+      "en": "Xbox 360",
+      "ru": "Xbox 360",
+      "warn": [
+        "Latin text left: ['Xbox']"
+      ]
+    },
+    {
+      "id": "x1_u1_02563",
+      "en": "Xbox One",
+      "ru": "Xbox One",
+      "warn": [
+        "Latin text left: ['Xbox', 'One']"
+      ]
+    },
+    {
+      "id": "x1_u1_02564",
+      "en": "Console Plus",
+      "ru": "Console Plus",
+      "warn": [
+        "Latin text left: ['Console', 'Plus']"
+      ]
+    },
+    {
+      "id": "x1_u1_02575",
+      "en": "Press ESC to cancel or wait %s seconds",
+      "ru": "Нажмите ESC для отмены или подождите %s с",
+      "warn": [
+        "Latin text left: ['ESC']"
+      ]
+    },
+    {
+      "id": "x1_u1_02581",
+      "en": "Listening for button input. Press ESC to cancel",
+      "ru": "Ожидание нажатия кнопки. Нажмите ESC для отмены",
+      "warn": [
+        "Latin text left: ['ESC']"
+      ]
+    },
+    {
+      "id": "x1_u1_02619",
+      "en": "Open Controllable Settings",
+      "ru": "Открыть настройки Controllable",
+      "warn": [
+        "Latin text left: ['Controllable']"
+      ]
+    },
+    {
+      "id": "x1_u1_02641",
+      "en": "killtps",
+      "ru": "killtps",
+      "warn": [
+        "Latin text left: ['killtps']"
+      ]
+    },
+    {
+      "id": "x1_u1_02725",
+      "en": "%s RPM",
+      "ru": "%s RPM",
+      "warn": [
+        "Latin text left: ['RPM']"
+      ]
+    },
+    {
+      "id": "x1_u1_02740",
+      "en": "moin",
+      "ru": "moin",
+      "warn": [
+        "Latin text left: ['moin']"
+      ]
+    },
+    {
+      "id": "x1_u1_02742",
+      "en": "IDAS",
+      "ru": "IDAS",
+      "warn": [
+        "Latin text left: ['IDAS']"
+      ]
+    },
+    {
+      "id": "x1_u1_02743",
+      "en": "Jaffactory",
+      "ru": "Jaffactory",
+      "warn": [
+        "Latin text left: ['Jaffactory']"
+      ]
+    },
+    {
+      "id": "x1_u1_02745",
+      "en": "Confetti Sounds",
+      "ru": "Confetti Sounds",
+      "warn": [
+        "Latin text left: ['Confetti', 'Sounds']"
+      ]
+    },
+    {
+      "id": "x1_u1_02759",
+      "en": "Set to true if you still want Creepers to damage players.",
+      "ru": "Установите true, если хотите, чтобы криперы по-прежнему наносили урон игрокам.",
+      "warn": [
+        "Latin text left: ['true']"
+      ]
+    },
+    {
+      "id": "x1_u1_02760",
+      "en": "Not a Dank",
+      "ru": "Это не Dank",
+      "warn": [
+        "Latin text left: ['Dank']"
+      ]
+    },
+    {
+      "id": "x1_u1_02767",
+      "en": "[WIP]",
+      "ru": "[WIP]",
+      "warn": [
+        "Latin text left: ['WIP']"
+      ]
+    },
+    {
+      "id": "x1_u1_02846",
+      "en": "Failed to parse dialog JSON: result is null",
+      "ru": "Не удалось разобрать JSON диалога: результат равен null",
+      "warn": [
+        "Latin text left: ['JSON', 'null']"
+      ]
+    },
+    {
+      "id": "x1_u1_02849",
+      "en": "Dialog sequence is empty or ID is null: %s",
+      "ru": "Последовательность диалога пуста или ID равен null: %s",
+      "warn": [
+        "Latin text left: ['null']"
+      ]
+    },
+    {
+      "id": "x1_u1_03017",
+      "en": "Show Me Your Skin - Keep Trims",
+      "ru": "Show Me Your Skin: сохранять отделку",
+      "warn": [
+        "Latin text left: ['Show', 'Your', 'Skin']"
+      ]
+    },
+    {
+      "id": "x1_u1_03018",
+      "en": "Makes elytra trims ignore Show Me Your Skin elytra transparency setting.",
+      "ru": "Заставляет отделку элитр игнорировать настройку прозрачности элитр из Show Me Your Skin.",
+      "warn": [
+        "Latin text left: ['Show', 'Your', 'Skin']"
+      ]
+    },
+    {
+      "id": "x1_u1_03019",
+      "en": "Yet Another Config Lib is not installed",
+      "ru": "Yet Another Config Lib не установлена",
+      "warn": [
+        "Latin text left: ['Yet', 'Another', 'Config', 'Lib']"
+      ]
+    },
+    {
+      "id": "x1_u1_03020",
+      "en": "YACL 3 is required to edit the config in game, would you like to install YACL 3?",
+      "ru": "Для изменения настроек в игре требуется YACL 3. Хотите установить YACL 3?",
+      "warn": [
+        "Latin text left: ['YACL', 'YACL']"
+      ]
+    },
+    {
+      "id": "x1_u1_03032",
+      "en": "When enabled, Embeddium will apply shading to non-vanilla block faces based on the true direction they are facing, not their axis-aligned direction. This can improve lighting quality when the Forge experimental light pipeline is disabled (which is recommended for best performance).\n\nIt has no effect if the experimental light pipeline is enabled.",
+      "ru": "Если включено, Embeddium будет применять затенение к граням блоков не из ванили в зависимости от их реального направления, а не направления вдоль оси. Это может улучшить качество освещения, когда отключён экспериментальный конвейер освещения Forge (что рекомендуется для лучшей производительности).\n\nНе действует, если экспериментальный конвейер освещения включён.",
+      "warn": [
+        "Latin text left: ['Embeddium', 'Forge']"
+      ]
+    },
+    {
+      "id": "x1_u1_03046",
+      "en": "L'Ender Cataclysm",
+      "ru": "L'Ender Cataclysm",
+      "warn": [
+        "Latin text left: [\"L'Ender\", 'Cataclysm']"
+      ]
+    },
+    {
+      "id": "x1_u1_03047",
+      "en": "Meet your Fight",
+      "ru": "Meet your Fight",
+      "warn": [
+        "Latin text left: ['Meet', 'your', 'Fight']"
+      ]
+    },
+    {
+      "id": "x1_u1_03049",
+      "en": "Enhanced Boss Bar Config",
+      "ru": "Настройки Enhanced Boss Bar",
+      "warn": [
+        "Latin text left: ['Enhanced', 'Boss', 'Bar']"
+      ]
+    },
+    {
+      "id": "x1_u1_03050",
+      "en": "Cracker's Wither Storm",
+      "ru": "Cracker's «Буря иссушителя»",
+      "warn": [
+        "Latin text left: [\"Cracker's\"]"
+      ]
+    },
+    {
+      "id": "x1_u1_03091",
+      "en": "NOTICE: this world has Mob Griefing turned off. Rats may not work as expected! Tamed rats will not be able to perform many tasks you would normally expect them to because of this.\\nTo fix this, all you need to do is enable the mob griefing gamerule.\\nThis message will not appear again.",
+      "ru": "ВНИМАНИЕ: в этом мире отключено разрушение мобами. Крысы могут работать не так, как ожидается! Из-за этого приручённые крысы не смогут выполнять многие задачи, которые вы обычно от них ждёте.\\nЧтобы это исправить, достаточно включить игровое правило mobGriefing.\\nЭто сообщение больше не появится.",
+      "warn": [
+        "Latin text left: ['mobGriefing']"
+      ]
+    },
+    {
+      "id": "x1_u1_03139",
+      "en": "Alt %s",
+      "ru": "Alt %s",
+      "warn": [
+        "Latin text left: ['Alt']"
+      ]
+    },
+    {
+      "id": "x1_u1_03140",
+      "en": "Ctrl %s",
+      "ru": "Ctrl %s",
+      "warn": [
+        "Latin text left: ['Ctrl']"
+      ]
+    },
+    {
+      "id": "x1_u1_03141",
+      "en": "Ctrl Alt %s",
+      "ru": "Ctrl Alt %s",
+      "warn": [
+        "Latin text left: ['Ctrl', 'Alt']"
+      ]
+    },
+    {
+      "id": "x1_u1_03142",
+      "en": "Ctrl Shift %s",
+      "ru": "Ctrl Shift %s",
+      "warn": [
+        "Latin text left: ['Ctrl', 'Shift']"
+      ]
+    },
+    {
+      "id": "x1_u1_03143",
+      "en": "Ctrl Shift Alt %s",
+      "ru": "Ctrl Shift Alt %s",
+      "warn": [
+        "Latin text left: ['Ctrl', 'Shift', 'Alt']"
+      ]
+    },
+    {
+      "id": "x1_u1_03144",
+      "en": "Shift %s",
+      "ru": "Shift %s",
+      "warn": [
+        "Latin text left: ['Shift']"
+      ]
+    },
+    {
+      "id": "x1_u1_03145",
+      "en": "Shift Alt %s",
+      "ru": "Shift Alt %s",
+      "warn": [
+        "Latin text left: ['Shift', 'Alt']"
+      ]
+    },
+    {
+      "id": "x1_u1_03164",
+      "en": "%s fps / %s fps %s",
+      "ru": "%s fps / %s fps %s",
+      "warn": [
+        "Latin text left: ['fps', 'fps']"
+      ]
+    },
+    {
+      "id": "x1_u1_03222",
+      "en": "FPS: %d",
+      "ru": "FPS: %d",
+      "warn": [
+        "Latin text left: ['FPS']"
+      ]
+    },
+    {
+      "id": "x1_u1_03224",
+      "en": "If true, pistons may not push/pull blocks across claims owned by different teams (unless the block is entering/leaving a claim with block edit mode set to Public)\nIf 'disable_protection' is set to true, this setting is ignored.",
+      "ru": "Если включено, поршни не могут толкать или тянуть блоки через границы приватов разных команд (кроме случаев, когда блок входит в приват или выходит из привата с режимом редактирования блоков «Публичный»)\nЕсли параметр 'disable_protection' равен true, эта настройка игнорируется.",
+      "warn": [
+        "Latin text left: ['disable', \"protection'\", 'true']"
+      ]
+    },
+    {
+      "id": "x1_u1_03243",
+      "en": "Nord Theme",
+      "ru": "Тема Nord",
+      "warn": [
+        "Latin text left: ['Nord']"
+      ]
+    },
+    {
+      "id": "x1_u1_03258",
+      "en": "Ars Delight!",
+      "ru": "Ars Delight!",
+      "warn": [
+        "Latin text left: ['Ars', 'Delight']"
+      ]
+    },
+    {
+      "id": "x1_u1_03259",
+      "en": "Ars Delight",
+      "ru": "Ars Delight",
+      "warn": [
+        "Latin text left: ['Ars', 'Delight']"
+      ]
+    },
+    {
+      "id": "x1_u1_03274",
+      "en": "stack.write(iota)",
+      "ru": "stack.write(iota)",
+      "warn": [
+        "Latin text left: ['stack', 'write', 'iota']"
+      ]
+    },
+    {
+      "id": "x1_u1_03290",
+      "en": "&7Tinker's Construct!",
+      "ru": "&7Tinker's Construct!",
+      "warn": [
+        "Latin text left: [\"Tinker's\", 'Construct']"
+      ]
+    },
+    {
+      "id": "x1_u1_03292",
+      "en": "Drawerporea",
+      "ru": "Drawerporea",
+      "warn": [
+        "Latin text left: ['Drawerporea']"
+      ]
+    },
+    {
+      "id": "x1_u1_03297",
+      "en": "int main()",
+      "ru": "int main()",
+      "warn": [
+        "Latin text left: ['int', 'main']"
+      ]
+    },
+    {
+      "id": "x1_u1_03298",
+      "en": "return 0",
+      "ru": "return 0",
+      "warn": [
+        "Latin text left: ['return']"
+      ]
+    },
+    {
+      "id": "x1_u1_03310",
+      "en": "&7Mekanism (II)",
+      "ru": "&7Mekanism (II)",
+      "warn": [
+        "Latin text left: ['Mekanism']"
+      ]
+    },
+    {
+      "id": "x1_u1_03323",
+      "en": "&9https://www.curseforge.com/minecraft/mc-mods/botania &r",
+      "ru": "&9https://www.curseforge.com/minecraft/mc-mods/botania &r",
+      "warn": [
+        "Latin text left: ['https', 'www', 'curseforge', 'com', 'minecraft', 'mc-mods']"
+      ]
+    },
+    {
+      "id": "x1_u1_03344",
+      "en": "dev",
+      "ru": "dev",
+      "warn": [
+        "Latin text left: ['dev']"
+      ]
+    },
+    {
+      "id": "x1_u1_03354",
+      "en": "&d@64 => 528m   => 4.1 kAE/t&r",
+      "ru": "&d@64 => 528m   => 4.1 kAE/t&r",
+      "warn": [
+        "Latin text left: ['kAE']"
+      ]
+    },
+    {
+      "id": "x1_u1_03358",
+      "en": "Narbacular Drop",
+      "ru": "Narbacular Drop",
+      "warn": [
+        "Latin text left: ['Narbacular', 'Drop']"
+      ]
+    },
+    {
+      "id": "x1_u1_03364",
+      "en": "&l&#7A5A46Slice’N’Splice&r",
+      "ru": "&l&#7A5A46Slice’N’Splice&r",
+      "warn": [
+        "Latin text left: ['Slice’N’Splice']"
+      ]
+    },
+    {
+      "id": "x1_u1_03366",
+      "en": "&7EnderIO",
+      "ru": "&7EnderIO",
+      "warn": [
+        "Latin text left: ['EnderIO']"
+      ]
+    },
+    {
+      "id": "x1_u1_03380",
+      "en": "&c&lAAAAAAAAAAAAAAAA&kaaaaaaaaa",
+      "ru": "&c&lAAAAAAAAAAAAAAAA&kaaaaaaaaa",
+      "warn": [
+        "Latin text left: ['AAAAAAAAAAAAAAAA', 'aaaaaaaaa']"
+      ]
+    },
+    {
+      "id": "x1_u1_03383",
+      "en": "&7- adam98991",
+      "ru": "&7- adam98991",
+      "warn": [
+        "Latin text left: ['adam']"
+      ]
+    },
+    {
+      "id": "x1_u1_03397",
+      "en": "\"♫Dori me. Interino, adapare. Dori me.♪♪\"",
+      "ru": "\"♫Dori me. Interino, adapare. Dori me.♪♪\"",
+      "warn": [
+        "Latin text left: ['Dori', 'Interino', 'adapare', 'Dori']"
+      ]
+    },
+    {
+      "id": "x1_u1_03408",
+      "en": "&7Iron's Spells and Spellbooks",
+      "ru": "&7Iron's Spells and Spellbooks",
+      "warn": [
+        "Latin text left: [\"Iron's\", 'Spells', 'and', 'Spellbooks']"
+      ]
+    },
+    {
+      "id": "x1_u1_03427",
+      "en": "&7Mekanism (I)",
+      "ru": "&7Mekanism (I)",
+      "warn": [
+        "Latin text left: ['Mekanism']"
+      ]
+    },
+    {
+      "id": "x1_u1_03428",
+      "en": "&d&o/give xephos 46 64",
+      "ru": "&d&o/give xephos 46 64",
+      "warn": [
+        "Latin text left: ['give', 'xephos']"
+      ]
+    },
+    {
+      "id": "x1_u1_03433",
+      "en": "Any #balm:yellow_dyes",
+      "ru": "Любой #balm:yellow_dyes",
+      "warn": [
+        "Latin text left: ['balm', 'yellow', 'dyes']"
+      ]
+    },
+    {
+      "id": "x1_u1_03438",
+      "en": "Any #forge:raw_materials/silver",
+      "ru": "Любой #forge:raw_materials/silver",
+      "warn": [
+        "Latin text left: ['forge', 'raw', 'materials', 'silver']"
+      ]
+    },
+    {
+      "id": "x1_u1_03475",
+      "en": "&7Space Exploration",
+      "ru": "&7Space Exploration",
+      "warn": [
+        "Latin text left: ['Space', 'Exploration']"
+      ]
+    },
+    {
+      "id": "x1_u1_03476",
+      "en": "Ctrl + C, Ctrl + V",
+      "ru": "Ctrl + C, Ctrl + V",
+      "warn": [
+        "Latin text left: ['Ctrl', 'Ctrl']"
+      ]
+    },
+    {
+      "id": "x1_u1_03477",
+      "en": "&7Thermal+",
+      "ru": "&7Thermal+",
+      "warn": [
+        "Latin text left: ['Thermal']"
+      ]
+    },
+    {
+      "id": "x1_u1_03485",
+      "en": "Convert line to Json",
+      "ru": "Преобразовать строку в Json",
+      "warn": [
+        "Latin text left: ['Json']"
+      ]
+    },
+    {
+      "id": "x1_u1_03492",
+      "en": "forgotten_trashcan",
+      "ru": "forgotten_trashcan",
+      "warn": [
+        "Latin text left: ['forgotten', 'trashcan']"
+      ]
+    },
+    {
+      "id": "x1_u1_03493",
+      "en": "ignis_prize",
+      "ru": "ignis_prize",
+      "warn": [
+        "Latin text left: ['ignis', 'prize']"
+      ]
+    },
+    {
+      "id": "x1_u1_03494",
+      "en": "balloony",
+      "ru": "balloony",
+      "warn": [
+        "Latin text left: ['balloony']"
+      ]
+    },
+    {
+      "id": "x1_u1_03495",
+      "en": "curio_2",
+      "ru": "curio_2",
+      "warn": [
+        "Latin text left: ['curio']"
+      ]
+    },
+    {
+      "id": "x1_u1_03496",
+      "en": "special_reward",
+      "ru": "special_reward",
+      "warn": [
+        "Latin text left: ['special', 'reward']"
+      ]
+    },
+    {
+      "id": "x1_u1_03498",
+      "en": "high_risk",
+      "ru": "high_risk",
+      "warn": [
+        "Latin text left: ['high', 'risk']"
+      ]
+    },
+    {
+      "id": "x1_u1_03499",
+      "en": "blueskies_reward",
+      "ru": "blueskies_reward",
+      "warn": [
+        "Latin text left: ['blueskies', 'reward']"
+      ]
+    },
+    {
+      "id": "x1_u1_03503",
+      "en": "cosmetic",
+      "ru": "cosmetic",
+      "warn": [
+        "Latin text left: ['cosmetic']"
+      ]
+    },
+    {
+      "id": "x1_u1_03504",
+      "en": "curio_3",
+      "ru": "curio_3",
+      "warn": [
+        "Latin text left: ['curio']"
+      ]
+    },
+    {
+      "id": "x1_u1_03505",
+      "en": "master",
+      "ru": "master",
+      "warn": [
+        "Latin text left: ['master']"
+      ]
+    },
+    {
+      "id": "x1_u1_03506",
+      "en": "holiday_hamper",
+      "ru": "holiday_hamper",
+      "warn": [
+        "Latin text left: ['holiday', 'hamper']"
+      ]
+    },
+    {
+      "id": "x1_u1_03507",
+      "en": "status_pick",
+      "ru": "status_pick",
+      "warn": [
+        "Latin text left: ['status', 'pick']"
+      ]
+    },
+    {
+      "id": "x1_u1_03508",
+      "en": "penny",
+      "ru": "penny",
+      "warn": [
+        "Latin text left: ['penny']"
+      ]
+    },
+    {
+      "id": "x1_u1_03509",
+      "en": "barry's trash",
+      "ru": "barry's trash",
+      "warn": [
+        "Latin text left: [\"barry's\", 'trash']"
+      ]
+    },
+    {
+      "id": "x1_u1_03510",
+      "en": "packed_lunch",
+      "ru": "packed_lunch",
+      "warn": [
+        "Latin text left: ['packed', 'lunch']"
+      ]
+    },
+    {
+      "id": "x1_u1_03513",
+      "en": "mom_market",
+      "ru": "mom_market",
+      "warn": [
+        "Latin text left: ['mom', 'market']"
+      ]
+    },
+    {
+      "id": "x1_u1_03517",
+      "en": "low_stake",
+      "ru": "low_stake",
+      "warn": [
+        "Latin text left: ['low', 'stake']"
+      ]
+    },
+    {
+      "id": "x1_u1_03518",
+      "en": "hand_me_down",
+      "ru": "hand_me_down",
+      "warn": [
+        "Latin text left: ['hand', 'down']"
+      ]
+    },
+    {
+      "id": "x1_u1_03519",
+      "en": "food_slot",
+      "ru": "food_slot",
+      "warn": [
+        "Latin text left: ['food', 'slot']"
+      ]
+    },
+    {
+      "id": "x1_u1_03553",
+      "en": "EMC",
+      "ru": "EMC",
+      "warn": [
+        "Latin text left: ['EMC']"
+      ]
+    },
+    {
+      "id": "x1_u1_03574",
+      "en": "Elapsed time is calculated using:\nGame - the internal game clock.\nSystem - the computer time.\nAuto - Game if on server, System otherwise.",
+      "ru": "Прошедшее время рассчитывается по:\nGame — внутренним игровым часам.\nSystem — времени компьютера.\nAuto — Game на сервере, иначе System.",
+      "warn": [
+        "Latin text left: ['Game', 'System', 'Auto', 'Game', 'System']"
+      ]
+    },
+    {
+      "id": "x1_u1_03583",
+      "en": "Backspace Key for View History",
+      "ru": "Клавиша Backspace для истории просмотра",
+      "warn": [
+        "Latin text left: ['Backspace']"
+      ]
+    },
+    {
+      "id": "x1_u1_03584",
+      "en": "When true, pressing Backspace while a quest is being viewed opens the previously-viewed quest.\nWhen false, Backspace behaves like Escape, simply closing the quest.",
+      "ru": "Если включено, нажатие Backspace при просмотре квеста открывает ранее просмотренный квест.\nЕсли выключено, Backspace работает как Escape и просто закрывает квест.",
+      "warn": [
+        "Latin text left: ['Backspace', 'Backspace', 'Escape']"
+      ]
+    },
+    {
+      "id": "x1_u1_03590",
+      "en": "If true, quest text with no translation in the current locale is highlighted when in edit mode and an Editing Locale other than 'en_us'",
+      "ru": "Если включено, текст квестов без перевода в текущей локали подсвечивается в режиме редактирования, когда язык редактирования отличен от 'en_us'",
+      "warn": [
+        "Latin text left: [\"us'\"]"
+      ]
+    },
+    {
+      "id": "x1_u1_03709",
+      "en": "OpenComputers",
+      "ru": "OpenComputers",
+      "warn": [
+        "Latin text left: ['OpenComputers']"
+      ]
+    },
+    {
+      "id": "x1_u1_03710",
+      "en": "Use # to search in tooltips (#looting)",
+      "ru": "Используйте # для поиска по подсказкам (#looting)",
+      "warn": [
+        "Latin text left: ['looting']"
+      ]
+    },
+    {
+      "id": "x1_u1_03736",
+      "en": "What percentage of players must sleep to skip the day.\nA percentage value of 0 will allow the day to be skipped by just 1 player, and a percentage value of 100 will require all players to sleep before skipping the day.\nA value of less than 0 will default to the playerSleepingPercentage game rule.",
+      "ru": "Какой процент игроков должен спать, чтобы пропустить день.\nЗначение 0 позволит пропустить день, если спит всего 1 игрок, а значение 100 потребует, чтобы спали все игроки.\nЗначение меньше 0 означает использование игрового правила playerSleepingPercentage.",
+      "warn": [
+        "Latin text left: ['playerSleepingPercentage']"
+      ]
+    },
+    {
+      "id": "x1_u1_03746",
+      "en": "If restrictSleeping is true, this value will determine the length of wait time (larger numbers sleep sooner).",
+      "ru": "Если restrictSleeping включено, это значение определяет время ожидания (чем больше число, тем раньше захочется спать).",
+      "warn": [
+        "Latin text left: ['restrictSleeping']"
+      ]
+    },
+    {
+      "id": "x1_u1_03752",
+      "en": "The value that will be multiplied by a player's luck then added to sleepingBagBreakChance.",
+      "ru": "Значение, которое умножается на удачу игрока и затем прибавляется к sleepingBagBreakChance.",
+      "warn": [
+        "Latin text left: ['sleepingBagBreakChance']"
+      ]
+    },
+    {
+      "id": "x1_u1_03762",
+      "en": "%skFE / %skFE",
+      "ru": "%skFE / %skFE",
+      "warn": [
+        "Latin text left: ['kFE', 'kFE']"
+      ]
+    },
+    {
+      "id": "x1_u1_03767",
+      "en": "Apis?",
+      "ru": "Apis?",
+      "warn": [
+        "Latin text left: ['Apis']"
+      ]
+    },
+    {
+      "id": "x1_u1_03773",
+      "en": "Hold SHIFT to see a description",
+      "ru": "Удерживайте SHIFT, чтобы увидеть описание",
+      "warn": [
+        "Latin text left: ['SHIFT']"
+      ]
+    },
+    {
+      "id": "x1_u1_03858",
+      "en": "Creating Flux",
+      "ru": "Создание Flux",
+      "warn": [
+        "Latin text left: ['Flux']"
+      ]
+    },
+    {
+      "id": "x1_u1_03877",
+      "en": "Player Inventory §8[§7CTRL+%s§8]",
+      "ru": "Инвентарь игрока §8[§7CTRL+%s§8]",
+      "warn": [
+        "Latin text left: ['CTRL']"
+      ]
+    },
+    {
+      "id": "x1_u1_03878",
+      "en": "%s Inventory §8[§7CTRL+%s§8]",
+      "ru": "Инвентарь: %s §8[§7CTRL+%s§8]",
+      "warn": [
+        "Latin text left: ['CTRL']"
+      ]
+    },
+    {
+      "id": "x1_u1_03891",
+      "en": "Integrated Dynamics - Network Diagnostics",
+      "ru": "Integrated Dynamics — диагностика сети",
+      "warn": [
+        "Latin text left: ['Integrated', 'Dynamics']"
+      ]
+    },
+    {
+      "id": "x1_u1_04006",
+      "en": "Cmd+click to trigger auto-crafting",
+      "ru": "Cmd+ЛКМ для запуска автокрафта",
+      "warn": [
+        "Latin text left: ['Cmd']"
+      ]
+    },
+    {
+      "id": "x1_u1_04011",
+      "en": "Made with %s by Snownee",
+      "ru": "Создано с помощью %s, автор — Snownee",
+      "warn": [
+        "Latin text left: ['Snownee']"
+      ]
+    },
+    {
+      "id": "x1_u1_04012",
+      "en": "Jade Configuration",
+      "ru": "Настройки Jade",
+      "warn": [
+        "Latin text left: ['Jade']"
+      ]
+    },
+    {
+      "id": "x1_u1_04023",
+      "en": "Kiwi Cosmetics Screen",
+      "ru": "Экран косметики Kiwi",
+      "warn": [
+        "Latin text left: ['Kiwi']"
+      ]
+    },
+    {
+      "id": "x1_u1_04026",
+      "en": "Optifine is very incompatible between different mods!",
+      "ru": "Optifine крайне несовместим с разными модами!",
+      "warn": [
+        "Latin text left: ['Optifine']"
+      ]
+    },
+    {
+      "id": "x1_u1_04027",
+      "en": "Instead Shader Mod Oculus",
+      "ru": "Вместо него используйте мод шейдеров Oculus",
+      "warn": [
+        "Latin text left: ['Oculus']"
+      ]
+    },
+    {
+      "id": "x1_u1_04028",
+      "en": "STOP USING OPTIFINE",
+      "ru": "ПЕРЕСТАНЬТЕ ИСПОЛЬЗОВАТЬ OPTIFINE",
+      "warn": [
+        "Latin text left: ['OPTIFINE']"
+      ]
+    },
+    {
+      "id": "x1_u1_04029",
+      "en": "Instead Optimization Mod Xenon",
+      "ru": "Вместо него используйте мод оптимизации Xenon",
+      "warn": [
+        "Latin text left: ['Xenon']"
+      ]
+    },
+    {
+      "id": "x1_u1_04035",
+      "en": "RGB:",
+      "ru": "RGB:",
+      "warn": [
+        "Latin text left: ['RGB']"
+      ]
+    },
+    {
+      "id": "x1_u1_04061",
+      "en": "Enter the tags to filter for separated by \";\".\nE.g.: \"forge:ores;*logs*\".\nUse \"*\" to match any character, e.g. \"*ore*\" to match ore tags from any mod. To filter for items, prefix the item id with \"item:\", E.g.: \"item:minecraft:chest\".",
+      "ru": "Введите теги для фильтрации через \";\".\nНапример: \"forge:ores;*logs*\".\nИспользуйте \"*\" для замены любого символа, например \"*ore*\" для тегов руд из любого мода. Чтобы фильтровать предметы, добавьте перед id предмета \"item:\", например: \"item:minecraft:chest\".",
+      "warn": [
+        "Latin text left: ['forge', 'ores', 'logs', 'ore', 'item', 'item']"
+      ]
+    },
+    {
+      "id": "x1_u1_04101",
+      "en": "§8Ctrl+Shift+Insert",
+      "ru": "§8Ctrl+Shift+Insert",
+      "warn": [
+        "Latin text left: ['Ctrl', 'Shift', 'Insert']"
+      ]
+    },
+    {
+      "id": "x1_u1_04102",
+      "en": "§8Ctrl+Shift+Alt+Insert",
+      "ru": "§8Ctrl+Shift+Alt+Insert",
+      "warn": [
+        "Latin text left: ['Ctrl', 'Shift', 'Alt', 'Insert']"
+      ]
+    },
+    {
+      "id": "x1_u1_04105",
+      "en": "§8Ctrl+Shift+Delete",
+      "ru": "§8Ctrl+Shift+Delete",
+      "warn": [
+        "Latin text left: ['Ctrl', 'Shift', 'Delete']"
+      ]
+    },
+    {
+      "id": "x1_u1_04106",
+      "en": "§8Ctrl+Shift+Alt+Delete",
+      "ru": "§8Ctrl+Shift+Alt+Delete",
+      "warn": [
+        "Latin text left: ['Ctrl', 'Shift', 'Alt', 'Delete']"
+      ]
+    },
+    {
+      "id": "x1_u1_04160",
+      "en": "# to search rarity (#rare or #r)\n@ to search mod id (@titles)",
+      "ru": "# для поиска по редкости (#rare или #r)\n@ для поиска по id мода (@titles)",
+      "warn": [
+        "Latin text left: ['rare', 'titles']"
+      ]
+    },
+    {
+      "id": "x1_u1_04166",
+      "en": "Reduced functionality due to presence of the Apotheosis mod: mobs won't spawn when players are too far away, but any mobs which do get spawned won't despawn when players move away.",
+      "ru": "Функциональность снижена из-за наличия мода Apotheosis: мобы не будут появляться, если игроки слишком далеко, но появившиеся мобы не исчезнут, когда игроки отойдут.",
+      "warn": [
+        "Latin text left: ['Apotheosis']"
+      ]
+    },
+    {
+      "id": "x1_u1_04184",
+      "en": "Better PVP Server Settings",
+      "ru": "Настройки сервера Better PVP",
+      "warn": [
+        "Latin text left: ['Better', 'PVP']"
+      ]
+    },
+    {
+      "id": "x1_u1_04193",
+      "en": "The chunk claim feature requires the Open Parties and Claims mod!",
+      "ru": "Для функции захвата чанков необходим мод Open Parties and Claims!",
+      "warn": [
+        "Latin text left: ['Open', 'Parties', 'and', 'Claims']"
+      ]
+    },
+    {
+      "id": "x1_u1_04200",
+      "en": "§2%s§r to open the Parties and Claims menu. \n \n ",
+      "ru": "§2%s§r — открыть меню Parties and Claims. \n \n ",
+      "warn": [
+        "Latin text left: ['Parties', 'and', 'Claims']"
+      ]
+    },
+    {
+      "id": "x1_u1_04204",
+      "en": "Automatically display discovered waystones (from the mods Waystones and Wraith Waystones) as waypoints. In Wraith Waystones, only activated ones are considered discovered.",
+      "ru": "Автоматически отображать обнаруженные путеводные камни (из модов Waystones и Wraith Waystones) как путевые точки. В моде Wraith Waystones обнаруженными считаются только активированные.",
+      "warn": [
+        "Latin text left: ['Waystones', 'Wraith', 'Waystones', 'Wraith', 'Waystones']"
+      ]
+    },
+    {
+      "id": "x1_u1_04206",
+      "en": "Export the map as a PNG file",
+      "ru": "Экспортировать карту в файл PNG",
+      "warn": [
+        "Latin text left: ['PNG']"
+      ]
+    },
+    {
+      "id": "x1_u1_04213",
+      "en": "Reload and resave all regions on the map without having to manually visit them. World save maps will be converted into normal map data saved to a separate map instance \"Converted World Save\", stored in the folder \"cm$converted\", which can be transferred to multiplayer map instances for the same world, using file manager. The reloading process will work in the background and turn off when it's done. It is important to note that going to another dimension will pause it until you come back and changing maps will fully cancel it.",
+      "ru": "Перезагрузить и пересохранить все регионы карты без необходимости посещать их вручную. Карты сохранения мира будут преобразованы в обычные данные карты, сохранённые в отдельном экземпляре карты «Преобразованное сохранение мира» в папке «cm$converted»; её можно перенести в экземпляры карт мультиплеера для того же мира с помощью файлового менеджера. Перезагрузка идёт в фоне и выключается по завершении. Важно: переход в другое измерение приостановит её до возвращения, а смена карты полностью отменит.",
+      "warn": [
+        "Latin text left: ['converted']"
+      ]
+    },
+    {
+      "id": "x1_u1_04235",
+      "en": "Automatically display other types of waystones (from the mods Waystones and Wraith Waystones) as waypoints. If supported (1.20.4+), this includes sharestones in the original Waystones mod. In Wraith Waystones, this includes unactivated global waystones.",
+      "ru": "Автоматически отображать другие виды путеводных камней (из модов Waystones и Wraith Waystones) как путевые точки. Если поддерживается (1.20.4+), сюда входят камни-спутники из оригинального мода Waystones. В моде Wraith Waystones сюда входят неактивированные глобальные путеводные камни.",
+      "warn": [
+        "Latin text left: ['Waystones', 'Wraith', 'Waystones', 'Waystones', 'Wraith', 'Waystones']"
+      ]
+    },
+    {
+      "id": "x1_u1_04238",
+      "en": "The party player menu feature requires the Open Parties and Claims mod!",
+      "ru": "Для функции меню игроков группы необходим мод Open Parties and Claims!",
+      "warn": [
+        "Latin text left: ['Open', 'Parties', 'and', 'Claims']"
+      ]
+    },
+    {
+      "id": "x1_u1_04252",
+      "en": "Display markers in the world for players whose locations are shared with you in one way or another (usually your party). The \"common\" config has an option \"everyoneTracksEveryone\" that enables tracking of every player.",
+      "ru": "Показывать в мире метки игроков, чьё местоположение так или иначе передаётся вам (обычно вашу группу). В «общих» настройках есть параметр \"everyoneTracksEveryone\", включающий отслеживание всех игроков.",
+      "warn": [
+        "Latin text left: ['everyoneTracksEveryone']"
+      ]
+    },
+    {
+      "id": "x1_u1_04253",
+      "en": "Display markers on the minimap for players whose locations are shared with you in one way or another (usually your party) when they are out of the minimap frame bounds or not visible for another reason. The \"common\" config has an option \"everyoneTracksEveryone\" that enables tracking of every player.",
+      "ru": "Показывать на миникарте метки игроков, чьё местоположение так или иначе передаётся вам (обычно вашу группу), когда они за пределами рамки миникарты или не видны по другой причине. В «общих» настройках есть параметр \"everyoneTracksEveryone\", включающий отслеживание всех игроков.",
+      "warn": [
+        "Latin text left: ['everyoneTracksEveryone']"
+      ]
+    },
+    {
+      "id": "x1_u1_04298",
+      "en": "Do you want to export the map as a PNG file?",
+      "ru": "Экспортировать карту в файл PNG?",
+      "warn": [
+        "Latin text left: ['PNG']"
+      ]
+    },
+    {
+      "id": "x1_u1_04307",
+      "en": "World Map PNG Export",
+      "ru": "Экспорт карты мира в PNG",
+      "warn": [
+        "Latin text left: ['PNG']"
+      ]
+    },
+    {
+      "id": "x1_u1_04322",
+      "en": "Enter space-separated X and Z coordinates and press ENTER",
+      "ru": "Введите координаты X и Z через пробел и нажмите ENTER",
+      "warn": [
+        "Latin text left: ['ENTER']"
+      ]
+    },
+    {
+      "id": "x1_u1_04344",
+      "en": "Map selection is automatically controlled by the server. You can turn this off with \"ignoreServerLevelId\" in the server-specific config in the XaeroWorldMap directory.",
+      "ru": "Выбор карты автоматически управляется сервером. Это можно отключить параметром \"ignoreServerLevelId\" в серверной настройке в папке XaeroWorldMap.",
+      "warn": [
+        "Latin text left: ['ignoreServerLevelId', 'XaeroWorldMap']"
+      ]
+    },
+    {
+      "id": "x1_u1_04349",
+      "en": "§8§oA dark and dense haze consumes you.. The World-Map and Mini-Map cannot be used in The Great Below...",
+      "ru": "§8§oТёмная густая дымка поглощает вас.. Карта мира и миникарта недоступны в The Great Below...",
+      "warn": [
+        "Latin text left: ['The', 'Great', 'Below']"
+      ]
+    },
+    {
+      "id": "x1_u1_04370",
+      "en": "The image size is beyond what's possible to store in a BufferedImage!",
+      "ru": "Размер изображения превышает то, что можно сохранить в BufferedImage!",
+      "warn": [
+        "Latin text left: ['BufferedImage']"
+      ]
+    },
+    {
+      "id": "x1_u1_04385",
+      "en": "Export Map as PNG",
+      "ru": "Экспортировать карту в PNG",
+      "warn": [
+        "Latin text left: ['PNG']"
+      ]
+    },
+    {
+      "id": "x1_u1_04444",
+      "en": "The cave mode type to use when cave mode is enabled. \n \n OFF - display above ground even when cave mode is automatically or manually enabled (same as old world map versions without cave mode) \n Layered - separate cave maps into multiple layers depending on the used top Y \n Full - ignore the used top Y, use a single layer for cave maps and map everything from the world top to the world bottom",
+      "ru": "Тип режима пещер, используемый при включённом режиме пещер. \n \n OFF — показывать поверхность, даже когда режим пещер включён автоматически или вручную (как в старых версиях карты мира без режима пещер) \n Layered — разделять карты пещер на несколько слоёв в зависимости от используемой верхней Y \n Full — игнорировать используемую верхнюю Y, использовать один слой для карт пещер и отображать всё от верха мира до его низа",
+      "warn": [
+        "Latin text left: ['OFF', 'Layered', 'Full']"
+      ]
+    },
+    {
+      "id": "x1_u1_04454",
+      "en": "The chat command used on this world/server to teleport you to other players on the map when Open Parties and Claims is installed.",
+      "ru": "Команда чата, используемая в этом мире/на этом сервере для телепортации к другим игрокам на карте, когда установлен Open Parties and Claims.",
+      "warn": [
+        "Latin text left: ['Open', 'Parties', 'and', 'Claims']"
+      ]
+    },
+    {
+      "id": "x1_u1_04529",
+      "en": "Always load the original version of GuideME guides, regardless of the currently selected UI language",
+      "ru": "Всегда загружать оригинальную версию руководств GuideME независимо от выбранного языка интерфейса",
+      "warn": [
+        "Latin text left: ['GuideME']"
+      ]
+    },
+    {
+      "id": "x1_u1_04550",
+      "en": "Pehkui",
+      "ru": "Pehkui",
+      "warn": [
+        "Latin text left: ['Pehkui']"
+      ]
+    },
+    {
+      "id": "x1_u1_04557",
+      "en": "3blue1brown",
+      "ru": "3blue1brown",
+      "warn": [
+        "Latin text left: ['blue', 'brown']"
+      ]
+    },
+    {
+      "id": "x1_u1_04558",
+      "en": "Psi Codex",
+      "ru": "Кодекс Psi",
+      "warn": [
+        "Latin text left: ['Psi']"
+      ]
+    },
+    {
+      "id": "x1_u1_04563",
+      "en": "-aidancbrady",
+      "ru": "-aidancbrady",
+      "warn": [
+        "Latin text left: ['aidancbrady']"
+      ]
+    },
+    {
+      "id": "x1_u1_04583",
+      "en": "jeb_ horse",
+      "ru": "Лошадь jeb_",
+      "warn": [
+        "Latin text left: ['jeb']"
+      ]
+    },
+    {
+      "id": "x1_u1_04609",
+      "en": "Hourglass Config",
+      "ru": "Настройки Hourglass",
+      "warn": [
+        "Latin text left: ['Hourglass']"
+      ]
+    },
+    {
+      "id": "x1_u1_04661",
+      "en": "Fruzstrated's Guide",
+      "ru": "Руководство Fruzstrated",
+      "warn": [
+        "Latin text left: ['Fruzstrated']"
+      ]
+    },
+    {
+      "id": "x1_u1_04720",
+      "en": "Oculus encountered an issue trying to load the shader; please report this to Oculus developers. ",
+      "ru": "Oculus столкнулся с проблемой при загрузке шейдера; сообщите об этом разработчикам Oculus. ",
+      "warn": [
+        "Latin text left: ['Oculus', 'Oculus']"
+      ]
+    },
+    {
+      "id": "x1_u1_04722",
+      "en": "Captain Thrack - Pirate Crafting",
+      "ru": "Captain Thrack - Пиратское ремесло",
+      "warn": [
+        "Latin text left: ['Captain', 'Thrack']"
+      ]
+    },
+    {
+      "id": "x1_u1_04724",
+      "en": "Ninni - Fusion",
+      "ru": "Ninni - Fusion",
+      "warn": [
+        "Latin text left: ['Ninni', 'Fusion']"
+      ]
+    },
+    {
+      "id": "x1_u1_04725",
+      "en": "Ninni - Tasty",
+      "ru": "Ninni - Вкусняшка",
+      "warn": [
+        "Latin text left: ['Ninni']"
+      ]
+    },
+    {
+      "id": "x1_u1_04726",
+      "en": "LudoCrypt - Daze",
+      "ru": "LudoCrypt - Daze",
+      "warn": [
+        "Latin text left: ['LudoCrypt', 'Daze']"
+      ]
+    },
+    {
+      "id": "x1_u1_04727",
+      "en": "LudoCrypt - Thime",
+      "ru": "LudoCrypt - Thime",
+      "warn": [
+        "Latin text left: ['LudoCrypt', 'Thime']"
+      ]
+    },
+    {
+      "id": "x1_u1_04728",
+      "en": "Krossy - Forsaken Drownage",
+      "ru": "Krossy - Забытое утопление",
+      "warn": [
+        "Latin text left: ['Krossy']"
+      ]
+    },
+    {
+      "id": "x1_u1_04729",
+      "en": "Bertsz - Horizon",
+      "ru": "Bertsz - Горизонт",
+      "warn": [
+        "Latin text left: ['Bertsz']"
+      ]
+    },
+    {
+      "id": "x1_u1_04731",
+      "en": "Kain Vinosec - Endure Emptiness",
+      "ru": "Kain Vinosec - Вынести пустоту",
+      "warn": [
+        "Latin text left: ['Kain', 'Vinosec']"
+      ]
+    },
+    {
+      "id": "x1_u1_04732",
+      "en": "Kain Vinosec - Fight For Quiescence",
+      "ru": "Kain Vinosec - Борьба за покой",
+      "warn": [
+        "Latin text left: ['Kain', 'Vinosec']"
+      ]
+    },
+    {
+      "id": "x1_u1_04737",
+      "en": "Yuri_O - The Dryest Beast",
+      "ru": "Yuri_O - Самый сухой зверь",
+      "warn": [
+        "Latin text left: ['Yuri']"
+      ]
+    },
+    {
+      "id": "x1_u1_04738",
+      "en": "LeoDragon1 - Guardian of the Abyss",
+      "ru": "LeoDragon1 - Страж бездны",
+      "warn": [
+        "Latin text left: ['LeoDragon']"
+      ]
+    },
+    {
+      "id": "x1_u1_04739",
+      "en": "LeoDragon1 - Burning Retribution",
+      "ru": "LeoDragon1 - Пылающее возмездие",
+      "warn": [
+        "Latin text left: ['LeoDragon']"
+      ]
+    },
+    {
+      "id": "x1_u1_04740",
+      "en": "Rotch Gwylt - Maledictus",
+      "ru": "Rotch Gwylt - Маледиктус",
+      "warn": [
+        "Latin text left: ['Rotch', 'Gwylt']"
+      ]
+    },
+    {
+      "id": "x1_u1_04741",
+      "en": "LeoDragon1 - Soul Bound Inferno",
+      "ru": "LeoDragon1 - Инферно связанных душ",
+      "warn": [
+        "Latin text left: ['LeoDragon']"
+      ]
+    },
+    {
+      "id": "x1_u1_04742",
+      "en": "Rotch Gwylt - Scylla",
+      "ru": "Rotch Gwylt - Сцилла",
+      "warn": [
+        "Latin text left: ['Rotch', 'Gwylt']"
+      ]
+    },
+    {
+      "id": "x1_u1_04743",
+      "en": "Yuri_O - The Cataclysmfarer",
+      "ru": "Yuri_O - Странник Катаклизма",
+      "warn": [
+        "Latin text left: ['Yuri']"
+      ]
+    },
+    {
+      "id": "x1_u1_04744",
+      "en": "LeoDragon1 - Doom of the Forsaken",
+      "ru": "LeoDragon1 - Рок забытых",
+      "warn": [
+        "Latin text left: ['LeoDragon']"
+      ]
+    },
+    {
+      "id": "x1_u1_04745",
+      "en": "Yuri_0 - Predator of The Abyss",
+      "ru": "Yuri_0 - Хищник бездны",
+      "warn": [
+        "Latin text left: ['Yuri']"
+      ]
+    },
+    {
+      "id": "x1_u1_04751",
+      "en": "Shroomy - Drift",
+      "ru": "Shroomy - Drift",
+      "warn": [
+        "Latin text left: ['Shroomy', 'Drift']"
+      ]
+    },
+    {
+      "id": "x1_u1_04766",
+      "en": "Peter Hont - Witch",
+      "ru": "Peter Hont - Ведьма",
+      "warn": [
+        "Latin text left: ['Peter', 'Hont']"
+      ]
+    },
+    {
+      "id": "x1_u1_04767",
+      "en": "Johan Johnson - arena1",
+      "ru": "Johan Johnson - arena1",
+      "warn": [
+        "Latin text left: ['Johan', 'Johnson', 'arena']"
+      ]
+    },
+    {
+      "id": "x1_u1_04768",
+      "en": "Johan Johnson - arena2",
+      "ru": "Johan Johnson - arena2",
+      "warn": [
+        "Latin text left: ['Johan', 'Johnson', 'arena']"
+      ]
+    },
+    {
+      "id": "x1_u1_04769",
+      "en": "Peter Hont - Wildfire",
+      "ru": "Peter Hont - Дикий огонь",
+      "warn": [
+        "Latin text left: ['Peter', 'Hont']"
+      ]
+    },
+    {
+      "id": "x1_u1_04772",
+      "en": "Cama - calidum",
+      "ru": "Cama - calidum",
+      "warn": [
+        "Latin text left: ['Cama', 'calidum']"
+      ]
+    },
+    {
+      "id": "x1_u1_04773",
+      "en": "Cama - Slither",
+      "ru": "Cama - Скольжение",
+      "warn": [
+        "Latin text left: ['Cama']"
+      ]
+    },
+    {
+      "id": "x1_u1_04774",
+      "en": "Music Disc - sight",
+      "ru": "Пластинка - sight",
+      "warn": [
+        "Latin text left: ['sight']"
+      ]
+    },
+    {
+      "id": "x1_u1_04775",
+      "en": "Cama - Forlorn",
+      "ru": "Cama - Покинутый",
+      "warn": [
+        "Latin text left: ['Cama']"
+      ]
+    },
+    {
+      "id": "x1_u1_04776",
+      "en": "Cama - sight",
+      "ru": "Cama - sight",
+      "warn": [
+        "Latin text left: ['Cama', 'sight']"
+      ]
+    },
+    {
+      "id": "x1_u1_04800",
+      "en": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n\nUt enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.\n\nExcepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+      "ru": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.\n\nUt enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.\n\nExcepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+      "warn": [
+        "Latin text left: ['Lorem', 'ipsum', 'dolor', 'sit', 'amet', 'consectetur']",
+        "possible untranslated fragment: 'ipsum dolor sit amet, consectetur adipiscing elit,'"
+      ]
+    },
+    {
+      "id": "x1_u1_04801",
+      "en": "§2Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.\n\nNullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris.\n\nInteger in mauris eu nibh euismod gravida.",
+      "ru": "§2Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.\n\nNullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris.\n\nInteger in mauris eu nibh euismod gravida.",
+      "warn": [
+        "Latin text left: ['Curabitur', 'pretium', 'tincidunt', 'lacus', 'Nulla', 'gravida']",
+        "possible untranslated fragment: 'varius, turpis et commodo pharetra, est eros biben'"
+      ]
+    },
+    {
+      "id": "x1_u1_04803",
+      "en": "Small Print: Anything you ever create is proprietary property of ME and your soul is MINE... FOR ALL OF ETERNITY!! BARRY WITHHOLDS THE RIGHT TO DESTROY YOUR MORTAL COIL AT ANY GIVEN MOMENT.. THIS CONTRACT HAS BEEN SIGNED BY THE PLAYER AND IS LEGALLY BINDING IN MINECRAFT AND THE REAL WORLD!! *The writing becomes so small that it's unreadable...*",
+      "ru": "Мелкий шрифт: всё, что вы когда-либо создадите, является собственностью МЕНЯ, а ваша душа — МОЯ... НАВЕЧНО!! БЕРРИ ОСТАВЛЯЕТ ЗА СОБОЙ ПРАВО УНИЧТОЖИТЬ ВАШУ СМЕРТНУЮ ОБОЛОЧКУ В ЛЮБОЙ МОМЕНТ.. ЭТОТ КОНТРАКТ ПОДПИСАН ИГРОКОМ И ИМЕЕТ ЮРИДИЧЕСКУЮ СИЛУ В MINECRAFT И В РЕАЛЬНОМ МИРЕ!! *Текст становится таким мелким, что его невозможно прочесть...*",
+      "warn": [
+        "Latin text left: ['MINECRAFT']"
+      ]
+    },
+    {
+      "id": "x1_u1_04820",
+      "en": "MCE Theme - Arvid Rongedal",
+      "ru": "Тема MCE - Arvid Rongedal",
+      "warn": [
+        "Latin text left: ['MCE', 'Arvid', 'Rongedal']"
+      ]
+    },
+    {
+      "id": "x1_u1_04822",
+      "en": "Haste III",
+      "ru": "Спешка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "x1_u1_04831",
+      "en": "C418 - blocks",
+      "ru": "C418 - blocks",
+      "warn": [
+        "Latin text left: ['blocks']"
+      ]
+    },
+    {
+      "id": "x1_u1_04832",
+      "en": "fingerspit - Bounce",
+      "ru": "fingerspit - Отскок",
+      "warn": [
+        "Latin text left: ['fingerspit']"
+      ]
+    },
+    {
+      "id": "x1_u1_04833",
+      "en": "C418 - cat",
+      "ru": "C418 - cat",
+      "warn": [
+        "Latin text left: ['cat']"
+      ]
+    },
+    {
+      "id": "x1_u1_04834",
+      "en": "C418 - chirp",
+      "ru": "C418 - chirp",
+      "warn": [
+        "Latin text left: ['chirp']"
+      ]
+    },
+    {
+      "id": "x1_u1_04835",
+      "en": "C418 - far",
+      "ru": "C418 - far",
+      "warn": [
+        "Latin text left: ['far']"
+      ]
+    },
+    {
+      "id": "x1_u1_04836",
+      "en": "Hyper Potions - Lava Chicken",
+      "ru": "Hyper Potions - Лавовая курица",
+      "warn": [
+        "Latin text left: ['Hyper', 'Potions']"
+      ]
+    },
+    {
+      "id": "x1_u1_04837",
+      "en": "C418 - mall",
+      "ru": "C418 - mall",
+      "warn": [
+        "Latin text left: ['mall']"
+      ]
+    },
+    {
+      "id": "x1_u1_04838",
+      "en": "C418 - mellohi",
+      "ru": "C418 - mellohi",
+      "warn": [
+        "Latin text left: ['mellohi']"
+      ]
+    },
+    {
+      "id": "x1_u1_04839",
+      "en": "C418 - stal",
+      "ru": "C418 - stal",
+      "warn": [
+        "Latin text left: ['stal']"
+      ]
+    },
+    {
+      "id": "x1_u1_04840",
+      "en": "C418 - strad",
+      "ru": "C418 - strad",
+      "warn": [
+        "Latin text left: ['strad']"
+      ]
+    },
+    {
+      "id": "x1_u1_04841",
+      "en": "C418 - wait",
+      "ru": "C418 - wait",
+      "warn": [
+        "Latin text left: ['wait']"
+      ]
+    },
+    {
+      "id": "x1_u1_04842",
+      "en": "C418 - ward",
+      "ru": "C418 - ward",
+      "warn": [
+        "Latin text left: ['ward']"
+      ]
+    },
+    {
+      "id": "x1_u1_04856",
+      "en": "Shroomaniac - Buckshot Wonderland",
+      "ru": "Shroomaniac - Страна чудес дроби",
+      "warn": [
+        "Latin text left: ['Shroomaniac']"
+      ]
+    },
+    {
+      "id": "x1_u1_04857",
+      "en": "LudoCrypt - cricket",
+      "ru": "LudoCrypt - cricket",
+      "warn": [
+        "Latin text left: ['LudoCrypt', 'cricket']"
+      ]
+    },
+    {
+      "id": "x1_u1_04941",
+      "en": "lunarbunten - dial",
+      "ru": "lunarbunten - dial",
+      "warn": [
+        "Latin text left: ['lunarbunten', 'dial']"
+      ]
+    },
+    {
+      "id": "x1_u1_04942",
+      "en": "Exclaim! - Lapidarian",
+      "ru": "Exclaim! - Лапидарий",
+      "warn": [
+        "Latin text left: ['Exclaim']"
+      ]
+    },
+    {
+      "id": "x1_u1_04943",
+      "en": "Exclaim! - Spawner",
+      "ru": "Exclaim! - Рассадник",
+      "warn": [
+        "Latin text left: ['Exclaim']"
+      ]
+    },
+    {
+      "id": "x1_u1_04945",
+      "en": "Hlzfss - Heave Ho!",
+      "ru": "Hlzfss - Раз-два, взяли!",
+      "warn": [
+        "Latin text left: ['Hlzfss']"
+      ]
+    },
+    {
+      "id": "x1_u1_04949",
+      "en": "Punpudle - A Last First Last",
+      "ru": "Punpudle - Последнее первое последнее",
+      "warn": [
+        "Latin text left: ['Punpudle']"
+      ]
+    },
+    {
+      "id": "x1_u1_04950",
+      "en": "LudoCrypt - Bee-laxing with the Hom-bees",
+      "ru": "LudoCrypt - Пчелаксация с пчелодрузьями",
+      "warn": [
+        "Latin text left: ['LudoCrypt']"
+      ]
+    },
+    {
+      "id": "x1_u1_04951",
+      "en": "LudoCrypt - Bee-ware of the Temple",
+      "ru": "LudoCrypt - Пчелоосторожно: храм",
+      "warn": [
+        "Latin text left: ['LudoCrypt']"
+      ]
+    },
+    {
+      "id": "x1_u1_04952",
+      "en": "Punpudle - Beenna Box",
+      "ru": "Punpudle - Коробка Бинны",
+      "warn": [
+        "Latin text left: ['Punpudle']"
+      ]
+    },
+    {
+      "id": "x1_u1_04953",
+      "en": "Punpudle - Drowning in Despair",
+      "ru": "Punpudle - Тону в отчаянии",
+      "warn": [
+        "Latin text left: ['Punpudle']"
+      ]
+    },
+    {
+      "id": "x1_u1_04954",
+      "en": "Rimsky Korsakov - Flight of the Bumblebee",
+      "ru": "Rimsky Korsakov - Полёт шмеля",
+      "warn": [
+        "Latin text left: ['Rimsky', 'Korsakov']"
+      ]
+    },
+    {
+      "id": "x1_u1_04955",
+      "en": "Rat Faced Boy - Honey Bee",
+      "ru": "Rat Faced Boy - Медоносная пчела",
+      "warn": [
+        "Latin text left: ['Rat', 'Faced', 'Boy']"
+      ]
+    },
+    {
+      "id": "x1_u1_04956",
+      "en": "RenRen - Knowing",
+      "ru": "RenRen - Познание",
+      "warn": [
+        "Latin text left: ['RenRen']"
+      ]
+    },
+    {
+      "id": "x1_u1_04957",
+      "en": "LudoCrypt - La Bee-da Loca",
+      "ru": "LudoCrypt - Безумная пчелиная жизнь",
+      "warn": [
+        "Latin text left: ['LudoCrypt']"
+      ]
+    },
+    {
+      "id": "x1_u1_04958",
+      "en": "RenRen - Life",
+      "ru": "RenRen - Жизнь",
+      "warn": [
+        "Latin text left: ['RenRen']"
+      ]
+    },
+    {
+      "id": "x1_u1_04959",
+      "en": "RenRen - Radiance",
+      "ru": "RenRen - Лучезарность",
+      "warn": [
+        "Latin text left: ['RenRen']"
+      ]
+    },
+    {
+      "id": "x1_u1_04960",
+      "en": "Moserao - Rivers of Honey",
+      "ru": "Moserao - Реки мёда",
+      "warn": [
+        "Latin text left: ['Moserao']"
+      ]
+    },
+    {
+      "id": "x1_u1_04961",
+      "en": "NIN - Ghosts 1",
+      "ru": "NIN - Призраки 1",
+      "warn": [
+        "Latin text left: ['NIN']"
+      ]
+    },
+    {
+      "id": "x1_u1_04962",
+      "en": "Arvid Rongedal - Gone",
+      "ru": "Arvid Rongedal - Ушедшее",
+      "warn": [
+        "Latin text left: ['Arvid', 'Rongedal']"
+      ]
+    },
+    {
+      "id": "x1_u1_04964",
+      "en": "Hlzfss - Sojourn",
+      "ru": "Hlzfss - Пребывание",
+      "warn": [
+        "Latin text left: ['Hlzfss']"
+      ]
+    },
+    {
+      "id": "x1_u1_04965",
+      "en": "BuildingGadgets2",
+      "ru": "BuildingGadgets2",
+      "warn": [
+        "Latin text left: ['BuildingGadgets']"
+      ]
+    },
+    {
+      "id": "x1_u1_04966",
+      "en": "Create: Hypertube",
+      "ru": "Create: Hypertube",
+      "warn": [
+        "Latin text left: ['Create', 'Hypertube']"
+      ]
+    },
+    {
+      "id": "x1_u1_04967",
+      "en": "Create: Simple Generator",
+      "ru": "Create: Simple Generator",
+      "warn": [
+        "Latin text left: ['Create', 'Simple', 'Generator']"
+      ]
+    },
+    {
+      "id": "x1_u1_04968",
+      "en": "Cultural Delights",
+      "ru": "Cultural Delights",
+      "warn": [
+        "Latin text left: ['Cultural', 'Delights']"
+      ]
+    },
+    {
+      "id": "x1_u1_04969",
+      "en": "Domestication Innovation",
+      "ru": "Domestication Innovation",
+      "warn": [
+        "Latin text left: ['Domestication', 'Innovation']"
+      ]
+    },
+    {
+      "id": "x1_u1_04970",
+      "en": "Integrated Crafting",
+      "ru": "Integrated Crafting",
+      "warn": [
+        "Latin text left: ['Integrated', 'Crafting']"
+      ]
+    },
+    {
+      "id": "x1_u1_04971",
+      "en": "Integrated Dynamics",
+      "ru": "Integrated Dynamics",
+      "warn": [
+        "Latin text left: ['Integrated', 'Dynamics']"
+      ]
+    },
+    {
+      "id": "x1_u1_04972",
+      "en": "Integrated Terminals",
+      "ru": "Integrated Terminals",
+      "warn": [
+        "Latin text left: ['Integrated', 'Terminals']"
+      ]
+    },
+    {
+      "id": "x1_u1_04973",
+      "en": "Integrated Tunnels",
+      "ru": "Integrated Tunnels",
+      "warn": [
+        "Latin text left: ['Integrated', 'Tunnels']"
+      ]
+    },
+    {
+      "id": "x1_u1_04975",
+      "en": "ShetiPhianCore",
+      "ru": "ShetiPhianCore",
+      "warn": [
+        "Latin text left: ['ShetiPhianCore']"
+      ]
+    },
+    {
+      "id": "x1_u1_04976",
+      "en": "NTGL",
+      "ru": "NTGL",
+      "warn": [
+        "Latin text left: ['NTGL']"
+      ]
+    },
+    {
+      "id": "x1_u1_04981",
+      "en": "Regular Expression\n Matched against the item ID\n▶ e.g. \"^minecraft:\" matches all vanilla items",
+      "ru": "Регулярное выражение\n Сопоставляется с ID предмета\n▶ например \"^minecraft:\" соответствует всем предметам ванильной игры",
+      "warn": [
+        "Latin text left: ['minecraft']"
+      ]
+    },
+    {
+      "id": "x1_u1_04986",
+      "en": "Deep Resonance",
+      "ru": "Deep Resonance",
+      "warn": [
+        "Latin text left: ['Deep', 'Resonance']"
+      ]
+    },
+    {
+      "id": "x1_u1_04997",
+      "en": "ALT + %s",
+      "ru": "ALT + %s",
+      "warn": [
+        "Latin text left: ['ALT']"
+      ]
+    },
+    {
+      "id": "x1_u1_04998",
+      "en": "CMD + %s",
+      "ru": "CMD + %s",
+      "warn": [
+        "Latin text left: ['CMD']"
+      ]
+    },
+    {
+      "id": "x1_u1_04999",
+      "en": "CTRL + %s",
+      "ru": "CTRL + %s",
+      "warn": [
+        "Latin text left: ['CTRL']"
+      ]
+    },
+    {
+      "id": "x1_u1_05000",
+      "en": "SHIFT + %s",
+      "ru": "SHIFT + %s",
+      "warn": [
+        "Latin text left: ['SHIFT']"
+      ]
+    },
+    {
+      "id": "x1_u1_05001",
+      "en": "SHIFT",
+      "ru": "SHIFT",
+      "warn": [
+        "Latin text left: ['SHIFT']"
+      ]
+    },
+    {
+      "id": "x1_u1_05015",
+      "en": "JEI WorldGen was unable to load world gen data. If you are playing on a server, this is likely because the server does not have JEI WorldGen installed. Install JEI WorldGen on the server or join a singleplayer world first to lookup world gen data.",
+      "ru": "JEI WorldGen не удалось загрузить данные генерации мира. Если вы играете на сервере, вероятно, на сервере не установлен JEI WorldGen. Установите JEI WorldGen на сервер или сначала зайдите в одиночный мир, чтобы просмотреть данные генерации мира.",
+      "warn": [
+        "Latin text left: ['JEI', 'WorldGen', 'JEI', 'WorldGen', 'JEI', 'WorldGen']"
+      ]
+    },
+    {
+      "id": "x1_u1_05035",
+      "en": "Caner Crebes - The Flame Still Burns",
+      "ru": "Caner Crebes - Пламя всё ещё горит",
+      "warn": [
+        "Latin text left: ['Caner', 'Crebes']"
+      ]
+    },
+    {
+      "id": "x1_u1_05036",
+      "en": "Caner Crebes - Whispers of Ice",
+      "ru": "Caner Crebes - Шёпот льда",
+      "warn": [
+        "Latin text left: ['Caner', 'Crebes']"
+      ]
+    },
+    {
+      "id": "x1_u1_05079",
+      "en": "Caps Lock",
+      "ru": "Caps Lock",
+      "warn": [
+        "Latin text left: ['Caps', 'Lock']"
+      ]
+    },
+    {
+      "id": "x1_u1_05080",
+      "en": "Num Lock",
+      "ru": "Num Lock",
+      "warn": [
+        "Latin text left: ['Num', 'Lock']"
+      ]
+    },
+    {
+      "id": "x1_u1_05081",
+      "en": "Print Screen",
+      "ru": "Print Screen",
+      "warn": [
+        "Latin text left: ['Print', 'Screen']"
+      ]
+    },
+    {
+      "id": "x1_u1_05082",
+      "en": "Scroll Lock",
+      "ru": "Scroll Lock",
+      "warn": [
+        "Latin text left: ['Scroll', 'Lock']"
+      ]
+    },
+    {
+      "id": "x1_u1_05105",
+      "en": "EnderIO",
+      "ru": "EnderIO",
+      "warn": [
+        "Latin text left: ['EnderIO']"
+      ]
+    },
+    {
+      "id": "x1_u1_05107",
+      "en": "alt",
+      "ru": "alt",
+      "warn": [
+        "Latin text left: ['alt']"
+      ]
+    },
+    {
+      "id": "x1_u1_05108",
+      "en": "ctrl",
+      "ru": "ctrl",
+      "warn": [
+        "Latin text left: ['ctrl']"
+      ]
+    },
+    {
+      "id": "x1_u1_05112",
+      "en": "Opens the Kiwi Cosmetic Screen by holding K, if you have available cosmetics",
+      "ru": "Открывает экран косметики Kiwi при удержании K, если у вас есть доступная косметика",
+      "warn": [
+        "Latin text left: ['Kiwi']"
+      ]
+    },
+    {
+      "id": "x1_u1_05122",
+      "en": "Test2",
+      "ru": "Test2",
+      "warn": [
+        "Latin text left: ['Test']"
+      ]
+    },
+    {
+      "id": "x1_u1_05123",
+      "en": "No Microsoft Telemetry",
+      "ru": "Без телеметрии Microsoft",
+      "warn": [
+        "Latin text left: ['Microsoft']"
+      ]
+    },
+    {
+      "id": "x1_u1_05124",
+      "en": "Disables data collection added by Microsoft Mojang",
+      "ru": "Отключает сбор данных, добавленный Microsoft Mojang",
+      "warn": [
+        "Latin text left: ['Microsoft', 'Mojang']"
+      ]
+    },
+    {
+      "id": "x1_u1_05183",
+      "en": "Reloading all LibX client configs.",
+      "ru": "Перезагрузка всех клиентских настроек LibX.",
+      "warn": [
+        "Latin text left: ['LibX']"
+      ]
+    },
+    {
+      "id": "x1_u1_05184",
+      "en": "Reloading all LibX common configs.",
+      "ru": "Перезагрузка всех общих настроек LibX.",
+      "warn": [
+        "Latin text left: ['LibX']"
+      ]
+    },
+    {
+      "id": "x1_u1_05208",
+      "en": "/lootr barrel | barrel <loot-table> | chest | chest <loot-table> | cart | cart <loot-table> | shulker | shulker <loot-table> | convert | custom <id> | refresh | decay",
+      "ru": "/lootr barrel | barrel <loot-table> | chest | chest <loot-table> | cart | cart <loot-table> | shulker | shulker <loot-table> | convert | custom <id> | refresh | decay",
+      "warn": [
+        "Latin text left: ['lootr', 'barrel', 'barrel', 'chest', 'chest', 'cart']"
+      ]
+    },
+    {
+      "id": "x1_u1_05210",
+      "en": "Error with mod [%s]! The loot table for this container [%s] could not be found and loot was not generated. Please check your `latest.log` for loading errors.",
+      "ru": "Ошибка мода [%s]! Таблица добычи для этого контейнера [%s] не найдена, добыча не была создана. Проверьте `latest.log` на наличие ошибок загрузки.",
+      "warn": [
+        "Latin text left: ['latest', 'log']"
+      ]
+    },
+    {
+      "id": "x1_u1_05227",
+      "en": "§4§kfvidjdgidux8vu8ugiudxi8yuvi8diegty8xdgiyudxigy8dx",
+      "ru": "§4§kfvidjdgidux8vu8ugiudxi8yuvi8diegty8xdgiyudxigy8dx",
+      "warn": [
+        "Latin text left: ['fvidjdgidux', 'ugiudxi', 'yuvi', 'diegty', 'xdgiyudxigy']"
+      ]
+    },
+    {
+      "id": "x1_u1_05237",
+      "en": "vazkill",
+      "ru": "vazkill",
+      "warn": [
+        "Latin text left: ['vazkill']"
+      ]
+    },
+    {
+      "id": "x1_u1_05238",
+      "en": "Vazkii",
+      "ru": "Vazkii",
+      "warn": [
+        "Latin text left: ['Vazkii']"
+      ]
+    },
+    {
+      "id": "x1_u1_05239",
+      "en": "snoop",
+      "ru": "snoop",
+      "warn": [
+        "Latin text left: ['snoop']"
+      ]
+    },
+    {
+      "id": "x1_u1_05261",
+      "en": "Hex Pattern",
+      "ru": "Узор Hex",
+      "warn": [
+        "Latin text left: ['Hex']"
+      ]
+    },
+    {
+      "id": "x1_u1_05262",
+      "en": "Hex Pattern <se,deaqq>",
+      "ru": "Узор Hex <se,deaqq>",
+      "warn": [
+        "Latin text left: ['Hex']"
+      ]
+    },
+    {
+      "id": "x1_u1_05263",
+      "en": "[entity:pig]",
+      "ru": "[entity:pig]",
+      "warn": [
+        "Latin text left: ['entity', 'pig']"
+      ]
+    },
+    {
+      "id": "x1_u1_05264",
+      "en": "Entity [entity:pig]",
+      "ru": "Сущность [entity:pig]",
+      "warn": [
+        "Latin text left: ['entity', 'pig']"
+      ]
+    },
+    {
+      "id": "x1_u1_05265",
+      "en": "[item:diamond_sword][item:book]",
+      "ru": "[item:diamond_sword][item:book]",
+      "warn": [
+        "Latin text left: ['item', 'diamond', 'sword', 'item', 'book']"
+      ]
+    },
+    {
+      "id": "x1_u1_05266",
+      "en": "Item [item:writable_book]",
+      "ru": "Предмет [item:writable_book]",
+      "warn": [
+        "Latin text left: ['item', 'writable', 'book']"
+      ]
+    },
+    {
+      "id": "x1_u1_05268",
+      "en": "[mod:inline]",
+      "ru": "[mod:inline]",
+      "warn": [
+        "Latin text left: ['mod', 'inline']"
+      ]
+    },
+    {
+      "id": "x1_u1_05270",
+      "en": "Mod Icon [mod:inline]",
+      "ru": "Значок мода [mod:inline]",
+      "warn": [
+        "Latin text left: ['mod', 'inline']"
+      ]
+    },
+    {
+      "id": "x1_u1_05272",
+      "en": "[face:MHF_Steve]",
+      "ru": "[face:MHF_Steve]",
+      "warn": [
+        "Latin text left: ['face', 'MHF', 'Steve']"
+      ]
+    },
+    {
+      "id": "x1_u1_05273",
+      "en": "Player Head [face:MHF_Steve]",
+      "ru": "Голова игрока [face:MHF_Steve]",
+      "warn": [
+        "Latin text left: ['face', 'MHF', 'Steve']"
+      ]
+    },
+    {
+      "id": "x1_u1_05360",
+      "en": "===== Material Type =====",
+      "ru": "===== Material Type =====",
+      "warn": [
+        "Latin text left: ['Material', 'Type']"
+      ]
+    },
+    {
+      "id": "x1_u1_05361",
+      "en": "PVP",
+      "ru": "PVP",
+      "warn": [
+        "Latin text left: ['PVP']"
+      ]
+    },
+    {
+      "id": "x1_u1_05362",
+      "en": "Realms (%s):",
+      "ru": "Realms (%s):",
+      "warn": [
+        "Latin text left: ['Realms']"
+      ]
+    },
+    {
+      "id": "x1_u1_05363",
+      "en": "Macaw's Oh The Biomes We've Gone",
+      "ru": "Macaw's Oh The Biomes We've Gone",
+      "warn": [
+        "Latin text left: [\"Macaw's\", 'The', 'Biomes', \"We've\", 'Gone']"
+      ]
+    },
+    {
+      "id": "x1_u1_05377",
+      "en": "Minecraft Realms",
+      "ru": "Minecraft Realms",
+      "warn": [
+        "Latin text left: ['Minecraft', 'Realms']"
+      ]
+    },
+    {
+      "id": "x1_u1_05469",
+      "en": "%1$s DPS",
+      "ru": "%1$s DPS",
+      "warn": [
+        "Latin text left: ['DPS']"
+      ]
+    },
+    {
+      "id": "x1_u1_05470",
+      "en": "%1$s HPS",
+      "ru": "%1$s HPS",
+      "warn": [
+        "Latin text left: ['HPS']"
+      ]
+    },
+    {
+      "id": "x1_u1_05477",
+      "en": "Adam98991 joined the game",
+      "ru": "Adam98991 присоединился к игре",
+      "warn": [
+        "Latin text left: ['Adam']"
+      ]
+    },
+    {
+      "id": "x1_u1_05478",
+      "en": "Emperdog joined the game",
+      "ru": "Emperdog присоединился к игре",
+      "warn": [
+        "Latin text left: ['Emperdog']"
+      ]
+    },
+    {
+      "id": "x1_u1_05479",
+      "en": "Herobrine joined the game",
+      "ru": "Herobrine присоединился к игре",
+      "warn": [
+        "Latin text left: ['Herobrine']"
+      ]
+    },
+    {
+      "id": "x1_u1_05480",
+      "en": "criscky joined the game",
+      "ru": "criscky присоединился к игре",
+      "warn": [
+        "Latin text left: ['criscky']"
+      ]
+    },
+    {
+      "id": "x1_u1_05516",
+      "en": "[SoL: Carrot] %s",
+      "ru": "[SoL: Carrot] %s",
+      "warn": [
+        "Latin text left: ['SoL', 'Carrot']"
+      ]
+    },
+    {
+      "id": "x1_u1_05525",
+      "en": "§bModMenu",
+      "ru": "§bModMenu",
+      "warn": [
+        "Latin text left: ['ModMenu']"
+      ]
+    },
+    {
+      "id": "x1_u1_05528",
+      "en": "MidnightConfig Overview",
+      "ru": "Обзор MidnightConfig",
+      "warn": [
+        "Latin text left: ['MidnightConfig']"
+      ]
+    },
+    {
+      "id": "x1_u1_05533",
+      "en": "Renders the cursor manually instead of using GLFW.\n\nWARNING: May fix some issues but also cause others.",
+      "ru": "Отрисовывает курсор вручную вместо использования GLFW.\n\nВНИМАНИЕ: может исправить одни проблемы, но вызвать другие.",
+      "warn": [
+        "Latin text left: ['GLFW']"
+      ]
+    },
+    {
+      "id": "x1_u1_05544",
+      "en": "%s, welcome to Mysterious Mountain Lib, a library for Syameimaru Zheng's most of mods.",
+      "ru": "%s, добро пожаловать в Mysterious Mountain Lib — библиотеку для большинства модов Syameimaru Zheng.",
+      "warn": [
+        "Latin text left: ['Mysterious', 'Mountain', 'Lib', 'Syameimaru', 'Zheng']"
+      ]
+    },
+    {
+      "id": "x1_u1_05545",
+      "en": "%s, welcome to Zaia Enterprise Lib, a library for Zaia Enterprise's most of produce. Persented by Zaia.",
+      "ru": "%s, добро пожаловать в Zaia Enterprise Lib — библиотеку для большей части продукции Zaia Enterprise. Представлено Zaia.",
+      "warn": [
+        "Latin text left: ['Zaia', 'Enterprise', 'Lib', 'Zaia', 'Enterprise', 'Zaia']"
+      ]
+    },
+    {
+      "id": "x1_u1_05548",
+      "en": "accepts any: forge:experience",
+      "ru": "принимает любой: forge:experience",
+      "warn": [
+        "Latin text left: ['forge', 'experience']"
+      ]
+    },
+    {
+      "id": "x1_u1_05774",
+      "en": "Common Library for Team MidnightDust's mods.\nProvides a config api, automatic integration with other mods, common utils, and cosmetics.",
+      "ru": "Общая библиотека для модов Team MidnightDust.\nПредоставляет API настроек, автоматическую интеграцию с другими модами, общие утилиты и косметику.",
+      "warn": [
+        "Latin text left: ['Team', 'MidnightDust', 'API']"
+      ]
+    },
+    {
+      "id": "x1_u1_05775",
+      "en": "Common Library for Team MidnightDust's mods.",
+      "ru": "Общая библиотека для модов Team MidnightDust.",
+      "warn": [
+        "Latin text left: ['Team', 'MidnightDust']"
+      ]
+    },
+    {
+      "id": "x1_u1_05779",
+      "en": "Modonomicon tried to run a command for you (e.g. because you read an entry for the first time, or clicked a command button or command link). However, it seems you already reached the maximum use limit for this command.",
+      "ru": "Modonomicon попытался выполнить для вас команду (например, потому что вы впервые прочитали запись или нажали кнопку или ссылку с командой). Однако, похоже, вы уже достигли максимального числа использований этой команды.",
+      "warn": [
+        "Latin text left: ['Modonomicon']"
+      ]
+    },
+    {
+      "id": "x1_u1_05853",
+      "en": "CTRL+SHIFT: Take all items",
+      "ru": "CTRL+SHIFT: взять все предметы",
+      "warn": [
+        "Latin text left: ['CTRL', 'SHIFT']"
+      ]
+    },
+    {
+      "id": "x1_u1_05854",
+      "en": "CTRL: Take single item",
+      "ru": "CTRL: взять один предмет",
+      "warn": [
+        "Latin text left: ['CTRL']"
+      ]
+    },
+    {
+      "id": "x1_u1_05889",
+      "en": "pahimar",
+      "ru": "pahimar",
+      "warn": [
+        "Latin text left: ['pahimar']"
+      ]
+    },
+    {
+      "id": "x1_u1_05907",
+      "en": "grumm",
+      "ru": "grumm",
+      "warn": [
+        "Latin text left: ['grumm']"
+      ]
+    },
+    {
+      "id": "x1_u1_05920",
+      "en": "direwolf20",
+      "ru": "direwolf20",
+      "warn": [
+        "Latin text left: ['direwolf']"
+      ]
+    },
+    {
+      "id": "x1_u1_05922",
+      "en": "Premium Diamond Grade Sips Co.™ Quality Dirt",
+      "ru": "Земля высшего алмазного класса качества Sips Co.™",
+      "warn": [
+        "Latin text left: ['Sips']"
+      ]
+    },
+    {
+      "id": "x1_u1_05946",
+      "en": "If false, NEC won't attempt to prevent the game from closing when it crashes.",
+      "ru": "Если выключено, NEC не будет пытаться предотвратить закрытие игры при сбое.",
+      "warn": [
+        "Latin text left: ['NEC']"
+      ]
+    },
+    {
+      "id": "x1_u1_05953",
+      "en": "How many times NEC will try to prevent the game from closing in one session.",
+      "ru": "Сколько раз за сессию NEC будет пытаться предотвратить закрытие игры.",
+      "warn": [
+        "Latin text left: ['NEC']"
+      ]
+    },
+    {
+      "id": "x1_u1_06046",
+      "en": "Index out of bounds. Tried to get element %s of a list of length %s. Use the getOrDefault operator to provide a default when an index is out of bounds.",
+      "ru": "Индекс вне границ. Попытка получить элемент %s списка длиной %s. Используйте оператор getOrDefault, чтобы задать значение по умолчанию при выходе индекса за границы.",
+      "warn": [
+        "Latin text left: ['getOrDefault']"
+      ]
+    },
+    {
+      "id": "x1_u1_06055",
+      "en": "The reduce1 operator tried to get the head of an empty list. Use the reduce operator instead to provide a base value to support empty lists.",
+      "ru": "Оператор reduce1 попытался получить первый элемент пустого списка. Используйте вместо него оператор reduce, чтобы задать базовое значение и поддержать пустые списки.",
+      "warn": [
+        "Latin text left: ['reduce', 'reduce']"
+      ]
+    },
+    {
+      "id": "x1_u1_06085",
+      "en": "Is Not Null",
+      "ru": "Не null",
+      "warn": [
+        "Latin text left: ['null']"
+      ]
+    },
+    {
+      "id": "x1_u1_06086",
+      "en": "Is Null",
+      "ru": "Равно null",
+      "warn": [
+        "Latin text left: ['null']"
+      ]
+    },
+    {
+      "id": "x1_u1_06268",
+      "en": "Thaumcraft Aspects",
+      "ru": "Аспекты Thaumcraft",
+      "warn": [
+        "Latin text left: ['Thaumcraft']"
+      ]
+    },
+    {
+      "id": "x1_u1_06271",
+      "en": "Is Tesla Container",
+      "ru": "Является контейнером Tesla",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_06274",
+      "en": "Tesla Stored",
+      "ru": "Запас Tesla",
+      "warn": [
+        "Latin text left: ['Tesla']"
+      ]
+    },
+    {
+      "id": "x1_u1_06276",
+      "en": "Thaumcraft Aspect %s",
+      "ru": "Аспект Thaumcraft: %s",
+      "warn": [
+        "Latin text left: ['Thaumcraft']"
+      ]
+    },
+    {
+      "id": "x1_u1_06283",
+      "en": "%s fps",
+      "ru": "%s fps",
+      "warn": [
+        "Latin text left: ['fps']"
+      ]
+    },
+    {
+      "id": "x1_u1_06287",
+      "en": "The color space to transform the screen to. Works on top of shader packs. Use SRGB if unsure.",
+      "ru": "Цветовое пространство, в которое преобразуется экран. Работает поверх шейдеров. Если не уверены, используйте SRGB.",
+      "warn": [
+        "Latin text left: ['SRGB']"
+      ]
+    },
+    {
+      "id": "x1_u1_06323",
+      "en": "animandan",
+      "ru": "animandan",
+      "warn": [
+        "Latin text left: ['animandan']"
+      ]
+    },
+    {
+      "id": "x1_u1_06324",
+      "en": "Facu",
+      "ru": "Facu",
+      "warn": [
+        "Latin text left: ['Facu']"
+      ]
+    },
+    {
+      "id": "x1_u1_06331",
+      "en": "Gootastic",
+      "ru": "Gootastic",
+      "warn": [
+        "Latin text left: ['Gootastic']"
+      ]
+    },
+    {
+      "id": "x1_u1_06333",
+      "en": "Markus1002",
+      "ru": "Markus1002",
+      "warn": [
+        "Latin text left: ['Markus']"
+      ]
+    },
+    {
+      "id": "x1_u1_06334",
+      "en": "Azanor",
+      "ru": "Azanor",
+      "warn": [
+        "Latin text left: ['Azanor']"
+      ]
+    },
+    {
+      "id": "x1_u1_06335",
+      "en": "Mich",
+      "ru": "Mich",
+      "warn": [
+        "Latin text left: ['Mich']"
+      ]
+    },
+    {
+      "id": "x1_u1_06336",
+      "en": "Captain Sparklez",
+      "ru": "Captain Sparklez",
+      "warn": [
+        "Latin text left: ['Captain', 'Sparklez']"
+      ]
+    },
+    {
+      "id": "x1_u1_06337",
+      "en": "Polarice",
+      "ru": "Polarice",
+      "warn": [
+        "Latin text left: ['Polarice']"
+      ]
+    },
+    {
+      "id": "x1_u1_06338",
+      "en": "Locus",
+      "ru": "Locus",
+      "warn": [
+        "Latin text left: ['Locus']"
+      ]
+    },
+    {
+      "id": "x1_u1_06339",
+      "en": "Cd Projekt Red",
+      "ru": "Cd Projekt Red",
+      "warn": [
+        "Latin text left: ['Projekt', 'Red']"
+      ]
+    },
+    {
+      "id": "x1_u1_06340",
+      "en": "Illa",
+      "ru": "Illa",
+      "warn": [
+        "Latin text left: ['Illa']"
+      ]
+    },
+    {
+      "id": "x1_u1_06341",
+      "en": "Pix. Ai",
+      "ru": "Pix. Ai",
+      "warn": [
+        "Latin text left: ['Pix']"
+      ]
+    },
+    {
+      "id": "x1_u1_06342",
+      "en": "Runegod",
+      "ru": "Runegod",
+      "warn": [
+        "Latin text left: ['Runegod']"
+      ]
+    },
+    {
+      "id": "x1_u1_06343",
+      "en": "Yog",
+      "ru": "Yog",
+      "warn": [
+        "Latin text left: ['Yog']"
+      ]
+    },
+    {
+      "id": "x1_u1_06344",
+      "en": "Emoniph",
+      "ru": "Emoniph",
+      "warn": [
+        "Latin text left: ['Emoniph']"
+      ]
+    },
+    {
+      "id": "x1_u1_06345",
+      "en": "five",
+      "ru": "five",
+      "warn": [
+        "Latin text left: ['five']"
+      ]
+    },
+    {
+      "id": "x1_u1_06350",
+      "en": "Peachy",
+      "ru": "Peachy",
+      "warn": [
+        "Latin text left: ['Peachy']"
+      ]
+    },
+    {
+      "id": "x1_u1_06372",
+      "en": "Sketch Macaw",
+      "ru": "Sketch Macaw",
+      "warn": [
+        "Latin text left: ['Sketch', 'Macaw']"
+      ]
+    },
+    {
+      "id": "x1_u1_06387",
+      "en": "de_aztec",
+      "ru": "de_aztec",
+      "warn": [
+        "Latin text left: ['aztec']"
+      ]
+    },
+    {
+      "id": "x1_u1_06388",
+      "en": "Mojang",
+      "ru": "Mojang",
+      "warn": [
+        "Latin text left: ['Mojang']"
+      ]
+    },
+    {
+      "id": "x1_u1_06389",
+      "en": "Navidson Realty",
+      "ru": "Navidson Realty",
+      "warn": [
+        "Latin text left: ['Navidson', 'Realty']"
+      ]
+    },
+    {
+      "id": "x1_u1_06390",
+      "en": "Yapettoshen",
+      "ru": "Yapettoshen",
+      "warn": [
+        "Latin text left: ['Yapettoshen']"
+      ]
+    },
+    {
+      "id": "x1_u1_06391",
+      "en": "Plantkillable",
+      "ru": "Plantkillable",
+      "warn": [
+        "Latin text left: ['Plantkillable']"
+      ]
+    },
+    {
+      "id": "x1_u1_06457",
+      "en": "ComputerCraft Peripherals",
+      "ru": "Периферия ComputerCraft",
+      "warn": [
+        "Latin text left: ['ComputerCraft']"
+      ]
+    },
+    {
+      "id": "x1_u1_06458",
+      "en": "ComputerCraft Peripheral",
+      "ru": "Периферийное устройство ComputerCraft",
+      "warn": [
+        "Latin text left: ['ComputerCraft']"
+      ]
+    },
+    {
+      "id": "x1_u1_06461",
+      "en": "Amadron",
+      "ru": "Amadron",
+      "warn": [
+        "Latin text left: ['Amadron']"
+      ]
+    },
+    {
+      "id": "x1_u1_06468",
+      "en": "On a rising signal edge from the %s channel, the output signal increases by 1. If the new output signal is greater than MIN(%d,15), it resets to 0.",
+      "ru": "При нарастающем фронте сигнала с канала %s выходной сигнал увеличивается на 1. Если новое значение выходного сигнала больше MIN(%d,15), оно сбрасывается в 0.",
+      "warn": [
+        "Latin text left: ['MIN']"
+      ]
+    },
+    {
+      "id": "x1_u1_06485",
+      "en": "Ctrl +",
+      "ru": "Ctrl +",
+      "warn": [
+        "Latin text left: ['Ctrl']"
+      ]
+    },
+    {
+      "id": "x1_u1_06501",
+      "en": "[Quark]\n",
+      "ru": "[Quark]\n",
+      "warn": [
+        "Latin text left: ['Quark']"
+      ]
+    },
+    {
+      "id": "x1_u1_06502",
+      "en": "Kingbdogz",
+      "ru": "Kingbdogz",
+      "warn": [
+        "Latin text left: ['Kingbdogz']"
+      ]
+    },
+    {
+      "id": "x1_u1_06503",
+      "en": "YUNG's Better Tater",
+      "ru": "YUNG's Better Tater",
+      "warn": [
+        "Latin text left: [\"YUNG's\", 'Better', 'Tater']"
+      ]
+    },
+    {
+      "id": "x1_u1_06523",
+      "en": "Realms could not be opened right now, please try again later",
+      "ru": "Сейчас не удалось открыть Realms, повторите попытку позже",
+      "warn": [
+        "Latin text left: ['Realms']"
+      ]
+    },
+    {
+      "id": "x1_u1_06595",
+      "en": "§lUnknown ritual§r. Make sure the pentacle & ingredients are set up correctly. If you are still unsuccessful join our discord at https://discord.gg/trE4SHRXvb",
+      "ru": "§lНеизвестный ритуал§r. Убедитесь, что пентакль и ингредиенты расставлены правильно. Если не получается, заходите в наш Discord: https://discord.gg/trE4SHRXvb",
+      "warn": [
+        "Latin text left: ['Discord', 'https', 'discord', 'trE', 'SHRXvb']"
+      ]
+    },
+    {
+      "id": "x1_u1_06755",
+      "en": "Chat Notify",
+      "ru": "Chat Notify",
+      "warn": [
+        "Latin text left: ['Chat', 'Notify']"
+      ]
+    },
+    {
+      "id": "x1_u1_06759",
+      "en": "BisectHosting Server Integration Menu",
+      "ru": "Меню интеграции сервера BisectHosting",
+      "warn": [
+        "Latin text left: ['BisectHosting']"
+      ]
+    },
+    {
+      "id": "x1_u1_06920",
+      "en": "<grad from=#D8B4FE to=#7C3AED hue uni>The Quest Book MCE2",
+      "ru": "<grad from=#D8B4FE to=#7C3AED hue uni>Книга квестов MCE2",
+      "warn": [
+        "Latin text left: ['MCE']"
+      ]
+    },
+    {
+      "id": "x1_u1_06927",
+      "en": "Your NVIDIA graphics drivers are out of date!\n  * This will cause severe performance issues and crashes when Embeddium is installed.\n  * Please update your graphics drivers to the latest version (version 536.23 or newer.)",
+      "ru": "Драйверы вашей видеокарты NVIDIA устарели!\n  * Это вызовет серьёзные проблемы с производительностью и вылеты при установленном Embeddium.\n  * Обновите драйверы видеокарты до последней версии (536.23 или новее).",
+      "warn": [
+        "Latin text left: ['NVIDIA', 'Embeddium']"
+      ]
+    },
+    {
+      "id": "x1_u1_06928",
+      "en": "The following resource packs are incompatible with Embeddium:",
+      "ru": "Следующие наборы ресурсов несовместимы с Embeddium:",
+      "warn": [
+        "Latin text left: ['Embeddium']"
+      ]
+    },
+    {
+      "id": "x1_u1_06930",
+      "en": "The following resource packs may be incompatible with Embeddium:",
+      "ru": "Следующие наборы ресурсов могут быть несовместимы с Embeddium:",
+      "warn": [
+        "Latin text left: ['Embeddium']"
+      ]
+    },
+    {
+      "id": "x1_u1_06932",
+      "en": "PojavLauncher is not supported when using Embeddium.\n  * You are very likely to run into extreme performance issues, graphical bugs, and crashes.\n  * You will be on your own if you decide to continue -- we will not help you with any bugs or crashes!",
+      "ru": "PojavLauncher не поддерживается при использовании Embeddium.\n  * Вы с очень высокой вероятностью столкнётесь с сильными проблемами производительности, графическими багами и вылетами.\n  * Если решите продолжить, вы останетесь без поддержки — мы не будем помогать с багами и вылетами!",
+      "warn": [
+        "Latin text left: ['PojavLauncher', 'Embeddium']"
+      ]
+    },
+    {
+      "id": "x1_u1_06942",
+      "en": "TNT Lighting Quality",
+      "ru": "Качество освещения TNT",
+      "warn": [
+        "Latin text left: ['TNT']"
+      ]
+    },
+    {
+      "id": "x1_u1_06943",
+      "en": "Configures the update rate for TNT lighting.",
+      "ru": "Настраивает частоту обновления освещения от TNT.",
+      "warn": [
+        "Latin text left: ['TNT']"
+      ]
+    },
+    {
+      "id": "x1_u1_06950",
+      "en": "Enable Cinematic Camera while zooming.\nIf you disable this, you should also try setting `zoomSmoothnessMs` to `0`",
+      "ru": "Включает кинематографическую камеру при приближении.\nЕсли вы её отключите, попробуйте также задать для `zoomSmoothnessMs` значение `0`",
+      "warn": [
+        "Latin text left: ['zoomSmoothnessMs']"
+      ]
+    },
+    {
+      "id": "x1_u1_06954",
+      "en": "Smoothing animation progress will be raised to this exponent for easing. Higher numbers will feel faster.\nIt is recommended to also increase `zoomSmoothnessMs` when increasing this.\nSet to `1` to disable.",
+      "ru": "Прогресс анимации сглаживания будет возводиться в эту степень для плавности. Чем больше число, тем быстрее ощущается анимация.\nРекомендуется также увеличить `zoomSmoothnessMs` при увеличении этого значения.\nЗадайте `1`, чтобы отключить.",
+      "warn": [
+        "Latin text left: ['zoomSmoothnessMs']"
+      ]
+    },
+    {
+      "id": "x1_u1_06959",
+      "en": "Zoom percentage will be squared before being applied if `true`.\nMakes differences in FOV more uniform. You should probably keep this on if you don't understand what it does.",
+      "ru": "Если `true`, процент приближения будет возводиться в квадрат перед применением.\nДелает различия в поле зрения более равномерными. Если не понимаете, что это делает, лучше оставьте включённым.",
+      "warn": [
+        "Latin text left: ['true']"
+      ]
+    },
+    {
+      "id": "x1_u1_06963",
+      "en": "Mouse Sensitivity will not be reduced below this amount while zoomed in.\nSet to `1.0` to prevent it from being changed at all (not recommended without `enableCinematicZoom`)",
+      "ru": "Чувствительность мыши не будет снижаться ниже этого значения при приближении.\nЗадайте `1.0`, чтобы она не менялась вовсе (не рекомендуется без `enableCinematicZoom`)",
+      "warn": [
+        "Latin text left: ['enableCinematicZoom']"
+      ]
+    },
+    {
+      "id": "x1_u1_06969",
+      "en": "If `true`, the Zoom keybind will act as a toggle. If `false`, Zoom will only be active while the keybind is held.",
+      "ru": "Если `true`, клавиша приближения работает как переключатель. Если `false`, приближение активно, только пока клавиша удерживается.",
+      "warn": [
+        "Latin text left: ['true', 'false']"
+      ]
+    },
+    {
+      "id": "x1_u1_06981",
+      "en": "Support Sodium!",
+      "ru": "Поддержите Sodium!",
+      "warn": [
+        "Latin text left: ['Sodium']"
+      ]
+    },
+    {
+      "id": "x1_u1_07006",
+      "en": "If enabled, a more compact vertex format will be used for rendering chunks. This can reduce graphics memory usage and bandwidth requirements significantly, especially for integrated graphics cards, but can cause z-fighting with some resource packs due to how it reduces the precision of position and texture coordinate attributes. Disabling this has no effect if Oculus is installed.",
+      "ru": "Если включено, для отрисовки чанков используется более компактный формат вершин. Это может значительно снизить расход видеопамяти и требования к пропускной способности, особенно для встроенных видеокарт, но из-за снижения точности атрибутов позиции и текстурных координат с некоторыми наборами ресурсов может возникать z-fighting. Отключение этой настройки не действует, если установлен Oculus.",
+      "warn": [
+        "Latin text left: ['z-fighting', 'Oculus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07014",
+      "en": "If enabled, a small amount of memory will be persistently mapped as a staging buffer for chunk uploading, helping to reduce CPU overhead and frame time instability when loading or updating chunks.\n\nRequires OpenGL 4.4 or ARB_buffer_storage.",
+      "ru": "Если включено, небольшой объём памяти будет постоянно отображаться как промежуточный буфер для загрузки чанков, что снижает нагрузку на процессор и нестабильность времени кадра при загрузке или обновлении чанков.\n\nТребуется OpenGL 4.4 или ARB_buffer_storage.",
+      "warn": [
+        "Latin text left: ['OpenGL', 'ARB', 'buffer', 'storage']"
+      ]
+    },
+    {
+      "id": "x1_u1_07052",
+      "en": "A. adamas",
+      "ru": "A. adamas",
+      "warn": [
+        "Latin text left: ['adamas']"
+      ]
+    },
+    {
+      "id": "x1_u1_07053",
+      "en": "L. thystus",
+      "ru": "L. thystus",
+      "warn": [
+        "Latin text left: ['thystus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07054",
+      "en": "A. latro",
+      "ru": "A. latro",
+      "warn": [
+        "Latin text left: ['latro']"
+      ]
+    },
+    {
+      "id": "x1_u1_07055",
+      "en": "L. pruna",
+      "ru": "L. pruna",
+      "warn": [
+        "Latin text left: ['pruna']"
+      ]
+    },
+    {
+      "id": "x1_u1_07056",
+      "en": "M. silvestre",
+      "ru": "M. silvestre",
+      "warn": [
+        "Latin text left: ['silvestre']"
+      ]
+    },
+    {
+      "id": "x1_u1_07057",
+      "en": "M. campus",
+      "ru": "M. campus",
+      "warn": [
+        "Latin text left: ['campus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07058",
+      "en": "H. vindex",
+      "ru": "H. vindex",
+      "warn": [
+        "Latin text left: ['vindex']"
+      ]
+    },
+    {
+      "id": "x1_u1_07059",
+      "en": "A. planum",
+      "ru": "A. planum",
+      "warn": [
+        "Latin text left: ['planum']"
+      ]
+    },
+    {
+      "id": "x1_u1_07060",
+      "en": "L. potentia",
+      "ru": "L. potentia",
+      "warn": [
+        "Latin text left: ['potentia']"
+      ]
+    },
+    {
+      "id": "x1_u1_07061",
+      "en": "D. ruber",
+      "ru": "D. ruber",
+      "warn": [
+        "Latin text left: ['ruber']"
+      ]
+    },
+    {
+      "id": "x1_u1_07062",
+      "en": "A. coluerunt",
+      "ru": "A. coluerunt",
+      "warn": [
+        "Latin text left: ['coluerunt']"
+      ]
+    },
+    {
+      "id": "x1_u1_07063",
+      "en": "Aesapis",
+      "ru": "Aesapis",
+      "warn": [
+        "Latin text left: ['Aesapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07064",
+      "en": "A. cuprum",
+      "ru": "A. cuprum",
+      "warn": [
+        "Latin text left: ['cuprum']"
+      ]
+    },
+    {
+      "id": "x1_u1_07065",
+      "en": "D. execratus",
+      "ru": "D. execratus",
+      "warn": [
+        "Latin text left: ['execratus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07066",
+      "en": "Necrapis",
+      "ru": "Necrapis",
+      "warn": [
+        "Latin text left: ['Necrapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07067",
+      "en": "N. interitus",
+      "ru": "N. interitus",
+      "warn": [
+        "Latin text left: ['interitus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07068",
+      "en": "Areapis",
+      "ru": "Areapis",
+      "warn": [
+        "Latin text left: ['Areapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07069",
+      "en": "A. harenae",
+      "ru": "A. harenae",
+      "warn": [
+        "Latin text left: ['harenae']"
+      ]
+    },
+    {
+      "id": "x1_u1_07070",
+      "en": "D. diabolus",
+      "ru": "D. diabolus",
+      "warn": [
+        "Latin text left: ['diabolus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07071",
+      "en": "Opapis",
+      "ru": "Opapis",
+      "warn": [
+        "Latin text left: ['Opapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07072",
+      "en": "O. prole",
+      "ru": "O. prole",
+      "warn": [
+        "Latin text left: ['prole']"
+      ]
+    },
+    {
+      "id": "x1_u1_07073",
+      "en": "L. iaspis",
+      "ru": "L. iaspis",
+      "warn": [
+        "Latin text left: ['iaspis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07074",
+      "en": "L. smaragdus",
+      "ru": "L. smaragdus",
+      "warn": [
+        "Latin text left: ['smaragdus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07075",
+      "en": "Extapis",
+      "ru": "Extapis",
+      "warn": [
+        "Latin text left: ['Extapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07076",
+      "en": "E. draco",
+      "ru": "E. draco",
+      "warn": [
+        "Latin text left: ['draco']"
+      ]
+    },
+    {
+      "id": "x1_u1_07077",
+      "en": "E. ambages",
+      "ru": "E. ambages",
+      "warn": [
+        "Latin text left: ['ambages']"
+      ]
+    },
+    {
+      "id": "x1_u1_07078",
+      "en": "M. scribes",
+      "ru": "M. scribes",
+      "warn": [
+        "Latin text left: ['scribes']"
+      ]
+    },
+    {
+      "id": "x1_u1_07079",
+      "en": "Herapis",
+      "ru": "Herapis",
+      "warn": [
+        "Latin text left: ['Herapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07080",
+      "en": "H. rimor",
+      "ru": "H. rimor",
+      "warn": [
+        "Latin text left: ['rimor']"
+      ]
+    },
+    {
+      "id": "x1_u1_07081",
+      "en": "A. ferrum",
+      "ru": "A. ferrum",
+      "warn": [
+        "Latin text left: ['ferrum']"
+      ]
+    },
+    {
+      "id": "x1_u1_07082",
+      "en": "D. furialia",
+      "ru": "D. furialia",
+      "warn": [
+        "Latin text left: ['furialia']"
+      ]
+    },
+    {
+      "id": "x1_u1_07084",
+      "en": "Apis",
+      "ru": "Apis",
+      "warn": [
+        "Latin text left: ['Apis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07085",
+      "en": "A. saltus",
+      "ru": "A. saltus",
+      "warn": [
+        "Latin text left: ['saltus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07086",
+      "en": "M. niveum",
+      "ru": "M. niveum",
+      "warn": [
+        "Latin text left: ['niveum']"
+      ]
+    },
+    {
+      "id": "x1_u1_07087",
+      "en": "D. larua",
+      "ru": "D. larua",
+      "warn": [
+        "Latin text left: ['larua']"
+      ]
+    },
+    {
+      "id": "x1_u1_07088",
+      "en": "D. uada",
+      "ru": "D. uada",
+      "warn": [
+        "Latin text left: ['uada']"
+      ]
+    },
+    {
+      "id": "x1_u1_07089",
+      "en": "D. dominicus",
+      "ru": "D. dominicus",
+      "warn": [
+        "Latin text left: ['dominicus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07090",
+      "en": "O. comradus",
+      "ru": "O. comradus",
+      "warn": [
+        "Latin text left: ['comradus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07091",
+      "en": "D. inferni",
+      "ru": "D. inferni",
+      "warn": [
+        "Latin text left: ['inferni']"
+      ]
+    },
+    {
+      "id": "x1_u1_07092",
+      "en": "H. inpavidus",
+      "ru": "H. inpavidus",
+      "warn": [
+        "Latin text left: ['inpavidus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07093",
+      "en": "Musapis",
+      "ru": "Musapis",
+      "warn": [
+        "Latin text left: ['Musapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07094",
+      "en": "M. beatnik",
+      "ru": "M. beatnik",
+      "warn": [
+        "Latin text left: ['beatnik']"
+      ]
+    },
+    {
+      "id": "x1_u1_07095",
+      "en": "Troapis",
+      "ru": "Troapis",
+      "warn": [
+        "Latin text left: ['Troapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07096",
+      "en": "T. saltu",
+      "ru": "T. saltu",
+      "warn": [
+        "Latin text left: ['saltu']"
+      ]
+    },
+    {
+      "id": "x1_u1_07097",
+      "en": "L. lapis",
+      "ru": "L. lapis",
+      "warn": [
+        "Latin text left: ['lapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07098",
+      "en": "L. candentis",
+      "ru": "L. candentis",
+      "warn": [
+        "Latin text left: ['candentis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07099",
+      "en": "T. laeto",
+      "ru": "T. laeto",
+      "warn": [
+        "Latin text left: ['laeto']"
+      ]
+    },
+    {
+      "id": "x1_u1_07100",
+      "en": "D. sublimis",
+      "ru": "D. sublimis",
+      "warn": [
+        "Latin text left: ['sublimis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07101",
+      "en": "M. boletus",
+      "ru": "M. boletus",
+      "warn": [
+        "Latin text left: ['boletus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07102",
+      "en": "N. necrotis",
+      "ru": "N. necrotis",
+      "warn": [
+        "Latin text left: ['necrotis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07103",
+      "en": "Domapis",
+      "ru": "Domapis",
+      "warn": [
+        "Latin text left: ['Domapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07104",
+      "en": "D. nobilis",
+      "ru": "D. nobilis",
+      "warn": [
+        "Latin text left: ['nobilis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07105",
+      "en": "A. utlagatus",
+      "ru": "A. utlagatus",
+      "warn": [
+        "Latin text left: ['utlagatus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07106",
+      "en": "M. lama",
+      "ru": "M. lama",
+      "warn": [
+        "Latin text left: ['lama']"
+      ]
+    },
+    {
+      "id": "x1_u1_07107",
+      "en": "A. campus",
+      "ru": "A. campus",
+      "warn": [
+        "Latin text left: ['campus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07108",
+      "en": "A. aurum",
+      "ru": "A. aurum",
+      "warn": [
+        "Latin text left: ['aurum']"
+      ]
+    },
+    {
+      "id": "x1_u1_07109",
+      "en": "Mutapis",
+      "ru": "Mutapis",
+      "warn": [
+        "Latin text left: ['Mutapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07110",
+      "en": "M. primalis",
+      "ru": "M. primalis",
+      "warn": [
+        "Latin text left: ['primalis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07111",
+      "en": "Lucrapis",
+      "ru": "Lucrapis",
+      "warn": [
+        "Latin text left: ['Lucrapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07112",
+      "en": "L. vicus",
+      "ru": "L. vicus",
+      "warn": [
+        "Latin text left: ['vicus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07113",
+      "en": "S. molles",
+      "ru": "S. molles",
+      "warn": [
+        "Latin text left: ['molles']"
+      ]
+    },
+    {
+      "id": "x1_u1_07114",
+      "en": "S. robustus",
+      "ru": "S. robustus",
+      "warn": [
+        "Latin text left: ['robustus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07115",
+      "en": "Saxapis",
+      "ru": "Saxapis",
+      "warn": [
+        "Latin text left: ['Saxapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07116",
+      "en": "S. griseo",
+      "ru": "S. griseo",
+      "warn": [
+        "Latin text left: ['griseo']"
+      ]
+    },
+    {
+      "id": "x1_u1_07117",
+      "en": "N. putridum",
+      "ru": "N. putridum",
+      "warn": [
+        "Latin text left: ['putridum']"
+      ]
+    },
+    {
+      "id": "x1_u1_07118",
+      "en": "D. spectris",
+      "ru": "D. spectris",
+      "warn": [
+        "Latin text left: ['spectris']"
+      ]
+    },
+    {
+      "id": "x1_u1_07119",
+      "en": "E. fictum",
+      "ru": "E. fictum",
+      "warn": [
+        "Latin text left: ['fictum']"
+      ]
+    },
+    {
+      "id": "x1_u1_07120",
+      "en": "M. nemus",
+      "ru": "M. nemus",
+      "warn": [
+        "Latin text left: ['nemus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07121",
+      "en": "T. nodo",
+      "ru": "T. nodo",
+      "warn": [
+        "Latin text left: ['nodo']"
+      ]
+    },
+    {
+      "id": "x1_u1_07122",
+      "en": "O. indefessus",
+      "ru": "O. indefessus",
+      "warn": [
+        "Latin text left: ['indefessus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07123",
+      "en": "M. jokairus",
+      "ru": "M. jokairus",
+      "warn": [
+        "Latin text left: ['jokairus']"
+      ]
+    },
+    {
+      "id": "x1_u1_07124",
+      "en": "M. saltu",
+      "ru": "M. saltu",
+      "warn": [
+        "Latin text left: ['saltu']"
+      ]
+    },
+    {
+      "id": "x1_u1_07125",
+      "en": "Diapis",
+      "ru": "Diapis",
+      "warn": [
+        "Latin text left: ['Diapis']"
+      ]
+    },
+    {
+      "id": "x1_u1_07126",
+      "en": "D. pervorto",
+      "ru": "D. pervorto",
+      "warn": [
+        "Latin text left: ['pervorto']"
+      ]
+    },
+    {
+      "id": "x1_u1_07127",
+      "en": "M. harena",
+      "ru": "M. harena",
+      "warn": [
+        "Latin text left: ['harena']"
+      ]
+    },
+    {
+      "id": "x1_u1_07134",
+      "en": "    from materialType.xxxxx",
+      "ru": "    из materialType.xxxxx",
+      "warn": [
+        "Latin text left: ['materialType', 'xxxxx']"
+      ]
+    },
+    {
+      "id": "x1_u1_07136",
+      "en": "    e.g.) 'item.moremekanismprocessing.cobalt_ingot' : 'Blue Metal'",
+      "ru": "    напр.) 'item.moremekanismprocessing.cobalt_ingot' : 'Синий металл'",
+      "warn": [
+        "Latin text left: ['item', 'moremekanismprocessing', 'cobalt', \"ingot'\"]"
+      ]
+    },
+    {
+      "id": "x1_u1_07138",
+      "en": "    e.g.) 'slurry.moremekanismprocessing.clean_cobalt' : 'Clean Blue Metal Slurry'",
+      "ru": "    напр.) 'slurry.moremekanismprocessing.clean_cobalt' : 'Очищенный шлам синего металла'",
+      "warn": [
+        "Latin text left: ['slurry', 'moremekanismprocessing', 'clean', \"cobalt'\"]"
+      ]
+    },
+    {
+      "id": "x1_u1_07163",
+      "en": "Ignore Schematics from Jar",
+      "ru": "Игнорировать схемы из JAR-файла",
+      "warn": [
+        "Latin text left: ['JAR-']"
+      ]
+    },
+    {
+      "id": "x1_u1_07164",
+      "en": "Should the default schematics be ignored (from the jar)?",
+      "ru": "Игнорировать ли схемы по умолчанию (из JAR-файла)?",
+      "warn": [
+        "Latin text left: ['JAR-']"
+      ]
+    },
+    {
+      "id": "x1_u1_07166",
+      "en": "Currently supports 'default', 'inwardcircle', 'hilbert', 'random' and 'inwardcircleheight1' to 'inwardcircleheight4'",
+      "ru": "Сейчас поддерживаются 'default', 'inwardcircle', 'hilbert', 'random' и от 'inwardcircleheight1' до 'inwardcircleheight4'",
+      "warn": [
+        "Latin text left: [\"default'\", \"inwardcircle'\", \"hilbert'\", \"random'\", 'inwardcircleheight', 'inwardcircleheight']"
+      ]
+    },
+    {
+      "id": "x1_u1_07197",
+      "en": "Structurize does not support using the build tool when in survival. Switch to creative or install MineColonies and use the MineColonies Builder.",
+      "ru": "Structurize не поддерживает использование строительного инструмента в режиме выживания. Переключитесь на творческий режим или установите MineColonies и используйте строителя MineColonies.",
+      "warn": [
+        "Latin text left: ['Structurize', 'MineColonies', 'MineColonies']"
+      ]
+    },
+    {
+      "id": "x1_u1_07227",
+      "en": "Unrecoverable error occurred during rendering blueprint \"%s\". If you do not mind, please submit latest.log to our issue tracker. Thanks!",
+      "ru": "Неустранимая ошибка при отрисовке чертежа «%s». Если не трудно, отправьте latest.log в наш баг-трекер. Спасибо!",
+      "warn": [
+        "Latin text left: ['latest', 'log']"
+      ]
+    },
+    {
+      "id": "x1_u1_07228",
+      "en": "An error happened during blueprint preview rendering. If you do not mind, please submit latest.log to our issue tracker. Thanks!",
+      "ru": "Ошибка при отрисовке предпросмотра чертежа. Если не трудно, отправьте latest.log в наш баг-трекер. Спасибо!",
+      "warn": [
+        "Latin text left: ['latest', 'log']"
+      ]
+    },
+    {
+      "id": "x1_u1_07423",
+      "en": "https://bugs.mojang.com/browse/MC-195468",
+      "ru": "https://bugs.mojang.com/browse/MC-195468",
+      "warn": [
+        "Latin text left: ['https', 'bugs', 'mojang', 'com', 'browse', 'MC-']"
+      ]
+    },
+    {
+      "id": "x1_u1_07424",
+      "en": "Aquaculture",
+      "ru": "Aquaculture",
+      "warn": [
+        "Latin text left: ['Aquaculture']"
+      ]
+    },
+    {
+      "id": "x1_u1_07648",
+      "en": "STP",
+      "ru": "STP",
+      "warn": [
+        "Latin text left: ['STP']"
+      ]
+    },
+    {
+      "id": "x1_u1_07668",
+      "en": "Resource locations of disallowed actions. Trying to cast one of these will result in a mishap. For example, hexcasting:get_caster will prevent Mind's Reflection",
+      "ru": "Идентификаторы запрещённых действий. Попытка применить одно из них приведёт к осечке. Например, hexcasting:get_caster запретит «Отражение разума»",
+      "warn": [
+        "Latin text left: ['hexcasting', 'get', 'caster']"
+      ]
+    },
+    {
+      "id": "x1_u1_07686",
+      "en": "Hexcasting Config",
+      "ru": "Настройки Hexcasting",
+      "warn": [
+        "Latin text left: ['Hexcasting']"
+      ]
+    },
+    {
+      "id": "x1_u1_07688",
+      "en": "The distance in chunks in which the alarm is heard when 'Alarm Type' is set to 'RANGE'",
+      "ru": "Расстояние в чанках, на котором слышна тревога, если «Тип тревоги» имеет значение «RANGE»",
+      "warn": [
+        "Latin text left: ['RANGE']"
+      ]
+    },
+    {
+      "id": "x1_u1_07691",
+      "en": "RANGE: Alarms are audible up to a certain radius",
+      "ru": "RANGE: тревогу слышно в пределах определённого радиуса",
+      "warn": [
+        "Latin text left: ['RANGE']"
+      ]
+    },
+    {
+      "id": "x1_u1_07692",
+      "en": "GLOBAL: Alarms are audible from anywhere in the world",
+      "ru": "GLOBAL: тревогу слышно в любой точке мира",
+      "warn": [
+        "Latin text left: ['GLOBAL']"
+      ]
+    },
+    {
+      "id": "x1_u1_07703",
+      "en": "EMF Animation Halt Animation Blacklist",
+      "ru": "Чёрный список анимаций, останавливающих анимации EMF",
+      "warn": [
+        "Latin text left: ['EMF']"
+      ]
+    },
+    {
+      "id": "x1_u1_07704",
+      "en": "For these Player Animator animations, blacklist them from causing EMF animations to be halted when only they are active.",
+      "ru": "Анимации Player Animator из этого списка не будут останавливать анимации EMF, если активны только они.",
+      "warn": [
+        "Latin text left: ['Player', 'Animator', 'EMF']"
+      ]
+    },
+    {
+      "id": "x1_u1_07705",
+      "en": "EMF Animation Halt Blacklist",
+      "ru": "Чёрный список остановки анимаций EMF",
+      "warn": [
+        "Latin text left: ['EMF']"
+      ]
+    },
+    {
+      "id": "x1_u1_07706",
+      "en": "For these entities, blacklist them from having their EMF animations being halted when a Player Animator animation is active",
+      "ru": "У этих сущностей анимации EMF не будут останавливаться, когда активна анимация Player Animator",
+      "warn": [
+        "Latin text left: ['EMF', 'Player', 'Animator']"
+      ]
+    },
+    {
+      "id": "x1_u1_07707",
+      "en": "EMF Force Vanilla Models",
+      "ru": "Принудительно использовать ванильные модели EMF",
+      "warn": [
+        "Latin text left: ['EMF']"
+      ]
+    },
+    {
+      "id": "x1_u1_07708",
+      "en": "For these entities, force EMF to use their vanilla model instead of halting their animations when a Player Animator animation is active.",
+      "ru": "Для этих сущностей EMF будет использовать ванильную модель вместо остановки их анимаций, когда активна анимация Player Animator.",
+      "warn": [
+        "Latin text left: ['EMF', 'Player', 'Animator']"
+      ]
+    },
+    {
+      "id": "x1_u1_07709",
+      "en": "Guess EMF Part Modifier Animation Groups",
+      "ru": "Угадывать группы анимации для модификаторов частей EMF",
+      "warn": [
+        "Latin text left: ['EMF']"
+      ]
+    },
+    {
+      "id": "x1_u1_07710",
+      "en": "When an animation group is not specified for an EMF Part Modifier, allow the internal system to guess the group for it.",
+      "ru": "Если для модификатора частей EMF не указана группа анимации, позволяет внутренней системе угадать её.",
+      "warn": [
+        "Latin text left: ['EMF']"
+      ]
+    },
+    {
+      "id": "x1_u1_07711",
+      "en": "EMF Animation Halt",
+      "ru": "Остановка анимаций EMF",
+      "warn": [
+        "Latin text left: ['EMF']"
+      ]
+    },
+    {
+      "id": "x1_u1_07712",
+      "en": "Stop Entity Model Features animations from playing when a Player Animator animation is active.",
+      "ru": "Останавливает воспроизведение анимаций Entity Model Features, когда активна анимация Player Animator.",
+      "warn": [
+        "Latin text left: ['Entity', 'Model', 'Features', 'Player', 'Animator']"
+      ]
+    },
+    {
+      "id": "x1_u1_07788",
+      "en": "Smooth Boot",
+      "ru": "Smooth Boot",
+      "warn": [
+        "Latin text left: ['Smooth', 'Boot']"
+      ]
+    },
+    {
+      "id": "x1_u1_07801",
+      "en": "FPS / TPS (Alt+F3)",
+      "ru": "FPS / TPS (Alt+F3)",
+      "warn": [
+        "Latin text left: ['FPS', 'TPS', 'Alt']"
+      ]
+    },
+    {
+      "id": "x1_u1_07886",
+      "en": "Vampirism was not able to find a appropriate position for a Vampire Castle. It is recommend to generate a new world. You can also try \"/vampirism checkForVampireBiome\", if that does not find a biome, another mod is probably interfering.",
+      "ru": "Vampirism не смог найти подходящее место для замка вампиров. Рекомендуется создать новый мир. Также можно попробовать «/vampirism checkForVampireBiome»; если биом не найдётся, вероятно, мешает другой мод.",
+      "warn": [
+        "Latin text left: ['Vampirism', 'vampirism', 'checkForVampireBiome']"
+      ]
+    },
+    {
+      "id": "x1_u1_07891",
+      "en": "<typewriter><wiggle>TextAnimator</wiggle> is a mod by <wave><rainb>Snownee</rainb></wave>.",
+      "ru": "<typewriter><wiggle>TextAnimator</wiggle> — мод от <wave><rainb>Snownee</rainb></wave>.",
+      "warn": [
+        "Latin text left: ['TextAnimator', 'Snownee']"
+      ]
+    },
+    {
+      "id": "x1_u1_07933",
+      "en": "Provides a copy of the scrolls already obtained from a narrative\n/tbreadable <narrative>",
+      "ru": "Выдаёт копию уже полученных свитков из повествования\n/tbreadable <narrative>",
+      "warn": [
+        "Latin text left: ['tbreadable']"
+      ]
+    },
+    {
+      "id": "x1_u1_07995",
+      "en": "[alt]",
+      "ru": "[alt]",
+      "warn": [
+        "Latin text left: ['alt']"
+      ]
+    },
+    {
+      "id": "x1_u1_07996",
+      "en": "[ctrl]",
+      "ru": "[ctrl]",
+      "warn": [
+        "Latin text left: ['ctrl']"
+      ]
+    },
+    {
+      "id": "x1_u1_07997",
+      "en": "[shift]",
+      "ru": "[shift]",
+      "warn": [
+        "Latin text left: ['shift']"
+      ]
+    },
+    {
+      "id": "x1_u1_08012",
+      "en": "Patreon Transmog:",
+      "ru": "Трансмогрификация Patreon:",
+      "warn": [
+        "Latin text left: ['Patreon']"
+      ]
+    },
+    {
+      "id": "x1_u1_08013",
+      "en": "♦ Patreon Transmog: %s",
+      "ru": "♦ Трансмогрификация Patreon: %s",
+      "warn": [
+        "Latin text left: ['Patreon']"
+      ]
+    },
+    {
+      "id": "x1_u1_08025",
+      "en": "§7§oBingle bongle dingle dangle yickedy doo yickedy da ping pong lippy tappy too ta.",
+      "ru": "§7§oBingle bongle dingle dangle yickedy doo yickedy da ping pong lippy tappy too ta.",
+      "warn": [
+        "Latin text left: ['Bingle', 'bongle', 'dingle', 'dangle', 'yickedy', 'doo']",
+        "possible untranslated fragment: 'bongle dingle dangle yickedy doo yickedy da ping p'"
+      ]
+    },
+    {
+      "id": "x1_u1_08026",
+      "en": "§oSPF 50,000",
+      "ru": "§oSPF 50,000",
+      "warn": [
+        "Latin text left: ['SPF']"
+      ]
+    },
+    {
+      "id": "x1_u1_08142",
+      "en": "ffffff",
+      "ru": "ffffff",
+      "warn": [
+        "Latin text left: ['ffffff']"
+      ]
+    },
+    {
+      "id": "x1_u1_08144",
+      "en": "dde9f4",
+      "ru": "dde9f4",
+      "warn": [
+        "Latin text left: ['dde']"
+      ]
+    },
+    {
+      "id": "x1_u1_08257",
+      "en": "Thaumcraft Aspect",
+      "ru": "Аспект Thaumcraft",
+      "warn": [
+        "Latin text left: ['Thaumcraft']"
+      ]
+    },
+    {
+      "id": "x1_u1_08280",
+      "en": "[Zeta]\n",
+      "ru": "[Zeta]\n",
+      "warn": [
+        "Latin text left: ['Zeta']"
+      ]
+    },
+    {
+      "id": "x2_00005",
+      "en": "Ars Creo enables special contraption behaviors for blocks from Ars Nouveau, including Spell Turrets and Source Jars. Basic Spell Turret - Fires a spell on contraption when interacted. Timer Turret - Fires a spell on its interval. Enchanted Spell Turret - Fires a spell every new block visited. Source Jar - Can be consumed by turrets on a contraption.",
+      "ru": "Ars Creo добавляет особое поведение на механизмах Create для блоков из Ars Nouveau, включая заклинательные турели и кувшины с истоком. Основная заклинательная турель — выпускает заклинание на механизме при взаимодействии. Таймерная турель — выпускает заклинание с заданным интервалом. Зачарованная заклинательная турель — выпускает заклинание при заходе на каждый новый блок. Кувшин с истоком — может расходоваться турелями на механизме.",
+      "warn": [
+        "Latin text left: ['Ars', 'Creo', 'Create', 'Ars', 'Nouveau']"
+      ]
+    },
+    {
+      "id": "x2_00034",
+      "en": "Tier 1.5 is a new \"tier\" added in the MC 1.18 release of $(pncr). It's an optional tier, mainly intended to access some functionality which was previously tier 2 only:$(li)Charging tools to 10 bar$(li)Obtaining a $(item)Diamond Drill Bit/$ (which allows 3x3 block breaking; this used to require a $(item)Netherite Drill Bit/$)",
+      "ru": "Уровень 1.5 — новый «уровень», добавленный в версии $(pncr) для MC 1.18. Он необязателен и нужен в основном для доступа к функциям, которые раньше были только на уровне 2:$(li)Зарядка инструментов до 10 bar$(li)Получение $(item)алмазной биты/$ (позволяет ломать блоки 3x3; раньше для этого требовалась $(item)незеритовая бита/$)",
+      "warn": [
+        "Latin text left: ['bar']"
+      ]
+    },
+    {
+      "id": "x2_00038",
+      "en": "$(item)Printed Circuit Boards/$ (PCB's) are important components used in many higher tier machines and tools. Making a $(item)PCB/$ requires a few steps.$(p)First of all, make an $(item)Empty PCB/$ in the $(l:manufacturing/pressure_chamber)Pressure Chamber/$ as shown opposite. There are then two methods to proceed (see overleaf).",
+      "ru": "$(item)Печатные платы/$ (PCB) — важные компоненты, которые используются во многих механизмах и инструментах высоких уровней. Создание $(item)платы/$ требует нескольких шагов.$(p)Прежде всего сделай $(item)пустую печатную плату/$ в $(l:manufacturing/pressure_chamber)камере давления/$, как показано напротив. Дальше есть два способа (см. на обороте).",
+      "warn": [
+        "Latin text left: ['PCB']"
+      ]
+    },
+    {
+      "id": "x2_00041",
+      "en": "The $(item)PCB Blueprint/$ is a special component, required in the crafting of the $(l:manufacturing/uv_light_box)UV Light Box/$.$(p)It cannot be crafted normally, but must be traded for, usually via the $(l:tools/amadron_tablet)Amadron Tablet/$, but possibly also via $(l:base_concepts/villagers)Mechanic Villagers/$.",
+      "ru": "$(item)Чертёж печатной платы/$ — особый компонент, необходимый для создания $(l:manufacturing/uv_light_box)УФ-коробки/$.$(p)Его нельзя создать обычным способом, его нужно получить обменом, обычно через $(l:tools/amadron_tablet)планшет Amadron/$, а возможно, и у $(l:base_concepts/villagers)крестьян-механиков/$.",
+      "warn": [
+        "Latin text left: ['Amadron']"
+      ]
+    },
+    {
+      "id": "x2_00043",
+      "en": "If an $(l:base_concepts/upgrades#entity_tracker)Entity Tracker Upgrade/$ is installed, the hopper will be able to extract items from entities in front of its $(9)input/$ side. Entities can be blacklisted from such extraction by adding them to the $(thing)pneumaticcraft:omnihopper_blacklisted/$ entity type tag; Villagers are blacklisted by default since they can become an infinite source of items.",
+      "ru": "Если установлено $(l:base_concepts/upgrades#entity_tracker)улучшение «Трекер существ»/$, воронка сможет извлекать предметы из сущностей перед стороной $(9)входа/$. Сущностей можно исключить из такого извлечения, добавив их в тег типа сущностей $(thing)pneumaticcraft:omnihopper_blacklisted/$; крестьяне по умолчанию в чёрном списке, поскольку могут стать бесконечным источником предметов.",
+      "warn": [
+        "Latin text left: ['pneumaticcraft', 'omnihopper', 'blacklisted']"
+      ]
+    },
+    {
+      "id": "x2_00045",
+      "en": "The Pneumatic Generator can generate $(thing)IndustrialCraft 2 EU/$ from $(l:base_concepts/pressure)compressed air/$. This is a tier two machine, indicated by its minimal working pressure of 15 bar. By default it has an efficiency of 40%, but this can be $(ttcolor)$(t:See 'I:pneumaticGeneratorEfficiency')changed in the config/$.$(p)Without any $(l:base_concepts/upgrades#speed)Speed Upgrades/$, it outputs at a rate of 32 EU/tick; with one upgrade inserted: 128 EU/tick and with two: 512 EU/tick.",
+      "ru": "Пневмогенератор может вырабатывать $(thing)IndustrialCraft 2 EU/$ из $(l:base_concepts/pressure)сжатого воздуха/$. Это механизм второго уровня, на что указывает его минимальное рабочее давление 15 bar. По умолчанию его эффективность 40%, но её можно $(ttcolor)$(t:See 'I:pneumaticGeneratorEfficiency')изменить в настройках/$.$(p)Без $(l:base_concepts/upgrades#speed)улучшений «Скорость»/$ он выдаёт 32 EU/тик; с одним улучшением: 128 EU/тик, а с двумя: 512 EU/тик.",
+      "warn": [
+        "Latin text left: ['IndustrialCraft', 'bar']"
+      ]
+    },
+    {
+      "id": "x2_00049",
+      "en": "You will need to insert an $(l:base_concepts/upgrades#entity_tracker)Entity Tracker/$, $(l:base_concepts/upgrades#dispenser)Dispenser/$, or $(l:base_concepts/upgrades#block_tracker)Block Tracker/$ plus $(l:tools/gps_tool)GPS Tool/$ to allow selection of the corresponding category of sensors. E.g. counting the number of entities within range requires an $(item)Entity Tracker Upgrade/$ to be installed.",
+      "ru": "Чтобы выбрать соответствующую категорию датчиков, нужно вставить $(l:base_concepts/upgrades#entity_tracker)улучшение «Трекер существ»/$, $(l:base_concepts/upgrades#dispenser)улучшение «Раздатчик»/$ или $(l:base_concepts/upgrades#block_tracker)улучшение «Трекер блоков»/$ вместе с $(l:tools/gps_tool)маркером GPS/$. Например, для подсчёта числа сущностей в зоне действия нужно установить $(item)улучшение «Трекер существ»/$.",
+      "warn": [
+        "Latin text left: ['GPS']"
+      ]
+    },
+    {
+      "id": "x2_00051",
+      "en": "$(thing)Assembly Programs/$ must be inserted into the $(l:manufacturing/assembly_system)Assembly Controller/$ to tell it what kind of operation needs to be carried out. They cannot be crafted, but must instead be traded for; either from $(thing)Mechanic Villagers/$, or via the $(l:tools/amadron_tablet)Amadron Tablet/$.",
+      "ru": "$(thing)Программы сборки/$ нужно вставить в $(l:manufacturing/assembly_system)сборочный контроллер/$, чтобы указать ему, какую операцию выполнять. Их нельзя создать, только получить обменом: либо у $(thing)крестьян-механиков/$, либо через $(l:tools/amadron_tablet)планшет Amadron/$.",
+      "warn": [
+        "Latin text left: ['Amadron']"
+      ]
+    },
+    {
+      "id": "x2_00052",
+      "en": "Drones are also able to import $(thing)Experience Orbs/$ using this widget; the $(item)@orb/$ entity filter will match XP orbs. Imported orbs are converted to $(l:base_concepts/memory_essence)Memory Essence/$ and stored in the drone's internal tank; you can then use the $(l:programming/liquid_export)Liquid Export/$ widget to transfer that to a fluid tank.",
+      "ru": "Дроны также могут с помощью этого виджета импортировать $(thing)сферы опыта/$; фильтр сущностей $(item)@orb/$ подходит для сфер опыта. Импортированные сферы превращаются в $(l:base_concepts/memory_essence)эссенцию памяти/$ и сохраняются во внутреннем баке дрона; затем виджетом $(l:programming/liquid_export)«Экспорт жидкости»/$ их можно перекачать в жидкостный резервуар.",
+      "warn": [
+        "Latin text left: ['orb']"
+      ]
+    },
+    {
+      "id": "x2_00060",
+      "en": "In each $(item)Sensor/$ GUI:$(li)Select the $(thing)Dispenser/$ button$(li)Select $(thing)World/$$(li)Select $(thing)Global Variable/$$(li)In the $(thing)Variable Name/$ textfield, enter 'signal1', 'signal2' & 'signal3' respectively.$(p)Now, $(thing)right-click/$ your $(item)Remote/$, and try selecting/deselecting each checkbox. The corresponding $(item)Sensor/$ will emit a redstone signal as appropriate: wireless redstone!",
+      "ru": "В интерфейсе каждого $(item)датчика/$:$(li)Выбери кнопку $(thing)«Раздатчик»/$$(li)Выбери $(thing)«Мир»/$$(li)Выбери $(thing)«Глобальная переменная»/$$(li)В текстовое поле $(thing)«Имя переменной»/$ введи «signal1», «signal2» и «signal3» соответственно.$(p)Теперь нажми $(thing)ПКМ/$ по $(item)пульту/$ и попробуй ставить и снимать каждый флажок. Соответствующий $(item)датчик/$ будет выдавать сигнал редстоуна как положено: беспроводной редстоун!",
+      "warn": [
+        "Latin text left: ['signal', 'signal', 'signal']"
+      ]
+    },
+    {
+      "id": "x2_00500",
+      "en": "The Volcanic Sourcelink is one of the highest generating &eSourcelinks&r in &eArs Nouveau&r, using fuel items such as &eCoal&r or even &eLava Buckets&r!",
+      "ru": "Вулканическое звено истока — одно из самых мощных &eзвеньев истока&r в &eArs Nouveau&r. Оно работает на топливе вроде &eугля&r и даже &eвёдер лавы&r!",
+      "warn": [
+        "Latin text left: ['Ars', 'Nouveau']"
+      ]
+    },
+    {
+      "id": "x2_00501",
+      "en": "The Shady Wizard is a Villager job from &5Ars Nouveau&r. His main sales are &eTablets&r for the &eRitual Brazier&r and &eFamiliar Tokens&r. His Job Block is the &eArcane Core&r.",
+      "ru": "Подозрительный волшебник — профессия крестьян из &5Ars Nouveau&r. Он торгует &eскрижалями&r для &eритуальной жаровни&r и &eжетонами фамильяров&r. Его рабочий блок — &eаркановое ядро&r.",
+      "warn": [
+        "Latin text left: ['Ars', 'Nouveau']"
+      ]
+    },
+    {
+      "id": "x2_00517",
+      "en": "The &eSource Relay&r is the most basic Relay in &5Ars Nouveau&r, only being capable of sending Source from a Sourcelink to a single &eSource Jar&r.",
+      "ru": "&eРеле истока&r — самое простое реле в &5Ars Nouveau&r: оно умеет передавать исток только от звена истока к одному &eкувшину с истоком&r.",
+      "warn": [
+        "Latin text left: ['Ars', 'Nouveau']"
+      ]
+    },
+    {
+      "id": "x2_00520",
+      "en": "&5Ars Elemental&r introduces the Siren into the family of Familiars! The Siren Token can be obtained by giving a wild Siren a Sea Pickle, while right clicking &ePrismarine&r with the &eSiren Charm&r will convert it into a &eShrine&r. ",
+      "ru": "&5Ars Elemental&r добавляет в семейство фамильяров сирену! Жетон сирены можно получить, дав дикой сирене морской огурец, а ПКМ по &eпризмарину&r с &eамулетом сирены&r превратит его в &eсвятилище&r. ",
+      "warn": [
+        "Latin text left: ['Ars', 'Elemental']"
+      ]
+    },
+    {
+      "id": "x2_00534",
+      "en": "Complicated bee nests can spawn pretty much anywhere - In the &2jungle&r, in the &6desert&r, &8underground&r and even in The &4Nether&r and The &dEnd&r! ",
+      "ru": "Гнёзда Complicated Bees могут появляться практически где угодно — в &2джунглях&r, в &6пустыне&r, &8под землёй&r и даже в &4Незере&r и &dЭнде&r! ",
+      "warn": [
+        "Latin text left: ['Complicated', 'Bees']"
+      ]
+    },
+    {
+      "id": "x2_00541",
+      "en": "&6Tip:&r If you have a lot of &eNon-Stacking Items&r such as enchanted books and still want to access them through your &eTerminal&r, try creating a separate storage such as &eSimple Storage Chests&r or &eCreate's Vault&r dedicated to those items and connecting it to your network using the storage bus.",
+      "ru": "&6Совет:&r если у тебя много &eнестакающихся предметов&r вроде чародейских книг и ты всё равно хочешь работать с ними через &eтерминал&r, попробуй сделать отдельное хранилище, например &eпростые сундуки-хранилища&r или &eхранилище предметов&r из Create, предназначенное для этих предметов, и подключить его к сети через шину хранения.",
+      "warn": [
+        "Latin text left: ['Create']"
+      ]
+    },
+    {
+      "id": "x2_00548",
+      "en": "Note: Using the Trading Post you can trade with all Villagers in the area. Very useful for large villages. It even comes with a helpful search feature! ",
+      "ru": "Примечание: с помощью Trading Post можно торговать со всеми крестьянами в округе. Очень удобно для больших деревень. Есть даже полезная функция поиска! ",
+      "warn": [
+        "Latin text left: ['Trading', 'Post']"
+      ]
+    },
+    {
+      "id": "x2_00550",
+      "en": "&a&lVillager Bounty:&r &7\"The Conjurer\"",
+      "ru": "&a&lЗаказ крестьянина:&r &7«The Conjurer»",
+      "warn": [
+        "Latin text left: ['The', 'Conjurer']"
+      ]
+    },
+    {
+      "id": "x2_00564",
+      "en": "To see a full list of the &emagic school focuses&r, I recommand looking up the uses of the Spell Forge in JEI. Some examples are &eBlaze Rods&r for fire, &eDivine Pearl&r for Holy, and &ePoisonus Potato&r for Nature...",
+      "ru": "Полный список &eфокусов школ магии&r советую посмотреть в JEI, в применениях кузницы заклинаний. Вот несколько примеров: &eогненный стержень&r для огня, &eбожественная жемчужина&r для святости и &eядовитый картофель&r для природы...",
+      "warn": [
+        "Latin text left: ['JEI']"
+      ]
+    },
+    {
+      "id": "x2_00580",
+      "en": "The enchantment library is a block that stores enchantments.  Inserting an enchanted book will deposit it.  Left-clicking on a stored enchantment will extract one level of it.  Shift-clicking will extract the max level available.",
+      "ru": "Библиотека зачарований — блок, хранящий зачарования. Вставь чародейскую книгу, чтобы поместить её туда. ЛКМ по сохранённому зачарованию извлечёт один его уровень. Shift + клик извлечёт максимально доступный уровень.",
+      "warn": [
+        "Latin text left: ['Shift']"
+      ]
+    },
+    {
+      "id": "x2_00647",
+      "en": "Steel Nuggets (Forge Format)",
+      "ru": "Стальные самородки (формат Forge)",
+      "warn": [
+        "Latin text left: ['Forge']"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

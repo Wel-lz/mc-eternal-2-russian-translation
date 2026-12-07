@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:swasher",
+  "text": [
+    {
+      "text": "Свашер — сочетание оружия ближнего боя и ручного жидкостного пистолета."
+    },
+    {
+      "text": "Его часто находят в кладах и затонувших кораблях, в руках утопленников и визер-скелетов, а иногда вылавливают рыбалкой.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+0 Attack Damage",
+    "1.5 Attack Speed",
+    "Spitting I",
+    "Spilling I",
+    "3 Upgrade Slots",
+    "1 Ability Slot"
+  ]
+}

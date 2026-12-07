@@ -1,0 +1,17 @@
+{
+  "tool": "constructs_casting:flamberge",
+  "text": [
+    {
+      "text": "Фламберж — оружие, ориентированное прежде всего на защиту и мобильность. Даёт очки брони, пока его держат в руке, и позволяет быстро совершить рывок. Иногда встречается в хранилищах цитаделей или в сундуках древнего поля боя."
+    }
+  ],
+  "properties": [
+    "+2.5 Attack Damage",
+    "1.0 Attack Speed",
+    "15 Block Amount",
+    "Springing",
+    "2 Upgrade Slots",
+    "2 Defense Slots",
+    "1 Ability Slot"
+  ]
+}

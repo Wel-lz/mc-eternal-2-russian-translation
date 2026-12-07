@@ -1,0 +1,17 @@
+{
+  "tool": "tconstruct:javelin",
+  "text": [
+    {
+      "text": "Копьё — гибридное оружие ближнего и дальнего боя: сильные атаки вблизи и на расстоянии."
+    },
+    {
+      "text": "Только будь осторожен при метании: ты остаёшься без оружия!",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Medium Damage",
+    "Medium Speed",
+    "Throwable"
+  ]
+}

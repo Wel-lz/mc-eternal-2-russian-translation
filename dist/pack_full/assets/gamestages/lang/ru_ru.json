@@ -1,0 +1,8 @@
+{
+  "commands.gamestage.all.sender": "У %s открыты все известные стадии!",
+  "commands.gamestage.all.target": "У вас открыты все известные стадии!",
+  "commands.gamestage.info.empty": "У %s нет открытых стадий.",
+  "commands.gamestage.info.stages": "У %s есть следующие стадии. %s",
+  "commands.gamestage.reloadfakes.info": "Стадии фальшивых игроков перезагружены.",
+  "commands.gamestage.reloadknown.info": "Загружено известных стадий: %d."
+}

@@ -1,0 +1,9 @@
+{
+  "effect.gonefishing.aquatic_mastery.description": "Обрети силу дельфина на время действия эффекта! Дыши под водой, получи ночное зрение и плавай быстрее! У дельфинов монохромное зрение, а значит, под этим эффектом оно будет и у тебя!",
+  "entity.gonefishing.clam": "§eЗагадочный моллюск",
+  "item.gonefishing.big_red_bobber": "§4Большой красный поплавок",
+  "item.gonefishing.big_red_bobber.tooltip": "§7Делает побег рыбы почти невозможным ценой того, что клад выловить становится очень редко! Идеально для тех, кому не нравится мини-игра рыбалки! (и кто громко об этом заявлял)",
+  "item.gonefishing.salmon_of_knowledge": "§eЛосось знаний",
+  "item.gonefishing.sunken_pickaxe": "§eЗатонувшая кирка",
+  "item.gonefishing.underlight_angler": "§3Удильщик подводного света"
+}

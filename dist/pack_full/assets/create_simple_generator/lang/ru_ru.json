@@ -1,0 +1,10 @@
+{
+  "create_simple_generator.configuration.can_charge_item_entity": "Может заряжать выброшенные предметы",
+  "create_simple_generator.configuration.can_charge_item_entity.tooltip": "§eНужно заново войти в мир",
+  "create_simple_generator.configuration.can_charge_item_in_block": "Может заряжать предметы в инвентаре блока",
+  "create_simple_generator.configuration.can_charge_item_in_block.tooltip": "§eНужно заново войти в мир",
+  "create_simple_generator.configuration.can_charge_item_in_entity": "Может заряжать предметы в инвентаре существ",
+  "create_simple_generator.configuration.can_charge_item_in_entity.tooltip": "§eНужно заново войти в мир",
+  "create_simple_generator.configuration.generator_consumption_stress_multiplier.tooltip": "§eНужно заново войти в мир",
+  "create_simple_generator.configuration.generator_generates_energy_multiplier.tooltip": "§eНужно заново войти в мир"
+}

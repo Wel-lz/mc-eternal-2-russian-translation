@@ -1,0 +1,11 @@
+{
+  "capability.commoncapabilities.inventoryState": "Состояние инвентаря",
+  "capability.commoncapabilities.temperature": "Температура",
+  "capability.commoncapabilities.worker": "Рабочий",
+  "capability.commoncapabilities.worldNameable": "Именуемый мир",
+  "capability.commoncapabilities.wrench": "Гаечный ключ",
+  "config.commoncapabilities": "Настройки %s",
+  "recipecomponent.minecraft.energy": "Энергия",
+  "recipecomponent.minecraft.fluidstack": "Жидкость",
+  "recipecomponent.minecraft.itemstack": "Предмет"
+}

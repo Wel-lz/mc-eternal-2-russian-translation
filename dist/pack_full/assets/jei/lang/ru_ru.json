@@ -1,0 +1,18 @@
+{
+  "description.jei.debug.formatting.1": "Проверка подстановок форматирования: %s.",
+  "description.jei.debug.formatting.2": "Проверка подстановок форматирования: %s %s.",
+  "description.jei.debug.formatting.3": "%s вложенный",
+  "description.jei.wooden.door.1": "Деревянные двери не дают монстрам проникнуть в твоё здание.\\nПроверочные предложения.",
+  "description.jei.wooden.door.2": "Клик по двери меняет её состояние с открытого на закрытое и наоборот.",
+  "description.jei.wooden.door.3": "Деревянные двери можно открывать и закрывать с помощью схем редстоуна.",
+  "gui.jei.category.recipe.crashed": "Этот рецепт вызвал сбой. Подробности смотрите в журналах клиента.",
+  "gui.jei.category.tagInformation": "Теги: %s",
+  "gui.jei.category.tagInformation.block": "Теги блоков",
+  "gui.jei.category.tagInformation.fluid": "Теги жидкостей",
+  "gui.jei.category.tagInformation.item": "Теги предметов",
+  "jei.alias.panda.spawn.egg": "вымирающий",
+  "jei.alias.villager.spawn.egg": "ХММ",
+  "jei.tooltip.item.search.aliases": "Псевдонимы для поиска:",
+  "jei.tooltip.liquid.flowing": "%s (текучая)",
+  "jei.tooltip.show.all.recipes.hotkey": "Нажмите «%s», чтобы показать все рецепты."
+}

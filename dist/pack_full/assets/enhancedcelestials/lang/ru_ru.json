@@ -1,0 +1,12 @@
+{
+  "block.enhancedcelestials.meteor": "Метеор",
+  "block.enhancedcelestials.space_moss_block": "Блок космического мха",
+  "block.enhancedcelestials.space_moss_carpet": "Космический моховой ковёр",
+  "block.enhancedcelestials.space_moss_grass": "Трава космического мха",
+  "enhancedcelestials.name.super_moon": "Суперлуна",
+  "enhancedcelestials.notification.super_moon.rise": "Восходит «Суперлуна»... Рядом начинают появляться слизни.",
+  "enhancedcelestials.notification.super_moon.set": "«Суперлуна» заходит...",
+  "entity.enhancedcelestials.meteor": "Метеор",
+  "entity.enhancedcelestials.space_moss_bug": "Космический мшистый жук",
+  "item.enhancedcelestials.space_moss_bug_spawn_egg": "Яйцо призыва космического мохового жука"
+}

@@ -1,0 +1,2365 @@
+{
+  "issues": [
+    {
+      "en": "Particle: Soul Fire Flame",
+      "ru": "Частица: пламя огня душ",
+      "cls": "ui",
+      "ctx": "aspect.integrateddynamics.write.double.effect.particle.minecraft_soul_fire_flame",
+      "origin": "full",
+      "names": {
+        "Soul Fire": "Огонь душ"
+      }
+    },
+    {
+      "en": "Emit a Soul Fire Flame particle with a certain velocity.",
+      "ru": "Испускает частицу пламени огня душ с заданной скоростью.",
+      "cls": "tip",
+      "ctx": "aspect.integrateddynamics.write.double.effect.particle.minecraft_soul_fire_flame.info",
+      "origin": "full",
+      "names": {
+        "Soul Fire": "Огонь душ"
+      }
+    },
+    {
+      "en": "Particle: Glow Squid Ink",
+      "ru": "Частица: чернила светящегося спрута",
+      "cls": "ui",
+      "ctx": "aspect.integrateddynamics.write.double.effect.particle.minecraft_glow_squid_ink",
+      "origin": "full",
+      "names": {
+        "Glow Squid": "Светящийся спрут"
+      }
+    },
+    {
+      "en": "Emit a glow squid ink particle with a certain velocity.",
+      "ru": "Создаёт частицу чернил светящегося спрута с заданной скоростью.",
+      "cls": "tip",
+      "ctx": "aspect.integrateddynamics.write.double.effect.particle.minecraft_glow_squid_ink.info",
+      "origin": "full",
+      "names": {
+        "glow squid": "Светящийся спрут"
+      }
+    },
+    {
+      "en": "Missing items",
+      "ru": "Недостающие предметы",
+      "cls": "ui",
+      "ctx": "gui.integratedterminalscompat.terminal_storage.jei.transfer.missing",
+      "origin": "full",
+      "names": {
+        "Missing items": "Отсутствует предмет"
+      }
+    },
+    {
+      "en": "Grease Upgrade Template",
+      "ru": "Шаблон улучшения «Жир»",
+      "cls": "name",
+      "ctx": "item.jellyfishing.grease_upgrade_template",
+      "origin": "full",
+      "names": {
+        "Upgrade Template": "Обновление шаблона"
+      }
+    },
+    {
+      "en": "Craft a Rat Upgrade Combiner, and start mixing upgrades together",
+      "ru": "Создай объединитель улучшений крыс и начни смешивать улучшения",
+      "cls": "adv",
+      "ctx": "advancement.ratlantis.upgrade_combiner.desc",
+      "origin": "full",
+      "names": {
+        "Upgrade Combiner": "Объеденитель улучшений крыс"
+      }
+    },
+    {
+      "en": "Rat Upgrade Combiner",
+      "ru": "Объединитель улучшений крыс",
+      "cls": "name",
+      "ctx": "container.rats.upgrade_combiner",
+      "origin": "full",
+      "names": {
+        "Upgrade Combiner": "Объеденитель улучшений крыс"
+      }
+    },
+    {
+      "en": "Ghost Pirat Chest Boat",
+      "ru": "Лодка призрачного пирата с сундуком",
+      "cls": "name",
+      "ctx": "item.rats.pirat_chest_boat",
+      "origin": "full",
+      "names": {
+        "Chest Boat": "Грузовая лодка"
+      }
+    },
+    {
+      "en": "Upon blocking damage, the user will gain a short duration of Mana Regeneration and Spell Damage. Additionally, this item will repair over time using the wearers mana.",
+      "ru": "При блокировании урона пользователь ненадолго получает регенерацию маны и урон заклинаний. Кроме того, предмет со временем чинится за счёт маны владельца.",
+      "cls": "tip",
+      "ctx": "modifier.tcintegrations.enchanters_shield.description",
+      "origin": "full",
+      "names": {
+        "Spell Damage": "Заклинательный Урон"
+      }
+    },
+    {
+      "en": "Increased protection from dragon breath attacks.",
+      "ru": "Повышенная защита от атак дыханием дракона.",
+      "cls": "tip",
+      "ctx": "modifier.tcintegrations.dragonscales.description",
+      "origin": "full",
+      "names": {
+        "Increased protection from dragon breath attacks": "Бонус к защите от атак дыханием дракона"
+      }
+    },
+    {
+      "en": "Aeronos Caps",
+      "ru": "Шляпки аэроноса",
+      "cls": "ui",
+      "ctx": "tag.item.ad_astra.aeronos_caps",
+      "origin": "full",
+      "names": {
+        "Aeronos Caps": "Блок конусообразного гриба"
+      }
+    },
+    {
+      "en": "Cable Ducts",
+      "ru": "Кабельные каналы",
+      "cls": "ui",
+      "ctx": "tag.item.ad_astra.cable_ducts",
+      "origin": "full",
+      "names": {
+        "Cable Ducts": "Кабельный коннектор"
+      }
+    },
+    {
+      "en": "Calorite Nuggets",
+      "ru": "Самородки калорита",
+      "cls": "ui",
+      "ctx": "tag.item.ad_astra.calorite_nuggets",
+      "origin": "full",
+      "names": {
+        "Calorite Nuggets": "Кусочек калорита"
+      }
+    },
+    {
+      "en": "Desh Nuggets",
+      "ru": "Самородки деша",
+      "cls": "ui",
+      "ctx": "tag.item.ad_astra.desh_nuggets",
+      "origin": "full",
+      "names": {
+        "Desh Nuggets": "Кусочек деша"
+      }
+    },
+    {
+      "en": "Fluid Pipe Ducts",
+      "ru": "Каналы жидкостных труб",
+      "cls": "ui",
+      "ctx": "tag.item.ad_astra.fluid_pipe_ducts",
+      "origin": "full",
+      "names": {
+        "Fluid Pipe Ducts": "Трубный коннектор"
+      }
+    },
+    {
+      "en": "Ostrum Nuggets",
+      "ru": "Самородки острума",
+      "cls": "ui",
+      "ctx": "tag.item.ad_astra.ostrum_nuggets",
+      "origin": "full",
+      "names": {
+        "Ostrum Nuggets": "Кусочек острума"
+      }
+    },
+    {
+      "en": "Strophar Caps",
+      "ru": "Шляпки строфара",
+      "cls": "ui",
+      "ctx": "tag.item.ad_astra.strophar_caps",
+      "origin": "full",
+      "names": {
+        "Strophar Caps": "Блок строфарового гриба"
+      }
+    },
+    {
+      "en": "Ars Creo enables special contraption behaviors for blocks from Ars Nouveau, including Spell Turrets and Source Jars. Basic Spell Turret - Fires a spell on contraption when interacted. Timer Turret - Fires a spell on its interval. Enchanted Spell Turret - Fires a spell every new block visited. Source Jar - Can be consumed by turrets on a contraption.",
+      "ru": "Ars Creo добавляет особое поведение на механизмах Create для блоков из Ars Nouveau, включая заклинательные турели и кувшины с истоком. Основная заклинательная турель — выпускает заклинание на механизме при взаимодействии. Таймерная турель — выпускает заклинание с заданным интервалом. Зачарованная заклинательная турель — выпускает заклинание при заходе на каждый новый блок. Кувшин с истоком — может расходоваться турелями на механизме.",
+      "cls": "book",
+      "ctx": "ars_creo.page.behaviors",
+      "origin": "full",
+      "names": {
+        "Basic Spell Turret": "Основная заклинательная туррель",
+        "Enchanted Spell Turret": "Зачарованная заклинательная туррель"
+      }
+    },
+    {
+      "en": "Wolf Armor Boots",
+      "ru": "Волчьи ботинки",
+      "cls": "name",
+      "ctx": "item.geckolib.wolf_armor_boots",
+      "origin": "full",
+      "names": {
+        "Wolf Armor": "Волчья броня"
+      }
+    },
+    {
+      "en": "Wolf Armor Chestplate",
+      "ru": "Волчий нагрудник",
+      "cls": "name",
+      "ctx": "item.geckolib.wolf_armor_chestplate",
+      "origin": "full",
+      "names": {
+        "Wolf Armor": "Волчья броня"
+      }
+    },
+    {
+      "en": "Wolf Armor Helmet",
+      "ru": "Волчий шлем",
+      "cls": "name",
+      "ctx": "item.geckolib.wolf_armor_helmet",
+      "origin": "full",
+      "names": {
+        "Wolf Armor": "Волчья броня"
+      }
+    },
+    {
+      "en": "Wolf Armor Leggings",
+      "ru": "Волчьи поножи",
+      "cls": "name",
+      "ctx": "item.geckolib.wolf_armor_leggings",
+      "origin": "full",
+      "names": {
+        "Wolf Armor": "Волчья броня"
+      }
+    },
+    {
+      "en": "Archwood pod jellies are made from archwood fruits and barks, with enhanced fruit effect. Jelly on ground bounces up falling entities and applies jelly effect.$(br2)Spell projectiles can pass through jelly blocks. If the spell has infuse effect, override the potion effect, then it won't consume potions.",
+      "ru": "Желе из стручков арчвуда делают из плодов и коры арчвуда, причём эффект плода усиливается. Желе на земле подбрасывает падающие сущности и накладывает эффект желе.$(br2)Снаряды заклинаний могут проходить сквозь блоки желе. Если у заклинания есть эффект «Насыщение», он заменяет эффект зелья, и зелья не расходуются.",
+      "cls": "book",
+      "ctx": "arsdelight.patchouli.jelly.page1",
+      "origin": "full",
+      "names": {
+        "Spell projectiles": "Заклинательный Снаряд"
+      }
+    },
+    {
+      "en": "Spell damage also inflict freezing effect",
+      "ru": "Урон от заклинаний также накладывает эффект заморозки",
+      "cls": "tip",
+      "ctx": "effect.arsdelight.freezing_spell.description",
+      "origin": "full",
+      "names": {
+        "Spell damage": "Заклинательный Урон"
+      }
+    },
+    {
+      "en": "Blackstone Pillar Top",
+      "ru": "Верх колонны из чернита",
+      "cls": "name",
+      "ctx": "block.chipped.blackstone_pillar_top",
+      "origin": "full",
+      "names": {
+        "Blackstone Pillar": "Тёмная коллона"
+      }
+    },
+    {
+      "en": "Cracked Andesite Bricks",
+      "ru": "Потрескавшиеся андезитовые кирпичи",
+      "cls": "name",
+      "ctx": "block.chipped.cracked_andesite_bricks",
+      "origin": "full",
+      "names": {
+        "Andesite Bricks": "Полированные андезитовые кирпичи"
+      }
+    },
+    {
+      "en": "Cracked Calcite Bricks",
+      "ru": "Потрескавшиеся кальцитовые кирпичи",
+      "cls": "name",
+      "ctx": "block.chipped.cracked_calcite_bricks",
+      "origin": "full",
+      "names": {
+        "Calcite Bricks": "Полированные кальцитовые кирпичи"
+      }
+    },
+    {
+      "en": "Cracked Diorite Bricks",
+      "ru": "Потрескавшиеся диоритовые кирпичи",
+      "cls": "name",
+      "ctx": "block.chipped.cracked_diorite_bricks",
+      "origin": "full",
+      "names": {
+        "Diorite Bricks": "Полированные диоритовые кирпичи"
+      }
+    },
+    {
+      "en": "Cracked Disordered Andesite Bricks",
+      "ru": "Потрескавшиеся беспорядочные андезитовые кирпичи",
+      "cls": "name",
+      "ctx": "block.chipped.cracked_disordered_andesite_bricks",
+      "origin": "full",
+      "names": {
+        "Andesite Bricks": "Полированные андезитовые кирпичи"
+      }
+    },
+    {
+      "en": "Cracked Disordered Calcite Bricks",
+      "ru": "Потрескавшиеся беспорядочные кальцитовые кирпичи",
+      "cls": "name",
+      "ctx": "block.chipped.cracked_disordered_calcite_bricks",
+      "origin": "full",
+      "names": {
+        "Calcite Bricks": "Полированные кальцитовые кирпичи"
+      }
+    },
+    {
+      "en": "Cracked Disordered Diorite Bricks",
+      "ru": "Потрескавшиеся беспорядочные диоритовые кирпичи",
+      "cls": "name",
+      "ctx": "block.chipped.cracked_disordered_diorite_bricks",
+      "origin": "full",
+      "names": {
+        "Diorite Bricks": "Полированные диоритовые кирпичи"
+      }
+    },
+    {
+      "en": "Cracked Disordered Granite Bricks",
+      "ru": "Потрескавшиеся беспорядочные гранитные кирпичи",
+      "cls": "name",
+      "ctx": "block.chipped.cracked_disordered_granite_bricks",
+      "origin": "full",
+      "names": {
+        "Granite Bricks": "Полированные гранитные кирпичи"
+      }
+    },
+    {
+      "en": "Cracked Disordered Tuff Bricks",
+      "ru": "Потрескавшиеся беспорядочные туфовые кирпичи",
+      "cls": "name",
+      "ctx": "block.chipped.cracked_disordered_tuff_bricks",
+      "origin": "full",
+      "names": {
+        "Tuff Bricks": "Полированные туфовые кирпичи"
+      }
+    },
+    {
+      "en": "Cracked Granite Bricks",
+      "ru": "Потрескавшиеся гранитные кирпичи",
+      "cls": "name",
+      "ctx": "block.chipped.cracked_granite_bricks",
+      "origin": "full",
+      "names": {
+        "Granite Bricks": "Полированные гранитные кирпичи"
+      }
+    },
+    {
+      "en": "Cracked Tuff Bricks",
+      "ru": "Потрескавшиеся туфовые кирпичи",
+      "cls": "name",
+      "ctx": "block.chipped.cracked_tuff_bricks",
+      "origin": "full",
+      "names": {
+        "Tuff Bricks": "Полированные туфовые кирпичи"
+      }
+    },
+    {
+      "en": "Curly Blackstone Pillar",
+      "ru": "Кудрявая чернитовая колонна",
+      "cls": "name",
+      "ctx": "block.chipped.curly_blackstone_pillar",
+      "origin": "full",
+      "names": {
+        "Blackstone Pillar": "Тёмная коллона"
+      }
+    },
+    {
+      "en": "Fine Blackstone Pillar",
+      "ru": "Мелкая чернитовая колонна",
+      "cls": "name",
+      "ctx": "block.chipped.fine_blackstone_pillar",
+      "origin": "full",
+      "names": {
+        "Blackstone Pillar": "Тёмная коллона"
+      }
+    },
+    {
+      "en": "Ornate Blackstone Pillar",
+      "ru": "Узорчатая чернитовая колонна",
+      "cls": "name",
+      "ctx": "block.chipped.ornate_blackstone_pillar",
+      "origin": "full",
+      "names": {
+        "Blackstone Pillar": "Тёмная коллона"
+      }
+    },
+    {
+      "en": "Pillar Andesite Bricks",
+      "ru": "Колонные кирпичи из андезита",
+      "cls": "name",
+      "ctx": "block.chipped.pillar_andesite_bricks",
+      "origin": "full",
+      "names": {
+        "Andesite Bricks": "Полированные андезитовые кирпичи"
+      }
+    },
+    {
+      "en": "Pillar Calcite Bricks",
+      "ru": "Колонные кирпичи из кальцита",
+      "cls": "name",
+      "ctx": "block.chipped.pillar_calcite_bricks",
+      "origin": "full",
+      "names": {
+        "Calcite Bricks": "Полированные кальцитовые кирпичи"
+      }
+    },
+    {
+      "en": "Pillar Diorite Bricks",
+      "ru": "Колонные кирпичи из диорита",
+      "cls": "name",
+      "ctx": "block.chipped.pillar_diorite_bricks",
+      "origin": "full",
+      "names": {
+        "Diorite Bricks": "Полированные диоритовые кирпичи"
+      }
+    },
+    {
+      "en": "Pillar Granite Bricks",
+      "ru": "Колонные кирпичи из гранита",
+      "cls": "name",
+      "ctx": "block.chipped.pillar_granite_bricks",
+      "origin": "full",
+      "names": {
+        "Granite Bricks": "Полированные гранитные кирпичи"
+      }
+    },
+    {
+      "en": "Pillar Tuff Bricks",
+      "ru": "Колонные кирпичи из туфа",
+      "cls": "name",
+      "ctx": "block.chipped.pillar_tuff_bricks",
+      "origin": "full",
+      "names": {
+        "Tuff Bricks": "Полированные туфовые кирпичи"
+      }
+    },
+    {
+      "en": "Rounded Andesite Bricks",
+      "ru": "Скруглённые кирпичи из андезита",
+      "cls": "name",
+      "ctx": "block.chipped.rounded_andesite_bricks",
+      "origin": "full",
+      "names": {
+        "Andesite Bricks": "Полированные андезитовые кирпичи"
+      }
+    },
+    {
+      "en": "Rounded Calcite Bricks",
+      "ru": "Скруглённые кирпичи из кальцита",
+      "cls": "name",
+      "ctx": "block.chipped.rounded_calcite_bricks",
+      "origin": "full",
+      "names": {
+        "Calcite Bricks": "Полированные кальцитовые кирпичи"
+      }
+    },
+    {
+      "en": "Rounded Diorite Bricks",
+      "ru": "Скруглённые кирпичи из диорита",
+      "cls": "name",
+      "ctx": "block.chipped.rounded_diorite_bricks",
+      "origin": "full",
+      "names": {
+        "Diorite Bricks": "Полированные диоритовые кирпичи"
+      }
+    },
+    {
+      "en": "Rounded Granite Bricks",
+      "ru": "Скруглённые кирпичи из гранита",
+      "cls": "name",
+      "ctx": "block.chipped.rounded_granite_bricks",
+      "origin": "full",
+      "names": {
+        "Granite Bricks": "Полированные гранитные кирпичи"
+      }
+    },
+    {
+      "en": "Rounded Tuff Bricks",
+      "ru": "Скруглённые кирпичи из туфа",
+      "cls": "name",
+      "ctx": "block.chipped.rounded_tuff_bricks",
+      "origin": "full",
+      "names": {
+        "Tuff Bricks": "Полированные туфовые кирпичи"
+      }
+    },
+    {
+      "en": "Simple Blackstone Pillar",
+      "ru": "Простая колонна из чернита",
+      "cls": "name",
+      "ctx": "block.chipped.simple_blackstone_pillar",
+      "origin": "full",
+      "names": {
+        "Blackstone Pillar": "Тёмная коллона"
+      }
+    },
+    {
+      "en": "Tiny Andesite Bricks",
+      "ru": "Крошечные кирпичи из андезита",
+      "cls": "name",
+      "ctx": "block.chipped.tiny_andesite_bricks",
+      "origin": "full",
+      "names": {
+        "Andesite Bricks": "Полированные андезитовые кирпичи"
+      }
+    },
+    {
+      "en": "Tiny Calcite Bricks",
+      "ru": "Крошечные кирпичи из кальцита",
+      "cls": "name",
+      "ctx": "block.chipped.tiny_calcite_bricks",
+      "origin": "full",
+      "names": {
+        "Calcite Bricks": "Полированные кальцитовые кирпичи"
+      }
+    },
+    {
+      "en": "Tiny Diorite Bricks",
+      "ru": "Крошечные кирпичи из диорита",
+      "cls": "name",
+      "ctx": "block.chipped.tiny_diorite_bricks",
+      "origin": "full",
+      "names": {
+        "Diorite Bricks": "Полированные диоритовые кирпичи"
+      }
+    },
+    {
+      "en": "Tiny Granite Bricks",
+      "ru": "Крошечные кирпичи из гранита",
+      "cls": "name",
+      "ctx": "block.chipped.tiny_granite_bricks",
+      "origin": "full",
+      "names": {
+        "Granite Bricks": "Полированные гранитные кирпичи"
+      }
+    },
+    {
+      "en": "Tiny Tuff Bricks",
+      "ru": "Крошечные кирпичи из туфа",
+      "cls": "name",
+      "ctx": "block.chipped.tiny_tuff_bricks",
+      "origin": "full",
+      "names": {
+        "Tuff Bricks": "Полированные туфовые кирпичи"
+      }
+    },
+    {
+      "en": "Vertical Disordered Andesite Bricks",
+      "ru": "Вертикальные беспорядочные кирпичи из андезита",
+      "cls": "name",
+      "ctx": "block.chipped.vertical_disordered_andesite_bricks",
+      "origin": "full",
+      "names": {
+        "Andesite Bricks": "Полированные андезитовые кирпичи"
+      }
+    },
+    {
+      "en": "Vertical Disordered Calcite Bricks",
+      "ru": "Вертикальные беспорядочные кирпичи из кальцита",
+      "cls": "name",
+      "ctx": "block.chipped.vertical_disordered_calcite_bricks",
+      "origin": "full",
+      "names": {
+        "Calcite Bricks": "Полированные кальцитовые кирпичи"
+      }
+    },
+    {
+      "en": "Vertical Disordered Diorite Bricks",
+      "ru": "Вертикальные беспорядочные кирпичи из диорита",
+      "cls": "name",
+      "ctx": "block.chipped.vertical_disordered_diorite_bricks",
+      "origin": "full",
+      "names": {
+        "Diorite Bricks": "Полированные диоритовые кирпичи"
+      }
+    },
+    {
+      "en": "Vertical Disordered Granite Bricks",
+      "ru": "Вертикальные беспорядочные кирпичи из гранита",
+      "cls": "name",
+      "ctx": "block.chipped.vertical_disordered_granite_bricks",
+      "origin": "full",
+      "names": {
+        "Granite Bricks": "Полированные гранитные кирпичи"
+      }
+    },
+    {
+      "en": "Vertical Disordered Tuff Bricks",
+      "ru": "Вертикальные беспорядочные кирпичи из туфа",
+      "cls": "name",
+      "ctx": "block.chipped.vertical_disordered_tuff_bricks",
+      "origin": "full",
+      "names": {
+        "Tuff Bricks": "Полированные туфовые кирпичи"
+      }
+    },
+    {
+      "en": "Air Blower behind Soul Fire",
+      "ru": "Воздуходувка за огнём душ",
+      "cls": "ui",
+      "ctx": "compressedcreativity.recipe.haunting.air_blower",
+      "origin": "full",
+      "names": {
+        "Soul Fire": "Огонь душ"
+      }
+    },
+    {
+      "en": "Industrial Air Blower behind Soul Fire",
+      "ru": "Индустриальная воздуходувка за огнём душ",
+      "cls": "ui",
+      "ctx": "compressedcreativity.recipe.haunting.industrial_air_blower",
+      "origin": "full",
+      "names": {
+        "Soul Fire": "Огонь душ"
+      }
+    },
+    {
+      "en": "Spell damage cancels out some of the target's armor!",
+      "ru": "Урон заклинаниями нейтрализует часть брони цели!",
+      "cls": "tip",
+      "ctx": "modifier.constructs_casting.puncturing.description",
+      "origin": "full",
+      "names": {
+        "Spell damage": "Заклинательный Урон"
+      }
+    },
+    {
+      "en": "Steel Nuggets (Forge Format)",
+      "ru": "Стальные самородки (формат Forge)",
+      "cls": "ui",
+      "ctx": "tag.c.nuggets.steel",
+      "origin": "full",
+      "names": {
+        "Steel Nuggets": "Кусочек стали"
+      }
+    },
+    {
+      "en": "Timber Frames",
+      "ru": "Фахверк",
+      "cls": "ui",
+      "ctx": "cuttergroup.domum_ornamentum.btimberframe",
+      "origin": "full",
+      "names": {
+        "Timber Frames": "Каркас"
+      }
+    },
+    {
+      "en": "Max Baby Ender Dragons",
+      "ru": "Макс. число детёнышей эндер-дракона",
+      "cls": "ui",
+      "ctx": "gui.endertrigon.config.maxBabyEnderDragons.title",
+      "origin": "full",
+      "names": {
+        "Baby Ender Dragons": "Малыш Эндер Дракон"
+      }
+    },
+    {
+      "en": "§7§oAn unholy talisman said to protect its owner from bad luck. The Masquerader coveted this item for its immense magical power... and to make sure his parties were a great success!",
+      "ru": "§7§oНечестивый талисман, который, как говорят, защищает владельца от неудачи. Маскарадник жаждал заполучить его ради огромной магической силы... и чтобы вечеринки всегда удавались на славу!",
+      "cls": "pack",
+      "ctx": "item.endrem.evil_eye.description",
+      "origin": "full",
+      "names": {
+        "bad luck": "Невезение"
+      }
+    },
+    {
+      "en": "-20% Attack speed and mining speed but speeds up when constantly using.",
+      "ru": "−20% к скорости атаки и добычи, но при постоянном использовании скорость растёт.",
+      "cls": "tip",
+      "ctx": "modifier.etstlib.momentum_accelerate.description",
+      "origin": "full",
+      "names": {
+        "Attack speed": "Скорость Атаки Лорда"
+      }
+    },
+    {
+      "en": "Marsh Chest Boat",
+      "ru": "Болотная лодка с сундуком",
+      "cls": "name",
+      "ctx": "item.goety.marsh_chest_boat",
+      "origin": "full",
+      "names": {
+        "Chest Boat": "Грузовая лодка"
+      }
+    },
+    {
+      "en": "Unleashes a continuous beam of solar energy in a straight line, damaging all entities caught within. Can only be obtained by defeating Umvuthi, The Sunbird.",
+      "ru": "Выпускает непрерывный луч солнечной энергии по прямой, нанося урон всем существам в нём. Можно получить только победив Умвути, Жар-птицу.",
+      "cls": "tip",
+      "ctx": "spell.gtbcs_geomancy_plus.solar_beam.guide",
+      "origin": "full",
+      "names": {
+        "Umvuthi, The Sunbird": "Людопепелка, нектарка"
+      }
+    },
+    {
+      "en": "Applies an effect that calls continuous sunstrikes onto nearby enemies, damaging them and setting them on fire. Can only be obtained by defeating Umvuthi, The Sunbird.",
+      "ru": "Накладывает эффект, который непрерывно обрушивает солнечные удары на ближайших врагов, нанося им урон и поджигая. Можно получить только победив Умвути, Жар-птицу.",
+      "cls": "tip",
+      "ctx": "spell.gtbcs_geomancy_plus.solar_storm.guide",
+      "origin": "full",
+      "names": {
+        "Umvuthi, The Sunbird": "Людопепелка, нектарка"
+      }
+    },
+    {
+      "en": "Additionally, it seems that by renaming a $(#74b3f2)Media Cube/$ at an Anvil, I should be able to utilize it to test and understand more about my _Hexes. If I have somehow acquired Creative power over the world, I might wish to turn that off before attempting any of the following.",
+      "ru": "Кроме того, похоже, что если переименовать $(#74b3f2)Медиакуб/$ на наковальне, то с его помощью можно будет проверять и лучше понимать мои _ворожбы. Если я каким-то образом получил творческую власть над миром, перед любыми из следующих опытов её стоит отключить.",
+      "cls": "book",
+      "ctx": "hexcasting.page.creative_unlocker.2",
+      "origin": "full",
+      "names": {
+        "Creative power": "Творческая энергия"
+      }
+    },
+    {
+      "en": "Exposed Copper Button",
+      "ru": "Потемневшая медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.exposed_copper_button",
+      "origin": "full",
+      "names": {
+        "Exposed Copper": "Потемневший медный блок"
+      }
+    },
+    {
+      "en": "Weathered Copper Button",
+      "ru": "Состаренная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.weathered_copper_button",
+      "origin": "full",
+      "names": {
+        "Weathered Copper": "Состаренный медный блок"
+      }
+    },
+    {
+      "en": "Oxidized Copper Button",
+      "ru": "Окисленная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.oxidized_copper_button",
+      "origin": "full",
+      "names": {
+        "Oxidized Copper": "Окисленный медный блок"
+      }
+    },
+    {
+      "en": "Waxed Exposed Copper Button",
+      "ru": "Вощёная потемневшая медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.waxed_exposed_copper_button",
+      "origin": "full",
+      "names": {
+        "Waxed Exposed Copper": "Вощёный потемневший медный блок"
+      }
+    },
+    {
+      "en": "Waxed Weathered Copper Button",
+      "ru": "Вощёная состаренная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.waxed_weathered_copper_button",
+      "origin": "full",
+      "names": {
+        "Waxed Weathered Copper": "Вощёный состаренный медный блок"
+      }
+    },
+    {
+      "en": "Waxed Oxidized Copper Button",
+      "ru": "Вощёная окисленная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.waxed_oxidized_copper_button",
+      "origin": "full",
+      "names": {
+        "Waxed Oxidized Copper": "Вощёный окисленный медный блок"
+      }
+    },
+    {
+      "en": "Sticky Exposed Copper Button",
+      "ru": "Липкая потемневшая медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.sticky_exposed_copper_button",
+      "origin": "full",
+      "names": {
+        "Exposed Copper": "Потемневший медный блок"
+      }
+    },
+    {
+      "en": "Sticky Weathered Copper Button",
+      "ru": "Липкая состаренная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.sticky_weathered_copper_button",
+      "origin": "full",
+      "names": {
+        "Weathered Copper": "Состаренный медный блок"
+      }
+    },
+    {
+      "en": "Sticky Oxidized Copper Button",
+      "ru": "Липкая окисленная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.sticky_oxidized_copper_button",
+      "origin": "full",
+      "names": {
+        "Oxidized Copper": "Окисленный медный блок"
+      }
+    },
+    {
+      "en": "Exposed Copper Large Button",
+      "ru": "Большая потемневшая медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.exposed_copper_large_button",
+      "origin": "full",
+      "names": {
+        "Exposed Copper": "Потемневший медный блок"
+      }
+    },
+    {
+      "en": "Weathered Copper Large Button",
+      "ru": "Большая состаренная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.weathered_copper_large_button",
+      "origin": "full",
+      "names": {
+        "Weathered Copper": "Состаренный медный блок"
+      }
+    },
+    {
+      "en": "Oxidized Copper Large Button",
+      "ru": "Большая окисленная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.oxidized_copper_large_button",
+      "origin": "full",
+      "names": {
+        "Oxidized Copper": "Окисленный медный блок"
+      }
+    },
+    {
+      "en": "Waxed Exposed Copper Large Button",
+      "ru": "Большая вощёная потемневшая медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.waxed_exposed_copper_large_button",
+      "origin": "full",
+      "names": {
+        "Waxed Exposed Copper": "Вощёный потемневший медный блок"
+      }
+    },
+    {
+      "en": "Waxed Weathered Copper Large Button",
+      "ru": "Большая вощёная состаренная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.waxed_weathered_copper_large_button",
+      "origin": "full",
+      "names": {
+        "Waxed Weathered Copper": "Вощёный состаренный медный блок"
+      }
+    },
+    {
+      "en": "Waxed Oxidized Copper Large Button",
+      "ru": "Большая вощёная окисленная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.waxed_oxidized_copper_large_button",
+      "origin": "full",
+      "names": {
+        "Waxed Oxidized Copper": "Вощёный окисленный медный блок"
+      }
+    },
+    {
+      "en": "Sticky Exposed Copper Large Button",
+      "ru": "Большая липкая потемневшая медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.sticky_exposed_copper_large_button",
+      "origin": "full",
+      "names": {
+        "Exposed Copper": "Потемневший медный блок"
+      }
+    },
+    {
+      "en": "Sticky Weathered Copper Large Button",
+      "ru": "Большая липкая состаренная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.sticky_weathered_copper_large_button",
+      "origin": "full",
+      "names": {
+        "Weathered Copper": "Состаренный медный блок"
+      }
+    },
+    {
+      "en": "Sticky Oxidized Copper Large Button",
+      "ru": "Большая липкая окисленная медная кнопка",
+      "cls": "name",
+      "ctx": "block.infinitybuttons.sticky_oxidized_copper_large_button",
+      "origin": "full",
+      "names": {
+        "Oxidized Copper": "Окисленный медный блок"
+      }
+    },
+    {
+      "en": "+1 Spell Projectile Ricochet",
+      "ru": "+1 к рикошету снаряда заклинания",
+      "cls": "tip",
+      "ctx": "item.irons_spellbooks.wicked_bone_ring.desc",
+      "origin": "full",
+      "names": {
+        "Spell Projectile": "Заклинательный Снаряд"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Bridge",
+      "ru": "Мост из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_bridge",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Bridge Support",
+      "ru": "Опора моста из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_bridge_pier",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Bridge Stair",
+      "ru": "Лестница моста из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_bridge_stair",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Balustrade Red Rock Bricks Bridge",
+      "ru": "Балюстрадный мост из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.balustrade_red_rock_bricks_bridge",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Modern Red Rock Bricks Wall",
+      "ru": "Современная стена из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.modern_red_rock_bricks_wall",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Railing Red Rock Bricks Wall",
+      "ru": "Балюстрадная стена из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.railing_red_rock_bricks_wall",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Railing Gate",
+      "ru": "Балюстрадные ворота из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_railing_gate",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Pillar Wall",
+      "ru": "Столбовая стена из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_pillar_wall",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Grass Topped Wall",
+      "ru": "Стена с травяным верхом из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_grass_topped_wall",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Windswept Sandstone Pillar Wall",
+      "ru": "Столбовая стена из выветренного песчаника",
+      "cls": "name",
+      "ctx": "block.mcwbyg.windswept_sandstone_pillar_wall",
+      "origin": "full",
+      "names": {
+        "Windswept Sandstone Pillar": "Колонна из выветренного песчаника"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Roof",
+      "ru": "Крыша из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_roof",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Attic Roof",
+      "ru": "Чердачная крыша из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_attic_roof",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Top Roof",
+      "ru": "Верхняя крыша из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_top_roof",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Lower Base Roof",
+      "ru": "Нижняя основная крыша из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_lower_roof",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Steep Base Roof",
+      "ru": "Крутая основная крыша из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_steep_roof",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Lower Top Roof",
+      "ru": "Нижняя верхняя крыша из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_upper_lower_roof",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "Red Rock Bricks Steep Top Roof",
+      "ru": "Крутая верхняя крыша из кирпичей красного камня",
+      "cls": "name",
+      "ctx": "block.mcwbyg.red_rock_bricks_upper_steep_roof",
+      "origin": "full",
+      "names": {
+        "Red Rock Bricks": "Резной красный камень"
+      }
+    },
+    {
+      "en": "White Mangrove Stockade Fence",
+      "ru": "Забор-частокол из белого мангрового дерева",
+      "cls": "name",
+      "ctx": "block.mcwbyg.white_mangrove_stockade_fence",
+      "origin": "full",
+      "names": {
+        "Mangrove Stockade Fence": "Мангровый забор-шпалеры"
+      }
+    },
+    {
+      "en": "White Mangrove End Table",
+      "ru": "Тумбочка из белого мангрового дерева",
+      "cls": "name",
+      "ctx": "block.mcwbyg.white_mangrove_end_table",
+      "origin": "full",
+      "names": {
+        "Mangrove End Table": "Мангровый конечный стол"
+      }
+    },
+    {
+      "en": "White Mangrove Drawer Counter",
+      "ru": "Прилавок с ящиком из белого мангрового дерева",
+      "cls": "name",
+      "ctx": "block.mcwbyg.white_mangrove_drawer_counter",
+      "origin": "full",
+      "names": {
+        "Mangrove Drawer Counter": "Мангровый счетчик с ящиком"
+      }
+    },
+    {
+      "en": "White Mangrove Double Drawer Counter",
+      "ru": "Прилавок с двойным ящиком из белого мангрового дерева",
+      "cls": "name",
+      "ctx": "block.mcwbyg.white_mangrove_double_drawer_counter",
+      "origin": "full",
+      "names": {
+        "Mangrove Double Drawer Counter": "Мангровый двойной счетчик с ящиком"
+      }
+    },
+    {
+      "en": "White Mangrove Cupboard Counter",
+      "ru": "Прилавок со шкафчиком из белого мангрового дерева",
+      "cls": "name",
+      "ctx": "block.mcwbyg.white_mangrove_cupboard_counter",
+      "origin": "full",
+      "names": {
+        "Mangrove Cupboard Counter": "Мангровый счетчик с шкафом"
+      }
+    },
+    {
+      "en": "Stripped White Mangrove End Table",
+      "ru": "Тумбочка из обтёсанного белого мангрового дерева",
+      "cls": "name",
+      "ctx": "block.mcwbyg.stripped_white_mangrove_end_table",
+      "origin": "full",
+      "names": {
+        "Mangrove End Table": "Мангровый конечный стол"
+      }
+    },
+    {
+      "en": "Stripped White Mangrove Drawer Counter",
+      "ru": "Прилавок с ящиком из обтёсанного белого мангрового дерева",
+      "cls": "name",
+      "ctx": "block.mcwbyg.stripped_white_mangrove_drawer_counter",
+      "origin": "full",
+      "names": {
+        "Mangrove Drawer Counter": "Мангровый счетчик с ящиком"
+      }
+    },
+    {
+      "en": "Stripped White Mangrove Double Drawer Counter",
+      "ru": "Прилавок с двойным ящиком из обтёсанного белого мангрового дерева",
+      "cls": "name",
+      "ctx": "block.mcwbyg.stripped_white_mangrove_double_drawer_counter",
+      "origin": "full",
+      "names": {
+        "Mangrove Double Drawer Counter": "Мангровый двойной счетчик с ящиком"
+      }
+    },
+    {
+      "en": "Stripped White Mangrove Cupboard Counter",
+      "ru": "Прилавок со шкафчиком из обтёсанного белого мангрового дерева",
+      "cls": "name",
+      "ctx": "block.mcwbyg.stripped_white_mangrove_cupboard_counter",
+      "origin": "full",
+      "names": {
+        "Mangrove Cupboard Counter": "Мангровый счетчик с шкафом"
+      }
+    },
+    {
+      "en": "*This means, if a [#](ad03fc)Chicken[#]() is spawned, that's not a bug, just bad luck!*\n\\\n\\\n**Upgrade Behaviour**\\\nCannot be upgraded by the blacksmith familiar.\n",
+      "ru": "*Это значит, что если появилась [#](ad03fc)курица[#](), это не баг, а просто не повезло!*\n\\\n\\\n**Поведение при улучшении**\\\nФамильяр-кузнец не может его улучшить.\n",
+      "cls": "book",
+      "ctx": "book.occultism.dictionary_of_spirits.familiar_rituals.familiar_parrot.description2.text",
+      "origin": "full",
+      "names": {
+        "bad luck": "Невезение"
+      }
+    },
+    {
+      "en": "Familiars provide a variety of bonus effects, such as feather falling, water breathing, jump boosts and more, and may also assist you in combat.\n\\\n\\\nStore them in a [Familiar Ring](entry://crafting_rituals/craft_familiar_ring) to equip them as a curio.\n",
+      "ru": "Фамильяры дают разные бонусные эффекты, например невесомость, водное дыхание, повышенный прыжок и другие, а также могут помогать тебе в бою.\n\\\n\\\nПоместив их в [кольцо фамильяра](entry://crafting_rituals/craft_familiar_ring), их можно надеть как аксессуар.\n",
+      "cls": "book",
+      "ctx": "book.occultism.dictionary_of_spirits.getting_started.familiar_rituals.intro.text",
+      "origin": "full",
+      "names": {
+        "jump boosts": "Прыгучесть"
+      }
+    },
+    {
+      "en": "*This means, if a [#](ad03fc)Chicken[#]() is spawned, that's not a bug, just bad luck!*\n",
+      "ru": "*Это значит, что если появилась [#](ad03fc)курица[#](), это не баг, а просто не повезло!*\n",
+      "cls": "book",
+      "ctx": "book.occultism.dictionary_of_spirits.summoning_rituals.summon_wild_parrot.description2.text",
+      "origin": "full",
+      "names": {
+        "bad luck": "Невезение"
+      }
+    },
+    {
+      "en": "§lInvalid ritual!§r\nWere you trying to perform ritual: \"%s\"? Missing items:\n%s",
+      "ru": "§lНеверный ритуал!§r\nТы пытался провести ритуал: «%s»? Не хватает предметов:\n%s",
+      "cls": "tip",
+      "ctx": "ritual.occultism.ritual_help",
+      "origin": "full",
+      "names": {
+        "Missing items": "Отсутствует предмет"
+      }
+    },
+    {
+      "en": "Stone Soul Fire Ring",
+      "ru": "Кольцо огня душ из камня",
+      "cls": "name",
+      "ctx": "block.piglinproliferation.stone_soul_fire_ring",
+      "origin": "full",
+      "names": {
+        "Soul Fire": "Огонь душ"
+      }
+    },
+    {
+      "en": "Netherrack Soul Fire Ring",
+      "ru": "Кольцо огня душ из незерака",
+      "cls": "name",
+      "ctx": "block.piglinproliferation.netherrack_soul_fire_ring",
+      "origin": "full",
+      "names": {
+        "Soul Fire": "Огонь душ"
+      }
+    },
+    {
+      "en": "Blackstone Soul Fire Ring",
+      "ru": "Кольцо огня душ из чернита",
+      "cls": "name",
+      "ctx": "block.piglinproliferation.blackstone_soul_fire_ring",
+      "origin": "full",
+      "names": {
+        "Soul Fire": "Огонь душ"
+      }
+    },
+    {
+      "en": "End Stone Soul Fire Ring",
+      "ru": "Кольцо огня душ из эндерняка",
+      "cls": "name",
+      "ctx": "block.piglinproliferation.end_stone_soul_fire_ring",
+      "origin": "full",
+      "names": {
+        "Soul Fire": "Огонь душ"
+      }
+    },
+    {
+      "en": "Stormforged Steel Ingot",
+      "ru": "Слиток штормокованой стали",
+      "cls": "name",
+      "ctx": "item.tcompat.stormforged_steel_ingot",
+      "origin": "full",
+      "names": {
+        "Steel Ingot": "Стальной слиток"
+      }
+    },
+    {
+      "en": "Stormforged Steel Nugget",
+      "ru": "Самородок штормокованой стали",
+      "cls": "name",
+      "ctx": "item.tcompat.stormforged_steel_nugget",
+      "origin": "full",
+      "names": {
+        "Steel Nugget": "Кусочек стали"
+      }
+    },
+    {
+      "en": "Mushroom Fir Wood",
+      "ru": "Древесина грибной пихты",
+      "cls": "ui",
+      "ctx": "material.tconstruct.wood.mushroom_fir",
+      "origin": "full",
+      "names": {
+        "Fir Wood": "Пихтовая древесина"
+      }
+    },
+    {
+      "en": "Nether Sakura Wood",
+      "ru": "Древесина незерской сакуры",
+      "cls": "ui",
+      "ctx": "material.tconstruct.wood.nether_sakura",
+      "origin": "full",
+      "names": {
+        "Sakura Wood": "Кора сакуры"
+      }
+    },
+    {
+      "en": "Nether Willow Wood",
+      "ru": "Древесина незерской ивы",
+      "cls": "ui",
+      "ctx": "material.tconstruct.wood.nether_willow",
+      "origin": "full",
+      "names": {
+        "Willow Wood": "Ивовая кора"
+      }
+    },
+    {
+      "en": "Attack Speed",
+      "ru": "Скорость атаки",
+      "cls": "name",
+      "ctx": "gui.tconplanner.attack_speed",
+      "origin": "full",
+      "names": {
+        "Attack Speed": "Скорость Атаки Лорда"
+      }
+    },
+    {
+      "en": "Attract enemies around the target to its surroundings. If there are both Scarlet Magnet entries on the tool, there will be no attraction effect, but it will increase the speed of the tool.",
+      "ru": "Притягивает врагов вокруг цели к ней. Если на инструменте есть обе записи алого магнита, эффекта притяжения не будет, но вырастет скорость инструмента.",
+      "cls": "tip",
+      "ctx": "modifier.tinker_in_caves.azure_magnet.description",
+      "origin": "full",
+      "names": {
+        "Scarlet Magnet": "Алый магнит"
+      }
+    },
+    {
+      "en": "When damaged, attract surrounding enemies to your side. If there is also a Scarlet Magnet Armor entry on the armor, there will be no attraction effect, but it will increase the toughness of the armor.",
+      "ru": "При получении урона притягивает окружающих врагов к тебе. Если на броне есть и запись брони алого магнита, эффекта притяжения не будет, но вырастет твёрдость брони.",
+      "cls": "tip",
+      "ctx": "modifier.tinker_in_caves.azure_magnet_armor.description",
+      "origin": "full",
+      "names": {
+        "Scarlet Magnet": "Алый магнит"
+      }
+    },
+    {
+      "en": "Scarlet Magnet Armor",
+      "ru": "Броня алого магнита",
+      "cls": "name",
+      "ctx": "modifier.tinker_in_caves.scarlet_magnet_armor",
+      "origin": "full",
+      "names": {
+        "Scarlet Magnet": "Алый магнит"
+      }
+    },
+    {
+      "en": "+%1$s Attack Damage, -%2$s Movement Speed, -%3$s Attack Speed each level.",
+      "ru": "+%1$s к урону, -%2$s к скорости передвижения, -%3$s к скорости атаки за каждый уровень.",
+      "cls": "tip",
+      "ctx": "modifier.tinkers_advanced.heavy_material.description",
+      "origin": "full",
+      "names": {
+        "Attack Speed": "Скорость Атаки Лорда"
+      }
+    },
+    {
+      "en": "Activated Chromatic Steel Plate",
+      "ru": "Пластина активированной хроматической стали",
+      "cls": "name",
+      "ctx": "item.tinkers_advanced.activated_chromatic_steel",
+      "origin": "full",
+      "names": {
+        "Steel Plate": "Стальная пластина"
+      }
+    },
+    {
+      "en": "Blitz Lumium Nugget",
+      "ru": "Самородок блитц-люмия",
+      "cls": "name",
+      "ctx": "item.tinkers_advanced.blitz_lumium_nugget",
+      "origin": "full",
+      "names": {
+        "Lumium Nugget": "Кусочек люмия"
+      }
+    },
+    {
+      "en": "Sniffer Egg Soup",
+      "ru": "Суп из яиц нюхача",
+      "cls": "name",
+      "ctx": "block.trailandtales_delight.sniffer_egg_soup",
+      "origin": "full",
+      "names": {
+        "Sniffer Egg": "Яйцо нюхача"
+      }
+    },
+    {
+      "en": "Vein mining blocks",
+      "ru": "Блоки для жильной добычи",
+      "cls": "ui",
+      "ctx": "gui.veinmining.config.blocks.name",
+      "origin": "full",
+      "names": {
+        "Vein mining": "Жилокоп"
+      }
+    },
+    {
+      "en": "When teleporting to a map location, offset the Y coordinate by 0.5 to avoid falling through carpet-like blocks into the void. Otherwise, the integer Y coordinate is used.",
+      "ru": "При телепортации в точку на карте смещает координату Y на 0.5, чтобы не провалиться сквозь плоские блоки вроде ковра в пустоту. Иначе используется целая координата Y.",
+      "cls": "ui",
+      "ctx": "gui.xaero_wm_box_partial_y_teleportation",
+      "origin": "full",
+      "names": {
+        "the void": "Бездна"
+      }
+    },
+    {
+      "en": "Crafted from Dream Catcher, Discount Voucher and Secret Ingredient",
+      "ru": "Создаётся из ловца снов, скидочного купона и секретного ингредиента",
+      "cls": "pack",
+      "ctx": "tooltip.mce2.majruszsaccessories.rune.household",
+      "origin": "full",
+      "names": {
+        "Secret Ingredient": "Секретный Ингридиент"
+      }
+    },
+    {
+      "en": "§7§oThe corruption from The Void Blossom has changed this previously useless item into something much more sinister..",
+      "ru": "§7§oЗараза от Цветка пустоты превратила этот прежде бесполезный предмет в нечто куда более зловещее..",
+      "cls": "pack",
+      "ctx": "tooltip.mce2.kubejs.warden_curio.1",
+      "origin": "full",
+      "names": {
+        "The Void": "Бездна"
+      }
+    },
+    {
+      "en": "The Ender Dragon rests upon its lair forged outside of spacetime, located inside the void this beast exists outside of time and seems to play an important role in the balance between The Nether and The Overworld",
+      "ru": "Эндер-дракон покоится в своём логове, выкованном за пределами пространства-времени. Этот зверь обитает в пустоте вне времени и, похоже, играет важную роль в равновесии между Незером и Верхним миром",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.4lthe_end.quest5099887963503203233.description1",
+      "origin": "full",
+      "names": {
+        "the void": "Бездна"
+      }
+    },
+    {
+      "en": "The Volcanic Sourcelink is one of the highest generating &eSourcelinks&r in &eArs Nouveau&r, using fuel items such as &eCoal&r or even &eLava Buckets&r!",
+      "ru": "Вулканическое звено истока — одно из самых мощных &eзвеньев истока&r в &eArs Nouveau&r. Оно работает на топливе вроде &eугля&r и даже &eвёдер лавы&r!",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest1042109646352036292.description1",
+      "origin": "full",
+      "names": {
+        "Volcanic Sourcelink": "Вулканическое сочетание"
+      }
+    },
+    {
+      "en": "&eSource Relays&r can be connected to &eSourcelinks&r with a &eDominion Wand&r in order to send Source across varying distances.",
+      "ru": "&eРеле истока&r можно соединить со &eзвеньями истока&r с помощью &eжезла владычества&r, чтобы передавать исток на разные расстояния.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest2693503864728485980.description2",
+      "origin": "full",
+      "names": {
+        "Source Relays": "Реле Источника"
+      }
+    },
+    {
+      "en": "The &eStarbuncle Token&r is obtained by giving a wild Starbuncle a &eGold Nugget&r. The Starbuncle will collect &eSource Berries&r and place them into chests that are assigned to them. ",
+      "ru": "&eЖетон звездоуха&r получают, дав дикому звездоуху &eзолотой самородок&r. Звездоух собирает &eягоды истока&r и складывает их в закреплённые за ним сундуки. ",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest3523431862790130151.description1",
+      "origin": "full",
+      "names": {
+        "Starbuncle Token": "Осколки Звездоуха",
+        "Gold Nugget": "Кусочек золота"
+      }
+    },
+    {
+      "en": "&6Tip:&r Giving them &eStarbuncle Shades&r stops them from collecting &eSource Berries&r, but it makes them look cool, right? You can also give them a &eWixie Hat&r to transport potions!",
+      "ru": "&6Совет:&r если дать им &eочки звездоуха&r, они перестанут собирать &eягоды истока&r, зато будут выглядеть круто, правда? Ещё им можно выдать &eшляпу викси&r, чтобы они переносили зелья!",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest3523431862790130151.description3",
+      "origin": "full",
+      "names": {
+        "Starbuncle Shades": "Оттенки Звездоуха"
+      }
+    },
+    {
+      "en": "A &eDrygmy Token&r is obtained by giving a Wild Drygmy a &eWilden Horn&r. Right clicking a &eMossy Cobblestone&r block with one or more Drygmy Charms will generate items from mobs in nearby &eContainment Jars&r if a chest touching the &eDrygmy Hedge&r and constant stream of Source is provided.",
+      "ru": "&eЖетон дрыгма&r получают, дав дикому дрыгму &eрог дикаря&r. ПКМ по &eзамшелому булыжнику&r с одним или несколькими талисманами дрыгма запустит создание предметов от мобов в ближайших &eудерживающих кувшинах&r, если рядом с &eизгородью дрыгма&r стоит сундук и подаётся постоянный поток истока.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest3696895013685088404.description1",
+      "origin": "full",
+      "names": {
+        "Drygmy Token": "Осколки Дрыгма"
+      }
+    },
+    {
+      "en": "The &eWixie Token&r is obtained by using Dispel on a Witch at less than half health. Right clicking a &eCauldron&r, the Wixie will automatically create a single potion type out of materials in a nearby chest and nearby Source. ",
+      "ru": "&eЖетон викси&r получают, применив «Рассеивание» к ведьме, у которой осталось меньше половины здоровья. Если ПКМ по &eкотлу&r, викси сама сварит один вид зелья из материалов в ближайшем сундуке и ближайшего истока. ",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest3983535491974252707.description1",
+      "origin": "full",
+      "names": {
+        "Wixie Token": "Осколки Викси"
+      }
+    },
+    {
+      "en": "The &eAlchemical Sourcelink&r generates source from nearby &eBrewing Stands&r, as well as nearby &ePotion Jars&r. It's most effective when consuming complex Potions with multiple steps.",
+      "ru": "&eАлхимическое звено истока&r вырабатывает исток из ближайших &eзельеварок&r и &eкувшинов для зелий&r. Эффективнее всего оно расходует сложные зелья с несколькими стадиями варки.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest4001168636046501613.description1",
+      "origin": "full",
+      "names": {
+        "Alchemical Sourcelink": "Алхимическое Сочетание"
+      }
+    },
+    {
+      "en": "The &eVitalic Sourcelink&r generates source by using the essence of slain mobs nearby, as well as Baby Animals as they are growing and speeding up their growth in the process.",
+      "ru": "&eВитальное звено истока&r вырабатывает исток из сущности убитых поблизости мобов, а также из детёнышей животных, пока они растут, ускоряя при этом их рост.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest4333407990760746475.description1",
+      "origin": "full",
+      "names": {
+        "Vitalic Sourcelink": "Живучее Сочетание"
+      }
+    },
+    {
+      "en": "The &eDominion Wand&r allows linking these familiars to their corresponding work stations, as well as linking &eSourcelinks&r to &eSource Relays&r.",
+      "ru": "С помощью &eжезла владычества&r фамильяров привязывают к их рабочим станциям, а &eзвенья истока&r — к &eреле истока&r.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest500076666743231204.description2",
+      "origin": "full",
+      "names": {
+        "Source Relays": "Реле Источника"
+      }
+    },
+    {
+      "en": "The &eSource Relay: Splitter&r is capable of sending Source to multiple &eSource Jars&r.",
+      "ru": "&eРеле истока: Сплиттер&r умеет отправлять исток сразу в несколько &eкувшинов с истоком&r.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest5130845766476150652.description1",
+      "origin": "full",
+      "names": {
+        "Source Relay: Splitter": "Реле Источника: Сплиттер"
+      }
+    },
+    {
+      "en": "The &eSource Relay: Warper&r can transport Source over seemingly infinite distance, with the cost of losing some Source in the process.",
+      "ru": "&eРеле истока: Сновальщик&r передаёт исток на, казалось бы, бесконечное расстояние, но часть истока при этом теряется.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest5554214260530054686.description1",
+      "origin": "full",
+      "names": {
+        "Source Relay: Warper": "Реле Источника: Сновальщик"
+      }
+    },
+    {
+      "en": "The &eMycelial Sourcelink&r generates source by consuming Food items. The higher the nutrition that a food item gives, the more Source that is generated from it.",
+      "ru": "&eГрибное звено истока&r вырабатывает исток, потребляя еду. Чем больше сытности даёт предмет, тем больше истока из него получится.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest6777619425302759287.description1",
+      "origin": "full",
+      "names": {
+        "Mycelial Sourcelink": "Грибное Сочетание"
+      }
+    },
+    {
+      "en": "The &eSource Relay: Collector&r will collect Source from &eSource Jars&r in a short radius around it.",
+      "ru": "&eРеле истока: Коллектор&r собирает исток из &eкувшинов с истоком&r в небольшом радиусе вокруг себя.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest6873592567670387422.description1",
+      "origin": "full",
+      "names": {
+        "Source Relay: Collector": "Реле Источника: Коллектор"
+      }
+    },
+    {
+      "en": "The &eAgronomic Sourcelink&r generates source from surrounding crops in a 15x15 area.",
+      "ru": "&eАгрономическое звено истока&r вырабатывает исток из растущих вокруг культур в области 15x15.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest6934791060665182714.description1",
+      "origin": "full",
+      "names": {
+        "Agronomic Sourcelink": "Агрономическое сочетание"
+      }
+    },
+    {
+      "en": "The &eDominion Wand&r allows you to link Familiars to their corresponding work stations or other necessary blocks, as well as linking &eSourcelinks&r with &eSource Relays&r. ",
+      "ru": "&eЖезл владычества&r позволяет привязывать фамильяров к их рабочим станциям и другим нужным блокам, а также соединять &eзвенья истока&r с &eреле истока&r. ",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest7053694026841503284.description1",
+      "origin": "full",
+      "names": {
+        "Source Relays": "Реле Источника"
+      }
+    },
+    {
+      "en": "The &eSource Relay&r is the most basic Relay in &5Ars Nouveau&r, only being capable of sending Source from a Sourcelink to a single &eSource Jar&r.",
+      "ru": "&eРеле истока&r — самое простое реле в &5Ars Nouveau&r: оно умеет передавать исток только от звена истока к одному &eкувшину с истоком&r.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest7699686721731128878.description1",
+      "origin": "full",
+      "names": {
+        "Source Relay": "Реле Источника"
+      }
+    },
+    {
+      "en": "The &eWhirlisprig Token&r is obtained by growing a tree near a wild Whirlisprig. ",
+      "ru": "&eЖетон вертявки&r получают, вырастив дерево рядом с дикой вертявкой. ",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest8554396458790911664.description1",
+      "origin": "full",
+      "names": {
+        "Whirlisprig Token": "Осколки Вертявки"
+      }
+    },
+    {
+      "en": "The &eSource Relay: Depositer&r will deposit Source to &eSource Jars&r in a short radius around it.",
+      "ru": "&eРеле истока: Депозитор&r передаёт исток в &eкувшины с истоком&r в небольшом радиусе вокруг себя.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest8677206923754542145.description1",
+      "origin": "full",
+      "names": {
+        "Source Relay": "Реле Источника"
+      }
+    },
+    {
+      "en": "&5Ars Elemental&r introduces the Siren into the family of Familiars! The Siren Token can be obtained by giving a wild Siren a Sea Pickle, while right clicking &ePrismarine&r with the &eSiren Charm&r will convert it into a &eShrine&r. ",
+      "ru": "&5Ars Elemental&r добавляет в семейство фамильяров сирену! Жетон сирены можно получить, дав дикой сирене морской огурец, а ПКМ по &eпризмарину&r с &eамулетом сирены&r превратит его в &eсвятилище&r. ",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.6ars_nouveau.quest8978428038065178146.description1",
+      "origin": "full",
+      "names": {
+        "Siren Token": "Осколок сирены"
+      }
+    },
+    {
+      "en": "Spot a &e&oBald Eagle",
+      "ru": "Заметь &e&oбелоголового орлана",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.animal_compendium.quest8289623878290726911.task.916489464934610281.title",
+      "origin": "full",
+      "names": {
+        "Bald Eagle": "Орёл"
+      }
+    },
+    {
+      "en": "   &2- &nQuestmaster's Shopping List!&r&2 -",
+      "ru": "   &2- &nСписок покупок Квестмастера!&r&2 -",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.bosses.quest1829358634823403967.description4",
+      "origin": "full",
+      "names": {
+        "Shopping List": "Накладная"
+      }
+    },
+    {
+      "en": "This giant overgrown plant has been sucking up all of the void energy below and has become MASSIVE! ",
+      "ru": "Это гигантское разросшееся растение высасывало всю энергию пустоты внизу и стало ОГРОМНЫМ! ",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.bosses.quest4161195811415355734.description2",
+      "origin": "full",
+      "names": {
+        "the void": "Бездна"
+      }
+    },
+    {
+      "en": "Return Missing Item",
+      "ru": "Верни пропавший предмет",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.bosses.quest7137369629242663414.subtitle",
+      "origin": "full",
+      "names": {
+        "Missing Item": "Отсутствует предмет"
+      }
+    },
+    {
+      "en": "Complicated bee nests can spawn pretty much anywhere - In the &2jungle&r, in the &6desert&r, &8underground&r and even in The &4Nether&r and The &dEnd&r! ",
+      "ru": "Гнёзда Complicated Bees могут появляться практически где угодно — в &2джунглях&r, в &6пустыне&r, &8под землёй&r и даже в &4Незере&r и &dЭнде&r! ",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.complicated_bees.quest424090680532858094.description1",
+      "origin": "full",
+      "names": {
+        "bee nests": "Пчелиное гнездо"
+      }
+    },
+    {
+      "en": "Craft a Mellarium Frame Housing",
+      "ru": "Создай корпус рамок меллария",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.complicated_bees.quest5242648417219383601.subtitle",
+      "origin": "full",
+      "names": {
+        "Mellarium Frame Housing": "Модуль Рамок Пасеки"
+      }
+    },
+    {
+      "en": "Craft a Soothing Frame",
+      "ru": "Создай успокаивающую рамку",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.complicated_bees.quest8443208338173010818.subtitle",
+      "origin": "full",
+      "names": {
+        "Soothing Frame": "Мягкая Рамка"
+      }
+    },
+    {
+      "en": "Craft Mellarium Panels and Blocks",
+      "ru": "Создай панели и блоки меллариума",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.complicated_bees.quest868162005324619405.subtitle",
+      "origin": "full",
+      "names": {
+        "Mellarium Panels": "Панель Пасеки"
+      }
+    },
+    {
+      "en": "&6Tip:&r &bFlawless Budding Certus Quartz&r do not deteriorate after sprouting Clusters and as such make for an &eeasy self-sustaining source of Quartz&r, But, They can not be acquired through direct methods such as mining, &eeven when using Silk Touch&r, instead you must find some other way to preserve it's quality.",
+      "ru": "&6Совет:&r &bбезупречный цветущий истинный кварц&r не портится после выращивания друз, поэтому становится &eпростым самовозобновляемым источником истинного кварца&r. Но получить его напрямую, например добычей, нельзя — &eдаже с шёлковым касанием&r; придётся найти другой способ сохранить его качество.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.eapplied_energistics_2.quest3741967215150624329.description4",
+      "origin": "full",
+      "names": {
+        "Flawless Budding Certus Quartz": "Безупречный цветущий блок истинного кварца"
+      }
+    },
+    {
+      "en": "The &eCell Workbench&r allows you to &aAdd/Remove/Config&r &eUpgrade Cards&r from your &eStorage Cells&r and/or &ePartition&r them.",
+      "ru": "&eВерстак ячеек&r позволяет &aдобавлять/убирать/настраивать&r &eкарты улучшений&r в твоих &eячейках хранения&r и/или выполнять их &eразметку&r.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.eapplied_energistics_2.quest7515545409304119165.description1",
+      "origin": "full",
+      "names": {
+        "Cell Workbench": "Верстак для камер"
+      }
+    },
+    {
+      "en": "You could install an &aOverflow Destruction Card&r onto a &eStorage Cell&r, but before you do that you must make sure that the &eStorage Cell&r will only accept Cobblestone otherwise you risk your &bStorage Network&r eating your items. But how do we do that?",
+      "ru": "Можно установить &aкарту уничтожения переполнения&r в &eячейку хранения&r, но перед этим убедись, что &eячейка хранения&r принимает только булыжник, иначе &bсеть хранения&r начнёт пожирать твои предметы. Но как это сделать?",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.eapplied_energistics_2.quest7515545409304119165.description5",
+      "origin": "full",
+      "names": {
+        "Overflow Destruction Card": "Пустотная карта"
+      }
+    },
+    {
+      "en": "&aPartitioning&r, by placing a &eStorage Cell&r into your &eCell Workbench&r you gain the ability to &ePartition&r it's cells; This means that by placing a copy of the item(s) you want the cell to contain, you can make it exclusively accept only those items.",
+      "ru": "&aРазметка&r: поместив &eячейку хранения&r в &eверстак ячеек&r, ты получаешь возможность делать &eразметку&r её ячеек; это значит, что, положив копию нужного предмета (предметов), можно сделать так, чтобы ячейка принимала исключительно их.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.eapplied_energistics_2.quest7515545409304119165.description6",
+      "origin": "full",
+      "names": {
+        "Cell Workbench": "Верстак для камер"
+      }
+    },
+    {
+      "en": "So now, if you have &aPartitioned&r your &eStorage Cell&r to only accept Cobblestone, &eModified&r it with an &aOverflow Destruction Card&r and set the &epriority&r of the &eME Drive&r containing it to the top of your &aChain of Priority&r, any and all Cobblestone &eImported&r into the &bStorage Network&r will fill the &eStorage Cell&r to it's &7Capacity&r and the excess will be thrown into the void instead of overflowing your &bStorage Network&r.",
+      "ru": "Итак, если ты сделал &aразметку&r своей &eячейки хранения&r так, чтобы она принимала только булыжник, &eмодифицировал&r её &aкартой уничтожения переполнения&r и поставил &eприоритет&r &eМЭ-дисковода&r с ней на вершину своей &aцепи приоритета&r, весь булыжник, &eимпортированный&r в &bсеть хранения&r, будет заполнять &eячейку хранения&r до её &7вместимости&r, а излишек будет выброшен в пустоту, а не переполнит твою &bсеть хранения&r.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.eapplied_energistics_2.quest7515545409304119165.description7",
+      "origin": "full",
+      "names": {
+        "the void": "Бездна"
+      }
+    },
+    {
+      "en": "(Z-Logic Controllers, Ender Resonators, and more).",
+      "ru": "(Z-логические контроллеры, резонаторы Края и другие).",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.enderio.quest2185920528141330750.description4",
+      "origin": "full",
+      "names": {
+        "Z-Logic Controllers": "Зомби логический контроллер"
+      }
+    },
+    {
+      "en": "It’s quiet, efficient, and slightly unsettling - because who really knows &l&owhere&r the void keeps its treasures?",
+      "ru": "Он тихий, эффективный и слегка жутковатый — ведь кто знает, &l&oгде&r пустота хранит свои сокровища?",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.enderio.quest7964736593737849539.description3",
+      "origin": "full",
+      "names": {
+        "the void": "Бездна"
+      }
+    },
+    {
+      "en": "Finally, take the &eTranslated Research Journal&r to a &2Priest Villager&r (randomly spawns in &7villages&r, always wearing their white &epriest armor set&r) who will give you back a &eVillager Bible&r.",
+      "ru": "Наконец, отнеси &eрасшифрованный дневник исследования&r к &2крестьянину-жрецу&r (случайно появляется в &7деревнях&r, всегда в белом &eнаборе брони жреца&r), и он вернёт тебе &eкрестьянскую библию&r.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.irons_spells_and_spellbooks.quest5909339454011724864.description1",
+      "origin": "full",
+      "names": {
+        "Villager Bible": "Деревенская библия"
+      }
+    },
+    {
+      "en": "Combine this with an upgrade and a gem inside the &eUpgrade Combiner",
+      "ru": "Объедини это с улучшением и самоцветом внутри &eобъединителя улучшений крыс",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.ratlantis.quest8623865128020324664.description1",
+      "origin": "full",
+      "names": {
+        "Upgrade Combiner": "Объеденитель улучшений крыс"
+      }
+    },
+    {
+      "en": "Give your rat a little health boost.",
+      "ru": "Немного повысь здоровье своей крысы.",
+      "cls": "quest",
+      "ctx": "ftbquests.chapter.rats.quest6664417166730481519.description1",
+      "origin": "full",
+      "names": {
+        "health boost": "Прилив здоровья"
+      }
+    },
+    {
+      "en": "Rogue: +8% Attack Speed",
+      "ru": "Разбойник: +8% к скорости атаки",
+      "cls": "skill",
+      "ctx": "skill tree",
+      "origin": "full",
+      "names": {
+        "Attack Speed": "Скорость Атаки Лорда"
+      }
+    },
+    {
+      "en": "+2% Attack Speed",
+      "ru": "+2% к скорости атаки",
+      "cls": "skill",
+      "ctx": "skill tree",
+      "origin": "full",
+      "names": {
+        "Attack Speed": "Скорость Атаки Лорда"
+      }
+    },
+    {
+      "en": "---\nnavigation:\n  parent: items-blocks-machines/items-blocks-machines-index.md\n  title: Charger\n  icon: charger\n  position: 310\ncategories:\n- machines\nitem_ids:\n- ae2:charger\n---\n\n# The Charger\n\n<BlockImage id=\"charger\" scale=\"8\" />\n\nThe Charger provides a way to charge\nsupported tools, and <ItemLink id=\"certus_quartz_crystal\" />.\n\nPower can be provided via the top or bottom, via either AE2's [cables](cables.md), or other mod power cables. It can\naccept either AE2's power (AE) or Forge Energy (FE). Items can be inserted or removed from any side. Only the results can\nbe removed, so no need for filters to prevent removing certus crystals instead of charged certus. Can be rotated with a\n<ItemLink id=\"certus_quartz_wrench\" /> in order to facilitate automation.\n\nCan be used to create <ItemLink id=\"charged_certus_quartz_crystal\" />\nfrom <ItemLink id=\"certus_quartz_crystal\" />, and <ItemLink id=\"meteorite_compass\" /> from <ItemLink id=\"minecraft:compass\" />.\n\nTo power it manually, place a <ItemLink id=\"crank\" /> on the top or bottom and right-click it until the item is charged.\n\nIt also acts as the workstation for the AE2 villager.\n\n## Simple Automation\n\nAs an example, the rotateability lets you semi-automate chargers like so:\n\n<GameScene zoom=\"4\" background=\"transparent\">\n  <ImportStructure src=\"../assets/assemblies/charger_hopper.snbt\" />\n  <IsometricCamera yaw=\"195\" pitch=\"30\" />\n</GameScene>\n\n## Recipe\n\n<RecipeFor id=\"charger\" />\n",
+      "ru": "---\nnavigation:\n  parent: items-blocks-machines/items-blocks-machines-index.md\n  title: Зарядник\n  icon: charger\n  position: 310\ncategories:\n- machines\nitem_ids:\n- ae2:charger\n---\n\n# Зарядник\n\n<BlockImage id=\"charger\" scale=\"8\" />\n\nЗарядник позволяет заряжать\nподдерживаемые инструменты и <ItemLink id=\"certus_quartz_crystal\" />.\n\nПитание подаётся сверху или снизу, через [кабели](cables.md) AE2 или силовые кабели других модов. Он принимает\nкак энергию AE2 (AE), так и энергию Forge (FE). Предметы можно вставлять и извлекать с любой стороны. Извлечь можно только результаты,\nтак что фильтры не нужны, чтобы по ошибке не вынуть кристаллы истинного кварца вместо заряженных. Его можно поворачивать с помощью\n<ItemLink id=\"certus_quartz_wrench\" />, чтобы упростить автоматизацию.\n\nМожно использовать для создания <ItemLink id=\"charged_certus_quartz_crystal\" />\nиз <ItemLink id=\"certus_quartz_crystal\" /> и <ItemLink id=\"meteorite_compass\" /> из <ItemLink id=\"minecraft:compass\" />.\n\nЧтобы запитать его вручную, поставь <ItemLink id=\"crank\" /> сверху или снизу и нажимай на него ПКМ, пока предмет не зарядится.\n\nТакже он служит рабочим местом жителя AE2.\n\n## Простая автоматизация\n\nНапример, возможность поворота позволяет частично автоматизировать зарядники вот так:\n\n<GameScene zoom=\"4\" background=\"transparent\">\n  <ImportStructure src=\"../assets/assemblies/charger_hopper.snbt\" />\n  <IsometricCamera yaw=\"195\" pitch=\"30\" />\n</GameScene>\n\n## Рецепт\n\n<RecipeFor id=\"charger\" />\n",
+      "cls": "guide",
+      "ctx": "assets/ae2/ae2guide/items-blocks-machines/charger.md",
+      "origin": "full",
+      "names": {
+        "villager": "Крестьянин"
+      }
+    },
+    {
+      "en": "---\nnavigation:\n  parent: items-blocks-machines/items-blocks-machines-index.md\n  title: Fluix Tools\n  icon: fluix_pickaxe\n  position: 410\ncategories:\n- tools\nitem_ids:\n- ae2:fluix_axe\n- ae2:fluix_hoe\n- ae2:fluix_shovel\n- ae2:fluix_pickaxe\n- ae2:fluix_sword\n---\n\n# Fluix Tools\n\n<Row>\n  <ItemImage id=\"fluix_axe\" scale=\"4\" />\n\n  <ItemImage id=\"fluix_hoe\" scale=\"4\" />\n\n  <ItemImage id=\"fluix_shovel\" scale=\"4\" />\n\n  <ItemImage id=\"fluix_pickaxe\" scale=\"4\" />\n\n  <ItemImage id=\"fluix_sword\" scale=\"4\" />\n</Row>\n\n[Fluix](fluix_crystal.md) tools are similar to iron tools, having 3x the durability and a slightly higher attack damage and mining speed.\n\nAll fluix tools act as if they have at least fortune/looting 1, which is useful before getting access to an enchanting table.\n\nYou will need to make a <ItemLink id=\"fluix_upgrade_smithing_template\" />\n\n## Recipes\n\n<Column>\n  <Row>\n    <RecipeFor id=\"fluix_axe\" />\n\n    <RecipeFor id=\"fluix_hoe\" />\n\n    <RecipeFor id=\"fluix_shovel\" />\n  </Row>\n\n  <Row>\n    <RecipeFor id=\"fluix_pickaxe\" />\n\n    <RecipeFor id=\"fluix_sword\" />\n  </Row>\n</Column>\n",
+      "ru": "---\nnavigation:\n  parent: items-blocks-machines/items-blocks-machines-index.md\n  title: Флюисовые инструменты\n  icon: fluix_pickaxe\n  position: 410\ncategories:\n- tools\nitem_ids:\n- ae2:fluix_axe\n- ae2:fluix_hoe\n- ae2:fluix_shovel\n- ae2:fluix_pickaxe\n- ae2:fluix_sword\n---\n\n# Флюисовые инструменты\n\n<Row>\n  <ItemImage id=\"fluix_axe\" scale=\"4\" />\n\n  <ItemImage id=\"fluix_hoe\" scale=\"4\" />\n\n  <ItemImage id=\"fluix_shovel\" scale=\"4\" />\n\n  <ItemImage id=\"fluix_pickaxe\" scale=\"4\" />\n\n  <ItemImage id=\"fluix_sword\" scale=\"4\" />\n</Row>\n\nИнструменты из [флюиса](fluix_crystal.md) похожи на железные: у них в 3 раза выше прочность, а урон и скорость добычи немного больше.\n\nВсе флюисовые инструменты работают так, будто на них есть как минимум удача/добыча 1, что полезно, пока нет доступа к столу зачарований.\n\nТебе понадобится <ItemLink id=\"fluix_upgrade_smithing_template\" />\n\n## Рецепты\n\n<Column>\n  <Row>\n    <RecipeFor id=\"fluix_axe\" />\n\n    <RecipeFor id=\"fluix_hoe\" />\n\n    <RecipeFor id=\"fluix_shovel\" />\n  </Row>\n\n  <Row>\n    <RecipeFor id=\"fluix_pickaxe\" />\n\n    <RecipeFor id=\"fluix_sword\" />\n  </Row>\n</Column>\n\n",
+      "cls": "guide",
+      "ctx": "assets/ae2/ae2guide/items-blocks-machines/fluix_tools.md",
+      "origin": "full",
+      "names": {
+        "enchanting table": "Чародейский стол"
+      }
+    },
+    {
+      "en": "---\nnavigation:\n  parent: items-blocks-machines/items-blocks-machines-index.md\n  title: Matter Cannon\n  icon: matter_cannon\n  position: 410\ncategories:\n- tools\nitem_ids:\n- ae2:matter_cannon\n---\n\n# The Matter Cannon\n\n<ItemImage id=\"matter_cannon\" scale=\"4\" />\n\nThe matter cannon is a portable railgun that can fire small items as projectiles, like <ItemLink id=\"matter_ball\" />s and metal nuggets. The damage\ndepends on the item being fired, with \"heavier\" items like gold nuggets (10 damage) doing more damage than light items like matter balls (2 damage).\nIt consumes a base energy of 1600 AE per shot.\n\nWhen the config option \"matterCannonBlockDamage\" is true, the cannon will break blocks depending on their hardness and\nthe damage of the ammunition.\n\nIts energy can be recharged in a <ItemLink id=\"charger\" />.\n\nMatter cannons act like [storage cells](storage_cells.md), and their ammunition magazine can most easily be filled by sticking\nthe cannon in the storage cell slot in a <ItemLink id=\"chest\" />\n\n## Upgrades\n\nMatter cannons support the following [upgrades](upgrade_cards.md), inserted via a <ItemLink id=\"cell_workbench\" />:\n\n*   <ItemLink id=\"fuzzy_card\" /> lets the cell be partitioned by damage level and/or ignore item NBT\n*   <ItemLink id=\"inverter_card\" /> switches the filter from a whitelist to a blacklist\n*   <ItemLink id=\"speed_card\" /> increases the energy used each shot, making it fire with more power.\n*   <ItemLink id=\"void_card\" /> voids items inserted if the cell is full. Be careful to partition this!\n*   <ItemLink id=\"energy_card\" /> in order to increase the battery capacity\n\n## Recipe\n\n<RecipeFor id=\"matter_cannon\" />\n",
+      "ru": "---\nnavigation:\n  parent: items-blocks-machines/items-blocks-machines-index.md\n  title: Материальная пушка\n  icon: matter_cannon\n  position: 410\ncategories:\n- tools\nitem_ids:\n- ae2:matter_cannon\n---\n\n# Материальная пушка\n\n<ItemImage id=\"matter_cannon\" scale=\"4\" />\n\nМатериальная пушка — портативный рельсотрон, стреляющий мелкими предметами, например <ItemLink id=\"matter_ball\" /> и металлическими самородками. Урон\nзависит от выпущенного предмета: «тяжёлые» предметы вроде золотых самородков (10 урона) наносят больше урона, чем лёгкие вроде шариков материи (2 урона).\nБазовый расход энергии — 1600 AE за выстрел.\n\nЕсли параметр конфигурации «matterCannonBlockDamage» включён (true), пушка будет ломать блоки в зависимости от их прочности и\nурона боеприпаса.\n\nЕё энергию можно пополнить в <ItemLink id=\"charger\" />.\n\nМатериальные пушки работают как [ячейки хранения](storage_cells.md), и проще всего заполнить их магазин боеприпасов, вставив\nпушку в слот для ячейки в <ItemLink id=\"chest\" />\n\n## Улучшения\n\nМатериальные пушки поддерживают следующие [улучшения](upgrade_cards.md), которые вставляются через <ItemLink id=\"cell_workbench\" />:\n\n*   <ItemLink id=\"fuzzy_card\" /> позволяет разбивать ячейку по уровню повреждения и/или игнорировать NBT предмета\n*   <ItemLink id=\"inverter_card\" /> переключает фильтр с белого списка на чёрный\n*   <ItemLink id=\"speed_card\" /> увеличивает энергию, расходуемую на каждый выстрел, благодаря чему он получается мощнее.\n*   <ItemLink id=\"void_card\" /> уничтожает вставляемые предметы, если ячейка заполнена. Будь осторожен с настройкой разбиения!\n*   <ItemLink id=\"energy_card\" /> увеличивает ёмкость батареи\n\n## Рецепт\n\n<RecipeFor id=\"matter_cannon\" />\n",
+      "cls": "guide",
+      "ctx": "assets/ae2/ae2guide/items-blocks-machines/matter_cannon.md",
+      "origin": "full",
+      "names": {
+        "gold nuggets": "Кусочек золота"
+      }
+    },
+    {
+      "en": "---\nnavigation:\n  parent: items-blocks-machines/items-blocks-machines-index.md\n  title: Spatial Cells\n  icon: spatial_storage_cell_128\n  position: 410\ncategories:\n- tools\nitem_ids:\n- ae2:spatial_storage_cell_2\n- ae2:spatial_storage_cell_16\n- ae2:spatial_storage_cell_128\n- ae2:spatial_cell_component_2\n- ae2:spatial_cell_component_16\n- ae2:spatial_cell_component_128\n---\n\n# Spatial Storage Cells\n\n  <Row>\n    <ItemImage id=\"spatial_storage_cell_2\" scale=\"4\" />\n\n    <ItemImage id=\"spatial_storage_cell_16\" scale=\"4\" />\n\n    <ItemImage id=\"spatial_storage_cell_128\" scale=\"4\" />\n  </Row>\n\nSpatial Storage Cells are used to [store physical volumes of space](../ae2-mechanics/spatial-io.md). \nThey are used in a <ItemLink id=\"spatial_io_port\" />.\n\nUnlike [Storage Cells](../items-blocks-machines/storage_cells.md), spatial cells cannot be reformatted.\n\nAgain, **YOU CANNOT RESET, REFORMAT, OR RESIZE A SPATIAL CELL AFTER IT HAS BEEN USED.** Make a new cell if you want to use different dimensions.\n\n\n## Recipes\n\n  <Row>\n    <Recipe id=\"network/cells/spatial_storage_cell_2_cubed_storage\" />\n\n    <Recipe id=\"network/cells/spatial_storage_cell_16_cubed_storage\" />\n\n    <Recipe id=\"network/cells/spatial_storage_cell_128_cubed_storage\" />\n  </Row>\n\n# Housings\n\nCells can be made with a spatial component and a housing or with the housing recipe around a spatial component:\n\n<Row>\n  <Recipe id=\"network/cells/spatial_storage_cell_2_cubed\" />\n\n  <Recipe id=\"network/cells/spatial_storage_cell_2_cubed_storage\" />\n</Row>\n\nHousings by themselves are crafted like so:\n\n  <RecipeFor id=\"item_cell_housing\" />\n\n# Spatial Components\n\nSpatial Components are the core of spatial storage cells. Each tier increases the dimensions of the volume that can be\nstored by factor of 8.\n\n  <Row>\n    <RecipeFor id=\"spatial_cell_component_2\" />\n\n    <RecipeFor id=\"spatial_cell_component_16\" />\n\n    <RecipeFor id=\"spatial_cell_component_128\" />\n  </Row>",
+      "ru": "---\nnavigation:\n  parent: items-blocks-machines/items-blocks-machines-index.md\n  title: Пространственные ячейки\n  icon: spatial_storage_cell_128\n  position: 410\ncategories:\n- tools\nitem_ids:\n- ae2:spatial_storage_cell_2\n- ae2:spatial_storage_cell_16\n- ae2:spatial_storage_cell_128\n- ae2:spatial_cell_component_2\n- ae2:spatial_cell_component_16\n- ae2:spatial_cell_component_128\n---\n\n# Пространственные ячейки хранения\n\n  <Row>\n    <ItemImage id=\"spatial_storage_cell_2\" scale=\"4\" />\n\n    <ItemImage id=\"spatial_storage_cell_16\" scale=\"4\" />\n\n    <ItemImage id=\"spatial_storage_cell_128\" scale=\"4\" />\n  </Row>\n\nПространственные ячейки хранения используются, чтобы [хранить физические объёмы пространства](../ae2-mechanics/spatial-io.md). \nОни применяются в <ItemLink id=\"spatial_io_port\" />.\n\nВ отличие от [ячеек хранения](../items-blocks-machines/storage_cells.md), пространственные ячейки переформатировать нельзя.\n\nЕщё раз: **ПОСЛЕ ИСПОЛЬЗОВАНИЯ ПРОСТРАНСТВЕННУЮ ЯЧЕЙКУ НЕЛЬЗЯ СБРОСИТЬ, ПЕРЕФОРМАТИРОВАТЬ ИЛИ ИЗМЕНИТЬ ЕЁ РАЗМЕР.** Если нужны другие размеры, создай новую ячейку.\n\n\n## Рецепты\n\n  <Row>\n    <Recipe id=\"network/cells/spatial_storage_cell_2_cubed_storage\" />\n\n    <Recipe id=\"network/cells/spatial_storage_cell_16_cubed_storage\" />\n\n    <Recipe id=\"network/cells/spatial_storage_cell_128_cubed_storage\" />\n  </Row>\n\n# Корпуса\n\nЯчейки можно создать из пространственного компонента и корпуса либо по рецепту корпуса вокруг пространственного компонента:\n\n<Row>\n  <Recipe id=\"network/cells/spatial_storage_cell_2_cubed\" />\n\n  <Recipe id=\"network/cells/spatial_storage_cell_2_cubed_storage\" />\n</Row>\n\nСами по себе корпуса создаются так:\n\n  <RecipeFor id=\"item_cell_housing\" />\n\n# Пространственные компоненты\n\nПространственные компоненты — ядро пространственных ячеек. Каждый уровень увеличивает размеры объёма, который можно\nхранить, в 8 раз.\n\n  <Row>\n    <RecipeFor id=\"spatial_cell_component_2\" />\n\n    <RecipeFor id=\"spatial_cell_component_16\" />\n\n    <RecipeFor id=\"spatial_cell_component_128\" />\n  </Row>",
+      "cls": "guide",
+      "ctx": "assets/ae2/ae2guide/items-blocks-machines/spatial_cells.md",
+      "origin": "full",
+      "names": {
+        "Spatial Storage": "Пространственное хранилище"
+      }
+    },
+    {
+      "en": "<NEWLINE>\r\n<NEWLINE>\r\n<NEWLINE>\r\nYou are not alone in your bizarre interest into balloons and clouds of all things... obviously.\r\nIn villages all across the world, Balloon Salesmen and their trusty Balloon Stands can be found.\r\nAnd if you cannot find a Balloon Stand, you can always craft one.\r\n<NEWLINE>\r\n<NEWLINE>\r\nLike fences, Balloons can be tied to Balloon Stands for display purposes. String can be used on a balloon to make its string longer.\r\n<NEWLINE>\r\nBut these Balloon Stands have another use. One can place a Balloon in their top slot to view statistics about the cloud storage linked to the Balloon,\r\nand the exact color of the Balloon. If a second Balloon is placed in the slot below, one can copy the color of the first Balloon to the second. This can streamline the process of making colorful and complex cloud storage systems.\r\n<NEWLINE>\r\nThe villager who lingers around these stands peddles Balloons, amongst other things. One of these items is a Propeller Hat, which spins faster depending on whether it is a clear day or raining. Another one is Cotton Candy, a quick food item made out of a Cloud Block and sugar.\r\n<NEWLINE>\r\nOccasionally, these villagers may sell a map to a Sky Temple or a Big Balloon. These structures contain spawners and Cloud Chests with Loot Balloons. Unlike normal Balloons, Loot Balloons are uncraftable, and when placed into a Cloud Chest they can reward you with unique items. They cannot be used to upload items, or be dyed, however.\r\nThese structures can be dangerous, given their height, and it's likely whoever constructed them could have laid traps there as well...",
+      "ru": "<NEWLINE>\n<NEWLINE>\n<NEWLINE>\nТы не один в своём странном интересе к воздушным шарикам и облакам, из всего на свете... разумеется.\nВ деревнях по всему миру можно встретить продавцов воздушных шаров и их верные подставки для воздушных шаров.\nА если не удаётся найти подставку для воздушного шара, её всегда можно создать.\n<NEWLINE>\n<NEWLINE>\nКак и к заборам, воздушные шары можно привязывать к подставкам для показа. Применив нить на воздушный шар, можно удлинить его верёвку.\n<NEWLINE>\nНо у этих подставок есть и другое применение. Поместив воздушный шар в верхний слот, можно просмотреть статистику облачного хранилища, связанного с этим шаром,\nи точный цвет шара. Если во второй слот ниже поместить второй шар, можно скопировать цвет первого шара на второй. Это упрощает процесс создания красочных и сложных систем облачного хранения.\n<NEWLINE>\nЖитель деревни, околачивающийся у этих стендов, торгует воздушными шарами и не только. Один из его товаров — шляпа с пропеллером, которая вращается быстрее или медленнее в зависимости от того, ясный день или идёт дождь. Другой — сахарная вата, быстрая еда из облачного блока и сахара.\n<NEWLINE>\nИногда эти жители могут продать карту к Небесному храму или Большому воздушному шару. В этих структурах есть рассадники и облачные сундуки с воздушными шарами с добычей. В отличие от обычных воздушных шаров, воздушные шары с добычей нельзя создать, а если поместить их в облачный сундук, они могут наградить уникальными предметами. Однако их нельзя использовать для загрузки предметов, и их нельзя красить.\nЭти структуры могут быть опасны из-за высоты, и вполне вероятно, что тот, кто их построил, мог расставить там и ловушки...\n",
+      "cls": "booktxt",
+      "ctx": "assets/cloudstorage/book/guide_book/en_us/balloon_salesman.txt",
+      "origin": "full",
+      "names": {
+        "villager": "Крестьянин",
+        "villagers": "Крестьянин"
+      }
+    },
+    {
+      "en": "<NEWLINE>\r\n<NEWLINE>\r\n<NEWLINE>\r\n<NEWLINE>\r\n<NEWLINE>\r\nBloviators are hostile cloud spirits that can be encountered at or above cloud height.\r\n<NEWLINE>\r\nWhen attacking, bloviators will usually attempt to spew gusts of wind at their targets, in an attempt to push them to their demise.\r\nFor this reason, it is best to use ranged weaponry against bloviators, as getting close could be tricky.\r\n<NEWLINE>\r\nIf a large bloviator is slain, it can split into multiple smaller bloviators to continue the fight. If the smallest of these is slain, they can drop a single Cloud Block.\r\n<NEWLINE>\r\nBloviators are also hostile towards sheep. Rumor has it that they are jealous of their puffy wool. Tiny bloviators can also be captured in a bottle, which can be used in a pinch for a jump boost.\r\n<NEWLINE>\r\nIf caught up in a rain or thunder storm, bloviators will transform into a darker variant that no longer meekly blows air at its targets. These storm bloviators instead fire lightning at their foes,\r\nand fighting against entire groups of them can be very difficult. Their smallest drop a Static Cloud Block instead.\r\n<NEWLINE>\r\nCloud Blocks have several unique properties. They can be walked through and entities will sink in them, although they will not fall through. Cloud Blocks also lighten falls and can give a jump boost.\r\nThe static properties of a Static Cloud Block can be transferred to a Balloon and back by using a Balloon on the block.",
+      "ru": "<NEWLINE>\n<NEWLINE>\n<NEWLINE>\n<NEWLINE>\n<NEWLINE>\nХвастуны — враждебные духи облаков, которых можно встретить на высоте облаков и выше.\n<NEWLINE>\nПри атаке хвастуны обычно пытаются извергнуть на цели порывы ветра, чтобы столкнуть их навстречу гибели.\nПоэтому против хвастунов лучше использовать дальнобойное оружие, ведь подходить близко может быть непросто.\n<NEWLINE>\nЕсли убить большого хвастуна, он может разделиться на несколько меньших хвастунов, чтобы продолжить бой. Если убить самого маленького из них, он может уронить один облачный блок.\n<NEWLINE>\nХвастуны также враждебны к овцам. Ходят слухи, что они завидуют их пушистой шерсти. Крошечных хвастунов также можно поймать в бутылку, которую в крайнем случае можно использовать для прыжка повыше.\n<NEWLINE>\nЕсли хвастунов застигнет дождь или гроза, они превращаются в более тёмный вариант, который больше не робко обдувает цели воздухом. Эти штормовые хвастуны вместо этого стреляют по врагам молниями,\nи сражаться с целыми их группами может быть очень трудно. Самые маленькие из них вместо этого роняют статичный облачный блок.\n<NEWLINE>\nУ облачных блоков есть несколько уникальных свойств. Сквозь них можно проходить, и сущности погружаются в них, хотя и не проваливаются насквозь. Облачные блоки также смягчают падение и могут давать прибавку к прыжку.\nСтатические свойства статичного облачного блока можно передать воздушному шару и обратно, применив шар на блок.\n",
+      "cls": "booktxt",
+      "ctx": "assets/cloudstorage/book/guide_book/en_us/bloviator.txt",
+      "origin": "full",
+      "names": {
+        "jump boost": "Прыгучесть"
+      }
+    },
+    {
+      "en": "Tier 1.5 is a new \"tier\" added in the MC 1.18 release of $(pncr). It's an optional tier, mainly intended to access some functionality which was previously tier 2 only:$(li)Charging tools to 10 bar$(li)Obtaining a $(item)Diamond Drill Bit/$ (which allows 3x3 block breaking; this used to require a $(item)Netherite Drill Bit/$)",
+      "ru": "Уровень 1.5 — новый «уровень», добавленный в версии $(pncr) для MC 1.18. Он необязателен и нужен в основном для доступа к функциям, которые раньше были только на уровне 2:$(li)Зарядка инструментов до 10 bar$(li)Получение $(item)алмазной биты/$ (позволяет ломать блоки 3x3; раньше для этого требовалась $(item)незеритовая бита/$)",
+      "cls": "bookf",
+      "ctx": "assets/pneumaticcraft/patchouli_books/book/en_us/entries/base_concepts/pressure_tiers.json#text",
+      "origin": "full",
+      "names": {
+        "Diamond Drill Bit": "Амазная бита"
+      }
+    },
+    {
+      "en": "$(item)Printed Circuit Boards/$ (PCB's) are important components used in many higher tier machines and tools. Making a $(item)PCB/$ requires a few steps.$(p)First of all, make an $(item)Empty PCB/$ in the $(l:manufacturing/pressure_chamber)Pressure Chamber/$ as shown opposite. There are then two methods to proceed (see overleaf).",
+      "ru": "$(item)Печатные платы/$ (PCB) — важные компоненты, которые используются во многих механизмах и инструментах высоких уровней. Создание $(item)платы/$ требует нескольких шагов.$(p)Прежде всего сделай $(item)пустую печатную плату/$ в $(l:manufacturing/pressure_chamber)камере давления/$, как показано напротив. Дальше есть два способа (см. на обороте).",
+      "cls": "bookf",
+      "ctx": "assets/pneumaticcraft/patchouli_books/book/en_us/entries/components/pcb.json#text",
+      "origin": "full",
+      "names": {
+        "Empty PCB": "Трекер объектов"
+      }
+    },
+    {
+      "en": "This method is the only one available initially, and is somewhat slow without extra automation and heating infrastructure: you can develop a $(item)PCB/$ chemically by putting it in a $(l:manufacturing/uv_light_box)UV Light Box/$ and then putting the exposed $(item)Empty PCB/$ in an $(l:manufacturing/etching_tank)Etching Tank/$ to turn it into an $(item)Unassembled PCB/$.",
+      "ru": "Этот способ поначалу единственный доступный и довольно медленный без дополнительной автоматизации и инфраструктуры нагрева: можно химически проявить $(item)плату/$, поместив её в $(l:manufacturing/uv_light_box)УФ-коробку/$, а затем поместив засвеченную $(item)пустую печатную плату/$ в $(l:manufacturing/etching_tank)резервуар для травления/$, чтобы превратить её в $(item)разобранную печатную плату/$.",
+      "cls": "bookf",
+      "ctx": "assets/pneumaticcraft/patchouli_books/book/en_us/entries/components/pcb.json#text",
+      "origin": "full",
+      "names": {
+        "Empty PCB": "Трекер объектов"
+      }
+    },
+    {
+      "en": "The etching process has a chance of failure if the $(item)Empty PCB/$ was not 100% exposed in the $(l:manufacturing/uv_light_box)UV Light Box/$; you can recycle $(item)Failed PCB's/$ in a $(item)Blast Furnace/$.",
+      "ru": "У процесса травления есть шанс неудачи, если $(item)пустая печатная плата/$ была засвечена в $(l:manufacturing/uv_light_box)УФ-коробке/$ не на 100%; $(item)неисправные печатные платы/$ можно переработать в $(item)плавильной печи/$.",
+      "cls": "bookf",
+      "ctx": "assets/pneumaticcraft/patchouli_books/book/en_us/entries/components/pcb.json#text",
+      "origin": "full",
+      "names": {
+        "Empty PCB": "Трекер объектов"
+      }
+    },
+    {
+      "en": "The Pneumatic Generator can generate $(thing)IndustrialCraft 2 EU/$ from $(l:base_concepts/pressure)compressed air/$. This is a tier two machine, indicated by its minimal working pressure of 15 bar. By default it has an efficiency of 40%, but this can be $(ttcolor)$(t:See 'I:pneumaticGeneratorEfficiency')changed in the config/$.$(p)Without any $(l:base_concepts/upgrades#speed)Speed Upgrades/$, it outputs at a rate of 32 EU/tick; with one upgrade inserted: 128 EU/tick and with two: 512 EU/tick.",
+      "ru": "Пневмогенератор может вырабатывать $(thing)IndustrialCraft 2 EU/$ из $(l:base_concepts/pressure)сжатого воздуха/$. Это механизм второго уровня, на что указывает его минимальное рабочее давление 15 bar. По умолчанию его эффективность 40%, но её можно $(ttcolor)$(t:See 'I:pneumaticGeneratorEfficiency')изменить в настройках/$.$(p)Без $(l:base_concepts/upgrades#speed)улучшений «Скорость»/$ он выдаёт 32 EU/тик; с одним улучшением: 128 EU/тик, а с двумя: 512 EU/тик.",
+      "cls": "bookf",
+      "ctx": "assets/pneumaticcraft/patchouli_books/book/en_us/entries/machines/pneumatic_generator.json#text",
+      "origin": "full",
+      "names": {
+        "Pneumatic Generator": "Пнемвогенератор"
+      }
+    },
+    {
+      "en": "Crafting a Pneumatic Generator",
+      "ru": "Создание пневмогенератора",
+      "cls": "bookf",
+      "ctx": "assets/pneumaticcraft/patchouli_books/book/en_us/entries/machines/pneumatic_generator.json#text",
+      "origin": "full",
+      "names": {
+        "Pneumatic Generator": "Пнемвогенератор"
+      }
+    },
+    {
+      "en": "To set up a $(thing)Security Station/$, you must place $(l:components/network_components)Network Components/$ in the network grid to form a $(thing)network/$. In every network there must be one $(l:components/network_components#diagnostic)Diagnostic Subroutine/$, one $(l:components/network_components#io_port)Network IO Port/$, and one $(l:components/network_components#registry)Network Registry/$.$(p)These three special nodes must all be connected with each other, which is done with $(l:components/network_components#node)Network Nodes/$.",
+      "ru": "Чтобы настроить $(thing)станцию безопасности/$, нужно разместить $(l:components/network_components)сетевые компоненты/$ в сетевой сетке, образовав $(thing)сеть/$. В каждой сети должны быть одна $(l:components/network_components#diagnostic)подпрограмма диагностики/$, один $(l:components/network_components#io_port)сетевой порт ввода-вывода/$ и один $(l:components/network_components#registry)сетевой реестр/$.$(p)Эти три особых узла должны быть соединены друг с другом, для чего служат $(l:components/network_components#node)сетевые узлы/$.",
+      "cls": "bookf",
+      "ctx": "assets/pneumaticcraft/patchouli_books/book/en_us/entries/machines/security_station.json#text",
+      "origin": "full",
+      "names": {
+        "Network Nodes": "Сетевой узел"
+      }
+    },
+    {
+      "en": "Placing $(thing)Network Node/$ components in larger stacks increases the $(italic)node rating/$, meaning it takes longer for both the $(thing)hacker/$ and the $(thing)Diagnostic/$ to capture them. But note that since the $(thing)Diagnostic/$ can trace faster than the $(thing)hacker/$ can, this is more of a disadvantage to the hacker than it is to the Diagnostic.",
+      "ru": "Размещение компонентов $(thing)сетевых узлов/$ стопками повышает $(italic)рейтинг узла/$, то есть и $(thing)хакеру/$, и $(thing)подпрограмме диагностики/$ потребуется больше времени на их захват. Но учти: поскольку $(thing)подпрограмма диагностики/$ может отслеживать быстрее, чем $(thing)хакер/$ взламывает, это больше мешает хакеру, чем подпрограмме диагностики.",
+      "cls": "bookf",
+      "ctx": "assets/pneumaticcraft/patchouli_books/book/en_us/entries/machines/security_station.json#text",
+      "origin": "full",
+      "names": {
+        "Network Node": "Сетевой узел"
+      }
+    },
+    {
+      "en": "$(thing)Sourdough/$ can be crafted with $(l:renewables/yeast_culture)Yeast Culture/$ and $(thing)Wheat Flour/$. It can be cooked into $(item)Sourdough Bread/$, which is superior in nutritional quality (and taste!) to boring old vanilla $(item)Bread/$, or used to make $(item)Salmon Tempura/$.",
+      "ru": "$(thing)Закваску/$ можно создать из $(l:renewables/yeast_culture)дрожжевой культуры/$ и $(thing)пшеничной муки/$. Её можно приготовить в $(item)хлеб на закваске/$, который по питательности (и вкусу!) превосходит скучный обычный $(item)хлеб/$, или использовать для создания $(item)лосося темпура/$.",
+      "cls": "bookf",
+      "ctx": "assets/pneumaticcraft/patchouli_books/book/en_us/entries/renewables/sourdough.json#text",
+      "origin": "full",
+      "names": {
+        "Sourdough Bread": "Хлеб на сыворотке"
+      }
+    },
+    {
+      "en": "$(item)Armor-piercing Minigun Ammo/$ has a cartridge size of 250, and is somewhat expensive to craft, but does slightly more damage than regular ammo, and can bypass the armor of targets.",
+      "ru": "$(item)Бронебойные боеприпасы/$ имеют картридж на 250 патронов и довольно дороги в создании, но наносят чуть больше урона, чем обычные боеприпасы, и могут игнорировать броню целей.",
+      "cls": "bookf",
+      "ctx": "assets/pneumaticcraft/patchouli_books/book/en_us/entries/tools/minigun_ammo.json#text",
+      "origin": "full",
+      "names": {
+        "Armor-piercing Minigun Ammo": "Боеприпасы: Проникающие"
+      }
+    }
+  ],
+  "by_name": [
+    [
+      "red rock bricks -> Резной красный камень [mod]",
+      16
+    ],
+    [
+      "soul fire -> Огонь душ [vanilla]",
+      8
+    ],
+    [
+      "andesite bricks -> Полированные андезитовые кирпичи [mod]",
+      6
+    ],
+    [
+      "calcite bricks -> Полированные кальцитовые кирпичи [mod]",
+      6
+    ],
+    [
+      "diorite bricks -> Полированные диоритовые кирпичи [mod]",
+      6
+    ],
+    [
+      "granite bricks -> Полированные гранитные кирпичи [mod]",
+      6
+    ],
+    [
+      "tuff bricks -> Полированные туфовые кирпичи [mod]",
+      6
+    ],
+    [
+      "the void -> Бездна [vanilla]",
+      6
+    ],
+    [
+      "blackstone pillar -> Тёмная коллона [mod]",
+      5
+    ],
+    [
+      "attack speed -> Скорость Атаки Лорда [mod]",
+      5
+    ],
+    [
+      "source relay -> Реле Источника [mod]",
+      5
+    ],
+    [
+      "wolf armor -> Волчья броня [mod]",
+      4
+    ],
+    [
+      "exposed copper -> Потемневший медный блок [vanilla]",
+      4
+    ],
+    [
+      "weathered copper -> Состаренный медный блок [vanilla]",
+      4
+    ],
+    [
+      "oxidized copper -> Окисленный медный блок [vanilla]",
+      4
+    ],
+    [
+      "missing item -> Отсутствует предмет [mod]",
+      3
+    ],
+    [
+      "upgrade combiner -> Объеденитель улучшений крыс [mod]",
+      3
+    ],
+    [
+      "spell damage -> Заклинательный Урон [mod]",
+      3
+    ],
+    [
+      "bad luck -> Невезение [vanilla]",
+      3
+    ],
+    [
+      "scarlet magnet -> Алый магнит [mod]",
+      3
+    ],
+    [
+      "villager -> Крестьянин [vanilla]",
+      3
+    ],
+    [
+      "empty pcb -> Трекер объектов [mod]",
+      3
+    ],
+    [
+      "glow squid -> Светящийся спрут [vanilla]",
+      2
+    ],
+    [
+      "chest boat -> Грузовая лодка [mod]",
+      2
+    ],
+    [
+      "spell projectile -> Заклинательный Снаряд [mod]",
+      2
+    ],
+    [
+      "steel nugget -> Кусочек стали [mod]",
+      2
+    ],
+    [
+      "umvuthi, the sunbird -> Людопепелка, нектарка [mod]",
+      2
+    ],
+    [
+      "waxed exposed copper -> Вощёный потемневший медный блок [vanilla]",
+      2
+    ],
+    [
+      "waxed weathered copper -> Вощёный состаренный медный блок [vanilla]",
+      2
+    ],
+    [
+      "waxed oxidized copper -> Вощёный окисленный медный блок [vanilla]",
+      2
+    ],
+    [
+      "mangrove end table -> Мангровый конечный стол [mod]",
+      2
+    ],
+    [
+      "mangrove drawer counter -> Мангровый счетчик с ящиком [mod]",
+      2
+    ],
+    [
+      "mangrove double drawer counter -> Мангровый двойной счетчик с ящиком [mod]",
+      2
+    ],
+    [
+      "mangrove cupboard counter -> Мангровый счетчик с шкафом [mod]",
+      2
+    ],
+    [
+      "jump boost -> Прыгучесть [vanilla]",
+      2
+    ],
+    [
+      "gold nugget -> Кусочек золота [vanilla]",
+      2
+    ],
+    [
+      "cell workbench -> Верстак для камер [mod]",
+      2
+    ],
+    [
+      "pneumatic generator -> Пнемвогенератор [mod]",
+      2
+    ],
+    [
+      "network node -> Сетевой узел [mod]",
+      2
+    ],
+    [
+      "upgrade template -> Обновление шаблона [mod]",
+      1
+    ],
+    [
+      "increased protection from dragon breath attacks -> Бонус к защите от атак дыханием дракона [mod]",
+      1
+    ],
+    [
+      "aeronos cap -> Блок конусообразного гриба [mod]",
+      1
+    ],
+    [
+      "cable duct -> Кабельный коннектор [mod]",
+      1
+    ],
+    [
+      "calorite nugget -> Кусочек калорита [mod]",
+      1
+    ],
+    [
+      "desh nugget -> Кусочек деша [mod]",
+      1
+    ],
+    [
+      "fluid pipe duct -> Трубный коннектор [mod]",
+      1
+    ],
+    [
+      "ostrum nugget -> Кусочек острума [mod]",
+      1
+    ],
+    [
+      "strophar cap -> Блок строфарового гриба [mod]",
+      1
+    ],
+    [
+      "basic spell turret -> Основная заклинательная туррель [mod]",
+      1
+    ],
+    [
+      "enchanted spell turret -> Зачарованная заклинательная туррель [mod]",
+      1
+    ],
+    [
+      "timber frame -> Каркас [mod]",
+      1
+    ],
+    [
+      "baby ender dragon -> Малыш Эндер Дракон [mod]",
+      1
+    ],
+    [
+      "creative power -> Творческая энергия [mod]",
+      1
+    ],
+    [
+      "windswept sandstone pillar -> Колонна из выветренного песчаника [mod]",
+      1
+    ],
+    [
+      "mangrove stockade fence -> Мангровый забор-шпалеры [mod]",
+      1
+    ],
+    [
+      "steel ingot -> Стальной слиток [mod]",
+      1
+    ],
+    [
+      "fir wood -> Пихтовая древесина [mod]",
+      1
+    ],
+    [
+      "sakura wood -> Кора сакуры [mod]",
+      1
+    ],
+    [
+      "willow wood -> Ивовая кора [mod]",
+      1
+    ],
+    [
+      "steel plate -> Стальная пластина [mod]",
+      1
+    ],
+    [
+      "lumium nugget -> Кусочек люмия [mod]",
+      1
+    ],
+    [
+      "sniffer egg -> Яйцо нюхача [vanilla]",
+      1
+    ],
+    [
+      "vein mining -> Жилокоп [mod]",
+      1
+    ],
+    [
+      "secret ingredient -> Секретный Ингридиент [mod]",
+      1
+    ],
+    [
+      "volcanic sourcelink -> Вулканическое сочетание [mod]",
+      1
+    ],
+    [
+      "starbuncle token -> Осколки Звездоуха [mod]",
+      1
+    ],
+    [
+      "starbuncle shades -> Оттенки Звездоуха [mod]",
+      1
+    ],
+    [
+      "drygmy token -> Осколки Дрыгма [mod]",
+      1
+    ],
+    [
+      "wixie token -> Осколки Викси [mod]",
+      1
+    ],
+    [
+      "alchemical sourcelink -> Алхимическое Сочетание [mod]",
+      1
+    ],
+    [
+      "vitalic sourcelink -> Живучее Сочетание [mod]",
+      1
+    ],
+    [
+      "source relay: splitter -> Реле Источника: Сплиттер [mod]",
+      1
+    ],
+    [
+      "source relay: warper -> Реле Источника: Сновальщик [mod]",
+      1
+    ],
+    [
+      "mycelial sourcelink -> Грибное Сочетание [mod]",
+      1
+    ],
+    [
+      "source relay: collector -> Реле Источника: Коллектор [mod]",
+      1
+    ],
+    [
+      "agronomic sourcelink -> Агрономическое сочетание [mod]",
+      1
+    ],
+    [
+      "whirlisprig token -> Осколки Вертявки [mod]",
+      1
+    ],
+    [
+      "siren token -> Осколок сирены [mod]",
+      1
+    ],
+    [
+      "bald eagle -> Орёл [mod]",
+      1
+    ],
+    [
+      "shopping list -> Накладная [mod]",
+      1
+    ],
+    [
+      "bee nest -> Пчелиное гнездо [vanilla]",
+      1
+    ],
+    [
+      "mellarium frame housing -> Модуль Рамок Пасеки [mod]",
+      1
+    ],
+    [
+      "soothing frame -> Мягкая Рамка [mod]",
+      1
+    ],
+    [
+      "mellarium panel -> Панель Пасеки [mod]",
+      1
+    ],
+    [
+      "flawless budding certus quartz -> Безупречный цветущий блок истинного кварца [mod]",
+      1
+    ],
+    [
+      "overflow destruction card -> Пустотная карта [mod]",
+      1
+    ],
+    [
+      "z-logic controller -> Зомби логический контроллер [mod]",
+      1
+    ],
+    [
+      "villager bible -> Деревенская библия [mod]",
+      1
+    ],
+    [
+      "health boost -> Прилив здоровья [vanilla]",
+      1
+    ],
+    [
+      "enchanting table -> Чародейский стол [vanilla]",
+      1
+    ],
+    [
+      "spatial storage -> Пространственное хранилище [mod]",
+      1
+    ],
+    [
+      "diamond drill bit -> Амазная бита [mod]",
+      1
+    ],
+    [
+      "sourdough bread -> Хлеб на сыворотке [mod]",
+      1
+    ],
+    [
+      "armor-piercing minigun ammo -> Боеприпасы: Проникающие [mod]",
+      1
+    ]
+  ]
+}

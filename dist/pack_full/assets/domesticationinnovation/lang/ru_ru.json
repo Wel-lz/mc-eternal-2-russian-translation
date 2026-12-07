@@ -1,0 +1,18 @@
+{
+  "block.domesticationinnovation.wayward_lantern": "Своенравный фонарь",
+  "domesticationinnovation.sound.subtitle.blazing_protection": "Пылающий стержень исчезает",
+  "enchantment.domesticationinnovation.blazing_protection": "Пылающая защита",
+  "enchantment.domesticationinnovation.blazing_protection.desc": "Питомец будет защищён от урона на 2 огненные полоски за уровень; атакующих отбрасывает и поджигает.",
+  "enchantment.domesticationinnovation.healing_aura": "Аура исцеления",
+  "enchantment.domesticationinnovation.healing_aura.desc": "Питомец время от времени лечит хозяина и других питомцев рядом; уровень определяет силу лечения.",
+  "enchantment.domesticationinnovation.immaturity_curse": "Проклятие незрелости",
+  "enchantment.domesticationinnovation.immaturity_curse.desc": "Питомец выглядит и ведёт себя как детёныш, с уменьшенным уроном от атак.",
+  "enchantment.domesticationinnovation.muffled": "Приглушение",
+  "enchantment.domesticationinnovation.muffled.desc": "Питомец будет бесшумным и не будет издавать вибрации при движении.",
+  "enchantment.domesticationinnovation.rejuvenation": "Омолаживание",
+  "enchantment.domesticationinnovation.rejuvenation.desc": "При ранении питомец может поглощать сферы опыта, чтобы вылечить себя.",
+  "enchantment.domesticationinnovation.tethered_teleport": "Телепорт на привязи",
+  "enchantment.domesticationinnovation.tethered_teleport.desc": "Питомец будет телепортироваться вместе с хозяином, даже между измерениями.",
+  "entity.domesticationinnovation.psychic_wall": "Стена",
+  "message.domesticationinnovation.wayward_lantern_return": "%s нашёл путь к ближайшему своенравному фонарю"
+}

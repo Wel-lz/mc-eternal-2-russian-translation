@@ -1,0 +1,20 @@
+{
+  "name": "Капли мёда",
+  "icon": "complicated_bees:honey_droplet",
+  "category": "complicated_bees:bee_products",
+  "advancement": "complicated_bees:apiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Капли мёда — полутвёрдые капли драгоценного мёда; они используются для создания еды, а также в $(l:complicated_bees:genetics/analyzer)анализаторе генома$(), чтобы успокоить пчёл для анализа."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:honeyed_slice"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "complicated_bees:honey_porkchop"
+    }
+  ]
+}

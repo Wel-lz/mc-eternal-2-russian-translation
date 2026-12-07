@@ -1,0 +1,13 @@
+{
+  "block.blockhuttownhall.messageworkerdesc": "%s %s",
+  "com.minecolonies.core.colonyconnection.nogatehouse": "Попытка подключиться к другой колонии, но",
+  "com.minecolonies.coremod.gui.chat.generablack": "Я странствую от таверны к таверне, возможно, здесь я задержусь и помогу со стройкой.",
+  "com.minecolonies.coremod.gui.townhall.stats.patrols_started": "Остановки патруля: %d",
+  "com.minecolonies.coremod.setting.minecolonies:patrolinterval": "Интервал патрулирования (минуты):",
+  "enchantment.minecolonies.raider_damage_enchant.desc": "Увеличивает урон против рейдеров MineColonies.",
+  "minecolonies.config.pathNodeLimitMultiplier": "Лимит узлов поиска пути",
+  "minecolonies.config.pathNodeLimitMultiplier.comment": "Увеличивает лимит узлов поиска пути на заданный множитель, позволяя жителям колонии искать в большей области ценой производительности (в отдельном потоке) ради более точного поиска пути.",
+  "minecolonies:cavalry.job.desc": "Конный боец. Быстрый и выносливый, но уязвим для дальних атак.",
+  "minecolonies:stablemaster.job.desc": "Разводит лошадей, обучает их и готовит к боевому применению.",
+  "minecolonies:stablemaster.skills.desc": "Влияет на эффективность подготовки к боевой готовности."
+}

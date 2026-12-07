@@ -1,0 +1,12 @@
+{
+  "chat.ae2wtlib.NetworkNotPowered": "Сеть не запитана",
+  "gui.ae2wtlib.craft_if_missing.text": "Создавать при нехватке",
+  "gui.ae2wtlib.magnet.text": "Магнит",
+  "gui.ae2wtlib.magnet_settings_title": "Настройки магнита",
+  "gui.ae2wtlib.magnetcard.desc.me_no_magnet": "Магнит выкл., подбор в ME",
+  "gui.ae2wtlib.pick_block.text": "Включить выбор блока",
+  "gui.ae2wtlib.pickup_to_me.text": "Подбор в систему ME",
+  "gui.ae2wtlib.restock.text": "Загр.",
+  "gui.ae2wtlib.wireless_terminal_settings_title": "Настройки беспроводного терминала",
+  "key.ae2.ae2wtlib_stow": "Убрать стопку из руки в ME-систему"
+}

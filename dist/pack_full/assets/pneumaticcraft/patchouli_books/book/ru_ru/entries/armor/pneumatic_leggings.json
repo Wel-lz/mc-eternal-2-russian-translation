@@ -1,0 +1,37 @@
+{
+  "name": "Пневмоштаны",
+  "icon": "pneumaticcraft:pneumatic_leggings",
+  "category": "pneumaticcraft:armor",
+  "advancement": "pneumaticcraft:printed_circuit_board",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Пневмоштаны/$ — один из четырёх элементов $(thing)пневматической брони/$."
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:pneumatic_leggings",
+      "text": "Создание пневмоштанов"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:speed_upgrade",
+      "text": "Помимо сокращения времени инициализации брони, $(l:base_concepts/upgrades#speed)улучшения «Скорость»/$ в поножах дают более важный эффект: они увеличивают твою $(thing)скорость бега/$ за совсем небольшой $(l:base_concepts/pressure)расход воздуха/$.  Можно установить до 4 улучшений «Скорость»."
+    },
+    {
+      "type": "text",
+      "title": "Улучшение: Скорость (продолжение)",
+      "text": "GUI брони позволяет на лету уменьшать прибавку к скорости, если хочешь изменить скорость, не разыскивая $(l:machines/charging_station)станцию заправки/$ для замены улучшений."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:jumping_upgrade_1",
+      "text": "$(l:base_concepts/upgrades#jumping_1)Улучшение «Прыжок»/$ увеличивает высоту прыжка за небольшой расход воздуха. Есть 4 уровня улучшения «Прыжок».$(p)Если удерживать $(thing)$(k:key.sneak)/$ во время прыжка, высота прыжка уменьшится до уровня одного улучшения."
+    },
+    {
+      "type": "text",
+      "title": "Улучшение: Прыгучесть (продолжение)",
+      "text": "GUI брони позволяет на лету уменьшать прыгучесть, если хочешь изменить высоту прыжка, не разыскивая $(l:machines/charging_station)станцию заправки/$ для замены улучшений."
+    }
+  ]
+}

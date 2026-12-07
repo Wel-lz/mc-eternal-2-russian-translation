@@ -1,0 +1,22 @@
+{
+  "config.inline.category.extras": "Дополнительно",
+  "config.inline.category.matchers": "Сопоставители",
+  "config.inline.extras.chatcap": "Предел масштаба чата",
+  "config.inline.extras.chatcap.desc": "1: [item:diamond_sword] 1.5: [item!diamond_sword] 2: [item+diamond_sword] Не даёт крупным изображениям заслонять чат",
+  "config.inline.extras.createinterop": "Совместимость с механическим табло Create [mod:create]",
+  "config.inline.extras.createinterop.desc": "Разрешить встроенным изображениям работать на механических табло.",
+  "config.inline.extras.modicon": "Значок мода в подсказке предмета",
+  "config.inline.extras.modicon.desc": "Добавляет значки модов рядом с названиями модов в подсказках предметов; обычно их добавляет jei/emi",
+  "matcher.inline.entity.description": "Показывает сущность по её ID типа",
+  "matcher.inline.entity.title": "Сущность",
+  "matcher.inline.entity.title.styled": "Сущность [entity:pig]",
+  "matcher.inline.item.description": "Показывает предмет по его ID",
+  "matcher.inline.item.title": "Предмет",
+  "matcher.inline.item.title.styled": "Предмет [item:writable_book]",
+  "matcher.inline.modicon.description": "Отображает значок мода",
+  "matcher.inline.modicon.title": "Значок мода",
+  "matcher.inline.modicon.title.styled": "Значок мода [mod:inline]",
+  "matcher.inline.playerface.description": "Отображает голову игрока",
+  "matcher.inline.playerface.title": "Голова игрока",
+  "matcher.inline.playerface.title.styled": "Голова игрока [face:MHF_Steve]"
+}

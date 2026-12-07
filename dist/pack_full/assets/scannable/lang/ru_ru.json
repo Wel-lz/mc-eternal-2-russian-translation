@@ -1,0 +1,7 @@
+{
+  "gui.scannable.block_module.list": "Блоки",
+  "gui.scannable.entity_module.list": "Сущности",
+  "item.scannable.chest_module": "Модуль сканера: сундуки",
+  "item.scannable.chest_module.desc": "Обнаруживает блоки-хранилища (например, сундуки, бочки, шалкеровы ящики).",
+  "message.scannable.no_free_slots": "Нет свободных слотов."
+}

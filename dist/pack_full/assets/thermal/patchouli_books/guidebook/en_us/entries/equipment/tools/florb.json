@@ -1,0 +1,17 @@
+{
+  "name": "Florbs",
+  "icon": "thermal:florb",
+  "category": "thermal:tools",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Шарик. Сокращённо от «жидкостный шарик», конечно же. Вмещает одно ведро жидкости. Их можно бросать! Учти, что они удерживают только те жидкости, которые можно разместить в мире."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:florb_8",
+      "title": "Шарик"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # Страница проекта на GitHub Pages: https://wel-lz.github.io/mc-eternal-2-russian-translation/
 title: "Русификатор MC Eternal 2"
 tagline: "перевод сборки на русский язык (Minecraft 1.20.1)"
-description: "Русификатор сборки MC Eternal 2 для Minecraft 1.20.1 (Forge): перевод квестов, достижений, навыков, книг и подсказок на русский язык. Скачать и установить."
+description: "Русификатор сборки MC Eternal 2 для Minecraft 1.20.1 (Forge): перевод квестов, достижений, навыков, книг и подсказок на русский язык. Два варианта: с английскими или с русскими названиями предметов. Скачать и установить."
 lang: ru
 url: "https://wel-lz.github.io"
 baseurl: "/mc-eternal-2-russian-translation"

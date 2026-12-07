@@ -1,0 +1,24 @@
+{
+  "name": "Виджет переименования",
+  "icon": "pneumaticcraft:textures/progwidgets/rename_piece.png",
+  "category": "pneumaticcraft:widget_other",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот виджет переименовывает $(l:tools/drone)дрон/$, как если бы ты нажал на него $(thing)ПКМ/$ с $(item)биркой/$. Имя вводится в подключённом виджете $(l:programming/text)«Текст»/$."
+    },
+    {
+      "type": "text",
+      "title": "Переменные",
+      "text": "Можно также вставить значение $(l:programming/variables)переменной/$, указав в тексте $(thing)${<var_name>}/$, например:$(p)  $(formula)Counter: ${counter}/$$(p)превратится в $(thing)Counter: 1, 2, 3/$, если переменная $(thing)counter/$ была задана как $(thing)x=1,y=2,z=3/$. Здесь можно использовать и $(l:programming/variables#special)специальные/$, и $(l:programming/variables#global)глобальные переменные/$."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/rename_piece.png"
+      ],
+      "text": "$(italic)Как тебя там звали?/$"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "item.mininggadgets.mininggadget_fancy": "Шахтёрский гаджет MK2",
+  "item.mininggadgets.mininggadget_simple": "Шахтёрский гаджет MK1",
+  "item.mininggadgets.upgrade_battery_creative": "Улучшение: творческий аккумулятор",
+  "item.mininggadgets.upgrade_size_2": "Улучшение: 5x5",
+  "item.mininggadgets.upgrade_size_3": "Улучшение: 7x7",
+  "mininggadgets.text.empty_table_helper": "Shift + ЛКМ, чтобы вставить из ваших слотов,\nили перетащите улучшение на этот экран.\n\nЩёлкните по улучшению, чтобы убрать.",
+  "mininggadgets.text.modification_table": "Стол модификаций",
+  "mininggadgets.text.open_gui": "Открыть настройки шахтёрского гаджета",
+  "mininggadgets.tooltip.screen.beam_preview": "Предпросмотр луча",
+  "mininggadgets.tooltip.screen.block_break_style": "Стиль разрушения",
+  "mininggadgets.tooltip.screen.blue": "Синий",
+  "mininggadgets.tooltip.screen.green": "Зелёный",
+  "mininggadgets.tooltip.screen.inner_color": "Цвет внутреннего луча",
+  "mininggadgets.tooltip.screen.outer_color": "Цвет внешнего свечения",
+  "mininggadgets.tooltip.screen.red": "Красный",
+  "mininggadgets.tooltip.screen.sizemode.auto": "Автоматически",
+  "mininggadgets.tooltip.screen.sizemode.normal": "Режим: Стандартный",
+  "mininggadgets.tooltip.screen.sizemode.pathway": "2 вниз (тропинки)",
+  "tooltop.mininggadgets.paver": "Прокладывает путь по мере добычи",
+  "tooltop.mininggadgets.size": "Позволяет добывать с большим радиусом"
+}

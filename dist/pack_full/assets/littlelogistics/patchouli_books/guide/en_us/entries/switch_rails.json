@@ -1,0 +1,23 @@
+{
+  "name": "Стрелочные рельсы",
+  "icon": "littlelogistics:switch_rail",
+  "category": "littlelogistics:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для переключения этим стрелочным рельсам нужен редстоун-сигнал. Хорошо работают с рельсами с датчиком."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Стрелочные рельсы",
+      "recipe": "littlelogistics:switch_rail",
+      "text": "Переключает между прямым и левым/правым направлением."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Т-образный рельс",
+      "recipe": "littlelogistics:tee_junction_rail",
+      "text": "Переключает между левым/правым направлением."
+    }
+  ]
+}

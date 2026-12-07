@@ -1,0 +1,17 @@
+{
+  "brewinandchewin.emi.cant_empty": "Нельзя опустошить имеющуюся жидкость",
+  "brewinandchewin.emi.cooking.time.minutes": "%s мин.",
+  "brewinandchewin.emi.cooler_temperature": "Требуется более низкая температура",
+  "brewinandchewin.emi.incorrect_fluid": "Неподходящая жидкость для создания",
+  "brewinandchewin.emi.warmer_temperature": "Требуется более высокая температура",
+  "emi.category.brewinandchewin.aging": "Выдержка",
+  "emi.category.brewinandchewin.fermenting": "Ферментация",
+  "emi.category.brewinandchewin.pouring": "Налить",
+  "tag.item.brewinandchewin.cheese_wedges": "Ломтики сыра",
+  "tag.item.brewinandchewin.fermented_drinks": "Ферментированные напитки",
+  "tag.item.brewinandchewin.horror_meats": "Жуткое мясо",
+  "tag.item.brewinandchewin.pizza_toppings": "Начинки для пиццы",
+  "tag.item.brewinandchewin.raw_meats": "Сырое мясо",
+  "tag.mob_effect.brewinandchewin.low_priority.hot_cocoa": "Низкий приоритет для горячего какао",
+  "tag.mob_effect.brewinandchewin.low_priority.milk_bottle": "Низкий приоритет для бутылочки молока"
+}

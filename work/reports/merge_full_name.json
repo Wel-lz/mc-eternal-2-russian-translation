@@ -1,0 +1,2295 @@
+{
+  "rejected": [],
+  "warned": [
+    {
+      "id": "n1_00005",
+      "en": "Ad Astra",
+      "ru": "Ad Astra",
+      "warn": [
+        "Latin text left: ['Astra']"
+      ]
+    },
+    {
+      "id": "n1_00006",
+      "en": "Aquamirae",
+      "ru": "Aquamirae",
+      "warn": [
+        "Latin text left: ['Aquamirae']"
+      ]
+    },
+    {
+      "id": "n1_00008",
+      "en": "Cataclysm",
+      "ru": "Cataclysm",
+      "warn": [
+        "Latin text left: ['Cataclysm']"
+      ]
+    },
+    {
+      "id": "n1_00009",
+      "en": "Iron's Spells 'n Spellbooks",
+      "ru": "Iron's Spells 'n Spellbooks",
+      "warn": [
+        "Latin text left: [\"Iron's\", 'Spells', 'Spellbooks']"
+      ]
+    },
+    {
+      "id": "n1_00010",
+      "en": "Jellyfishing",
+      "ru": "Jellyfishing",
+      "warn": [
+        "Latin text left: ['Jellyfishing']"
+      ]
+    },
+    {
+      "id": "n1_00011",
+      "en": "Occultism",
+      "ru": "Occultism",
+      "warn": [
+        "Latin text left: ['Occultism']"
+      ]
+    },
+    {
+      "id": "n1_00013",
+      "en": "Trail&Tales Delight",
+      "ru": "Trail&Tales Delight",
+      "warn": [
+        "Latin text left: ['Trail', 'Tales', 'Delight']"
+      ]
+    },
+    {
+      "id": "n1_00014",
+      "en": "Thermal Series",
+      "ru": "Серия Thermal",
+      "warn": [
+        "Latin text left: ['Thermal']"
+      ]
+    },
+    {
+      "id": "n1_00015",
+      "en": "Ti-69",
+      "ru": "Ti-69",
+      "warn": [
+        "Latin text left: ['Ti-']"
+      ]
+    },
+    {
+      "id": "n1_00020",
+      "en": "Tinkers' Advanced",
+      "ru": "Tinkers' Advanced",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Advanced']"
+      ]
+    },
+    {
+      "id": "n1_00047",
+      "en": "Martian Canyon Creek",
+      "ru": "Каньонный ручей Марса",
+      "warn": [
+        "name not kept verbatim: Martian"
+      ]
+    },
+    {
+      "id": "n1_00048",
+      "en": "Martian Polar Caps",
+      "ru": "Полярные шапки Марса",
+      "warn": [
+        "name not kept verbatim: Martian"
+      ]
+    },
+    {
+      "id": "n1_00049",
+      "en": "Martian Wastelands",
+      "ru": "Марсианские пустоши",
+      "warn": [
+        "name not kept verbatim: Martian"
+      ]
+    },
+    {
+      "id": "n1_00940",
+      "en": "Chipped Diamond Block",
+      "ru": "Щербатый алмазный блок",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00941",
+      "en": "Chipped Emerald Block",
+      "ru": "Щербатый изумрудный блок",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00942",
+      "en": "Chipped Gold Block",
+      "ru": "Щербатый золотой блок",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00943",
+      "en": "Chipped Iron Block",
+      "ru": "Щербатый железный блок",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00944",
+      "en": "Chipped Netherite Block",
+      "ru": "Щербатый незеритовый блок",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00945",
+      "en": "Chipped Stripped Acacia Log",
+      "ru": "Щербатое обтёсанное акациевое бревно",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00946",
+      "en": "Chipped Stripped Birch Log",
+      "ru": "Щербатое обтёсанное берёзовое бревно",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00947",
+      "en": "Chipped Stripped Cherry Log",
+      "ru": "Щербатое обтёсанное вишнёвое бревно",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00948",
+      "en": "Chipped Stripped Crimson Stem",
+      "ru": "Щербатый обтёсанный багровый стебель",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00949",
+      "en": "Chipped Stripped Dark Oak Log",
+      "ru": "Щербатое обтёсанное бревно тёмного дуба",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00950",
+      "en": "Chipped Stripped Jungle Log",
+      "ru": "Щербатое обтёсанное бревно тропического дерева",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00951",
+      "en": "Chipped Stripped Mangrove Log",
+      "ru": "Щербатое обтёсанное мангровое бревно",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00952",
+      "en": "Chipped Stripped Oak Log",
+      "ru": "Щербатое обтёсанное дубовое бревно",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00953",
+      "en": "Chipped Stripped Spruce Log",
+      "ru": "Щербатое обтёсанное еловое бревно",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00954",
+      "en": "Chipped Stripped Warped Stem",
+      "ru": "Щербатый обтёсанный искажённый стебель",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00955",
+      "en": "Chipped Waxed Copper Block",
+      "ru": "Щербатый вощёный медный блок",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00956",
+      "en": "Chipped Waxed Exposed Copper",
+      "ru": "Щербатый вощёный потемневший медный блок",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00957",
+      "en": "Chipped Waxed Oxidized Copper",
+      "ru": "Щербатый вощёный окисленный медный блок",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00958",
+      "en": "Chipped Waxed Weathered Copper",
+      "ru": "Щербатый вощёный состаренный медный блок",
+      "warn": [
+        "name not kept verbatim: Chipped"
+      ]
+    },
+    {
+      "id": "n1_00981",
+      "en": "Chunky Gilded Blackstone",
+      "ru": "Крупный золочёный чернит",
+      "warn": [
+        "name not kept verbatim: Chunky"
+      ]
+    },
+    {
+      "id": "n1_02268",
+      "en": "Etched Amethyst Block Bricks",
+      "ru": "Травлёные кирпичи из аметистового блока",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02269",
+      "en": "Etched Ancient Debris Bricks",
+      "ru": "Травлёные кирпичи из древних обломков",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02270",
+      "en": "Etched Andesite Bricks",
+      "ru": "Травлёные полированные андезитовые кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02271",
+      "en": "Etched Basalt Bricks",
+      "ru": "Травлёные кирпичи из базальта",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02272",
+      "en": "Etched Blackstone Bricks",
+      "ru": "Травлёные чернитовые кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02273",
+      "en": "Etched Blue Ice Bricks",
+      "ru": "Травлёные кирпичи из синего льда",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02274",
+      "en": "Etched Borderless Bricks Bricks",
+      "ru": "Травлёные кирпичи из безбордюрных кирпичей",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02275",
+      "en": "Etched Bricks Bricks",
+      "ru": "Травлёные кирпичи из кирпичей",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02276",
+      "en": "Etched Calcite Bricks",
+      "ru": "Травлёные полированные кальцитовые кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02277",
+      "en": "Etched Clay Bricks",
+      "ru": "Травлёные кирпичи из глины",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02278",
+      "en": "Etched Coal Block Bricks",
+      "ru": "Травлёные кирпичи из блока угля",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02279",
+      "en": "Etched Cobblestone Bricks",
+      "ru": "Травлёные булыжные кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02280",
+      "en": "Etched Crying Obsidian Bricks",
+      "ru": "Травлёные кирпичи из плачущего обсидиана",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02281",
+      "en": "Etched Dark Prismarine Bricks",
+      "ru": "Травлёные кирпичи из тёмного призмарина",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02282",
+      "en": "Etched Deepslate Bricks",
+      "ru": "Травлёные глубинносланцевые кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02283",
+      "en": "Etched Diorite Bricks",
+      "ru": "Травлёные полированные диоритовые кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02284",
+      "en": "Etched Dirt Bricks",
+      "ru": "Травлёные земляные кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02285",
+      "en": "Etched Dripstone Block Bricks",
+      "ru": "Травлёные кирпичи из натёчного камня",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02286",
+      "en": "Etched End Stone Bricks",
+      "ru": "Травлёные эндерняковые кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02287",
+      "en": "Etched Gilded Blackstone Bricks",
+      "ru": "Травлёные кирпичи из золочёного чернита",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02288",
+      "en": "Etched Granite Bricks",
+      "ru": "Травлёные полированные гранитные кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02289",
+      "en": "Etched Ice Bricks",
+      "ru": "Травлёные кирпичи из льда",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02290",
+      "en": "Etched Lapis Block Bricks",
+      "ru": "Травлёные кирпичи из лазуритового блока",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02291",
+      "en": "Etched Lodestone Bricks",
+      "ru": "Травлёные кирпичи из магнетита",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02292",
+      "en": "Etched Magma Block Bricks",
+      "ru": "Травлёные кирпичи из магмы",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02293",
+      "en": "Etched Mossy Cobblestone Bricks",
+      "ru": "Травлёные замшелые булыжные кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02294",
+      "en": "Etched Mossy Stone Bricks Bricks",
+      "ru": "Травлёные кирпичи из замшелого каменного кирпича",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02295",
+      "en": "Etched Mud Bricks",
+      "ru": "Травлёные саманные кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02296",
+      "en": "Etched Mud Bricks Bricks",
+      "ru": "Травлёные кирпичи из саманного кирпича",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02297",
+      "en": "Etched Nether Bricks Bricks",
+      "ru": "Травлёные кирпичи из незерского кирпича",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02298",
+      "en": "Etched Netherrack Bricks",
+      "ru": "Травлёные незераковые кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02299",
+      "en": "Etched Obsidian Bricks",
+      "ru": "Травлёные обсидиановые кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02300",
+      "en": "Etched Packed Ice Bricks",
+      "ru": "Травлёные кирпичи из плотного льда",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02301",
+      "en": "Etched Packed Mud Bricks",
+      "ru": "Травлёные кирпичи из плотной грязи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02302",
+      "en": "Etched Prismarine Bricks",
+      "ru": "Травлёные призмариновые кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02303",
+      "en": "Etched Purpur Block Bricks",
+      "ru": "Травлёные кирпичи из пурпурного блока",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02304",
+      "en": "Etched Quartz Block Bricks",
+      "ru": "Травлёные кирпичи из кварцевого блока",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02305",
+      "en": "Etched Raw Copper Block Bricks",
+      "ru": "Травлёные кирпичи из блока необработанной меди",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02306",
+      "en": "Etched Raw Gold Block Bricks",
+      "ru": "Травлёные кирпичи из блока необработанного золота",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02307",
+      "en": "Etched Raw Iron Block Bricks",
+      "ru": "Травлёные кирпичи из блока необработанного железа",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02308",
+      "en": "Etched Red Nether Bricks Bricks",
+      "ru": "Травлёные кирпичи из красного незерского кирпича",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02309",
+      "en": "Etched Red Sandstone Bricks",
+      "ru": "Травлёные кирпичи из красного песчаника",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02310",
+      "en": "Etched Redstone Block Bricks",
+      "ru": "Травлёные кирпичи из блока редстоуна",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02311",
+      "en": "Etched Sandstone Bricks",
+      "ru": "Травлёные кирпичи из песчаника",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02312",
+      "en": "Etched Smooth Stone Bricks",
+      "ru": "Травлёные кирпичи из гладкого камня",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02313",
+      "en": "Etched Snow Block Bricks",
+      "ru": "Травлёные кирпичи из блока снега",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02314",
+      "en": "Etched Stone Bricks",
+      "ru": "Травлёные каменные кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_02315",
+      "en": "Etched Tuff Bricks",
+      "ru": "Травлёные полированные туфовые кирпичи",
+      "warn": [
+        "name not kept verbatim: Etched"
+      ]
+    },
+    {
+      "id": "n1_03923",
+      "en": "Owo Carved Pumpkin",
+      "ru": "Вырезанная тыква с лицом OwO",
+      "warn": [
+        "Latin text left: ['OwO']"
+      ]
+    },
+    {
+      "id": "n1_03924",
+      "en": "Owo Jack O Lantern",
+      "ru": "Светильник Джека с лицом OwO",
+      "warn": [
+        "Latin text left: ['OwO']"
+      ]
+    },
+    {
+      "id": "n1_07294",
+      "en": "§aKrakenKru §rPlushie",
+      "ru": "§aKrakenKru §rИгрушка",
+      "warn": [
+        "Latin text left: ['KrakenKru']"
+      ]
+    },
+    {
+      "id": "n1_07295",
+      "en": "§aNightHeron §rPlushie",
+      "ru": "§aNightHeron §rИгрушка",
+      "warn": [
+        "Latin text left: ['NightHeron']"
+      ]
+    },
+    {
+      "id": "n1_07296",
+      "en": "§6The D6 §rPlushie",
+      "ru": "§6The D6 §rИгрушка",
+      "warn": [
+        "Latin text left: ['The']"
+      ]
+    },
+    {
+      "id": "n1_07297",
+      "en": "§aSPDish §rPlushie",
+      "ru": "§aSPDish §rИгрушка",
+      "warn": [
+        "Latin text left: ['SPDish']"
+      ]
+    },
+    {
+      "id": "n1_07298",
+      "en": "§aCona1r §rPlushie",
+      "ru": "§aCona1r §rИгрушка",
+      "warn": [
+        "Latin text left: ['Cona']"
+      ]
+    },
+    {
+      "id": "n1_07299",
+      "en": "§6Pantman687 §rPlushie",
+      "ru": "§6Pantman687 §rИгрушка",
+      "warn": [
+        "Latin text left: ['Pantman']"
+      ]
+    },
+    {
+      "id": "n1_07303",
+      "en": "Statue of §aNedeak",
+      "ru": "Статуэтка §aNedeak",
+      "warn": [
+        "Latin text left: ['Nedeak']"
+      ]
+    },
+    {
+      "id": "n1_07304",
+      "en": "Statue of §aMrdrewlego",
+      "ru": "Статуэтка §aMrdrewlego",
+      "warn": [
+        "Latin text left: ['Mrdrewlego']"
+      ]
+    },
+    {
+      "id": "n1_07305",
+      "en": "Statue of §aCodatower",
+      "ru": "Статуэтка §aCodatower",
+      "warn": [
+        "Latin text left: ['Codatower']"
+      ]
+    },
+    {
+      "id": "n1_07307",
+      "en": "Statue of §aKrakenKru",
+      "ru": "Статуэтка §aKrakenKru",
+      "warn": [
+        "Latin text left: ['KrakenKru']"
+      ]
+    },
+    {
+      "id": "n1_07308",
+      "en": "Statue of §aNightHeron",
+      "ru": "Статуэтка §aNightHeron",
+      "warn": [
+        "Latin text left: ['NightHeron']"
+      ]
+    },
+    {
+      "id": "n1_07309",
+      "en": "Statue of §aSPDish",
+      "ru": "Статуэтка §aSPDish",
+      "warn": [
+        "Latin text left: ['SPDish']"
+      ]
+    },
+    {
+      "id": "n1_07310",
+      "en": "Statue of §aCona1r",
+      "ru": "Статуэтка §aCona1r",
+      "warn": [
+        "Latin text left: ['Cona']"
+      ]
+    },
+    {
+      "id": "n1_07709",
+      "en": "Patreon Statue",
+      "ru": "Статуэтка Patreon",
+      "warn": [
+        "Latin text left: ['Patreon']"
+      ]
+    },
+    {
+      "id": "n1_07710",
+      "en": "Patreon Transmog Table",
+      "ru": "Стол трансмогрификации Patreon",
+      "warn": [
+        "Latin text left: ['Patreon']",
+        "name not kept verbatim: Transmog"
+      ]
+    },
+    {
+      "id": "n1_07919",
+      "en": "Aspen Platform",
+      "ru": "Платформа из осины",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_07990",
+      "en": "Baobab Platform",
+      "ru": "Платформа из баобаба",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08067",
+      "en": "Blue Enchanted Platform",
+      "ru": "Платформа из зачарованной голубой древесины",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08146",
+      "en": "Cika Platform",
+      "ru": "Платформа из цики",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08209",
+      "en": "Cypress Platform",
+      "ru": "Платформа из кипариса",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08285",
+      "en": "Ebony Platform",
+      "ru": "Платформа из эбена",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08348",
+      "en": "Fir Platform",
+      "ru": "Платформа из пихты",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08410",
+      "en": "Florus Platform",
+      "ru": "Платформа из флоруса",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08480",
+      "en": "Green Enchanted Platform",
+      "ru": "Платформа из зачарованной зелёной древесины",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08543",
+      "en": "Holly Platform",
+      "ru": "Платформа из падуба",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08606",
+      "en": "Ironwood Platform",
+      "ru": "Платформа из железного дерева",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08669",
+      "en": "Jacaranda Platform",
+      "ru": "Платформа из жакаранды",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08732",
+      "en": "Mahogany Platform",
+      "ru": "Платформа из махагони",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08795",
+      "en": "Maple Platform",
+      "ru": "Платформа из клёна",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08869",
+      "en": "Palm Platform",
+      "ru": "Платформа из пальмы",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_08932",
+      "en": "Pine Platform",
+      "ru": "Платформа из сосны",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_09029",
+      "en": "Rainbow Eucalyptus Platform",
+      "ru": "Платформа из радужного эвкалипта",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_09109",
+      "en": "Redwood Platform",
+      "ru": "Платформа из секвойи",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_09195",
+      "en": "Sakura Platform",
+      "ru": "Платформа из сакуры",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_09258",
+      "en": "Skyris Platform",
+      "ru": "Платформа из скайриса",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_10041",
+      "en": "White Mangrove Platform",
+      "ru": "Платформа из белого мангра",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_10118",
+      "en": "Willow Platform",
+      "ru": "Платформа из ивы",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_10194",
+      "en": "Witch Hazel Platform",
+      "ru": "Платформа из гамамелиса",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_10260",
+      "en": "Zelkova Platform",
+      "ru": "Платформа из дзельквы",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_10562",
+      "en": "Rat Quarry Platform",
+      "ru": "Платформа крысиного карьера",
+      "warn": [
+        "name not kept verbatim: Platform"
+      ]
+    },
+    {
+      "id": "n1_10584",
+      "en": "Limited %s%sBarrel III",
+      "ru": "Ограниченная %s%sбочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "n1_10588",
+      "en": "Limited %s%sCopper Barrel III",
+      "ru": "Ограниченная %s%sмедная бочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "n1_10592",
+      "en": "Limited %s%sDiamond Barrel III",
+      "ru": "Ограниченная %s%sалмазная бочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "n1_10596",
+      "en": "Limited %s%sGold Barrel III",
+      "ru": "Ограниченная %s%sзолотая бочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "n1_10600",
+      "en": "Limited %s%sIron Barrel III",
+      "ru": "Ограниченная %s%sжелезная бочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "n1_10604",
+      "en": "Limited %s%sNetherite Barrel III",
+      "ru": "Ограниченная %s%sнезеритовая бочка III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "n1_10758",
+      "en": "XIII",
+      "ru": "XIII",
+      "warn": [
+        "Latin text left: ['XIII']"
+      ]
+    },
+    {
+      "id": "n1_10759",
+      "en": "XVI",
+      "ru": "XVI",
+      "warn": [
+        "Latin text left: ['XVI']"
+      ]
+    },
+    {
+      "id": "n1_10761",
+      "en": "Colorful Hearts",
+      "ru": "Colorful Hearts",
+      "warn": [
+        "Latin text left: ['Colorful', 'Hearts']"
+      ]
+    },
+    {
+      "id": "n1_10762",
+      "en": "Combat Roll",
+      "ru": "Combat Roll",
+      "warn": [
+        "Latin text left: ['Combat', 'Roll']"
+      ]
+    },
+    {
+      "id": "n1_10763",
+      "en": "Mekanism",
+      "ru": "Mekanism",
+      "warn": [
+        "Latin text left: ['Mekanism']"
+      ]
+    },
+    {
+      "id": "n1_10764",
+      "en": "BetterF3",
+      "ru": "BetterF3",
+      "warn": [
+        "Latin text left: ['BetterF']"
+      ]
+    },
+    {
+      "id": "n1_10765",
+      "en": "Comfortable Campfires",
+      "ru": "Comfortable Campfires",
+      "warn": [
+        "Latin text left: ['Comfortable', 'Campfires']"
+      ]
+    },
+    {
+      "id": "n1_10766",
+      "en": "Default Options",
+      "ru": "Default Options",
+      "warn": [
+        "Latin text left: ['Default', 'Options']"
+      ]
+    },
+    {
+      "id": "n1_10767",
+      "en": "Inline",
+      "ru": "Inline",
+      "warn": [
+        "Latin text left: ['Inline']"
+      ]
+    },
+    {
+      "id": "n1_10768",
+      "en": "Balm",
+      "ru": "Balm",
+      "warn": [
+        "Latin text left: ['Balm']"
+      ]
+    },
+    {
+      "id": "n1_10769",
+      "en": "Storage Drawers",
+      "ru": "Storage Drawers",
+      "warn": [
+        "Latin text left: ['Storage', 'Drawers']"
+      ]
+    },
+    {
+      "id": "n1_10770",
+      "en": "HT's TreeChop",
+      "ru": "HT's TreeChop",
+      "warn": [
+        "Latin text left: [\"HT's\", 'TreeChop']"
+      ]
+    },
+    {
+      "id": "n1_10779",
+      "en": "Crash Utilities",
+      "ru": "Crash Utilities",
+      "warn": [
+        "Latin text left: ['Crash', 'Utilities']"
+      ]
+    },
+    {
+      "id": "n1_10785",
+      "en": "aleki's Nifty Ships",
+      "ru": "Хитрые корабли aleki",
+      "warn": [
+        "Latin text left: ['aleki']"
+      ]
+    },
+    {
+      "id": "n1_10788",
+      "en": "MC Eternal 2 Library",
+      "ru": "Библиотека MC Eternal 2",
+      "warn": [
+        "Latin text left: ['Eternal']"
+      ]
+    },
+    {
+      "id": "n1_10842",
+      "en": "IPS Software",
+      "ru": "ПО IPS",
+      "warn": [
+        "Latin text left: ['IPS']"
+      ]
+    },
+    {
+      "id": "n1_10910",
+      "en": "III",
+      "ru": "III",
+      "warn": [
+        "Latin text left: ['III']"
+      ]
+    },
+    {
+      "id": "n1_10913",
+      "en": "VII",
+      "ru": "VII",
+      "warn": [
+        "Latin text left: ['VII']"
+      ]
+    },
+    {
+      "id": "n1_10914",
+      "en": "VIII",
+      "ru": "VIII",
+      "warn": [
+        "Latin text left: ['VIII']"
+      ]
+    },
+    {
+      "id": "n1_10916",
+      "en": "XXXI",
+      "ru": "XXXI",
+      "warn": [
+        "Latin text left: ['XXXI']"
+      ]
+    },
+    {
+      "id": "n1_10918",
+      "en": "Mowzie's Mobs",
+      "ru": "Mowzie's Mobs",
+      "warn": [
+        "Latin text left: [\"Mowzie's\", 'Mobs']"
+      ]
+    },
+    {
+      "id": "n1_11025",
+      "en": "Luggage",
+      "ru": "Luggage",
+      "warn": [
+        "Latin text left: ['Luggage']"
+      ]
+    },
+    {
+      "id": "n1_11072",
+      "en": "SipsCo. Employee",
+      "ru": "Сотрудник SipsCo.",
+      "warn": [
+        "Latin text left: ['SipsCo']"
+      ]
+    },
+    {
+      "id": "n1_11177",
+      "en": "Farmer's Respite",
+      "ru": "Farmer's Respite",
+      "warn": [
+        "Latin text left: [\"Farmer's\", 'Respite']"
+      ]
+    },
+    {
+      "id": "n1_11264",
+      "en": "FTB Chunks",
+      "ru": "FTB Chunks",
+      "warn": [
+        "Latin text left: ['FTB', 'Chunks']"
+      ]
+    },
+    {
+      "id": "n1_11265",
+      "en": "JEI",
+      "ru": "JEI",
+      "warn": [
+        "Latin text left: ['JEI']"
+      ]
+    },
+    {
+      "id": "n1_11267",
+      "en": "&7Ars Nouveau",
+      "ru": "&7Ars Nouveau",
+      "warn": [
+        "Latin text left: ['Ars', 'Nouveau']"
+      ]
+    },
+    {
+      "id": "n1_11268",
+      "en": "&7Hexcasting",
+      "ru": "&7Hexcasting",
+      "warn": [
+        "Latin text left: ['Hexcasting']"
+      ]
+    },
+    {
+      "id": "n1_11270",
+      "en": "&7Botania",
+      "ru": "&7Botania",
+      "warn": [
+        "Latin text left: ['Botania']"
+      ]
+    },
+    {
+      "id": "n1_11271",
+      "en": "&7Complicated Bees",
+      "ru": "&7Complicated Bees",
+      "warn": [
+        "Latin text left: ['Complicated', 'Bees']"
+      ]
+    },
+    {
+      "id": "n1_11272",
+      "en": "&7Create",
+      "ru": "&7Create",
+      "warn": [
+        "Latin text left: ['Create']"
+      ]
+    },
+    {
+      "id": "n1_11273",
+      "en": "&7Applied Energistics 2",
+      "ru": "&7Applied Energistics 2",
+      "warn": [
+        "Latin text left: ['Applied', 'Energistics']"
+      ]
+    },
+    {
+      "id": "n1_11275",
+      "en": "&7Little Logistics",
+      "ru": "&7Little Logistics",
+      "warn": [
+        "Latin text left: ['Little', 'Logistics']"
+      ]
+    },
+    {
+      "id": "n1_11306",
+      "en": "&7Occultism",
+      "ru": "&7Occultism",
+      "warn": [
+        "Latin text left: ['Occultism']"
+      ]
+    },
+    {
+      "id": "n1_11309",
+      "en": "Applied Energistics 2",
+      "ru": "Applied Energistics 2",
+      "warn": [
+        "Latin text left: ['Applied', 'Energistics']"
+      ]
+    },
+    {
+      "id": "n1_11311",
+      "en": "Hex Casting",
+      "ru": "Hex Casting",
+      "warn": [
+        "Latin text left: ['Hex', 'Casting']"
+      ]
+    },
+    {
+      "id": "n1_11312",
+      "en": "Integrated Dungeons and Structures",
+      "ru": "Integrated Dungeons and Structures",
+      "warn": [
+        "Latin text left: ['Integrated', 'Dungeons', 'and', 'Structures']"
+      ]
+    },
+    {
+      "id": "n1_11314",
+      "en": "Integrated Villages",
+      "ru": "Integrated Villages",
+      "warn": [
+        "Latin text left: ['Integrated', 'Villages']"
+      ]
+    },
+    {
+      "id": "n1_11315",
+      "en": "TI-69",
+      "ru": "TI-69",
+      "warn": [
+        "Latin text left: ['TI-']"
+      ]
+    },
+    {
+      "id": "n1_11681",
+      "en": "Redstone XNOR Filter",
+      "ru": "Редстоунный фильтр «XNOR»",
+      "warn": [
+        "Latin text left: ['XNOR']"
+      ]
+    },
+    {
+      "id": "n1_11682",
+      "en": "Redstone XOR Filter",
+      "ru": "Редстоунный фильтр «XOR»",
+      "warn": [
+        "Latin text left: ['XOR']"
+      ]
+    },
+    {
+      "id": "n1_11683",
+      "en": "Refined Storage Conduit",
+      "ru": "Проводник Refined Storage",
+      "warn": [
+        "Latin text left: ['Refined', 'Storage']"
+      ]
+    },
+    {
+      "id": "n1_11781",
+      "en": "Hexcasting",
+      "ru": "Hexcasting",
+      "warn": [
+        "Latin text left: ['Hexcasting']"
+      ]
+    },
+    {
+      "id": "n1_11799",
+      "en": "Apple AirPods",
+      "ru": "Яблочные AirPods",
+      "warn": [
+        "Latin text left: ['AirPods']"
+      ]
+    },
+    {
+      "id": "n1_11800",
+      "en": "Weezer",
+      "ru": "Weezer",
+      "warn": [
+        "Latin text left: ['Weezer']"
+      ]
+    },
+    {
+      "id": "n1_12013",
+      "en": "MC Eternal 2 For Dummies!",
+      "ru": "MC Eternal 2 для чайников!",
+      "warn": [
+        "Latin text left: ['Eternal']"
+      ]
+    },
+    {
+      "id": "n1_12195",
+      "en": "Patchouli",
+      "ru": "Patchouli",
+      "warn": [
+        "Latin text left: ['Patchouli']"
+      ]
+    },
+    {
+      "id": "n1_12233",
+      "en": "The Scan Tool's anchor position is outside the scanned area! Please move it using shift + right-click!",
+      "ru": "Позиция якоря инструмента сканирования находится за пределами сканируемой области! Переместите её с помощью Shift + ПКМ!",
+      "warn": [
+        "Latin text left: ['Shift']"
+      ]
+    },
+    {
+      "id": "n1_12238",
+      "en": "SCAN_%s",
+      "ru": "SCAN_%s",
+      "warn": [
+        "Latin text left: ['SCAN']"
+      ]
+    },
+    {
+      "id": "n1_12754",
+      "en": "AE2 Insert Export Card",
+      "ru": "AE2 Insert Export Card",
+      "warn": [
+        "Latin text left: ['Insert', 'Export', 'Card']"
+      ]
+    },
+    {
+      "id": "n1_12755",
+      "en": "Alex's Caves",
+      "ru": "Alex's Caves",
+      "warn": [
+        "Latin text left: [\"Alex's\", 'Caves']"
+      ]
+    },
+    {
+      "id": "n1_12756",
+      "en": "Archer's Paradox",
+      "ru": "Archer's Paradox",
+      "warn": [
+        "Latin text left: [\"Archer's\", 'Paradox']"
+      ]
+    },
+    {
+      "id": "n1_12757",
+      "en": "Ars Creo",
+      "ru": "Ars Creo",
+      "warn": [
+        "Latin text left: ['Ars', 'Creo']"
+      ]
+    },
+    {
+      "id": "n1_12758",
+      "en": "Ars Elemental",
+      "ru": "Ars Elemental",
+      "warn": [
+        "Latin text left: ['Ars', 'Elemental']"
+      ]
+    },
+    {
+      "id": "n1_12759",
+      "en": "Ars Nouveau's Flavors & Delight",
+      "ru": "Ars Nouveau's Flavors & Delight",
+      "warn": [
+        "Latin text left: ['Ars', \"Nouveau's\", 'Flavors', 'Delight']"
+      ]
+    },
+    {
+      "id": "n1_12760",
+      "en": "Better Archeology",
+      "ru": "Better Archeology",
+      "warn": [
+        "Latin text left: ['Better', 'Archeology']"
+      ]
+    },
+    {
+      "id": "n1_12761",
+      "en": "Biomes We've Gone",
+      "ru": "Biomes We've Gone",
+      "warn": [
+        "Latin text left: ['Biomes', \"We've\", 'Gone']"
+      ]
+    },
+    {
+      "id": "n1_12762",
+      "en": "Botania",
+      "ru": "Botania",
+      "warn": [
+        "Latin text left: ['Botania']"
+      ]
+    },
+    {
+      "id": "n1_12763",
+      "en": "Bountiful",
+      "ru": "Bountiful",
+      "warn": [
+        "Latin text left: ['Bountiful']"
+      ]
+    },
+    {
+      "id": "n1_12764",
+      "en": "Charging Gadgets",
+      "ru": "Charging Gadgets",
+      "warn": [
+        "Latin text left: ['Charging', 'Gadgets']"
+      ]
+    },
+    {
+      "id": "n1_12765",
+      "en": "Chipped",
+      "ru": "Chipped",
+      "warn": [
+        "Latin text left: ['Chipped']"
+      ]
+    },
+    {
+      "id": "n1_12766",
+      "en": "Comforts",
+      "ru": "Comforts",
+      "warn": [
+        "Latin text left: ['Comforts']"
+      ]
+    },
+    {
+      "id": "n1_12767",
+      "en": "Compressed Creativity",
+      "ru": "Compressed Creativity",
+      "warn": [
+        "Latin text left: ['Compressed', 'Creativity']"
+      ]
+    },
+    {
+      "id": "n1_12768",
+      "en": "Construct's Casting",
+      "ru": "Construct's Casting",
+      "warn": [
+        "Latin text left: [\"Construct's\", 'Casting']"
+      ]
+    },
+    {
+      "id": "n1_12769",
+      "en": "Create: Radars",
+      "ru": "Create: Radars",
+      "warn": [
+        "Latin text left: ['Create', 'Radars']"
+      ]
+    },
+    {
+      "id": "n1_12770",
+      "en": "Create Big Cannons",
+      "ru": "Create Big Cannons",
+      "warn": [
+        "Latin text left: ['Create', 'Big', 'Cannons']"
+      ]
+    },
+    {
+      "id": "n1_12771",
+      "en": "Create Railways Navigator",
+      "ru": "Create Railways: Навигатор",
+      "warn": [
+        "Latin text left: ['Create', 'Railways']"
+      ]
+    },
+    {
+      "id": "n1_12789",
+      "en": "End Remastered",
+      "ru": "End Remastered",
+      "warn": [
+        "Latin text left: ['End', 'Remastered']"
+      ]
+    },
+    {
+      "id": "n1_12790",
+      "en": "Fairy Lights",
+      "ru": "Fairy Lights",
+      "warn": [
+        "Latin text left: ['Fairy', 'Lights']"
+      ]
+    },
+    {
+      "id": "n1_12791",
+      "en": "Farming for Blockheads",
+      "ru": "Farming for Blockheads",
+      "warn": [
+        "Latin text left: ['Farming', 'for', 'Blockheads']"
+      ]
+    },
+    {
+      "id": "n1_12792",
+      "en": "Flux Networks",
+      "ru": "Flux Networks",
+      "warn": [
+        "Latin text left: ['Flux', 'Networks']"
+      ]
+    },
+    {
+      "id": "n1_12793",
+      "en": "Geckolib Examples",
+      "ru": "Geckolib Examples",
+      "warn": [
+        "Latin text left: ['Geckolib', 'Examples']"
+      ]
+    },
+    {
+      "id": "n1_12794",
+      "en": "Goety",
+      "ru": "Goety",
+      "warn": [
+        "Latin text left: ['Goety']"
+      ]
+    },
+    {
+      "id": "n1_12795",
+      "en": "Goety Cataclysm",
+      "ru": "Goety Cataclysm",
+      "warn": [
+        "Latin text left: ['Cataclysm']"
+      ]
+    },
+    {
+      "id": "n1_12797",
+      "en": "Create: Interiors",
+      "ru": "Create: Interiors",
+      "warn": [
+        "Latin text left: ['Create', 'Interiors']"
+      ]
+    },
+    {
+      "id": "n1_12798",
+      "en": "Iron's Arms 'n Artifice",
+      "ru": "Iron's Arms 'n Artifice",
+      "warn": [
+        "Latin text left: [\"Iron's\", 'Arms', 'Artifice']"
+      ]
+    },
+    {
+      "id": "n1_12799",
+      "en": "Item Filters",
+      "ru": "Item Filters",
+      "warn": [
+        "Latin text left: ['Item', 'Filters']"
+      ]
+    },
+    {
+      "id": "n1_12802",
+      "en": "Majrusz's Progressive Difficulty",
+      "ru": "Majrusz's Progressive Difficulty",
+      "warn": [
+        "Latin text left: [\"Majrusz's\", 'Progressive', 'Difficulty']"
+      ]
+    },
+    {
+      "id": "n1_12803",
+      "en": "Macaw's Lights and Lamps",
+      "ru": "Macaw's Lights and Lamps",
+      "warn": [
+        "Latin text left: [\"Macaw's\", 'Lights', 'and', 'Lamps']"
+      ]
+    },
+    {
+      "id": "n1_12804",
+      "en": "Macaw's Roofs",
+      "ru": "Macaw's Roofs",
+      "warn": [
+        "Latin text left: [\"Macaw's\", 'Roofs']"
+      ]
+    },
+    {
+      "id": "n1_12805",
+      "en": "Macaw's Trapdoors",
+      "ru": "Macaw's Trapdoors",
+      "warn": [
+        "Latin text left: [\"Macaw's\", 'Trapdoors']"
+      ]
+    },
+    {
+      "id": "n1_12806",
+      "en": "Macaw's Windows",
+      "ru": "Macaw's Windows",
+      "warn": [
+        "Latin text left: [\"Macaw's\", 'Windows']"
+      ]
+    },
+    {
+      "id": "n1_12807",
+      "en": "ME Requester",
+      "ru": "ME Requester",
+      "warn": [
+        "Latin text left: ['Requester']"
+      ]
+    },
+    {
+      "id": "n1_12808",
+      "en": "Mighty Mail",
+      "ru": "Mighty Mail",
+      "warn": [
+        "Latin text left: ['Mighty', 'Mail']"
+      ]
+    },
+    {
+      "id": "n1_12809",
+      "en": "MineColonies",
+      "ru": "MineColonies",
+      "warn": [
+        "Latin text left: ['MineColonies']"
+      ]
+    },
+    {
+      "id": "n1_12810",
+      "en": "Miner's Delight",
+      "ru": "Miner's Delight",
+      "warn": [
+        "Latin text left: [\"Miner's\", 'Delight']"
+      ]
+    },
+    {
+      "id": "n1_12811",
+      "en": "Mining Gadgets",
+      "ru": "Mining Gadgets",
+      "warn": [
+        "Latin text left: ['Mining', 'Gadgets']"
+      ]
+    },
+    {
+      "id": "n1_12812",
+      "en": "Mob Grinding Utils",
+      "ru": "Mob Grinding Utils",
+      "warn": [
+        "Latin text left: ['Mob', 'Grinding', 'Utils']"
+      ]
+    },
+    {
+      "id": "n1_12813",
+      "en": "Create: Gunsmithing",
+      "ru": "Create: Gunsmithing",
+      "warn": [
+        "Latin text left: ['Create', 'Gunsmithing']"
+      ]
+    },
+    {
+      "id": "n1_12814",
+      "en": "Mutant Monsters",
+      "ru": "Mutant Monsters",
+      "warn": [
+        "Latin text left: ['Mutant', 'Monsters']"
+      ]
+    },
+    {
+      "id": "n1_12815",
+      "en": "Jaden's Nether Expansion",
+      "ru": "Расширение Незера от Jaden",
+      "warn": [
+        "Latin text left: ['Jaden']"
+      ]
+    },
+    {
+      "id": "n1_12816",
+      "en": "Ocean's Delight",
+      "ru": "Ocean's Delight",
+      "warn": [
+        "Latin text left: [\"Ocean's\", 'Delight']"
+      ]
+    },
+    {
+      "id": "n1_12817",
+      "en": "Ribbits",
+      "ru": "Ribbits",
+      "warn": [
+        "Latin text left: ['Ribbits']"
+      ]
+    },
+    {
+      "id": "n1_12818",
+      "en": "Runelic",
+      "ru": "Runelic",
+      "warn": [
+        "Latin text left: ['Runelic']"
+      ]
+    },
+    {
+      "id": "n1_12819",
+      "en": "Scannable",
+      "ru": "Scannable",
+      "warn": [
+        "Latin text left: ['Scannable']"
+      ]
+    },
+    {
+      "id": "n1_12820",
+      "en": "Sophisticated Backpacks",
+      "ru": "Sophisticated Backpacks",
+      "warn": [
+        "Latin text left: ['Sophisticated', 'Backpacks']"
+      ]
+    },
+    {
+      "id": "n1_12821",
+      "en": "Sophisticated Storage",
+      "ru": "Sophisticated Storage",
+      "warn": [
+        "Latin text left: ['Sophisticated', 'Storage']"
+      ]
+    },
+    {
+      "id": "n1_12822",
+      "en": "Stardew Fishing",
+      "ru": "Рыбалка Stardew",
+      "warn": [
+        "Latin text left: ['Stardew']"
+      ]
+    },
+    {
+      "id": "n1_12823",
+      "en": "Supplementaries",
+      "ru": "Supplementaries",
+      "warn": [
+        "Latin text left: ['Supplementaries']"
+      ]
+    },
+    {
+      "id": "n1_12824",
+      "en": "Table Top Craft",
+      "ru": "Table Top Craft",
+      "warn": [
+        "Latin text left: ['Table', 'Top', 'Craft']"
+      ]
+    },
+    {
+      "id": "n1_12825",
+      "en": "Tinkers' Integrations Items",
+      "ru": "Tinkers' Integrations: предметы",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Integrations']"
+      ]
+    },
+    {
+      "id": "n1_12826",
+      "en": "Tinkers' Integrations Tools",
+      "ru": "Tinkers' Integrations: инструменты",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Integrations']"
+      ]
+    },
+    {
+      "id": "n1_12827",
+      "en": "Tinkers' Integrations World",
+      "ru": "Tinkers' Integrations: мир",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Integrations']"
+      ]
+    },
+    {
+      "id": "n1_12828",
+      "en": "Tinkers' Compatibility",
+      "ru": "Tinkers' Compatibility",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Compatibility']"
+      ]
+    },
+    {
+      "id": "n1_12835",
+      "en": "Tinkers' Katanas",
+      "ru": "Tinkers' Katanas",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Katanas']"
+      ]
+    },
+    {
+      "id": "n1_12836",
+      "en": "Tinker's Jewelry",
+      "ru": "Tinker's Jewelry",
+      "warn": [
+        "Latin text left: [\"Tinker's\", 'Jewelry']"
+      ]
+    },
+    {
+      "id": "n1_12837",
+      "en": "Vampire's Delight",
+      "ru": "Vampire's Delight",
+      "warn": [
+        "Latin text left: [\"Vampire's\", 'Delight']"
+      ]
+    },
+    {
+      "id": "n1_12838",
+      "en": "Vampires Need Umbrellas",
+      "ru": "Vampires Need Umbrellas",
+      "warn": [
+        "Latin text left: ['Vampires', 'Need', 'Umbrellas']"
+      ]
+    },
+    {
+      "id": "n1_12839",
+      "en": "Vampiric Ageing",
+      "ru": "Vampiric Ageing",
+      "warn": [
+        "Latin text left: ['Vampiric', 'Ageing']"
+      ]
+    },
+    {
+      "id": "n1_12841",
+      "en": "Waystones",
+      "ru": "Waystones",
+      "warn": [
+        "Latin text left: ['Waystones']"
+      ]
+    },
+    {
+      "id": "n1_12844",
+      "en": "McJtyLib",
+      "ru": "McJtyLib",
+      "warn": [
+        "Latin text left: ['McJtyLib']"
+      ]
+    },
+    {
+      "id": "n1_12845",
+      "en": "Stow stack in hand into ME System",
+      "ru": "Убрать стопку из руки в ME-систему",
+      "warn": [
+        "Latin text left: ['ME-']"
+      ]
+    },
+    {
+      "id": "n1_12847",
+      "en": "Building Gadgets 2",
+      "ru": "Building Gadgets 2",
+      "warn": [
+        "Latin text left: ['Building', 'Gadgets']"
+      ]
+    },
+    {
+      "id": "n1_12848",
+      "en": "Cataclysm Key Category",
+      "ru": "Клавиши Cataclysm",
+      "warn": [
+        "Latin text left: ['Cataclysm']"
+      ]
+    },
+    {
+      "id": "n1_12849",
+      "en": "Clockwork",
+      "ru": "Clockwork",
+      "warn": [
+        "Latin text left: ['Clockwork']"
+      ]
+    },
+    {
+      "id": "n1_12850",
+      "en": "Configured",
+      "ru": "Configured",
+      "warn": [
+        "Latin text left: ['Configured']"
+      ]
+    },
+    {
+      "id": "n1_12851",
+      "en": "Crafting Tweaks",
+      "ru": "Crafting Tweaks",
+      "warn": [
+        "Latin text left: ['Crafting', 'Tweaks']"
+      ]
+    },
+    {
+      "id": "n1_12852",
+      "en": "Crust",
+      "ru": "Crust",
+      "warn": [
+        "Latin text left: ['Crust']"
+      ]
+    },
+    {
+      "id": "n1_12853",
+      "en": "Dank Storage",
+      "ru": "Dank Storage",
+      "warn": [
+        "Latin text left: ['Dank', 'Storage']"
+      ]
+    },
+    {
+      "id": "n1_12855",
+      "en": "FTB Teams",
+      "ru": "FTB Teams",
+      "warn": [
+        "Latin text left: ['FTB', 'Teams']"
+      ]
+    },
+    {
+      "id": "n1_12856",
+      "en": "GTBC's SpellLib/API",
+      "ru": "GTBC's SpellLib/API",
+      "warn": [
+        "Latin text left: ['API']"
+      ]
+    },
+    {
+      "id": "n1_12857",
+      "en": "Create Jetpack",
+      "ru": "Create: реактивный ранец",
+      "warn": [
+        "Latin text left: ['Create']"
+      ]
+    },
+    {
+      "id": "n1_12858",
+      "en": "Placebo",
+      "ru": "Placebo",
+      "warn": [
+        "Latin text left: ['Placebo']"
+      ]
+    },
+    {
+      "id": "n1_12859",
+      "en": "Sophisticated Tab",
+      "ru": "Sophisticated Tab",
+      "warn": [
+        "Latin text left: ['Sophisticated', 'Tab']"
+      ]
+    },
+    {
+      "id": "n1_12860",
+      "en": "The Great Below",
+      "ru": "The Great Below",
+      "warn": [
+        "Latin text left: ['The', 'Great', 'Below']"
+      ]
+    },
+    {
+      "id": "n1_12861",
+      "en": "Tinkers' Jewelry",
+      "ru": "Tinkers' Jewelry",
+      "warn": [
+        "Latin text left: [\"Tinkers'\", 'Jewelry']"
+      ]
+    },
+    {
+      "id": "n1_12862",
+      "en": "ShadowizardLib",
+      "ru": "ShadowizardLib",
+      "warn": [
+        "Latin text left: ['ShadowizardLib']"
+      ]
+    },
+    {
+      "id": "n1_12863",
+      "en": "Sophisticated Item Actions",
+      "ru": "Sophisticated Item Actions",
+      "warn": [
+        "Latin text left: ['Sophisticated', 'Item', 'Actions']"
+      ]
+    },
+    {
+      "id": "n1_12864",
+      "en": "What's Your Build?",
+      "ru": "What's Your Build?",
+      "warn": [
+        "Latin text left: [\"What's\", 'Your', 'Build']"
+      ]
+    },
+    {
+      "id": "n1_12876",
+      "en": "Find Me",
+      "ru": "Find Me",
+      "warn": [
+        "Latin text left: ['Find']"
+      ]
+    },
+    {
+      "id": "n1_12882",
+      "en": "GuideME",
+      "ru": "GuideME",
+      "warn": [
+        "Latin text left: ['GuideME']"
+      ]
+    },
+    {
+      "id": "n1_12885",
+      "en": "Backspace",
+      "ru": "Backspace",
+      "warn": [
+        "Latin text left: ['Backspace']"
+      ]
+    },
+    {
+      "id": "n1_12886",
+      "en": "End",
+      "ru": "End",
+      "warn": [
+        "Latin text left: ['End']"
+      ]
+    },
+    {
+      "id": "n1_12887",
+      "en": "Escape",
+      "ru": "Escape",
+      "warn": [
+        "Latin text left: ['Escape']"
+      ]
+    },
+    {
+      "id": "n1_12888",
+      "en": "Insert",
+      "ru": "Insert",
+      "warn": [
+        "Latin text left: ['Insert']"
+      ]
+    },
+    {
+      "id": "n1_12889",
+      "en": "Pause",
+      "ru": "Pause",
+      "warn": [
+        "Latin text left: ['Pause']"
+      ]
+    },
+    {
+      "id": "n1_12890",
+      "en": "Tab",
+      "ru": "Tab",
+      "warn": [
+        "Latin text left: ['Tab']"
+      ]
+    },
+    {
+      "id": "n1_12892",
+      "en": "More Overlays Updated",
+      "ru": "More Overlays Updated",
+      "warn": [
+        "Latin text left: ['More', 'Overlays', 'Updated']"
+      ]
+    },
+    {
+      "id": "n1_12895",
+      "en": "Scholar",
+      "ru": "Scholar",
+      "warn": [
+        "Latin text left: ['Scholar']"
+      ]
+    },
+    {
+      "id": "n1_12901",
+      "en": "Structurize",
+      "ru": "Structurize",
+      "warn": [
+        "Latin text left: ['Structurize']"
+      ]
+    },
+    {
+      "id": "n1_12910",
+      "en": "Ctrl",
+      "ru": "Ctrl",
+      "warn": [
+        "Latin text left: ['Ctrl']"
+      ]
+    },
+    {
+      "id": "n1_12914",
+      "en": "Toast Control",
+      "ru": "Toast Control",
+      "warn": [
+        "Latin text left: ['Toast', 'Control']"
+      ]
+    },
+    {
+      "id": "n1_13018",
+      "en": "Eternal Currencies",
+      "ru": "Eternal Currencies",
+      "warn": [
+        "Latin text left: ['Eternal', 'Currencies']"
+      ]
+    },
+    {
+      "id": "n1_13019",
+      "en": "Alt + %s",
+      "ru": "Alt + %s",
+      "warn": [
+        "Latin text left: ['Alt']"
+      ]
+    },
+    {
+      "id": "n1_13020",
+      "en": "Ctrl + %s",
+      "ru": "Ctrl + %s",
+      "warn": [
+        "Latin text left: ['Ctrl']"
+      ]
+    },
+    {
+      "id": "n1_13021",
+      "en": "Shift + %s",
+      "ru": "Shift + %s",
+      "warn": [
+        "Latin text left: ['Shift']"
+      ]
+    },
+    {
+      "id": "n1_13342",
+      "en": "Kiwi Library",
+      "ru": "Библиотека Kiwi",
+      "warn": [
+        "Latin text left: ['Kiwi']"
+      ]
+    },
+    {
+      "id": "n1_13543",
+      "en": "Bio-Factory",
+      "ru": "Bio-Factory",
+      "warn": [
+        "Latin text left: ['Bio-Factory']"
+      ]
+    },
+    {
+      "id": "n1_13574",
+      "en": "Applied Mekanistics",
+      "ru": "Applied Mekanistics",
+      "warn": [
+        "Latin text left: ['Applied', 'Mekanistics']"
+      ]
+    },
+    {
+      "id": "n1_13575",
+      "en": "Better Combat",
+      "ru": "Better Combat",
+      "warn": [
+        "Latin text left: ['Better', 'Combat']"
+      ]
+    },
+    {
+      "id": "n1_13576",
+      "en": "FastQuit",
+      "ru": "FastQuit",
+      "warn": [
+        "Latin text left: ['FastQuit']"
+      ]
+    },
+    {
+      "id": "n1_13577",
+      "en": "Mob Player Animator",
+      "ru": "Mob Player Animator",
+      "warn": [
+        "Latin text left: ['Mob']"
+      ]
+    },
+    {
+      "id": "n1_13578",
+      "en": "Traveler's Titles",
+      "ru": "Traveler's Titles",
+      "warn": [
+        "Latin text left: [\"Traveler's\"]"
+      ]
+    },
+    {
+      "id": "n1_13579",
+      "en": "YUNG's Menu Tweaks",
+      "ru": "YUNG's Menu Tweaks",
+      "warn": [
+        "Latin text left: [\"YUNG's\", 'Menu', 'Tweaks']"
+      ]
+    },
+    {
+      "id": "n1_13581",
+      "en": "EntityCulling",
+      "ru": "EntityCulling",
+      "warn": [
+        "Latin text left: ['EntityCulling']"
+      ]
+    },
+    {
+      "id": "n1_13599",
+      "en": "Transmog",
+      "ru": "Transmog",
+      "warn": [
+        "Latin text left: ['Transmog']"
+      ]
+    },
+    {
+      "id": "n3_00000",
+      "en": "Minecraft",
+      "ru": "Minecraft",
+      "warn": [
+        "Latin text left: ['Minecraft']"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

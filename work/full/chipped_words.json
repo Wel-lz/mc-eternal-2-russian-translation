@@ -1,0 +1,2874 @@
+[
+{
+"word": "Block",
+"count": 744,
+"examples": [
+"Amethyst Block Bricks",
+"Amethyst Block Mini Tiles"
+]
+},
+{
+"word": "Pillar",
+"count": 384,
+"examples": [
+"Amethyst Block Pillar",
+"Amethyst Block Pillar Top"
+]
+},
+{
+"word": "Tiles",
+"count": 288,
+"examples": [
+"Amethyst Block Mini Tiles",
+"Ancient Debris Mini Tiles"
+]
+},
+{
+"word": "Tiled",
+"count": 239,
+"examples": [
+"Large Tiled Mud",
+"Large Tiled Mud Bricks"
+]
+},
+{
+"word": "Smooth",
+"count": 237,
+"examples": [
+"Black Glazed Terracotta Smooth Tiles",
+"Blank Smooth Stone Carving"
+]
+},
+{
+"word": "Bricks",
+"count": 204,
+"examples": [
+"Angled Mud Bricks Bricks",
+"Blank Borderless Bricks Carving"
+]
+},
+{
+"word": "Inlayed",
+"count": 201,
+"examples": [
+"Double Inlayed Glowstone",
+"Double Inlayed Sea Lantern"
+]
+},
+{
+"word": "Raw",
+"count": 198,
+"examples": [
+"Angry Raw Copper Block",
+"Angry Raw Gold Block"
+]
+},
+{
+"word": "Bordered",
+"count": 193,
+"examples": [
+"Bordered Amethyst Block",
+"Bordered Ancient Debris"
+]
+},
+{
+"word": "Tiny",
+"count": 188,
+"examples": [
+"Tiny Amethyst Block Bricks",
+"Tiny Ancient Debris Bricks"
+]
+},
+{
+"word": "Cut",
+"count": 171,
+"examples": [
+"Center Cut Acacia Log",
+"Center Cut Birch Log"
+]
+},
+{
+"word": "Terracotta",
+"count": 166,
+"examples": [
+"Black Glazed Terracotta Pillar Sides",
+"Black Glazed Terracotta Pillar Top"
+]
+},
+{
+"word": "Column",
+"count": 155,
+"examples": [
+"Black Terracotta Column",
+"Blue Terracotta Column"
+]
+},
+{
+"word": "Carving",
+"count": 141,
+"examples": [
+"Blank Amethyst Block Carving",
+"Blank Ancient Debris Carving"
+]
+},
+{
+"word": "Vertical",
+"count": 137,
+"examples": [
+"Ancient Vertical Oak Bookshelf",
+"Vertical Botanical Oak Bookshelf"
+]
+},
+{
+"word": "Ice",
+"count": 137,
+"examples": [
+"Angry Ice",
+"Blank Blue Ice Carving"
+]
+},
+{
+"word": "Cracked",
+"count": 135,
+"examples": [
+"Cracked Amethyst Block Bricks",
+"Cracked Ancient Debris Bricks"
+]
+},
+{
+"word": "Layered",
+"count": 129,
+"examples": [
+"Layered Black Terracotta",
+"Layered Blue Terracotta"
+]
+},
+{
+"word": "Stone",
+"count": 121,
+"examples": [
+"Angry Stone",
+"Blank End Stone Carving"
+]
+},
+{
+"word": "Mud",
+"count": 118,
+"examples": [
+"Angled Mud Bricks Bricks",
+"Angled Packed Mud Bricks"
+]
+},
+{
+"word": "Brick",
+"count": 105,
+"examples": [
+"Brick Bond Acacia Planks",
+"Brick Bond Bamboo Planks"
+]
+},
+{
+"word": "Carved",
+"count": 105,
+"examples": [
+"Carved Amethyst Block",
+"Carved Ancient Debris"
+]
+},
+{
+"word": "Iron",
+"count": 98,
+"examples": [
+"Ancient Iron Block",
+"Angry Raw Iron Block"
+]
+},
+{
+"word": "Small",
+"count": 95,
+"examples": [
+"Small Amethyst Block Bricks",
+"Small Ancient Debris Bricks"
+]
+},
+{
+"word": "Blank",
+"count": 94,
+"examples": [
+"Blank Amethyst Block Carving",
+"Blank Ancient Debris Carving"
+]
+},
+{
+"word": "Disordered",
+"count": 93,
+"examples": [
+"Cracked Disordered Amethyst Block Bricks",
+"Cracked Disordered Ancient Debris Bricks"
+]
+},
+{
+"word": "Ornate",
+"count": 89,
+"examples": [
+"Oak Ornate Bared Glass",
+"Oak Ornate Bared Glass Pane"
+]
+},
+{
+"word": "Flat",
+"count": 88,
+"examples": [
+"Cracked Flat Amethyst Block Tiles",
+"Cracked Flat Ancient Debris Tiles"
+]
+},
+{
+"word": "Stacked",
+"count": 84,
+"examples": [
+"Stacked Acacia Planks",
+"Stacked Amethyst Block Bricks"
+]
+},
+{
+"word": "Crying",
+"count": 83,
+"examples": [
+"Blank Crying Obsidian Carving",
+"Checkered Crying Obsidian Tiles"
+]
+},
+{
+"word": "Red",
+"count": 80,
+"examples": [
+"Arched Red Stained Glass Pane Pillar",
+"Arched Red Stained Glass Pillar"
+]
+},
+{
+"word": "Gold",
+"count": 79,
+"examples": [
+"Ancient Gold Block",
+"Angry Raw Gold Block"
+]
+},
+{
+"word": "Copper",
+"count": 78,
+"examples": [
+"Ancient Waxed Copper Block",
+"Angry Raw Copper Block"
+]
+},
+{
+"word": "Nether",
+"count": 76,
+"examples": [
+"Blank Nether Bricks Carving",
+"Blank Red Nether Bricks Carving"
+]
+},
+{
+"word": "Blue",
+"count": 75,
+"examples": [
+"Arched Blue Stained Glass Pane Pillar",
+"Arched Blue Stained Glass Pillar"
+]
+},
+{
+"word": "Fine",
+"count": 73,
+"examples": [
+"Bamboo Planks Fine Mosaic",
+"Fine Acacia Planks"
+]
+},
+{
+"word": "Sign",
+"count": 70,
+"examples": [
+"D Sign Stripped Acacia Log",
+"D Sign Stripped Birch Log"
+]
+},
+{
+"word": "Double",
+"count": 70,
+"examples": [
+"Double Brown Mushroom",
+"Double Crimson Fungus"
+]
+},
+{
+"word": "Diamond",
+"count": 68,
+"examples": [
+"Ancient Diamond Block",
+"Chipped Diamond Block"
+]
+},
+{
+"word": "Packed",
+"count": 68,
+"examples": [
+"Angled Packed Mud Bricks",
+"Blank Packed Ice Carving"
+]
+},
+{
+"word": "Coal",
+"count": 68,
+"examples": [
+"Angry Coal Block",
+"Blank Coal Block Carving"
+]
+},
+{
+"word": "Amethyst",
+"count": 66,
+"examples": [
+"Amethyst Block Bricks",
+"Amethyst Block Mini Tiles"
+]
+},
+{
+"word": "Lapis",
+"count": 66,
+"examples": [
+"Angry Lapis Block",
+"Blank Lapis Block Carving"
+]
+},
+{
+"word": "Redstone",
+"count": 66,
+"examples": [
+"Angry Redstone Block",
+"Blank Redstone Block Carving"
+]
+},
+{
+"word": "Borderless",
+"count": 65,
+"examples": [
+"Angry Borderless Bricks",
+"Blank Borderless Bricks Carving"
+]
+},
+{
+"word": "Top",
+"count": 64,
+"examples": [
+"Amethyst Block Pillar Top",
+"Ancient Debris Pillar Top"
+]
+},
+{
+"word": "Concrete",
+"count": 64,
+"examples": [
+"Black Concrete Bricks",
+"Black Concrete Panel"
+]
+},
+{
+"word": "Glazed",
+"count": 64,
+"examples": [
+"Black Glazed Terracotta Pillar Sides",
+"Black Glazed Terracotta Pillar Top"
+]
+},
+{
+"word": "Creeper",
+"count": 64,
+"examples": [
+"Creeper Amethyst Block Carving",
+"Creeper Ancient Debris Carving"
+]
+},
+{
+"word": "Dark",
+"count": 63,
+"examples": [
+"Blank Dark Prismarine Carving",
+"Checkered Dark Prismarine Tiles"
+]
+},
+{
+"word": "Inscribed",
+"count": 63,
+"examples": [
+"Inscribed Amethyst Block",
+"Inscribed Ancient Debris"
+]
+},
+{
+"word": "Quartz",
+"count": 62,
+"examples": [
+"Angry Quartz Block",
+"Blank Quartz Block Carving"
+]
+},
+{
+"word": "Edged",
+"count": 62,
+"examples": [
+"Edged Amethyst Block Bricks",
+"Edged Ancient Debris Bricks"
+]
+},
+{
+"word": "Reinforced",
+"count": 62,
+"examples": [
+"Reinforced Acacia Crate",
+"Reinforced Acacia Log"
+]
+},
+{
+"word": "Woven",
+"count": 59,
+"examples": [
+"Basket Woven Acacia Planks",
+"Basket Woven Bamboo Planks"
+]
+},
+{
+"word": "Engraved",
+"count": 59,
+"examples": [
+"Engraved Amethyst Block",
+"Engraved Ancient Debris"
+]
+},
+{
+"word": "Checkered",
+"count": 57,
+"examples": [
+"Checkered Acacia Trapdoor",
+"Checkered Amethyst Block Tiles"
+]
+},
+{
+"word": "Mossy",
+"count": 56,
+"examples": [
+"Blank Mossy Cobblestone Carving",
+"Blank Mossy Stone Bricks Carving"
+]
+},
+{
+"word": "Fancy",
+"count": 56,
+"examples": [
+"Fancy Acacia Trapdoor",
+"Fancy Bamboo Trapdoor"
+]
+},
+{
+"word": "Obsidian",
+"count": 54,
+"examples": [
+"Blank Crying Obsidian Carving",
+"Blank Obsidian Carving"
+]
+},
+{
+"word": "Rough",
+"count": 54,
+"examples": [
+"Dark Rough Lily Pad",
+"Light Rough Lily Pad"
+]
+},
+{
+"word": "Polished",
+"count": 54,
+"examples": [
+"Polished Acacia Planks",
+"Polished Amethyst Block"
+]
+},
+{
+"word": "Thick",
+"count": 54,
+"examples": [
+"Thick Cobweb Floor",
+"Thick Inlayed Amethyst Block"
+]
+},
+{
+"word": "Large",
+"count": 53,
+"examples": [
+"Ancient Oak Large Bookshelf",
+"Botanical Oak Large Bookshelf"
+]
+},
+{
+"word": "Prismarine",
+"count": 53,
+"examples": [
+"Blank Dark Prismarine Carving",
+"Blank Prismarine Carving"
+]
+},
+{
+"word": "Oak",
+"count": 52,
+"examples": [
+"Ancient Oak Large Bookshelf",
+"Botanical Oak Cubed Bookshelf"
+]
+},
+{
+"word": "Mini",
+"count": 51,
+"examples": [
+"Amethyst Block Mini Tiles",
+"Ancient Debris Mini Tiles"
+]
+},
+{
+"word": "Ancient",
+"count": 50,
+"examples": [
+"Ancient Cubed Oak Bookshelf",
+"Ancient Debris Bricks"
+]
+},
+{
+"word": "Circular",
+"count": 49,
+"examples": [
+"Circular Black Stained Glass",
+"Circular Black Stained Glass Pane"
+]
+},
+{
+"word": "Smoothed",
+"count": 49,
+"examples": [
+"Smoothed Double Inlayed Amethyst Block",
+"Smoothed Double Inlayed Ancient Debris"
+]
+},
+{
+"word": "Scales",
+"count": 48,
+"examples": [
+"Amethyst Block Scales",
+"Ancient Debris Scales"
+]
+},
+{
+"word": "Angry",
+"count": 48,
+"examples": [
+"Angry Amethyst Block",
+"Angry Ancient Debris"
+]
+},
+{
+"word": "Glass",
+"count": 48,
+"examples": [
+"Arched Black Stained Glass Pane Pillar",
+"Arched Black Stained Glass Pillar"
+]
+},
+{
+"word": "Curly",
+"count": 48,
+"examples": [
+"Curly Amethyst Block Pillar",
+"Curly Ancient Debris Pillar"
+]
+},
+{
+"word": "Duh",
+"count": 48,
+"examples": [
+"Duh Amethyst Block",
+"Duh Ancient Debris"
+]
+},
+{
+"word": "Etched",
+"count": 48,
+"examples": [
+"Etched Amethyst Block Bricks",
+"Etched Ancient Debris Bricks"
+]
+},
+{
+"word": "Glad",
+"count": 48,
+"examples": [
+"Glad Amethyst Block",
+"Glad Ancient Debris"
+]
+},
+{
+"word": "Massive",
+"count": 48,
+"examples": [
+"Massive Amethyst Block Bricks",
+"Massive Ancient Debris Bricks"
+]
+},
+{
+"word": "Overlapping",
+"count": 48,
+"examples": [
+"Overlapping Amethyst Block Tiles",
+"Overlapping Ancient Debris Tiles"
+]
+},
+{
+"word": "Ringed",
+"count": 48,
+"examples": [
+"Ringed Mangrove Planks",
+"Smooth Ringed Amethyst Block"
+]
+},
+{
+"word": "Sad",
+"count": 48,
+"examples": [
+"Sad Amethyst Block",
+"Sad Ancient Debris"
+]
+},
+{
+"word": "Simple",
+"count": 48,
+"examples": [
+"Simple Amethyst Block Pillar",
+"Simple Ancient Debris Pillar"
+]
+},
+{
+"word": "Spider",
+"count": 48,
+"examples": [
+"Spider Amethyst Block Carving",
+"Spider Ancient Debris Carving"
+]
+},
+{
+"word": "Unamused",
+"count": 48,
+"examples": [
+"Unamused Amethyst Block",
+"Unamused Ancient Debris"
+]
+},
+{
+"word": "Blackstone",
+"count": 47,
+"examples": [
+"Blackstone Mini Tiles",
+"Blackstone Pillar Top"
+]
+},
+{
+"word": "Prismal",
+"count": 47,
+"examples": [
+"Prismal Amethyst Block Remnants",
+"Prismal Ancient Debris Remnants"
+]
+},
+{
+"word": "Remnants",
+"count": 47,
+"examples": [
+"Prismal Amethyst Block Remnants",
+"Prismal Ancient Debris Remnants"
+]
+},
+{
+"word": "Barred",
+"count": 46,
+"examples": [
+"Barred Acacia Trapdoor",
+"Barred Bamboo Door"
+]
+},
+{
+"word": "Offset",
+"count": 46,
+"examples": [
+"Offset Amethyst Block Bricks",
+"Offset Ancient Debris Bricks"
+]
+},
+{
+"word": "Light",
+"count": 45,
+"examples": [
+"Arched Light Blue Stained Glass Pane Pillar",
+"Arched Light Blue Stained Glass Pillar"
+]
+},
+{
+"word": "Rounded",
+"count": 45,
+"examples": [
+"Rounded Amethyst Block Bricks",
+"Rounded Ancient Debris Bricks"
+]
+},
+{
+"word": "Runic",
+"count": 45,
+"examples": [
+"Runic Carved Amethyst Block",
+"Runic Carved Ancient Debris"
+]
+},
+{
+"word": "Sanded",
+"count": 45,
+"examples": [
+"Sanded Amethyst Block",
+"Sanded Ancient Debris"
+]
+},
+{
+"word": "Slabs",
+"count": 45,
+"examples": [
+"Tiny Layered Amethyst Block Slabs",
+"Tiny Layered Ancient Debris Slabs"
+]
+},
+{
+"word": "Loded",
+"count": 44,
+"examples": [
+"Loded Amethyst Block",
+"Loded Ancient Debris"
+]
+},
+{
+"word": "Spiraled",
+"count": 44,
+"examples": [
+"Spiraled Amethyst Block",
+"Spiraled Ancient Debris"
+]
+},
+{
+"word": "Trodden",
+"count": 44,
+"examples": [
+"Trodden Amethyst Block",
+"Trodden Ancient Debris"
+]
+},
+{
+"word": "Weathered",
+"count": 44,
+"examples": [
+"Weathered Amethyst Block",
+"Weathered Ancient Debris"
+]
+},
+{
+"word": "Bundled",
+"count": 43,
+"examples": [
+"Bundled Acacia Log",
+"Bundled Birch Log"
+]
+},
+{
+"word": "Cornered",
+"count": 43,
+"examples": [
+"Cornered Acacia Planks",
+"Cornered Bamboo Planks"
+]
+},
+{
+"word": "Cross",
+"count": 43,
+"examples": [
+"Cross Haired Black Carpet",
+"Cross Haired Black Wool"
+]
+},
+{
+"word": "Eroded",
+"count": 43,
+"examples": [
+"Eroded Amethyst Block",
+"Eroded Ancient Debris"
+]
+},
+{
+"word": "Windowed",
+"count": 42,
+"examples": [
+"Classic Windowed Acacia Trapdoor",
+"Classic Windowed Bamboo Trapdoor"
+]
+},
+{
+"word": "Cobbled",
+"count": 42,
+"examples": [
+"Cobbled Amethyst Block",
+"Cobbled Ancient Debris"
+]
+},
+{
+"word": "Layed",
+"count": 42,
+"examples": [
+"Layed Amethyst Block Bricks",
+"Layed Ancient Debris Bricks"
+]
+},
+{
+"word": "Wickered",
+"count": 42,
+"examples": [
+"Wickered Acacia Planks",
+"Wickered Bamboo Planks"
+]
+},
+{
+"word": "Cobblestone",
+"count": 40,
+"examples": [
+"Blank Cobblestone Carving",
+"Blank Mossy Cobblestone Carving"
+]
+},
+{
+"word": "Lodestone",
+"count": 40,
+"examples": [
+"Blank Lodestone Carving",
+"Blank Lodestone Side"
+]
+},
+{
+"word": "Sandstone",
+"count": 40,
+"examples": [
+"Blank Red Sandstone Carving",
+"Blank Sandstone Carving"
+]
+},
+{
+"word": "Railed",
+"count": 40,
+"examples": [
+"Railed Acacia Planks",
+"Railed Bamboo Planks"
+]
+},
+{
+"word": "Cubed",
+"count": 39,
+"examples": [
+"Ancient Cubed Oak Bookshelf",
+"Botanical Oak Cubed Bookshelf"
+]
+},
+{
+"word": "Basalt",
+"count": 38,
+"examples": [
+"Basalt Bricks",
+"Basalt Mini Tiles"
+]
+},
+{
+"word": "Dripstone",
+"count": 37,
+"examples": [
+"Blank Dripstone Block Carving",
+"Checkered Dripstone Block Tiles"
+]
+},
+{
+"word": "Gilded",
+"count": 37,
+"examples": [
+"Blank Gilded Blackstone Carving",
+"Checkered Gilded Blackstone Tiles"
+]
+},
+{
+"word": "Scaled",
+"count": 37,
+"examples": [
+"Dark Scaled Brown Mushroom Block",
+"Light Scaled Brown Mushroom Block"
+]
+},
+{
+"word": "White",
+"count": 36,
+"examples": [
+"Arched White Stained Glass Pane Pillar",
+"Arched White Stained Glass Pillar"
+]
+},
+{
+"word": "Square",
+"count": 36,
+"examples": [
+"Square Black Stained Glass",
+"Square Black Stained Glass Pane"
+]
+},
+{
+"word": "Debris",
+"count": 35,
+"examples": [
+"Ancient Debris Bricks",
+"Ancient Debris Mini Tiles"
+]
+},
+{
+"word": "Clay",
+"count": 35,
+"examples": [
+"Blank Clay Carving",
+"Checkered Clay Tiles"
+]
+},
+{
+"word": "Magma",
+"count": 35,
+"examples": [
+"Blank Magma Block Carving",
+"Checkered Magma Block Tiles"
+]
+},
+{
+"word": "Snow",
+"count": 35,
+"examples": [
+"Blank Snow Block Carving",
+"Checkered Snow Block Tiles"
+]
+},
+{
+"word": "Overgrown",
+"count": 35,
+"examples": [
+"Overgrown Acacia Door",
+"Overgrown Acacia Log"
+]
+},
+{
+"word": "Arched",
+"count": 34,
+"examples": [
+"Arched Black Stained Glass Pane Pillar",
+"Arched Black Stained Glass Pillar"
+]
+},
+{
+"word": "Purpur",
+"count": 34,
+"examples": [
+"Blank Purpur Block Carving",
+"Cracked Disordered Purpur Block Bricks"
+]
+},
+{
+"word": "Patched",
+"count": 34,
+"examples": [
+"Patched Black Carpet",
+"Patched Black Wool"
+]
+},
+{
+"word": "Raster",
+"count": 34,
+"examples": [
+"Raster Black Stained Glass",
+"Raster Black Stained Glass Pane"
+]
+},
+{
+"word": "Soft",
+"count": 34,
+"examples": [
+"Soft Black Carpet",
+"Soft Black Wool"
+]
+},
+{
+"word": "Planks",
+"count": 33,
+"examples": [
+"Acacia Planks Mosaic",
+"Acacia Planks Panel"
+]
+},
+{
+"word": "Gray",
+"count": 33,
+"examples": [
+"Arched Gray Stained Glass Pane Pillar",
+"Arched Gray Stained Glass Pillar"
+]
+},
+{
+"word": "Decorated",
+"count": 33,
+"examples": [
+"Decorated Black Glazed Terracotta",
+"Decorated Black Terracotta"
+]
+},
+{
+"word": "Hexagonical",
+"count": 33,
+"examples": [
+"Hexagonical Black Glazed Terracotta",
+"Hexagonical Black Terracotta"
+]
+},
+{
+"word": "Starry",
+"count": 33,
+"examples": [
+"Starry Black Glazed Terracotta",
+"Starry Black Terracotta"
+]
+},
+{
+"word": "Stained",
+"count": 32,
+"examples": [
+"Arched Black Stained Glass Pane Pillar",
+"Arched Black Stained Glass Pillar"
+]
+},
+{
+"word": "Barky",
+"count": 32,
+"examples": [
+"Barky Black Carpet",
+"Barky Black Wool"
+]
+},
+{
+"word": "Blocky",
+"count": 32,
+"examples": [
+"Blocky Black Carpet",
+"Blocky Black Wool"
+]
+},
+{
+"word": "Crafted",
+"count": 32,
+"examples": [
+"Crafted Black Carpet",
+"Crafted Black Wool"
+]
+},
+{
+"word": "Haired",
+"count": 32,
+"examples": [
+"Cross Haired Black Carpet",
+"Cross Haired Black Wool"
+]
+},
+{
+"word": "Harsh",
+"count": 32,
+"examples": [
+"Harsh Quilted Black Carpet",
+"Harsh Quilted Black Wool"
+]
+},
+{
+"word": "Quilted",
+"count": 32,
+"examples": [
+"Harsh Quilted Black Carpet",
+"Harsh Quilted Black Wool"
+]
+},
+{
+"word": "Knitted",
+"count": 32,
+"examples": [
+"Knitted Black Carpet",
+"Knitted Black Wool"
+]
+},
+{
+"word": "Rectangle",
+"count": 32,
+"examples": [
+"Rectangle Black Carpet",
+"Rectangle Black Wool"
+]
+},
+{
+"word": "Ribbled",
+"count": 32,
+"examples": [
+"Ribbled Black Carpet",
+"Ribbled Black Wool"
+]
+},
+{
+"word": "Stringed",
+"count": 32,
+"examples": [
+"Stringed Black Carpet",
+"Stringed Black Wool"
+]
+},
+{
+"word": "Tripped",
+"count": 32,
+"examples": [
+"Tripped Black Carpet",
+"Tripped Black Wool"
+]
+},
+{
+"word": "Stiped",
+"count": 32,
+"examples": [
+"Vertical Stiped Black Stained Glass",
+"Vertical Stiped Black Stained Glass Pane"
+]
+},
+{
+"word": "Windmill",
+"count": 32,
+"examples": [
+"Windmill Black Carpet",
+"Windmill Black Wool"
+]
+},
+{
+"word": "Woved",
+"count": 32,
+"examples": [
+"Woved Black Carpet",
+"Woved Black Wool"
+]
+},
+{
+"word": "Golden",
+"count": 31,
+"examples": [
+"Golden Acacia Leaves",
+"Golden Apple Acacia Leaves"
+]
+},
+{
+"word": "Tile",
+"count": 29,
+"examples": [
+"Black Terracotta Tile",
+"Blue Terracotta Tile"
+]
+},
+{
+"word": "Crossed",
+"count": 29,
+"examples": [
+"Crossed Acacia Planks",
+"Crossed Bamboo Planks"
+]
+},
+{
+"word": "Mosaic",
+"count": 27,
+"examples": [
+"Acacia Planks Mosaic",
+"Bamboo Planks Fine Mosaic"
+]
+},
+{
+"word": "Panel",
+"count": 27,
+"examples": [
+"Acacia Planks Panel",
+"Bamboo Planks Panel"
+]
+},
+{
+"word": "Crimson",
+"count": 26,
+"examples": [
+"Budding Crimson Roots Bulb",
+"Crimson Barrel"
+]
+},
+{
+"word": "Pegged",
+"count": 26,
+"examples": [
+"Pegged Acacia Planks",
+"Pegged Birch Planks"
+]
+},
+{
+"word": "Chiseled",
+"count": 25,
+"examples": [
+"Chiseled Black Terracotta",
+"Chiseled Blue Terracotta"
+]
+},
+{
+"word": "Jack",
+"count": 22,
+"examples": [
+"Anguished Jack O Lantern",
+"Bad Time Jack O Lantern"
+]
+},
+{
+"word": "O",
+"count": 22,
+"examples": [
+"Anguished Jack O Lantern",
+"Bad Time Jack O Lantern"
+]
+},
+{
+"word": "Magenta",
+"count": 22,
+"examples": [
+"Arched Magenta Stained Glass Pane Pillar",
+"Arched Magenta Stained Glass Pillar"
+]
+},
+{
+"word": "Laced",
+"count": 22,
+"examples": [
+"Cross Laced Acacia Planks",
+"Cross Laced Bamboo Planks"
+]
+},
+{
+"word": "Herringbone",
+"count": 22,
+"examples": [
+"Double Herringbone Acacia Planks",
+"Double Herringbone Bamboo Planks"
+]
+},
+{
+"word": "Brown",
+"count": 21,
+"examples": [
+"Arched Brown Stained Glass Pane Pillar",
+"Arched Brown Stained Glass Pillar"
+]
+},
+{
+"word": "Orange",
+"count": 21,
+"examples": [
+"Arched Orange Stained Glass Pane Pillar",
+"Arched Orange Stained Glass Pillar"
+]
+},
+{
+"word": "Classic",
+"count": 21,
+"examples": [
+"Classic Acacia Trapdoor",
+"Classic Bamboo Trapdoor"
+]
+},
+{
+"word": "Paneled",
+"count": 21,
+"examples": [
+"Dual Paneled Acacia Door",
+"Dual Paneled Bamboo Door"
+]
+},
+{
+"word": "Heavy",
+"count": 21,
+"examples": [
+"Heavy Acacia Door",
+"Heavy Acacia Trapdoor"
+]
+},
+{
+"word": "Purple",
+"count": 20,
+"examples": [
+"Arched Purple Stained Glass Pane Pillar",
+"Arched Purple Stained Glass Pillar"
+]
+},
+{
+"word": "Yellow",
+"count": 20,
+"examples": [
+"Arched Yellow Stained Glass Pane Pillar",
+"Arched Yellow Stained Glass Pillar"
+]
+},
+{
+"word": "Dirt",
+"count": 20,
+"examples": [
+"Blank Dirt Carving",
+"Checkered Dirt Tiles"
+]
+},
+{
+"word": "Nailed",
+"count": 20,
+"examples": [
+"Nailed Acacia Log",
+"Nailed Acacia Planks"
+]
+},
+{
+"word": "Green",
+"count": 19,
+"examples": [
+"Arched Green Stained Glass Pane Pillar",
+"Arched Green Stained Glass Pillar"
+]
+},
+{
+"word": "Chipped",
+"count": 19,
+"examples": [
+"Chipped Diamond Block",
+"Chipped Emerald Block"
+]
+},
+{
+"word": "Pressed",
+"count": 19,
+"examples": [
+"Pressed Acacia Door",
+"Pressed Bamboo Door"
+]
+},
+{
+"word": "Crate",
+"count": 18,
+"examples": [
+"Acacia Crate",
+"Birch Crate"
+]
+},
+{
+"word": "Andesite",
+"count": 18,
+"examples": [
+"Andesite Gravel",
+"Andesite Mini Tiles"
+]
+},
+{
+"word": "Leaded",
+"count": 18,
+"examples": [
+"Arched Leaded Glass Pane Pillar",
+"Arched Leaded Glass Pillar"
+]
+},
+{
+"word": "Lime",
+"count": 18,
+"examples": [
+"Arched Lime Stained Glass Pane Pillar",
+"Arched Lime Stained Glass Pillar"
+]
+},
+{
+"word": "Granite",
+"count": 18,
+"examples": [
+"Blank Granite Carving",
+"Checkered Granite Tiles"
+]
+},
+{
+"word": "Pane",
+"count": 17,
+"examples": [
+"Arched Black Stained Glass Pane Pillar",
+"Arched Blue Stained Glass Pane Pillar"
+]
+},
+{
+"word": "Calcite",
+"count": 17,
+"examples": [
+"Blank Calcite Carving",
+"Calcite Mini Tiles"
+]
+},
+{
+"word": "Diorite",
+"count": 17,
+"examples": [
+"Blank Diorite Carving",
+"Checkered Diorite Tiles"
+]
+},
+{
+"word": "End",
+"count": 17,
+"examples": [
+"Blank End Stone Carving",
+"Creeper End Stone Carving"
+]
+},
+{
+"word": "Tuff",
+"count": 17,
+"examples": [
+"Blank Tuff Carving",
+"Checkered Tuff Tiles"
+]
+},
+{
+"word": "Bolted",
+"count": 17,
+"examples": [
+"Bolted Black Concrete",
+"Bolted Blue Concrete"
+]
+},
+{
+"word": "Curled",
+"count": 17,
+"examples": [
+"Curled Black Terracotta",
+"Curled Blue Terracotta"
+]
+},
+{
+"word": "Triangular",
+"count": 17,
+"examples": [
+"Triangular Black Terracotta",
+"Triangular Blue Terracotta"
+]
+},
+{
+"word": "Black",
+"count": 16,
+"examples": [
+"Arched Black Stained Glass Pane Pillar",
+"Arched Black Stained Glass Pillar"
+]
+},
+{
+"word": "Cyan",
+"count": 16,
+"examples": [
+"Arched Cyan Stained Glass Pane Pillar",
+"Arched Cyan Stained Glass Pillar"
+]
+},
+{
+"word": "Pink",
+"count": 16,
+"examples": [
+"Arched Pink Stained Glass Pane Pillar",
+"Arched Pink Stained Glass Pillar"
+]
+},
+{
+"word": "Sides",
+"count": 16,
+"examples": [
+"Black Glazed Terracotta Pillar Sides",
+"Blue Glazed Terracotta Pillar Sides"
+]
+},
+{
+"word": "Paper",
+"count": 16,
+"examples": [
+"Blue Paper Soul Lantern",
+"Golden Paper Soul Lantern"
+]
+},
+{
+"word": "Grid",
+"count": 16,
+"examples": [
+"Grid Black Concrete",
+"Grid Blue Concrete"
+]
+},
+{
+"word": "Grill",
+"count": 16,
+"examples": [
+"Grill Black Concrete",
+"Grill Blue Concrete"
+]
+},
+{
+"word": "Hazard",
+"count": 16,
+"examples": [
+"Hazard Black Concrete",
+"Hazard Blue Concrete"
+]
+},
+{
+"word": "Minimized",
+"count": 16,
+"examples": [
+"Minimized Black Glazed Terracotta",
+"Minimized Blue Glazed Terracotta"
+]
+},
+{
+"word": "Paved",
+"count": 16,
+"examples": [
+"Paved Black Glazed Terracotta",
+"Paved Blue Glazed Terracotta"
+]
+},
+{
+"word": "Rusted",
+"count": 16,
+"examples": [
+"Rusted Black Concrete",
+"Rusted Blue Concrete"
+]
+},
+{
+"word": "Shrunken",
+"count": 16,
+"examples": [
+"Shrunken Black Glazed Terracotta",
+"Shrunken Blue Glazed Terracotta"
+]
+},
+{
+"word": "Stop",
+"count": 16,
+"examples": [
+"Stop Black Concrete",
+"Stop Blue Concrete"
+]
+},
+{
+"word": "Striped",
+"count": 16,
+"examples": [
+"Striped Black Concrete",
+"Striped Blue Concrete"
+]
+},
+{
+"word": "Warning",
+"count": 16,
+"examples": [
+"Warning Black Concrete",
+"Warning Blue Concrete"
+]
+},
+{
+"word": "Waved",
+"count": 16,
+"examples": [
+"Waved Black Glazed Terracotta",
+"Waved Blue Glazed Terracotta"
+]
+},
+{
+"word": "Wired",
+"count": 16,
+"examples": [
+"Wired Black Concrete",
+"Wired Blue Concrete"
+]
+},
+{
+"word": "Cherry",
+"count": 15,
+"examples": [
+"Cherry Acacia Leaves",
+"Cherry Birch Leaves"
+]
+},
+{
+"word": "Cobweb",
+"count": 14,
+"examples": [
+"Cobweb Acacia Trapdoor",
+"Cobweb Arch"
+]
+},
+{
+"word": "Framed",
+"count": 14,
+"examples": [
+"Framed Acacia Planks",
+"Framed Bamboo Planks"
+]
+},
+{
+"word": "Leafy",
+"count": 14,
+"examples": [
+"Leafy Acacia Trapdoor",
+"Leafy Bamboo Trapdoor"
+]
+},
+{
+"word": "Thin",
+"count": 14,
+"examples": [
+"Thin Acacia Planks",
+"Thin Bamboo Planks"
+]
+},
+{
+"word": "Flower",
+"count": 13,
+"examples": [
+"Big Flower Lily Pad",
+"Magenta Flower Acacia Leaves"
+]
+},
+{
+"word": "Deepslate",
+"count": 13,
+"examples": [
+"Blank Deepslate Carving",
+"Creeper Deepslate Carving"
+]
+},
+{
+"word": "Netherite",
+"count": 13,
+"examples": [
+"Chipped Netherite Block",
+"Embossed Netherite Block"
+]
+},
+{
+"word": "Mixed",
+"count": 13,
+"examples": [
+"Mixed Acacia Log",
+"Mixed Birch Log"
+]
+},
+{
+"word": "Emerald",
+"count": 12,
+"examples": [
+"Ancient Emerald Block",
+"Chipped Emerald Block"
+]
+},
+{
+"word": "Apple",
+"count": 12,
+"examples": [
+"Apple Acacia Leaves",
+"Apple Birch Leaves"
+]
+},
+{
+"word": "Netherrack",
+"count": 12,
+"examples": [
+"Blank Netherrack Carving",
+"Creeper Netherrack Carving"
+]
+},
+{
+"word": "Detailed",
+"count": 12,
+"examples": [
+"Detailed Acacia Planks",
+"Detailed Bamboo Planks"
+]
+},
+{
+"word": "Suspicious",
+"count": 12,
+"examples": [
+"Suspicious Acacia Trapdoor",
+"Suspicious Bamboo Trapdoor"
+]
+},
+{
+"word": "Vined",
+"count": 12,
+"examples": [
+"Vined Acacia Trapdoor",
+"Vined Bamboo Trapdoor"
+]
+},
+{
+"word": "Shavings",
+"count": 11,
+"examples": [
+"Acacia Planks Shavings",
+"Bamboo Planks Shavings"
+]
+},
+{
+"word": "Waxed",
+"count": 11,
+"examples": [
+"Ancient Waxed Copper Block",
+"Chipped Waxed Copper Block"
+]
+},
+{
+"word": "Basket",
+"count": 11,
+"examples": [
+"Basket Woven Acacia Planks",
+"Basket Woven Bamboo Planks"
+]
+},
+{
+"word": "Boxed",
+"count": 11,
+"examples": [
+"Boxed Acacia Planks",
+"Boxed Bamboo Planks"
+]
+},
+{
+"word": "Bond",
+"count": 11,
+"examples": [
+"Brick Bond Acacia Planks",
+"Brick Bond Bamboo Planks"
+]
+},
+{
+"word": "Bricky",
+"count": 11,
+"examples": [
+"Bricky Acacia Planks",
+"Bricky Bamboo Planks"
+]
+},
+{
+"word": "Roots",
+"count": 11,
+"examples": [
+"Budding Crimson Roots Bulb",
+"Crimson Roots Bloom"
+]
+},
+{
+"word": "Crated",
+"count": 11,
+"examples": [
+"Crated Acacia Planks",
+"Crated Bamboo Planks"
+]
+},
+{
+"word": "Flowering",
+"count": 11,
+"examples": [
+"Dark Flowering Lily Pad",
+"Flowering Acacia Log"
+]
+},
+{
+"word": "Diagonal",
+"count": 11,
+"examples": [
+"Diagonal Acacia Planks",
+"Diagonal Bamboo Planks"
+]
+},
+{
+"word": "Dual",
+"count": 11,
+"examples": [
+"Dual Paneled Acacia Door",
+"Dual Paneled Bamboo Door"
+]
+},
+{
+"word": "Enclosed",
+"count": 11,
+"examples": [
+"Enclosed Acacia Planks",
+"Enclosed Bamboo Planks"
+]
+},
+{
+"word": "Fortified",
+"count": 11,
+"examples": [
+"Fortified Acacia Door",
+"Fortified Bamboo Door"
+]
+},
+{
+"word": "Gated",
+"count": 11,
+"examples": [
+"Gated Acacia Door",
+"Gated Bamboo Door"
+]
+},
+{
+"word": "Hewn",
+"count": 11,
+"examples": [
+"Hewn Acacia Planks",
+"Hewn Bamboo Planks"
+]
+},
+{
+"word": "Meshed",
+"count": 11,
+"examples": [
+"Meshed Acacia Trapdoor",
+"Meshed Bamboo Trapdoor"
+]
+},
+{
+"word": "Natural",
+"count": 11,
+"examples": [
+"Natural Acacia Planks",
+"Natural Bamboo Planks"
+]
+},
+{
+"word": "Planked",
+"count": 11,
+"examples": [
+"Planked Acacia Log",
+"Planked Birch Log"
+]
+},
+{
+"word": "Pointless",
+"count": 11,
+"examples": [
+"Pointless Acacia Trapdoor",
+"Pointless Bamboo Trapdoor"
+]
+},
+{
+"word": "Warped",
+"count": 11,
+"examples": [
+"Reinforced Warped Crate",
+"Warped Crate"
+]
+},
+{
+"word": "Secret",
+"count": 11,
+"examples": [
+"Secret Acacia Door",
+"Secret Bamboo Door"
+]
+},
+{
+"word": "Shifted",
+"count": 11,
+"examples": [
+"Shifted Acacia Planks",
+"Shifted Bamboo Planks"
+]
+},
+{
+"word": "Slanted",
+"count": 11,
+"examples": [
+"Slanted Acacia Planks",
+"Slanted Bamboo Planks"
+]
+},
+{
+"word": "Slotted",
+"count": 11,
+"examples": [
+"Slotted Acacia Trapdoor",
+"Slotted Bamboo Trapdoor"
+]
+},
+{
+"word": "Solid",
+"count": 11,
+"examples": [
+"Solid Acacia Trapdoor",
+"Solid Bamboo Trapdoor"
+]
+},
+{
+"word": "Supported",
+"count": 11,
+"examples": [
+"Supported Acacia Door",
+"Supported Bamboo Door"
+]
+},
+{
+"word": "Twisted",
+"count": 11,
+"examples": [
+"Twisted Acacia Trapdoor",
+"Twisted Bamboo Trapdoor"
+]
+},
+{
+"word": "Versailles",
+"count": 11,
+"examples": [
+"Versailles Acacia Planks",
+"Versailles Bamboo Planks"
+]
+},
+{
+"word": "Vertically",
+"count": 11,
+"examples": [
+"Vertically Railed Acacia Planks",
+"Vertically Railed Bamboo Planks"
+]
+},
+{
+"word": "Warted",
+"count": 11,
+"examples": [
+"Warted Acacia Trapdoor",
+"Warted Bamboo Trapdoor"
+]
+},
+{
+"word": "Beach",
+"count": 10,
+"examples": [
+"Beach Acacia Door",
+"Beach Bamboo Door"
+]
+},
+{
+"word": "Boarded",
+"count": 10,
+"examples": [
+"Boarded Acacia Door",
+"Boarded Bamboo Door"
+]
+},
+{
+"word": "Center",
+"count": 10,
+"examples": [
+"Center Cut Acacia Log",
+"Center Cut Birch Log"
+]
+},
+{
+"word": "D",
+"count": 10,
+"examples": [
+"D Sign Stripped Acacia Log",
+"D Sign Stripped Birch Log"
+]
+},
+{
+"word": "Damaged",
+"count": 10,
+"examples": [
+"Damaged Acacia Log",
+"Damaged Birch Log"
+]
+},
+{
+"word": "Edge",
+"count": 10,
+"examples": [
+"Edge Cut Acacia Log",
+"Edge Cut Birch Log"
+]
+},
+{
+"word": "F",
+"count": 10,
+"examples": [
+"F Sign Stripped Acacia Log",
+"F Sign Stripped Birch Log"
+]
+},
+{
+"word": "Firewood",
+"count": 10,
+"examples": [
+"Firewood Acacia Log",
+"Firewood Birch Log"
+]
+},
+{
+"word": "I",
+"count": 10,
+"examples": [
+"I Sign Stripped Acacia Log",
+"I Sign Stripped Birch Log"
+]
+},
+{
+"word": "K",
+"count": 10,
+"examples": [
+"K Sign Stripped Acacia Log",
+"K Sign Stripped Birch Log"
+]
+},
+{
+"word": "Knotted",
+"count": 10,
+"examples": [
+"Knotted Stripped Acacia Log",
+"Knotted Stripped Birch Log"
+]
+},
+{
+"word": "L",
+"count": 10,
+"examples": [
+"L Sign Stripped Acacia Log",
+"L Sign Stripped Birch Log"
+]
+},
+{
+"word": "Lumpy",
+"count": 10,
+"examples": [
+"Lumpy Stripped Acacia Log",
+"Lumpy Stripped Birch Log"
+]
+},
+{
+"word": "M",
+"count": 10,
+"examples": [
+"M Sign Stripped Acacia Log",
+"M Sign Stripped Birch Log"
+]
+},
+{
+"word": "Patient",
+"count": 10,
+"examples": [
+"Patient Stripped Acacia Log",
+"Patient Stripped Birch Log"
+]
+},
+{
+"word": "Screen",
+"count": 10,
+"examples": [
+"Screen Acacia Door",
+"Screen Bamboo Door"
+]
+},
+{
+"word": "Shack",
+"count": 10,
+"examples": [
+"Shack Acacia Door",
+"Shack Bamboo Door"
+]
+},
+{
+"word": "Sliding",
+"count": 10,
+"examples": [
+"Sliding Acacia Door",
+"Sliding Bamboo Door"
+]
+},
+{
+"word": "Stern",
+"count": 10,
+"examples": [
+"Stern Stripped Acacia Log",
+"Stern Stripped Birch Log"
+]
+},
+{
+"word": "Whirlwind",
+"count": 10,
+"examples": [
+"Whirlwind Acacia Planks",
+"Whirlwind Bamboo Planks"
+]
+},
+{
+"word": "Wise",
+"count": 10,
+"examples": [
+"Wise Stripped Acacia Log",
+"Wise Stripped Birch Log"
+]
+},
+{
+"word": "Mushroom",
+"count": 9,
+"examples": [
+"Brown Mushroom Bulb",
+"Brown Mushroom Bushel"
+]
+},
+{
+"word": "Bulb",
+"count": 9,
+"examples": [
+"Brown Mushroom Bulb",
+"Budding Crimson Roots Bulb"
+]
+},
+{
+"word": "Distorted",
+"count": 9,
+"examples": [
+"Distorted Acacia Trapdoor",
+"Distorted Bamboo Trapdoor"
+]
+},
+{
+"word": "Plated",
+"count": 9,
+"examples": [
+"Plated Diamond Block",
+"Plated Emerald Block"
+]
+},
+{
+"word": "Sheet",
+"count": 9,
+"examples": [
+"Sheet Diamond Block",
+"Sheet Emerald Block"
+]
+},
+{
+"word": "Shuttered",
+"count": 9,
+"examples": [
+"Shuttered Diamond Block",
+"Shuttered Emerald Block"
+]
+},
+{
+"word": "Airy",
+"count": 8,
+"examples": [
+"Airy Birch Trapdoor",
+"Airy Crimson Trapdoor"
+]
+},
+{
+"word": "Hay",
+"count": 8,
+"examples": [
+"Antique Hay Block",
+"Bundled Hay Block"
+]
+},
+{
+"word": "Broken",
+"count": 8,
+"examples": [
+"Broken Cobweb",
+"Broken Glowstone"
+]
+},
+{
+"word": "Fungus",
+"count": 8,
+"examples": [
+"Crimson Fungus Bulb",
+"Crimson Fungus Bushel"
+]
+},
+{
+"word": "Embossed",
+"count": 8,
+"examples": [
+"Embossed Diamond Block",
+"Embossed Emerald Block"
+]
+},
+{
+"word": "Acacia",
+"count": 7,
+"examples": [
+"Acacia Barrel",
+"Acacia Crate"
+]
+},
+{
+"word": "Birch",
+"count": 7,
+"examples": [
+"Birch Barrel",
+"Birch Crate"
+]
+},
+{
+"word": "Button",
+"count": 7,
+"examples": [
+"Button Brown Mushroom",
+"Button Crimson Fungus"
+]
+},
+{
+"word": "Dusted",
+"count": 7,
+"examples": [
+"Dark Dusted Brown Mushroom Block",
+"Dark Dusted Red Mushroom Block"
+]
+},
+{
+"word": "Freckled",
+"count": 7,
+"examples": [
+"Dark Freckled Brown Mushroom Block",
+"Dark Freckled Red Mushroom Block"
+]
+},
+{
+"word": "Spotted",
+"count": 7,
+"examples": [
+"Dark Spotted Brown Mushroom Block",
+"Dark Spotted Red Mushroom Block"
+]
+},
+{
+"word": "Shroomlight",
+"count": 7,
+"examples": [
+"Edged Shroomlight Lantern",
+"Fancy Shroomlight Lantern"
+]
+},
+{
+"word": "Jungle",
+"count": 7,
+"examples": [
+"Jungle Crate",
+"Jungle Hay Block"
+]
+},
+{
+"word": "Mangrove",
+"count": 7,
+"examples": [
+"Mangrove Brick Barrel",
+"Mangrove Crate"
+]
+},
+{
+"word": "Spruce",
+"count": 7,
+"examples": [
+"Reinforced Spruce Crate",
+"Spruce Barrel"
+]
+},
+{
+"word": "Bulbed",
+"count": 6,
+"examples": [
+"Bulbed Brown Mushroom",
+"Bulbed Crimson Fungus"
+]
+},
+{
+"word": "Micro",
+"count": 6,
+"examples": [
+"Dark Micro Lily Pads",
+"Micro Brown Mushroom"
+]
+},
+{
+"word": "Dead",
+"count": 6,
+"examples": [
+"Dead Acacia Leaves",
+"Dead Birch Leaves"
+]
+},
+{
+"word": "Glowstone",
+"count": 6,
+"examples": [
+"Edged Glowstone Lantern",
+"Fancy Glowstone Lantern"
+]
+},
+{
+"word": "Frosted",
+"count": 6,
+"examples": [
+"Frosted Acacia Leaves",
+"Frosted Birch Leaves"
+]
+},
+{
+"word": "Sigil",
+"count": 6,
+"examples": [
+"Large Mud Bricks Sigil",
+"Large Mud Sigil"
+]
+},
+{
+"word": "Bared",
+"count": 6,
+"examples": [
+"Oak Bared Glass",
+"Oak Bared Glass Pane"
+]
+},
+{
+"word": "Panelled",
+"count": 6,
+"examples": [
+"Panelled Mud",
+"Panelled Mud Bricks"
+]
+},
+{
+"word": "Bamboo",
+"count": 5,
+"examples": [
+"Bamboo Barrel",
+"Bamboo Dried Kelp Block"
+]
+},
+{
+"word": "Side",
+"count": 5,
+"examples": [
+"Blank Lodestone Side",
+"Glowing Lodestone Side"
+]
+},
+{
+"word": "Sprinkled",
+"count": 5,
+"examples": [
+"Dark Sprinkled Brown Mushroom Block",
+"Light Sprinkled Brown Mushroom Block"
+]
+},
+{
+"word": "Panels",
+"count": 5,
+"examples": [
+"Diamond Block Panels",
+"Emerald Block Panels"
+]
+},
+{
+"word": "Hived",
+"count": 5,
+"examples": [
+"Hived Glowstone",
+"Hived Redstone Lamp"
+]
+},
+{
+"word": "Spongy",
+"count": 5,
+"examples": [
+"Semi Spongy Nether Wart Block",
+"Semi Spongy Warped Wart Block"
+]
+},
+{
+"word": "Wide",
+"count": 5,
+"examples": [
+"Wide Eyed Carved Pumpkin",
+"Wide Eyed Jack O Lantern"
+]
+},
+{
+"word": "Botanical",
+"count": 4,
+"examples": [
+"Botanical Oak Bookshelf",
+"Botanical Oak Cubed Bookshelf"
+]
+},
+{
+"word": "Bushel",
+"count": 4,
+"examples": [
+"Brown Mushroom Bushel",
+"Crimson Fungus Bushel"
+]
+},
+{
+"word": "Cluster",
+"count": 4,
+"examples": [
+"Brown Mushroom Cluster",
+"Crimson Fungus Cluster"
+]
+},
+{
+"word": "Trio",
+"count": 4,
+"examples": [
+"Brown Mushroom Trio",
+"Crimson Fungus Trio"
+]
+},
+{
+"word": "Crunched",
+"count": 4,
+"examples": [
+"Crunched Bone Block",
+"Crunched Mud Bricks"
+]
+},
+{
+"word": "Webbed",
+"count": 4,
+"examples": [
+"Cubed Oak Webbed Bookshelf",
+"Oak Webbed Bookshelf"
+]
+},
+{
+"word": "Dirty",
+"count": 4,
+"examples": [
+"Dirty Dewkin",
+"Dirty Goldkin"
+]
+},
+{
+"word": "Eyed",
+"count": 4,
+"examples": [
+"Eyed Nether Wart Block",
+"Eyed Warped Wart Block"
+]
+},
+{
+"word": "Franken",
+"count": 4,
+"examples": [
+"Franken Brown Mushroom",
+"Franken Crimson Fungus"
+]
+},
+{
+"word": "Hooded",
+"count": 4,
+"examples": [
+"Hooded Brown Mushroom",
+"Hooded Crimson Fungus"
+]
+},
+{
+"word": "Lush",
+"count": 4,
+"examples": [
+"Lush Mangrove Roots",
+"Lush Red Sand"
+]
+},
+{
+"word": "Spiral",
+"count": 4,
+"examples": [
+"Spiral Gilded Blackstone",
+"Spiral Mud"
+]
+},
+{
+"word": "Umbrella",
+"count": 4,
+"examples": [
+"Umbrella Brown Mushroom",
+"Umbrella Crimson Fungus"
+]
+},
+{
+"word": "Wicked",
+"count": 4,
+"examples": [
+"Wicked Brown Mushroom",
+"Wicked Crimson Fungus"
+]
+},
+{
+"word": "Ad",
+"count": 3,
+"examples": [
+"Ad Astra Ochre Froglight",
+"Ad Astra Pearlescent Froglight"
+]
+},
+{
+"word": "Astra",
+"count": 3,
+"examples": [
+"Ad Astra Ochre Froglight",
+"Ad Astra Pearlescent Froglight"
+]
+},
+{
+"word": "Angled",
+"count": 3,
+"examples": [
+"Angled Mud Bricks",
+"Angled Mud Bricks Bricks"
+]
+},
+{
+"word": "Arrow",
+"count": 3,
+"examples": [
+"Arrow Mud",
+"Arrow Mud Bricks"
+]
+},
+{
+"word": "Big",
+"count": 3,
+"examples": [
+"Big Flower Lily Pad",
+"Big Lantern"
+]
+},
+{
+"word": "Centered",
+"count": 3,
+"examples": [
+"Centered Mud",
+"Centered Mud Bricks"
+]
+},
+{
+"word": "Clustered",
+"count": 3,
+"examples": [
+"Clustered Brown Mushroom",
+"Clustered Crimson Fungus"
+]
+},
+{
+"word": "Bud",
+"count": 3,
+"examples": [
+"Crimson Roots Bud",
+"Small Crimson Roots Bud"
+]
+},
+{
+"word": "Crooked",
+"count": 3,
+"examples": [
+"Crooked Ladder",
+"Crooked Plank Ladder"
+]
+},
+{
+"word": "Spaced",
+"count": 3,
+"examples": [
+"Cubed Oak Spaced Bookshelf",
+"Oak Spaced Bookshelf"
+]
+},
+{
+"word": "Dotted",
+"count": 3,
+"examples": [
+"Dark Dotted Red Mushroom Block",
+"Dotted Red Mushroom Block"
+]
+},
+{
+"word": "Leaf",
+"count": 3,
+"examples": [
+"Dark Leaf Lily Pad",
+"Leaf Lily Pad"
+]
+},
+{
+"word": "Lily",
+"count": 3,
+"examples": [
+"Dark Micro Lily Pads",
+"Lily Warped Roots"
+]
+},
+{
+"word": "Roped",
+"count": 3,
+"examples": [
+"Double Roped Bone Block",
+"Roped Bone Block"
+]
+},
+{
+"word": "Elemental",
+"count": 3,
+"examples": [
+"Elemental Ochre Froglight",
+"Elemental Pearlescent Froglight"
+]
+},
+{
+"word": "Exposed",
+"count": 3,
+"examples": [
+"Exposed Ochre Froglight",
+"Exposed Pearlescent Froglight"
+]
+},
+{
+"word": "Eye",
+"count": 3,
+"examples": [
+"Eye Mud",
+"Eye Mud Bricks"
+]
+},
+{
+"word": "Glowing",
+"count": 3,
+"examples": [
+"Glowing Crimson Stem",
+"Glowing Lodestone Side"
+]
+},
+{
+"word": "Hard",
+"count": 3,
+"examples": [
+"Hard Mud",
+"Hard Mud Bricks"
+]
+},
+{
+"word": "Heart",
+"count": 3,
+"examples": [
+"Heart Mud",
+"Heart Mud Bricks"
+]
+},
+{
+"word": "Horned",
+"count": 3,
+"examples": [
+"Horned Mud",
+"Horned Mud Bricks"
+]
+},
+{
+"word": "Keyhole",
+"count": 3,
+"examples": [
+"Keyhole Mud",
+"Keyhole Mud Bricks"
+]
+},
+{
+"word": "Leaning",
+"count": 3,
+"examples": [
+"Leaning Mud",
+"Leaning Mud Bricks"
+]
+},
+{
+"word": "Loreful",
+"count": 3,
+"examples": [
+"Loreful Mud",
+"Loreful Mud Bricks"
+]
+},
+{
+"word": "Lighted",
+"count": 3,
+"examples": [
+"Oak Lighted Bookshelf",
+"Oak Lighted Large Bookshelf"
+]
+},
+{
+"word": "Old",
+"count": 3,
+"examples": [
+"Old Moss Block",
+"Old Mushroom Stem"
+]
+},
+{
+"word": "Pancake",
+"count": 3,
+"examples": [
+"Pancake Mud",
+"Pancake Mud Bricks"
+]
+},
+{
+"word": "Placed",
+"count": 3,
+"examples": [
+"Placed Mud",
+"Placed Mud Bricks"
+]
+},
+{
+"word": "Quad",
+"count": 3,
+"examples": [
+"Quad Mud",
+"Quad Mud Bricks"
+]
+},
+{
+"word": "Ring",
+"count": 3,
+"examples": [
+"Ring Lodestone",
+"Ring Lodestone Side"
+]
+},
+{
+"word": "Round",
+"count": 3,
+"examples": [
+"Round Ochre Froglight",
+"Round Pearlescent Froglight"
+]
+},
+{
+"word": "Rune",
+"count": 3,
+"examples": [
+"Rune Mud",
+"Rune Mud Bricks"
+]
+},
+{
+"word": "Scaly",
+"count": 3,
+"examples": [
+"Scaly Mud",
+"Scaly Mud Bricks"
+]
+},
+{
+"word": "Sea",
+"count": 3,
+"examples": [
+"Sea Lantern Lodestone",
+"Sea Lodestone Side"
+]
+},
+{
+"word": "Shimmering",
+"count": 3,
+"examples": [
+"Shimmering Glowstone",
+"Shimmering Sea Lantern"
+]
+},
+{
+"word": "Shroomy",
+"count": 3,
+"examples": [
+"Shroomy Dried Kelp Block",
+"Shroomy Nether Sprouts"
+]
+},
+{
+"word": "Star",
+"count": 3,
+"examples": [
+"Star Mud",
+"Star Mud Bricks"
+]
+},
+{
+"word": "Symbol",
+"count": 3,
+"examples": [
+"Symbol Mud",
+"Symbol Mud Bricks"
+]
+},
+{
+"word": "Symbolic",
+"count": 3,
+"examples": [
+"Symbolic Mud Bricks Pillar",
+"Symbolic Mud Pillar"
+]
+},
+{
+"word": "Tall",
+"count": 3,
+"examples": [
+"Tall Lantern",
+"Tall Shroomy Nether Sprouts"
+]
+},
+{
+"word": "Wider",
+"count": 3,
+"examples": [
+"Wider Diamond Lodestone",
+"Wider Ring Lodestone"
+]
+}
+]

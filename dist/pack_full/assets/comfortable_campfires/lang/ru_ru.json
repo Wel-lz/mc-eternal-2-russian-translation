@@ -1,0 +1,5 @@
+{
+  "config.comfortable_campfires.config.distance": "Максимальное расстояние от костра",
+  "config.comfortable_campfires.config.duration": "Максимальная длительность эффекта",
+  "config.comfortable_campfires.config.useComfort": "Давать эффект «Комфорт» вместо регенерации"
+}

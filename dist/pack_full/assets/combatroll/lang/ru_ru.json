@@ -1,0 +1,6 @@
+{
+  "text.autoconfig.combatroll.option.client.keybindingLabelPosition": "Положение подписи клавиши",
+  "text.autoconfig.combatroll.option.client.showHUDInCreative": "Показывать стрелу в творческом режиме",
+  "text.autoconfig.combatroll.option.client.showKeybinding": "Показывать клавишу на HUD",
+  "text.autoconfig.combatroll.option.client.showWhenFull": "Показывать стрелу, когда она заполнена"
+}

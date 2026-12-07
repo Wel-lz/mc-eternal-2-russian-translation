@@ -1,0 +1,22 @@
+{
+  "name": "Размещение сверху",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/place_on_top.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Размещение сверху работает немного по-разному в каждом режиме, а в некоторых вообще ни на что не влияет.$(br2)В общем случае вместо установки вокруг блока постройка ставится на него сверху. Попробуй и посмотри, как изменится предпросмотр!$(br2)Пример — на двух картинках справа."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Размещение сверху",
+      "images": [
+        "buildinggadgets2:textures/book/images/placeontop1.png",
+        "buildinggadgets2:textures/book/images/placeontop2.png"
+      ],
+      "border": true,
+      "text": "Переключай картинки выше, чтобы увидеть разные варианты"
+    }
+  ]
+}

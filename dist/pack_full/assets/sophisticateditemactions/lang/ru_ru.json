@@ -1,0 +1,6 @@
+{
+  "gui.sophisticateditemactions.status.deposited_items_from_backpacks": "Предметов помещено в хранилище из рюкзаков: %s",
+  "gui.sophisticateditemactions.status.deposited_items_from_inventory_and_backpacks": "Предметов помещено в хранилище из инвентаря: %s, из рюкзаков: %s",
+  "gui.sophisticateditemactions.status.restocked_items_to_backpacks": "Предметов пополнено из хранилища в рюкзаки: %s",
+  "gui.sophisticateditemactions.status.restocked_items_to_inventory_and_backpacks": "Предметов пополнено из хранилища в инвентарь: %s, в рюкзаки: %s"
+}

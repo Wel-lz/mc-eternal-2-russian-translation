@@ -1,0 +1,23 @@
+{
+  "alexscaves.sound.subtitle.licowitch_cast_hex": "Ликоведьма колдует порчу",
+  "alexscaves.sound.subtitle.licowitch_cast_peppermint": "Ликоведьма колдует мятные конфеты",
+  "alexscaves.sound.subtitle.licowitch_cast_summon": "Ликоведьма призывает чудовище",
+  "alexscaves.sound.subtitle.licowitch_celebrate": "Ликоведьма радуется",
+  "alexscaves.sound.subtitle.licowitch_death": "Ликоведьма плачет",
+  "alexscaves.sound.subtitle.licowitch_hurt": "Ликоведьма ворчит",
+  "alexscaves.sound.subtitle.licowitch_idle": "Ликоведьма хихикает",
+  "item.alexscaves.cave_map.error": "Похоже, этот биом отсутствует в радиусе %s блоков. Попробуйте отправиться подальше.",
+  "item.alexscaves.music_disc_tasty.desc": "Ninni - Вкусняшка",
+  "trim_material.alexscaves.amber": "Материал: янтарь",
+  "trim_material.alexscaves.azure_neodymium": "Материал: лазурный неодим",
+  "trim_material.alexscaves.bioluminesscence": "Материал: биолюминесценция",
+  "trim_material.alexscaves.candy_cane": "Материал: леденцовая трость",
+  "trim_material.alexscaves.occult_gem": "Материал: оккультный самоцвет",
+  "trim_material.alexscaves.pearl": "Материал: жемчужина",
+  "trim_material.alexscaves.pure_darkness": "Материал: первородная тьма",
+  "trim_material.alexscaves.radiant_essence": "Материал: сияющая эссенция",
+  "trim_material.alexscaves.scarlet_neodymium": "Материал: алый неодим",
+  "trim_material.alexscaves.sulfur": "Материал: сера",
+  "trim_material.alexscaves.tectonic": "Материал: тектонический осколок",
+  "trim_material.alexscaves.uranium": "Материал: уран"
+}

@@ -30,3 +30,7 @@ __pycache__/
 *.log
 .env
 .env.*
+
+# Полный вариант: промежуточные данные перевода
+/work/full/chunks/
+/work/full/out/

@@ -1,0 +1,8 @@
+{
+  "fastquit.config.compat.allowMultipleServers.disabledForCompat": "§cЭта опция отключена во избежание проблем со следующими модами:\n%s",
+  "text.autoconfig.fastquit.category.compat": "Совместимость",
+  "text.autoconfig.fastquit.category.default": "Главное",
+  "text.autoconfig.fastquit.category.performance": "Производительность",
+  "text.autoconfig.fastquit.option.allowMultipleServers": "Разрешить несколько запущенных миров",
+  "text.autoconfig.fastquit.option.allowMultipleServers.@Tooltip": "Если параметр включён, вы можете зайти в новый мир, пока старый ещё сохраняется.\nВ ванильном Minecraft это безопасно, но у некоторых модов могут возникнуть проблемы, когда одновременно работают два сервера."
+}

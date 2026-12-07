@@ -1,0 +1,17 @@
+{
+  "name": "Витринная полка",
+  "icon": "pneumaticcraft:display_shelf",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Витринная полка/$ работает точно так же, как её старший брат $(l:machines/display_table)индикаторный экран/$, но вдвое ниже. Кроме того, у неё не отображаются ножки, если у блока под ней нет сплошной верхней грани."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание витринной полки",
+      "recipe": "pneumaticcraft:display_shelf"
+    }
+  ]
+}

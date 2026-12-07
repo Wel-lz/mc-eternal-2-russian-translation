@@ -1,0 +1,5 @@
+{
+  "config.jade.plugin_unlitcampfire.campfireinfo": "Показывать оставшееся время горения",
+  "hud.unlitcampfire.infinite": "Горит вечно",
+  "hud.unlitcampfire.n_seconds": "Время горения: %d с"
+}

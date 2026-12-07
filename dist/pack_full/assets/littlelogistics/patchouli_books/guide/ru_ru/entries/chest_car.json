@@ -1,0 +1,19 @@
+{
+  "name": "Вагон с сундуком",
+  "icon": "littlelogistics:chest_car",
+  "category": "littlelogistics:trains",
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "littlelogistics:chest_car",
+      "scale": 0.6,
+      "offset": 0.5,
+      "text": "Простой вагон для предметов, похожий на вагонетку с сундуком."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:chest_car",
+      "text": "Чтобы работать с воронками, вагон должен стоять у причала и быть частью состава с буксиром."
+    }
+  ]
+}

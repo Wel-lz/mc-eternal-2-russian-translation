@@ -1,0 +1,16 @@
+{
+  "name": "Мягкая Рамка",
+  "icon": "complicated_bees:soothing_frame",
+  "category": "complicated_bees:frames",
+  "advancement": "complicated_bees:frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Пытаясь воссоздать среду личиночной стадии, эта рамка очень положительно влияет на продолжительность жизни пчёл. Зато они становятся куда ленивее..."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:soothing_frame"
+    }
+  ]
+}

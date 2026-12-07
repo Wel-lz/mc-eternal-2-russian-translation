@@ -1,0 +1,9 @@
+{
+  "alekiships.advancements.dye_ship_black.description": "Назови чёрный корабль «Чёрная жемчужина»",
+  "alekiships.advancements.full_broadside.title": "Хозяин морей",
+  "alekiships.config.server.windAffectsBoatsWithNoAnchor": "Ветер влияет на лодки без якоря",
+  "entity.alekiships.compartment_block": "Отсек с блоком",
+  "entity.alekiships.vehicle_construction": "Строительная сущность",
+  "item.alekiships.music_disc_pirate_crafting": "Пластинка",
+  "item.alekiships.music_disc_pirate_crafting.desc": "Captain Thrack - Пиратское ремесло"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Начало игры",
+  "icon": "irons_spellbooks:inscription_table",
+  "category": "irons_spellbooks:root",
+  "sortnum": -3,
+  "read_by_default": false,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Обзор",
+      "text": "Начало игры проходит в исследованиях и поисках добычи. Мир полон магической добычи, особенно в новых магических строениях, разбросанных по землям. Но будь осторожен! В каждом таком строении живёт могущественный маг, который не будет к тебе добр."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:scroll",
+      "title": "Свитки",
+      "text": "Свитки станут твоим первым знакомством с магией. Их можно потратить, чтобы сотворить заклинание, но лучше приберечь, пока не сможешь вписать его в книгу заклинаний, где его можно использовать снова и снова, с помощью начертательного стола >>>"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Начертательный стол",
+      "text": "Чтобы пользоваться книгой заклинаний, нужно вписать в неё заклинания на начертательном столе с помощью свитков. Свитки можно вернуть из книги заклинаний, но заклинание при этом будет стёрто. Книги заклинаний начального уровня создаются из простых материалов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:inscription_table",
+      "recipe2": "irons_spellbooks:copper_spell_book"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:arcane_essence",
+      "title": "Простые материалы",
+      "text": "Некоторые простые материалы изредка встречаются даже в ванильных строениях.$(br2)Эссенцию волшебства можно объединить с кожаной бронёй и получить броню странствующего мага, ранний источник дополнительного максимума маны."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Броня странствующего мага",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:wandering_magician_boots',Count:1b},{id:'irons_spellbooks:wandering_magician_leggings',Count:1b},{id:'irons_spellbooks:wandering_magician_chestplate',Count:1b},{id:'irons_spellbooks:wandering_magician_helmet',Count:1b}],NoBasePlate:1b}"
+    }
+  ]
+}

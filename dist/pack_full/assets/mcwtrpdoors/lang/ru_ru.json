@@ -1,0 +1,16 @@
+{
+  "block.mcwtrpdoors.acacia_whispering_trapdoor": "Акациевый шепчущий люк",
+  "block.mcwtrpdoors.bamboo_bark_trapdoor": "Бамбуковый люк с корой",
+  "block.mcwtrpdoors.bamboo_whispering_trapdoor": "Бамбуковый шепчущий люк",
+  "block.mcwtrpdoors.birch_whispering_trapdoor": "Берёзовый шепчущий люк",
+  "block.mcwtrpdoors.cherry_whispering_trapdoor": "Вишнёвый шепчущий люк",
+  "block.mcwtrpdoors.crimson_whispering_trapdoor": "Багровый шепчущий люк",
+  "block.mcwtrpdoors.dark_oak_whispering_trapdoor": "Тёмно-дубовый шепчущий люк",
+  "block.mcwtrpdoors.jungle_whispering_trapdoor": "Тропический шепчущий люк",
+  "block.mcwtrpdoors.mangrove_whispering_trapdoor": "Мангровый шепчущий люк",
+  "block.mcwtrpdoors.oak_whispering_trapdoor": "Дубовый шепчущий люк",
+  "block.mcwtrpdoors.spruce_whispering_trapdoor": "Еловый шепчущий люк",
+  "block.mcwtrpdoors.warped_whispering_trapdoor": "Искажённый шепчущий люк",
+  "item.mcwtrpdoors.print_whispering": "Чертёж шепчущего люка",
+  "mcwtrpdoors.crafting.desc": "Ингредиент для крафта"
+}

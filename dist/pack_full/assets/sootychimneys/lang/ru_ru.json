@@ -1,0 +1,9 @@
+{
+  "block.sootychimneys.cobblestone_chimney": "Булыжный дымоход",
+  "block.sootychimneys.dirty_cobblestone_chimney": "Грязный булыжный дымоход",
+  "block.sootychimneys.dirty_iron_chimney": "Грязный железный дымоход",
+  "block.sootychimneys.dirty_mud_brick_chimney": "Грязный дымоход из грязевых кирпичей",
+  "block.sootychimneys.iron_chimney": "Железный дымоход",
+  "block.sootychimneys.mud_brick_chimney": "Дымоход из грязевых кирпичей",
+  "jei.sootychimneys.chance": "%s%% шанс"
+}

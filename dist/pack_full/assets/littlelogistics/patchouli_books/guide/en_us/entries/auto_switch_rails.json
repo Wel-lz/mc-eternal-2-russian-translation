@@ -1,0 +1,23 @@
+{
+  "name": "Автоматические стрелочные рельсы",
+  "icon": "littlelogistics:automatic_switch_rail",
+  "category": "littlelogistics:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти стрелочные рельсы автоматически переключают направление, когда приближается локомотив. Направление выбирается по ближайшему пункту назначения в $(l:loco_route)маршруте локомотива$(), который ещё не посещён в текущем круге."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Автоматические стрелочные рельсы",
+      "recipe": "littlelogistics:automatic_switch_rail",
+      "text": "Переключает между прямым и левым/правым направлением."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Автоматический Т-образный рельс",
+      "recipe": "littlelogistics:automatic_tee_junction_rail",
+      "text": "Переключает между левым/правым направлением."
+    }
+  ]
+}

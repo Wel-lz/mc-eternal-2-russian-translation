@@ -1,0 +1,14 @@
+{
+  "tool": "tconstruct:battlesign",
+  "text": [
+    {
+      "text": "Боевая табличка — сочетание оружия ближнего боя и щита. Обычно встречается в бастионах, а получить её можно у пиглинов."
+    }
+  ],
+  "properties": [
+    "Medium Damage",
+    "Medium Block Potential",
+    "3 Defense Slots",
+    "1 Ability Slot"
+  ]
+}

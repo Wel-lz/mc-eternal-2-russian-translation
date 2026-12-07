@@ -1,0 +1,23 @@
+{
+  "commands.hourglass.config.failure": "Не удалось задать настройку: %s",
+  "commands.hourglass.config.query": "Сейчас настройка %s имеет значение: %s",
+  "commands.hourglass.config.set": "Теперь настройка %s имеет значение: %s",
+  "commands.hourglass.query.levelNotApplicable": "Песочные часы не управляют этим измерением.",
+  "commands.hourglass.query.sleeperCount.success": "Спят %s%% игроков. [%s/%s]",
+  "commands.hourglass.query.timeSpeed.success": "Скорость времени: %s",
+  "hourglass.configgui.clockAlignment": "Выравнивание часов",
+  "hourglass.configgui.clockMargin": "Отступ часов",
+  "hourglass.configgui.clockScale": "Масштаб часов",
+  "hourglass.configgui.pixels": "%s пикс.",
+  "hourglass.configgui.preventClockWobble": "Предотвратить покачивание часов",
+  "hourglass.configgui.screenAlignment.bottomCenter": "Снизу по центру",
+  "hourglass.configgui.screenAlignment.bottomLeft": "Снизу слева",
+  "hourglass.configgui.screenAlignment.bottomRight": "Снизу справа",
+  "hourglass.configgui.screenAlignment.centerCenter": "По центру",
+  "hourglass.configgui.screenAlignment.centerLeft": "По центру слева",
+  "hourglass.configgui.screenAlignment.centerRight": "По центру справа",
+  "hourglass.configgui.screenAlignment.topCenter": "Сверху по центру",
+  "hourglass.configgui.screenAlignment.topLeft": "Сверху слева",
+  "hourglass.configgui.screenAlignment.topRight": "Сверху справа",
+  "hourglass.configgui.title": "Настройки Hourglass"
+}

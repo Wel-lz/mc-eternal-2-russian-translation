@@ -2,6 +2,9 @@
 
 Usage: python check_file.py <id> [<id> ...]     (ids from work/chunks/files/index.json)
 The source is work/chunks/files/<id>.<ext>, the translation work/out/files/<id>.<ext>.
+
+       python check_file.py --full <id> ...     full variant: work/full/chunks/files and work/full/out/files;
+The names listed in <id>.gloss.json must then be Russian in the result (see TRANSLATOR_FULL.md).
 """
 import json
 import re
@@ -12,6 +15,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / 'work/chunks/files'
 OUT = ROOT / 'work/out/files'
+FULL = False
+
+
+def configure(full):
+    global SRC, OUT, FULL
+    FULL = full
+    SRC = ROOT / ('work/full/chunks/files' if full else 'work/chunks/files')
+    OUT = ROOT / ('work/full/out/files' if full else 'work/out/files')
+
+
+def check_names(ru, kind, gloss):
+    """Full variant: the object names of the glossary must not stay English outside tags, links and code."""
+    body = TAG.sub(' ', LINK.sub(' ', ru))
+    if kind == 'md':
+        body = re.sub(r'(?s)^---.*?---', ' ', body)
+        body = re.sub(r'`[^`\n]*`', ' ', body)
+    for name in sorted(gloss.get('keep', []), key=len, reverse=True):
+        body = body.replace(name, ' ')
+    left = [f'{name} ({target})' for name, target in gloss.get('gloss', {}).items()
+            if re.search(r'(?<![A-Za-z])' + re.escape(name) + r'(?![A-Za-z])', body)]
+    return [f'English names left (Russian name in brackets): {left[:12]}'] if left else []
 CYR = re.compile('[А-Яа-яЁё]')
 TAG = re.compile(r'<[^<>\n]+>')
 LINK = re.compile(r'\]\([^)\n]*\)')
@@ -134,13 +158,19 @@ def check_id(uid, index):
         return ['translation is not valid UTF-8'], []
     if info.get('layout') == 'bestiary':
         return check_bestiary(ru, (SRC / (uid + '.ref.txt')).read_bytes().decode('utf-8-sig'))
-    return check_text(en, ru, 'md' if info['ext'] == '.md' else 'txt')
+    kind = 'md' if info['ext'] == '.md' else 'txt'
+    errors, warnings = check_text(en, ru, kind)
+    if FULL and (SRC / (uid + '.gloss.json')).exists():
+        errors += check_names(ru, kind, json.loads((SRC / (uid + '.gloss.json')).read_text('utf-8')))
+    return errors, warnings
 
 
 def main():
+    configure('--full' in sys.argv)
+    ids = [a for a in sys.argv[1:] if a != '--full']
     index = json.loads((SRC / 'index.json').read_text('utf-8'))
     bad = 0
-    for uid in sys.argv[1:]:
+    for uid in ids:
         if uid not in index:
             print(f'{uid}: unknown id')
             bad += 1
@@ -151,7 +181,7 @@ def main():
         for w in warnings:
             print(f'{uid}: warning {w}')
         bad += bool(errors)
-    print(f'RESULT: {len(sys.argv) - 1} files, {bad} with errors')
+    print(f'RESULT: {len(ids)} files, {bad} with errors')
     return 1 if bad else 0
 
 

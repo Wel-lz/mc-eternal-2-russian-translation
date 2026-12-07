@@ -1,0 +1,10 @@
+{
+  "text": "Телепортировать свои проблемы в случайное место — тоже способ с ними справиться.",
+  "block": [
+    "Replaces hit block with held block"
+  ],
+  "entity": [
+    "+7 Seconds Returning",
+    "Teleports target if no current Returning"
+  ]
+}

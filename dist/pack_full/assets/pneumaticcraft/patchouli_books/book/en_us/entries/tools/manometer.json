@@ -1,0 +1,23 @@
+{
+  "name": "Манометр",
+  "icon": "pneumaticcraft:manometer",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "С помощью манометра можно измерять $(l:base_concepts/pressure)давление/$ в пневматической сети. Кроме того, у некоторых пневматических механизмов и труб есть особая информация. Например, $(l:tubes/safety_module)модуль предохранительного клапана для труб/$ показывает свой порог безопасности. Так что если ты не любишь математику с редстоуном, этот инструмент может пригодиться."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание манометра",
+      "recipe": "pneumaticcraft:manometer"
+    },
+    {
+      "type": "text",
+      "title": "Другие моды",
+      "flag": "|mod:theoneprobe,mod:hwyla",
+      "text": "Если установлены такие моды, как $(thing)The One Probe/$ или $(thing)WAILA/HWYLA/$, польза от $(item)манометра/$ может быть ограниченной."
+    }
+  ]
+}

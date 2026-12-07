@@ -9,12 +9,32 @@ MIXED = re.compile(r"[A-Za-z]{2,}['’]?[А-Яа-яЁё]+|[А-Яа-яЁё]+[A-Za
 DIGITS = re.compile(r'\d+(?:[.,]\d+)?')
 
 
-def check(unit, ru):
+LATIN_WORD = re.compile(r"[A-Za-z][A-Za-z'’-]{2,}")
+
+
+def check_full(unit, ru):
+    """Extra checks of the full variant: glossary names must be Russian, only the names in keep stay English."""
+    errors, warnings = [], []
+    body = CODES.sub(' ', ru)
+    for name in sorted(unit.get('keep', []), key=len, reverse=True):
+        body = body.replace(name, ' ')
+    for name, target in unit.get('gloss', {}).items():
+        if re.search(r'(?<![A-Za-z])' + re.escape(name) + r'(?![A-Za-z])', body):
+            errors.append(f'English name left: {name} (Russian name: {target})')
+    left = LATIN_WORD.findall(body)
+    if left and not errors:
+        warnings.append(f'Latin text left: {left[:6]}')
+    return errors, warnings
+
+
+def check(unit, ru, full=False):
     """Return (errors, warnings) for one translated unit."""
     en = unit['en']
     errors, warnings = [], []
     if not isinstance(ru, str) or not ru.strip():
         return ['empty translation'], warnings
+    if full:
+        errors, warnings = check_full(unit, ru)
     te, tr = tokens(en), tokens(ru)
     if te != tr:
         missing = list(te)
@@ -38,7 +58,7 @@ def check(unit, ru):
     if re.search(cjk, ru) and not re.search(cjk, en):
         errors.append('unexpected CJK characters')
     words = re.findall(r"[a-z]{3,}", CODES.sub(' ', en))
-    if not CYR.search(ru) and len(words) >= 4:
+    if not CYR.search(ru) and len(words) >= 4 and not full:
         warnings.append('no Russian text: fine only if the whole string is a name')
     for name in unit.get('keep', []):
         if name.casefold() not in ru.casefold():

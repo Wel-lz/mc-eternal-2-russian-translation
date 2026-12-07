@@ -1,0 +1,13 @@
+{
+  "tool": "constructs_casting:wand",
+  "text": [
+    {
+      "text": "Жезл — простой инструмент для каста. Усиливает заклинания и позволяет кастовать по ПКМ."
+    }
+  ],
+  "properties": [
+    "Casting",
+    "3 Upgrade Slots",
+    "1 Ability Slot"
+  ]
+}

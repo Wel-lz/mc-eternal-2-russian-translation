@@ -1,0 +1,37 @@
+{
+  "name": "Могильное чудище",
+  "icon": "goety:grave_monstrosity_head",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_terminus_and_haunting_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Узнав о чудовищах прошлого, ты глубже погрузился в бездны некромантии, чтобы создать чудовище, достойное мёртвых. После множества исследований и опытов... у тебя получилось."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:grave_monstrosity",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:grave_monstrosity",
+      "text": "Нажми ПКМ с ядром оживления по центральному $(l:goety:crafts/monstrous_core)чудовищному ядру$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Склепный камень можно заменить другими вариантами полных блоков. Возможно, это величайшее чудовище, рождённое некромантией: оно защищает находящуюся рядом союзную нежить от лучей проклятого солнца. Их можно чинить, нажимая по ним ПКМ с костным блоком."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:grave_monstrosity_head",
+      "text": "Если чудовище падёт в бою или по приказу, оно роняет свою голову. Голова позволяет оживить чудовище дешевле. Однако голова помнит своего изначального создателя и хозяина, и воскрешённое чудовище будет подчиняться только его приказам."
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:grave_monstrosity_revive",
+      "enable_visualize": false
+    }
+  ]
+}

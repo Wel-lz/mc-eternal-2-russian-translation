@@ -1,0 +1,16 @@
+{
+  "tool": "tconstruct:minotaur_axe",
+  "text": [
+    {
+      "text": "Топор минотавра — особый топор, который можно получить от минотавров в Сумеречном лесу. Топор даёт бонусный урон при ударе на бегу, часто нанося больше урона, чем критические удары. Он также ломает дерево целым столбом."
+    }
+  ],
+  "properties": [
+    "+3 Attack Damage",
+    "+7 Charging Damage",
+    "0.9 Attack Speed",
+    "Full stats from both heads",
+    "3 Upgrade Slots",
+    "1 Ability Slot"
+  ]
+}

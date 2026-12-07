@@ -1,0 +1,24 @@
+{
+  "name": "Проницательный конденсатор",
+  "icon": "thermal:device_xp_condenser",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "mod:thermal_expansion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Проницательный конденсатор — устройство, которое собирает опыт из ближайших блоков, накопивших его внутри с помощью $(l:thermal:technology/augments/xp_storage)концентратора знаний$(/l). Затем оно преобразует этот опыт в жидкую форму. В базовом виде оно собирает в области 5x5x5 с центром на нём; её можно увеличить с помощью $(l:thermal:technology/augments/area_radius)радиальных улучшений$(/l)."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_xp_condenser",
+      "title": "Проницательный конденсатор",
+      "text": "При управлении сигналом редстоуна проницательный конденсатор собирает опыт сразу в момент включения. Так он всегда надёжно срабатывает от импульса."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Встроенные компоненты$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)Расширенная конструкция резервуара$(/l)$(li)$(l:thermal:technology/augments/area_radius)Радиальное улучшение$(/l)"
+    }
+  ]
+}

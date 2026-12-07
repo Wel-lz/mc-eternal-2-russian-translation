@@ -1,0 +1,318 @@
+{
+  "stat": {
+    "ours": 6124,
+    "mod": 2,
+    "english": 255,
+    "ours_by_text": 1
+  },
+  "problems": [],
+  "files": {
+    "bosses_of_mass_destruction": {
+      "keys": 1,
+      "russian": 1,
+      "english": []
+    },
+    "cgs": {
+      "keys": 11,
+      "russian": 11,
+      "english": []
+    },
+    "cpapireforged": {
+      "keys": 1,
+      "russian": 1,
+      "english": []
+    },
+    "daily_rewards": {
+      "keys": 2,
+      "russian": 2,
+      "english": []
+    },
+    "dialog": {
+      "keys": 18,
+      "russian": 18,
+      "english": []
+    },
+    "endrem": {
+      "keys": 45,
+      "russian": 45,
+      "english": []
+    },
+    "ftblibrary": {
+      "keys": 2,
+      "russian": 2,
+      "english": []
+    },
+    "ftbquests": {
+      "keys": 10,
+      "russian": 10,
+      "english": []
+    },
+    "gateways": {
+      "keys": 7,
+      "russian": 7,
+      "english": []
+    },
+    "immersive_aircraft": {
+      "keys": 1,
+      "russian": 1,
+      "english": []
+    },
+    "kubejs": {
+      "keys": 682,
+      "russian": 661,
+      "english": [
+        "tooltip.mce2.kubejs.portable_wormhole_generator.3",
+        "tooltip.mce2.kubejs.sunscreen",
+        "tooltip.mce2.kubejs.artifact_beating_heart.3",
+        "lore.mce2.introduction.9",
+        "name.mce2.introduction.4",
+        "page.mce2.vampires_cookbook.1",
+        "name.mce2.blackmarket_cache.3",
+        "lore.mce2.quest_loot.7",
+        "lore.mce2.quest_loot.9",
+        "name.mce2.quest_loot.4",
+        "lore.mce2.quest_loot.12"
+      ]
+    },
+    "majruszdifficulty": {
+      "keys": 20,
+      "russian": 20,
+      "english": []
+    },
+    "majruszsaccessories": {
+      "keys": 1,
+      "russian": 1,
+      "english": []
+    },
+    "modpack": {
+      "keys": 5208,
+      "russian": 4987,
+      "english": [
+        "ftbquests.chapter.4lthe_end.quest6054729026732096550.image0",
+        "ftbquests.chapter.4lthe_end.quest793348087428637137.image0",
+        "ftbquests.chapter.6ars_nouveau.quest1164741233404720590.task.8399877305341890739.title",
+        "ftbquests.chapter.6ars_nouveau.quest1164741233404720590.title",
+        "ftbquests.chapter.6ars_nouveau.quest2712824993549677726.task.7731812620187966615.title",
+        "ftbquests.chapter.6ars_nouveau.title",
+        "ftbquests.chapter.6hexcasting.quest1119269662417440842.subtitle",
+        "ftbquests.chapter.6hexcasting.title",
+        "ftbquests.chapter.6modular_tools.quest1255622575787882566.image0",
+        "ftbquests.chapter.6modular_tools.quest3864293108512318275.image0",
+        "ftbquests.chapter.6modular_tools.quest4715606793569921628.image0",
+        "ftbquests.chapter.6modular_tools.quest6063084324205586109.image0",
+        "ftbquests.chapter.6modular_tools.quest6714533989195293002.image0",
+        "ftbquests.chapter.6modular_tools.quest9170114888775097651.image0",
+        "ftbquests.chapter.6modular_tools.title",
+        "ftbquests.chapter.6nvampirism__vampire.quest3820144262196356503.image0",
+        "ftbquests.chapter.6nvampirism__vampire.quest8326319295618980948.image0",
+        "ftbquests.chapter.6storage_solutions.ae2_presses.title",
+        "ftbquests.chapter.6storage_solutions.quest6133261066555854827.subtitle",
+        "ftbquests.chapter.6storage_solutions.quest845555765133778316.subtitle",
+        "ftbquests.chapter.9help_from_barry.quest1814751871587322833.image0",
+        "ftbquests.chapter.9help_from_barry.quest6865454650382366581.image0",
+        "ftbquests.chapter.accessory.quest3520055890312733665.description1",
+        "ftbquests.chapter.accessory.quest3520055890312733665.description2",
+        "ftbquests.chapter.advanced_mekanism.title",
+        "ftbquests.chapter.animal_compendium.quest9194529753576575254.image0",
+        "ftbquests.chapter.barrys_yard_sale.quest1432910829707183266.description2",
+        "ftbquests.chapter.barrys_yard_sale.quest1432910829707183266.description3",
+        "ftbquests.chapter.barrys_yard_sale.quest1432910829707183266.description4",
+        "ftbquests.chapter.barrys_yard_sale.quest1432910829707183266.description5",
+        "ftbquests.chapter.barrys_yard_sale.quest1432910829707183266.description6",
+        "ftbquests.chapter.barrys_yard_sale.quest5511213617055282641.image0",
+        "ftbquests.chapter.bosses.quest3352049957073858225.image0",
+        "ftbquests.chapter.bosses.quest3607215615440725633.image0",
+        "ftbquests.chapter.bosses.quest4161195811415355734.image0",
+        "ftbquests.chapter.bosses.quest4404459266648913869.image0",
+        "ftbquests.chapter.bosses.quest440880643128562747.image0",
+        "ftbquests.chapter.bosses.quest4531714763290880117.image0",
+        "ftbquests.chapter.bosses.quest5867324555363402219.image0",
+        "ftbquests.chapter.bosses.quest7160324107286133209.image0",
+        "ftbquests.chapter.bosses.quest7753466862724579949.image0",
+        "ftbquests.chapter.bosses.quest7809013067298621068.image0",
+        "ftbquests.chapter.bosses.quest8432355345379120156.image0",
+        "ftbquests.chapter.bosses.quest8573039856442382865.image0",
+        "ftbquests.chapter.bosses.quest99908953448821826.image0",
+        "ftbquests.chapter.botania.quest7875371975904872838.description2",
+        "ftbquests.chapter.botania.title",
+        "ftbquests.chapter.challenges.quest5245909642508231407.image0",
+        "ftbquests.chapter.cldifficulty_modes.quest3218876964732352341.image0",
+        "ftbquests.chapter.cldifficulty_modes.quest3251448671166522059.image0",
+        "ftbquests.chapter.cldifficulty_modes.quest3251448671166522059.image2",
+        "ftbquests.chapter.cldifficulty_modes.quest3251448671166522059.image4",
+        "ftbquests.chapter.cldifficulty_modes.quest690758045047092257.image0",
+        "ftbquests.chapter.cldifficulty_modes.quest9158582058208789603.image0",
+        "ftbquests.chapter.clthe_nether.quest1821700263441007294.image0",
+        "ftbquests.chapter.clthe_nether.quest2439265566592380997.image0",
+        "ftbquests.chapter.clthe_nether.quest5157911034145560134.image0",
+        "ftbquests.chapter.clthe_nether.quest8023159532111290843.task.4954190256188709906.title",
+        "ftbquests.chapter.clthe_nether.quest8023159532111290843.title",
+        "ftbquests.chapter.clthe_nether.quest975227589137524320.image0",
+        "ftbquests.chapter.complicated_bees.quest1868485055122443310.image0",
+        "ftbquests.chapter.complicated_bees.quest1963566945309425795.image0",
+        "ftbquests.chapter.complicated_bees.quest3107484942451962876.image0",
+        "ftbquests.chapter.complicated_bees.quest424090680532858094.image0",
+        "ftbquests.chapter.complicated_bees.quest868162005324619405.image0",
+        "ftbquests.chapter.complicated_bees.title",
+        "ftbquests.chapter.create.title",
+        "ftbquests.chapter.dev.title",
+        "ftbquests.chapter.eapplied_energistics_2.quest1849769012374498803.image0",
+        "ftbquests.chapter.eapplied_energistics_2.quest238422652126787678.image0",
+        "ftbquests.chapter.eapplied_energistics_2.quest2501312315180717571.image0",
+        "ftbquests.chapter.eapplied_energistics_2.quest2877438054284651288.description3",
+        "ftbquests.chapter.eapplied_energistics_2.quest2877438054284651288.description4",
+        "ftbquests.chapter.eapplied_energistics_2.quest2877438054284651288.description5",
+        "ftbquests.chapter.eapplied_energistics_2.quest2877438054284651288.description6",
+        "ftbquests.chapter.eapplied_energistics_2.quest2877438054284651288.description7",
+        "ftbquests.chapter.eapplied_energistics_2.quest4577461115850897574.image0",
+        "ftbquests.chapter.eapplied_energistics_2.quest5735284662529095453.subtitle",
+        "ftbquests.chapter.eapplied_energistics_2.quest6421974382006668421.image0",
+        "ftbquests.chapter.eapplied_energistics_2.quest7343996121193852584.image0",
+        "ftbquests.chapter.eapplied_energistics_2.quest7491905216649845018.image0",
+        "ftbquests.chapter.eapplied_energistics_2.title",
+        "ftbquests.chapter.enderio.quest2185920528141330750.title",
+        "ftbquests.chapter.enderio.title",
+        "ftbquests.chapter.introduction.quest1510417649203490773.image0",
+        "ftbquests.chapter.introduction.quest2255290511382822904.image0",
+        "ftbquests.chapter.introduction.quest2435211320728155366.image0",
+        "ftbquests.chapter.introduction.quest2772864982134452453.image0",
+        "ftbquests.chapter.introduction.quest2847862856285368908.image0",
+        "ftbquests.chapter.introduction.quest2929857846494897604.image0",
+        "ftbquests.chapter.introduction.quest3689173989414780657.image0",
+        "ftbquests.chapter.introduction.quest4513144655269473260.image0",
+        "ftbquests.chapter.introduction.quest4591412738100583639.task.2502512956468904565.title",
+        "ftbquests.chapter.introduction.quest4716537490015957410.image0",
+        "ftbquests.chapter.introduction.quest4971151586959205257.image0",
+        "ftbquests.chapter.introduction.quest509271536887715712.image0",
+        "ftbquests.chapter.introduction.quest5154881577002608193.image0",
+        "ftbquests.chapter.introduction.quest5818874055356905640.image0",
+        "ftbquests.chapter.introduction.quest6920559528164792937.image0",
+        "ftbquests.chapter.introduction.quest7196533192446413883.description7",
+        "ftbquests.chapter.introduction.quest7196533192446413883.image0",
+        "ftbquests.chapter.introduction.quest7638185736975560934.image0",
+        "ftbquests.chapter.introduction.quest8362573220508033806.image0",
+        "ftbquests.chapter.irons_spells_and_spellbooks.quest6346163702232495502.subtitle",
+        "ftbquests.chapter.irons_spells_and_spellbooks.quest6996837788727795402.image0",
+        "ftbquests.chapter.irons_spells_and_spellbooks.quest6996837788727795402.image2",
+        "ftbquests.chapter.irons_spells_and_spellbooks.quest7577031403311205351.image0",
+        "ftbquests.chapter.irons_spells_and_spellbooks.title",
+        "ftbquests.chapter.little_logistics.quest1008595360476818342.image0",
+        "ftbquests.chapter.little_logistics.quest1132804425442421982.image0",
+        "ftbquests.chapter.little_logistics.quest1248452092992590013.image0",
+        "ftbquests.chapter.little_logistics.quest1879144242102611776.image0",
+        "ftbquests.chapter.little_logistics.quest2288535419894105959.image0",
+        "ftbquests.chapter.little_logistics.quest2663572735216363219.image0",
+        "ftbquests.chapter.little_logistics.quest5162509602933638741.image0",
+        "ftbquests.chapter.little_logistics.quest5253123029841354180.image0",
+        "ftbquests.chapter.little_logistics.quest7504262846487614581.image0",
+        "ftbquests.chapter.little_logistics.quest7870284123144003810.image0",
+        "ftbquests.chapter.little_logistics.title",
+        "ftbquests.chapter.llegendary_artifacts.quest6802058094100008258.image0",
+        "ftbquests.chapter.mailbox.quest2290616990632206772.image0",
+        "ftbquests.chapter.mailbox.quest2890802560075951294.image0",
+        "ftbquests.chapter.mailbox.quest3915190171488080603.image0",
+        "ftbquests.chapter.mailbox.quest3977241130592833083.image0",
+        "ftbquests.chapter.mailbox.quest6181153584612434824.image0",
+        "ftbquests.chapter.mailbox.quest7070429985856684246.image0",
+        "ftbquests.chapter.mekanism.title",
+        "ftbquests.chapter.mining.quest9041398380452631684.description1",
+        "ftbquests.chapter.occultism.title",
+        "ftbquests.chapter.ratlantis.quest4451753838077908639.image0",
+        "ftbquests.chapter.space_exploration.quest2336105919424498381.image0",
+        "ftbquests.chapter.space_exploration.quest6936730246540684140.image0",
+        "ftbquests.chapter.space_exploration.quest7177978226943381587.image0",
+        "ftbquests.chapter.space_exploration.quest8026733522726484678.image0",
+        "ftbquests.chapter.thermal.quest1322628379520252014.title",
+        "ftbquests.chapter.thermal.title",
+        "ftbquests.chapter.vampires_cookbook.quest167030033390376677.image0",
+        "ftbquests.chapter.vampires_cookbook.quest7795476431236488912.image0",
+        "ftbquests.chapter.vampirism__hunter.quest6838801563490709196.image0",
+        "ftbquests.loot_table.1523164235740357034.title",
+        "ftbquests.loot_table.1718805351174656688.title",
+        "ftbquests.loot_table.2185713692925283668.title",
+        "ftbquests.loot_table.223017160791464304.title",
+        "ftbquests.loot_table.2275128639932864800.title",
+        "ftbquests.loot_table.301770785911277887.title",
+        "ftbquests.loot_table.3527950432660496906.title",
+        "ftbquests.loot_table.4211483720761537609.title",
+        "ftbquests.loot_table.4371317505818580465.title",
+        "ftbquests.loot_table.4472553786158340947.title",
+        "ftbquests.loot_table.6267858844915798552.title",
+        "ftbquests.loot_table.6501388117590800466.title",
+        "ftbquests.loot_table.6507594593139803708.title",
+        "ftbquests.loot_table.659864593193856198.title",
+        "ftbquests.loot_table.6664182306022005570.title",
+        "ftbquests.loot_table.7279712221922706554.title",
+        "ftbquests.loot_table.8295254696958436208.title",
+        "ftbquests.loot_table.8813467126958483284.title",
+        "ftbquests.loot_table.8985862743585551884.title"
+      ]
+    },
+    "ponderjs_generated": {
+      "keys": 73,
+      "russian": 73,
+      "english": []
+    },
+    "rage": {
+      "keys": 4,
+      "russian": 3,
+      "english": []
+    },
+    "sdrp": {
+      "keys": 24,
+      "russian": 23,
+      "english": [
+        "sdrp.thegreatbelow.in"
+      ]
+    },
+    "specialmobs": {
+      "keys": 1,
+      "russian": 1,
+      "english": []
+    },
+    "tconstruct": {
+      "keys": 7,
+      "russian": 7,
+      "english": []
+    },
+    "tinkers_advanced": {
+      "keys": 2,
+      "russian": 2,
+      "english": []
+    },
+    "tinkersjewelry": {
+      "keys": 199,
+      "russian": 197,
+      "english": [
+        "itemGroup.tinkersjewelry.all",
+        "key.categories.tinkersjewelry"
+      ]
+    },
+    "travelerstitles": {
+      "keys": 1,
+      "russian": 0,
+      "english": []
+    },
+    "vista": {
+      "keys": 32,
+      "russian": 29,
+      "english": [
+        "cassette_tape.vista.mc98.tooltip",
+        "cassette_tape.vista.67.tooltip",
+        "cassette_tape.vista.mc_98.tooltip"
+      ]
+    },
+    "xaerominimap": {
+      "keys": 24,
+      "russian": 20,
+      "english": [
+        "gui.xaero_ui_scale_mc"
+      ]
+    },
+    "xaeroworldmap": {
+      "keys": 6,
+      "russian": 5,
+      "english": []
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "immersive_aircraft.subtitles.cannon": "Пушка стреляет",
+  "immersive_aircraft.subtitles.repair": "Летательный аппарат починен",
+  "immersive_aircraft.upgrade.dials": "Механическая приборная панель",
+  "immersive_aircraft.upgrade.hud": "Электронная приборная панель",
+  "item.immersive_aircraft.boiler": "Базовый двигатель",
+  "item.immersive_aircraft.eco_engine": "Водяной двигатель",
+  "item.immersive_aircraft.engine": "Усовершенствованный двигатель",
+  "item.immersive_aircraft.enhanced_propeller": "Латунный пропеллер",
+  "item.immersive_aircraft.gyroscope_dials": "Продвинутый гироскоп",
+  "item.immersive_aircraft.gyroscope_hud": "Электронный гироскоп",
+  "item.immersive_aircraft.hull_reinforcement": "Усиленный корпус",
+  "item.immersive_aircraft.nether_engine": "Лавовый двигатель",
+  "item.immersive_aircraft.propeller": "Большой пропеллер",
+  "item.immersive_aircraft.rotary_cannon.description": "Скорострельная пушка, использует патрон гатлинга в качестве боеприпасов",
+  "item.immersive_aircraft.sail": "Большой парус",
+  "item.immersive_aircraft.steel_engine": "Железный котёл"
+}

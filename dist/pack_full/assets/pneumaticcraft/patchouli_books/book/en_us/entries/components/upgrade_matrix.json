@@ -1,0 +1,16 @@
+{
+  "name": "Улучшенная матрица",
+  "icon": "pneumaticcraft:upgrade_matrix",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:tp_plant",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Улучшенная матрица/$ можно использовать вместо $(item)лазурита/$ при создании любых $(l:base_concepts/upgrades)улучшений/$. Преимущество улучшенных матриц — значительно меньший расход лазурита, что может выручить, если лазурита мало, а улучшений нужно создать много."
+    },
+    {
+      "type": "pneumaticcraft:thermo_plant",
+      "recipe": "pneumaticcraft:thermo_plant/upgrade_matrix"
+    }
+  ]
+}

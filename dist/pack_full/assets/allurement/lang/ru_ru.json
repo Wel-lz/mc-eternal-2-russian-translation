@@ -1,0 +1,6 @@
+{
+  "death.attack.allurement.shockwave": "%1$s был раздавлен %2$s",
+  "death.attack.allurement.shockwave.item": "%1$s был растоптан %2$s с помощью %3$s",
+  "enchantment.allurement.obedience": "Послушание",
+  "enchantment.allurement.obedience.desc": "Не даёт лошадям разбредаться"
+}

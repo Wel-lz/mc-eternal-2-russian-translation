@@ -1,0 +1,22 @@
+{
+  "item.dreadsteel.dreadsteel_boots": "Ботинки из кошмарной стали",
+  "item.dreadsteel.dreadsteel_chestplate": "Нагрудник из кошмарной стали",
+  "item.dreadsteel.dreadsteel_helmet": "Шлем из кошмарной стали",
+  "item.dreadsteel.dreadsteel_ingot": "Слиток кошмарной стали",
+  "item.dreadsteel.dreadsteel_leggings": "Поножи из кошмарной стали",
+  "item.dreadsteel.dreadsteel_scythe": "Коса из кошмарной стали",
+  "item.dreadsteel.dreadsteel_shield": "Щит из кошмарной стали",
+  "item.dreadsteel.kit_black": "Чёрный набор",
+  "item.dreadsteel.kit_bronze": "Бронзовый набор",
+  "item.dreadsteel.kit_default": "Стандартный набор",
+  "item.dreadsteel.kit_white": "Белый набор",
+  "tooltip.dreadsteel.cosmetic_kit": "§7Израсходуй, чтобы покрасить все надетые и удерживаемые предметы из Dreadsteel§r",
+  "tooltip.dreadsteel.dreadsteel_color_black": "§7Цвет:§r §8Чёрный§r",
+  "tooltip.dreadsteel.dreadsteel_color_bronze": "§7Цвет:§r §6Бронзовый§r",
+  "tooltip.dreadsteel.dreadsteel_color_default": "§7Цвет:§r §7Обычный§r",
+  "tooltip.dreadsteel.dreadsteel_color_white": "§7Цвет:§r §fБелый§r",
+  "tooltip.dreadsteel.dreadsteel_ingot": "§7Ты слышишь шёпот, доносящийся из пламени§r",
+  "tooltip.dreadsteel.dreadsteel_scythe": "§7При атаке: призывает магическое вращающееся лезвие, пронзающее всех врагов и броню при попадании§r",
+  "tooltip.dreadsteel.dreadsteel_setbonus": "§7Полный комплект: иммунитет к урону от огня, шипов и молнии§r",
+  "tooltip.dreadsteel.dreadsteel_shield": "§7При блокировании: испепеляет все снаряды и обжигает атакующих в ближнем бою§r"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Кислота для травления",
+  "icon": "pneumaticcraft:etching_acid_bucket",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:pressure_chamber",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Кислота для травления используется для химического проявления $(l:components/pcb)печатных плат/$. Кислота для травления изготавливается в $(l:manufacturing/pressure_chamber)барокамере/$ и используется в $(l:manufacturing/etching_tank)резервуаре для травления/$.$(p)Подробнее о производстве печатных плат смотри в записи $(l:components/pcb)о печатных платах/$."
+    },
+    {
+      "type": "pneumaticcraft:pressure_chamber",
+      "recipe": "pneumaticcraft:pressure_chamber/etching_acid"
+    }
+  ]
+}

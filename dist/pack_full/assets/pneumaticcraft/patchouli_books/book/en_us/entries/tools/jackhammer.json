@@ -1,0 +1,62 @@
+{
+  "name": "Пневмоперфоратор",
+  "icon": "pneumaticcraft:jackhammer",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:plastic",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:jackhammer",
+      "text": "$(item)Пневмоперфоратор/$ — очень универсальный инструмент для добычи, одинаково эффективно ломающий блоки любого типа за счёт $(l:base_concepts/pressure)давления/$. Скорость добычи и запас воздуха можно улучшить в $(l:machines/charging_station)станции заправки/$ с помощью $(l:base_concepts/upgrades#speed)улучшений «Скорость»/$ и $(l:base_concepts/upgrades#volume)улучшений «Объём»/$ соответственно."
+    },
+    {
+      "type": "text",
+      "title": "Свёрла",
+      "text": "Только что созданный перфоратор идёт без $(thing)биты/$, поэтому почти бесполезен. Нужно вставить её: нажми ПКМ по перфоратору, чтобы открыть его интерфейс настроек, и поставь биту в верхний правый слот.$(p)Существует четыре типа бит, по возрастанию мощности и стоимости:$(li)Железная/$$(li)Из сжатого железа/$$(li)Алмазная/$$(li)Незеритовая/$"
+    },
+    {
+      "type": "text",
+      "title": "Режимы копания",
+      "text": "Перфоратор поддерживает несколько режимов копания, включая некоторые возможности $(thing)добычи жил/$, что позволяет очень легко и быстро выкапывать большие области. Доступные режимы зависят от используемой $(thing)биты/$; лучшие биты поддерживают больше режимов (помимо повышенной скорости копания).$(p)Чтобы выбрать режим копания, открой интерфейс перфоратора (ПКМ) и используй кнопку в правом нижнем углу (см. напротив)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/jackhammer_gui.png"
+      ],
+      "text": "$(italic)Интерфейс перфоратора с установленной незеритовой битой и выбранным режимом копания 3x3/$"
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Зачарование",
+      "text": "Перфоратор нельзя зачаровать обычным способом на $(thing)чародейском столе/$, но через интерфейс можно вставить чародейскую книгу с зачарованием $(thing)«Шёлковое касание»/$ или $(thing)«Удача»/$. Книга, помещённая в слот для книги (вверху по центру), передаст своё зачарование перфоратору."
+    },
+    {
+      "type": "text",
+      "title": "Зачарование (продолжение)",
+      "text": "Преимущество в том, что книгу «Шёлковое касание» можно легко менять на книгу «Удача» и обратно, как тебе нужно.$(p)Если тебе трудно добыть нужные книги (ванильное зачарование книг ужасно случайно), помни, что $(l:manufacturing/pressure_chamber)камера давления/$ умеет снимать зачарования с инструментов и переносить их на книги."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание перфоратора",
+      "recipe": "pneumaticcraft:jackhammer"
+    },
+    {
+      "type": "pneumaticcraft:thermo_plant",
+      "recipe": "pneumaticcraft:thermo_plant/iron_drill_bit"
+    },
+    {
+      "type": "pneumaticcraft:thermo_plant",
+      "recipe": "pneumaticcraft:thermo_plant/compressed_iron_drill_bit"
+    },
+    {
+      "type": "pneumaticcraft:thermo_plant",
+      "recipe": "pneumaticcraft:thermo_plant/diamond_drill_bit"
+    },
+    {
+      "type": "pneumaticcraft:assembly_system",
+      "recipe": "pneumaticcraft:assembly/netherite_drill_bit"
+    }
+  ]
+}

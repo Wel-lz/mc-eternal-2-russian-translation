@@ -1,0 +1,16 @@
+{
+  "name": "Вощёная Рамка",
+  "icon": "complicated_bees:waxed_frame",
+  "category": "complicated_bees:frames",
+  "advancement": "complicated_bees:frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Сделана из вощёных палок: втрое прочнее и более чем вдвое эффективнее базовой рамки."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:waxed_frame"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "options.textanimator.animation": "Анимация текста",
+  "options.textanimator.animation.all": "Все",
+  "options.textanimator.animation.no_rainbow": "Без радуги",
+  "options.textanimator.animation.none": "Пустой",
+  "options.textanimator.typewriterMode": "Режим печатной машинки",
+  "options.textanimator.typewriterMode.byChar": "По символам",
+  "options.textanimator.typewriterMode.byWord": "По словам",
+  "options.textanimator.typewriterSpeed": "Скорость печатной машинки",
+  "textanimator.test": "<typewriter><wiggle>TextAnimator</wiggle> — мод от <wave><rainb>Snownee</rainb></wave>."
+}

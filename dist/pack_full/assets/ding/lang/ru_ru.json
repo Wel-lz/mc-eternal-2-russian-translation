@@ -1,0 +1,14 @@
+{
+  "config.ding.cat.ding.load.desc": "Настройки срабатывания ding при загрузке игры",
+  "config.ding.cat.ding.load.name": "Настройки, связанные с загрузкой Minecraft",
+  "config.ding.cat.ding.resourcesReload.desc": "Настройки срабатывания ding при перезагрузке ресурсов",
+  "config.ding.cat.ding.resourcesReload.name": "Настройки, связанные с перезагрузкой ресурсов",
+  "config.ding.cat.ding.world.desc": "Настройки срабатывания ding при загрузке мира после подключения к серверу",
+  "config.ding.cat.ding.world.name": "Настройки, связанные с загрузкой мира",
+  "config.ding.prop.volume.desc": "Громкость звука (при загрузке Minecraft)",
+  "config.ding.prop.volume.name": "Громкость звука (загрузка)",
+  "config.ding.prop.volumeResourcesReload.desc": "Громкость звука (по завершении перезагрузки ресурсов)",
+  "config.ding.prop.volumeResourcesReload.name": "Громкость звука (перезагрузка ресурсов)",
+  "config.ding.prop.volumeWorld.desc": "Громкость звука (при загрузке мира после подключения к серверу)",
+  "config.ding.prop.volumeWorld.name": "Громкость звука (загрузка мира)"
+}

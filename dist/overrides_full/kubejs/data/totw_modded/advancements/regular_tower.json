@@ -1,0 +1,37 @@
+{
+  "parent": "totw_modded:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_sword"
+    },
+    "title": {
+      "translate": "mce2_adv.totw_modded.regular_tower.title",
+      "fallback": "A breath of fresh air"
+    },
+    "description": {
+      "translate": "mce2_adv.totw_modded.regular_tower.description",
+      "fallback": "Fine...but how do I get up there?"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "regular": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "totw_modded:regular"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "regular"
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "config.craftingtweaks.client": "Клиент",
+  "config.craftingtweaks.client.disabledAddons": "Отключённые дополнения",
+  "config.craftingtweaks.client.disabledAddons.tooltip": "Добавьте сюда id модов, для которых нужно отключить поддержку Crafting Tweaks.",
+  "config.craftingtweaks.client.hideVanillaCraftingGuide": "Скрыть ванильное руководство по крафту",
+  "config.craftingtweaks.client.hideVanillaCraftingGuide.tooltip": "Мы оба знаем, что JEI гораздо лучше. Эта опция скрывает ванильную кнопку книги рецептов, а не сдвигает её.",
+  "config.craftingtweaks.client.mode": "Режим",
+  "config.craftingtweaks.client.mode.tooltip": "Значение «DEFAULT» включает и кнопки, и горячие клавиши. «BUTTONS» — только кнопки. «HOTKEYS» — только горячие клавиши. «DISABLED» — полностью отключает.",
+  "config.craftingtweaks.client.rightClickCraftsStack": "ПКМ создаёт стопку",
+  "config.craftingtweaks.client.rightClickCraftsStack.tooltip": "Если включено, щелчок ПКМ по ячейке результата в верстаке создаст полную стопку.",
+  "config.craftingtweaks.common": "Общие",
+  "config.craftingtweaks.common.compressDenylist": "Чёрный список сжатия",
+  "config.craftingtweaks.common.compressDenylist.tooltip": "Список записей вида modid:name, которые не будут создаваться клавишей сжатия.",
+  "config.craftingtweaks.common.compressRequiresCraftingGrid": "Сжатие требует сетку крафта",
+  "config.craftingtweaks.common.compressRequiresCraftingGrid.tooltip": "Установите false, если хотите, чтобы функция сжатия/распаковки работала вне интерфейсов крафта (работает, только если мод установлен на сервере и открыт инвентарь игрока)",
+  "key.craftingtweaks.transfer_stack": "Перенести в сетку крафта"
+}

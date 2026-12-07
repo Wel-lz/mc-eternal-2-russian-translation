@@ -1,0 +1,23 @@
+{
+  "name": "Виджет «Импорт жидкости»",
+  "icon": "pneumaticcraft:textures/progwidgets/liquid_import_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Виджет $(thing)«Импорт жидкости»/$ заставляет $(l:tools/drone)дрон/$ полететь к ближайшему баку в указанной $(l:programming/area)области/$, извлечь из него жидкость и перелить её в собственный бак.$(p)Он также может засасывать жидкости из жидких блоков в мире, и тогда $(item)дрон/$ работает как переносной насос."
+    },
+    {
+      "type": "text",
+      "text": "Нажми $(thing)ПКМ/$ по виджету, чтобы открыть окно настройки, где можно указать, с какой стороны (сторон) дрон должен извлекать жидкости, и максимальное количество импортируемой жидкости за одну операцию (в mB).$(p)Чтобы ограничить то, что может импортировать дрон, можно $(ttcolor)$(t:Connect on the right to whitelist, on the left to blacklist)подключить/$ $(l:programming/liquid_filter)жидкостный фильтр/$.$(p)Этот виджет завершается, когда бак $(item)дрона/$ полон или когда в баках больше нет (подходящих) жидкостей."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/liquid_import_piece.png"
+      ],
+      "text": "$(italic)Ням-ням/$"
+    }
+  ]
+}

@@ -51,6 +51,7 @@ class Output:
         self.overrides = {}                # instance-relative path -> bytes
         self.report = defaultdict(list)
         self.count = Counter()
+        self.full = False                  # full variant: object names are translated too (see full.py)
 
 
 def lang_class(key, value, sources):
@@ -139,9 +140,11 @@ def advancements(sources, names, tr, out):
         for field in ('extra', 'with'):
             if isinstance(comp.get(field), list):
                 comp[field] = convert(comp[field], f'{fieldpath}.{field}', state)
-        if not isinstance(raw, str) or not re.search('[A-Za-z]{2}', raw) or names.is_name(raw):
+        if not isinstance(raw, str) or not re.search('[A-Za-z]{2}', raw) or (names.is_name(raw) and not out.full):
             return comp if state['changed'] else node
         out.count['adv_strings'] += 1
+        if key in en and out.full:
+            return comp if state['changed'] else node      # the full variant translates every language key itself
         if key in en and NAME_LIKE.match(key) and not DEDICATED.search(key):
             return comp if state['changed'] else node      # shared with an object name or the interface: leave English
         if key in en:
@@ -212,7 +215,7 @@ def quests_snbt(sources, names, tr, out):
         patched = source
         for start, end, value, field in reversed(list(snbt_phrases(source))):
             out.count['snbt_strings'] += 1
-            if names.is_name(value):
+            if names.is_name(value) and not out.full:
                 continue
             ru = tr(value, 'quest', f'snbt:{path}:{field}')
             if ru and ru != value:
@@ -239,9 +242,39 @@ def title_flavor(sources, names, tr, out):
             out.count['title_flavor'] += 1
 
 
+PUFFISH_BASE = ROOT / 'analysis/manual/puffish_skills/categories'
+PUFFISH_DATA = 'data/puffish_skills/puffish_skills/categories/'
+
+
+def puffish_titles(node, acc):
+    if isinstance(node, dict):
+        for k, v in node.items():
+            if k == 'title' and isinstance(v, str):
+                acc.append(v)
+            else:
+                puffish_titles(v, acc)
+    elif isinstance(node, list):
+        for v in node:
+            puffish_titles(v, acc)
+    return acc
+
+
+def puffish_pairs(sources):
+    """English title -> hand-made Russian title of the skill trees (input for the full variant)."""
+    pairs = {}
+    for file in sorted(PUFFISH_BASE.rglob('*.json')):
+        original = sources.file('kubejs', PUFFISH_DATA + file.relative_to(PUFFISH_BASE).as_posix())
+        if original is not None:
+            en, ru = puffish_titles(read_json(original), []), puffish_titles(read_json(file.read_bytes()), [])
+            if len(en) == len(ru):
+                pairs.update(zip(en, ru))
+    return pairs
+
+
 def puffish(sources, names, tr, out):
     """Skill trees were translated by hand; accept a file only if nothing but its titles differs from the source."""
-    base = ROOT / 'analysis/manual/puffish_skills/categories'
+    base = PUFFISH_BASE
+    titles = puffish_titles
 
     def strip(node):
         if isinstance(node, dict):
@@ -250,20 +283,17 @@ def puffish(sources, names, tr, out):
             return [strip(v) for v in node]
         return node
 
-    def titles(node, acc):
+    def swap(node):
+        """Full variant: the file is rebuilt from the original, every title goes through the full translation."""
         if isinstance(node, dict):
-            for k, v in node.items():
-                if k == 'title' and isinstance(v, str):
-                    acc.append(v)
-                else:
-                    titles(v, acc)
-        elif isinstance(node, list):
-            for v in node:
-                titles(v, acc)
-        return acc
+            return {k: (tr(v, 'skill', 'skill tree') or v) if k == 'title' and isinstance(v, str) else swap(v)
+                    for k, v in node.items()}
+        if isinstance(node, list):
+            return [swap(v) for v in node]
+        return node
 
     for file in sorted(base.rglob('*.json')):
-        rel = 'data/puffish_skills/puffish_skills/categories/' + file.relative_to(base).as_posix()
+        rel = PUFFISH_DATA + file.relative_to(base).as_posix()
         original = sources.file('kubejs', rel)
         translated = file.read_bytes()
         if original is None or strip(read_json(original)) != strip(read_json(translated)):
@@ -276,6 +306,8 @@ def puffish(sources, names, tr, out):
         for e, r in zip(en_titles, ru_titles):
             if sorted(DIGITS.findall(e)) != sorted(DIGITS.findall(r)):
                 out.report['puffish_number_mismatch'].append(f'{rel}: {e!r} -> {r!r}')
+        if out.full:
+            translated = (json.dumps(swap(read_json(original)), ensure_ascii=False, indent=2) + '\n').encode('utf-8')
         out.overrides['kubejs/' + rel] = translated
 
 
@@ -308,12 +340,14 @@ def tips(sources, names, tr, out):
             out.count['tips_literal_ru'] += 1
 
 
-def run_all(sources, tr, only=None):
+def run_all(sources, tr, only=None, full=None):
+    """full: the language processor of the full variant (full.lang_full); it replaces lang()."""
     import books as B
     names = N.Names(sources)
     out = Output()
+    out.full = bool(full)
     sources.book_refs = B.collect_refs(sources)
-    for fn in (lang, advancements, quests_snbt, title_flavor, puffish, tips, B.books):
+    for fn in (full or lang, advancements, quests_snbt, title_flavor, puffish, tips, B.books):
         if only and fn.__name__ not in only:
             continue
         fn(sources, names, tr, out)

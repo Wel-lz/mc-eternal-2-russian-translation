@@ -1,14 +1,16 @@
 """Install the built localisation into the game instance, or roll an installation back.
 
 Usage:
-  python l10n/install.py                 install dist/ into ./instance (backup first)
+  python l10n/install.py                 install the selective variant from dist/ into ./instance (backup first)
+  python l10n/install.py --variant full  install the full variant (game language becomes Russian)
   python l10n/install.py --dry-run       show what would change
   python l10n/install.py --rollback      undo the most recent installation
   python l10n/install.py --rollback <backup folder name>
   python l10n/install.py --instance <path> ...    use this instance folder instead of ./instance
 
-Only these places are touched: resourcepacks/<pack zip>, the files listed in dist/manifest.json (quest SNBT files,
-skill tree JSON, advancement JSON overrides under kubejs/data) and the resourcePacks line of options.txt.
+Only these places are touched: resourcepacks/<pack zip>, the files listed in the manifest of the variant (quest SNBT
+files, skill tree JSON, advancement JSON overrides under kubejs/data) and two lines of options.txt: resourcePacks and
+lang. Installing one variant over the other swaps them; a rollback returns the previous one.
 Mod JARs and saves are never modified.
 """
 import ctypes
@@ -24,6 +26,7 @@ INSTANCE = ROOT / 'instance'
 DIST = ROOT / 'dist'
 BACKUPS = ROOT / 'backup'
 OPTION = 'resourcePacks:'
+VARIANTS = {'selective': ('manifest.json', 'overrides'), 'full': ('manifest_full.json', 'overrides_full')}
 
 
 def sha(path):
@@ -57,9 +60,25 @@ def write_packs(text, packs):
                      for line in text.split('\n'))
 
 
-def install(dry):
-    manifest = json.loads((DIST / 'manifest.json').read_text('utf-8'))
+def read_lang(text):
+    for line in text.splitlines():
+        if line.startswith('lang:'):
+            return line[5:].strip()
+    return None
+
+
+def write_lang(text, lang):
+    return '\n'.join('lang:' + lang + ('\r' if line.endswith('\r') else '') if line.startswith('lang:') else line
+                     for line in text.split('\n'))
+
+
+def install(dry, variant='selective'):
+    manifest_name, overrides = VARIANTS[variant]
+    manifest = json.loads((DIST / manifest_name).read_text('utf-8'))
     pack = manifest['resource_pack']['file']
+    language = manifest.get('language', 'en_us')
+    others = ['file/' + json.loads((DIST / name).read_text('utf-8'))['resource_pack']['file']
+              for key, (name, _) in VARIANTS.items() if key != variant and (DIST / name).exists()]
     assert sha(DIST / pack) == manifest['resource_pack']['sha256'], 'resource pack does not match the manifest'
     if game_running():
         raise SystemExit('The game appears to be running (logs/latest.log is locked). Close it and retry.')
@@ -69,10 +88,11 @@ def install(dry):
         n += 1
         backup = BACKUPS / f'{stamp}-{n}'
     stamp = backup.name
-    record = {'created': stamp, 'pack': pack, 'restored_files': [], 'created_files': [], 'options_entry': 'file/' + pack}
+    record = {'created': stamp, 'variant': variant, 'pack': pack, 'restored_files': [], 'created_files': [],
+              'options_entry': 'file/' + pack}
     plan = [('resourcepacks/' + pack, DIST / pack)]
     for rel, digest in manifest['overrides'].items():
-        src = DIST / 'overrides' / rel
+        src = DIST / overrides / rel
         assert sha(src) == digest, f'{rel} does not match the manifest'
         plan.append((rel, src))
     changed = 0
@@ -97,16 +117,23 @@ def install(dry):
     text = options.read_bytes().decode('utf-8')
     packs = read_packs(text)
     entry = 'file/' + pack
-    record['options_changed'] = entry not in packs
-    if entry not in packs:
-        if not dry:
-            backup.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(options, backup / 'options.txt')
-            options.write_bytes(write_packs(text, packs + [entry]).encode('utf-8'))
-            assert read_packs(options.read_bytes().decode('utf-8'))[-1] == entry
+    wanted = [p for p in packs if p not in others]
+    if entry not in wanted:                 # take the place of the other variant, otherwise go last
+        place = next((i for i, p in enumerate(packs) if p in others), len(wanted))
+        wanted.insert(min(place, len(wanted)), entry)
+    lang = read_lang(text)
+    record['options_changed'] = wanted != packs or lang != language
+    record['options'] = {'packs_before': packs, 'packs_after': wanted, 'lang_before': lang, 'lang_after': language}
+    if record['options_changed'] and not dry:
+        backup.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(options, backup / 'options.txt')
+        options.write_bytes(write_lang(write_packs(text, wanted), language).encode('utf-8'))
+        check = options.read_bytes().decode('utf-8')
+        assert read_packs(check) == wanted and read_lang(check) == language
     print(f'{"would change" if dry else "changed"}: {changed} files '
           f'({len(record["restored_files"])} replaced, {len(record["created_files"])} new), '
-          f'options.txt {"updated" if record["options_changed"] else "already lists the pack"}')
+          f'options.txt {"updated" if record["options_changed"] else "already set"}'
+          f' (resource pack {entry}, language {lang} -> {language})')
     if not dry and (changed or record['options_changed']):
         backup.mkdir(parents=True, exist_ok=True)
         (backup / 'install.json').write_text(json.dumps(record, ensure_ascii=False, indent=2), 'utf-8')
@@ -146,7 +173,17 @@ def rollback_one(backup):
     if record.get('options_changed'):
         options = INSTANCE / 'options.txt'
         text = options.read_bytes().decode('utf-8')
-        packs = [p for p in read_packs(text) if p != record['options_entry']]
+        packs, entry, before = read_packs(text), record['options_entry'], record.get('options')
+        if before:                          # put back the pack list and the language this installation replaced
+            place = packs.index(entry) if entry in packs else len(packs)
+            gone = [p for p in before['packs_before'] if p not in before['packs_after'] and p not in packs]
+            if entry not in before['packs_before']:
+                packs = [p for p in packs if p != entry]
+            packs[place:place] = gone
+            if before['lang_before'] and read_lang(text) == before['lang_after']:
+                text = write_lang(text, before['lang_before'])
+        else:
+            packs = [p for p in packs if p != entry]
         options.write_bytes(write_packs(text, packs).encode('utf-8'))
     (backup / 'rolled_back').write_text(time.strftime('%Y%m%d-%H%M%S'), 'utf-8')
     print(f'rolled back {backup.name}: {len(record["restored_files"])} files restored, '
@@ -164,4 +201,7 @@ if __name__ == '__main__':
         i = sys.argv.index('--rollback')
         rollback(sys.argv[i + 1] if len(sys.argv) > i + 1 else None)
     else:
-        install('--dry-run' in sys.argv)
+        variant = sys.argv[sys.argv.index('--variant') + 1] if '--variant' in sys.argv else 'selective'
+        if variant not in VARIANTS:
+            raise SystemExit(f'unknown variant {variant}: use selective or full')
+        install('--dry-run' in sys.argv, variant)

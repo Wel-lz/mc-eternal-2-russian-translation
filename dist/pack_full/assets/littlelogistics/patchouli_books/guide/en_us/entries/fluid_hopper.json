@@ -1,0 +1,12 @@
+{
+  "name": "Жидкостная воронка",
+  "icon": "littlelogistics:fluid_hopper",
+  "category": "littlelogistics:blocks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:fluid_hopper",
+      "text": "Воронка, но для жидкостей: принимает сверху и выдаёт с боков. Можно заполнять, кликая ПКМ вёдрами. Подходит для погрузки и разгрузки судов и вагонов"
+    }
+  ]
+}

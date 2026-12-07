@@ -1,0 +1,19 @@
+{
+  "advancements.thermal.root.title": "Серия Thermal",
+  "death.attack.sadiroot": "%1$s был заколот до смерти чертополохом-садикорнем",
+  "death.attack.sadiroot.player": "%1$s был заколот чертополохом садирута при попытке убежать от %2$s",
+  "effect.thermal.fortune_revealed": "Раскрытая удача",
+  "info.thermal.augment.type.RF": "Поток редстоуна",
+  "info.thermal.fortune_cookie_bad_luck.0": "Помогите! Я заперт на фабрике печенья с предсказанием.",
+  "info.thermal.fortune_cookie_bad_luck.1": "Всё наладится. Только у кого-нибудь другого.",
+  "info.thermal.fortune_cookie_bad_luck.2": "Я в тебя верю. Правда, больше никто.",
+  "info.thermal.fortune_cookie_bad_luck.3": "Судьба тебя любит. Удача — нет.",
+  "info.thermal.fortune_cookie_bad_luck.4": "Надеемся, ты умён или красив. Везёт тебе — НЕТ.",
+  "info.thermal.fortune_cookie_luck.0": "Фортуна тебе улыбается.",
+  "info.thermal.fortune_cookie_luck.1": "Твои счастливые числа...",
+  "info.thermal.fortune_cookie_luck.2": "Лучше быть везучим, чем умелым.",
+  "info.thermal.fortune_cookie_luck.3": "Делай или не делай. Не пытайся.",
+  "info.thermal.fortune_cookie_luck.4": "Кому нужны мозги или красота? У тебя есть удача!",
+  "item.thermal.dynamo_throttle_augment.keyword": "обновление улучшение расширение генератор",
+  "item.thermal.fortune_cookie": "Печенье с предсказанием"
+}

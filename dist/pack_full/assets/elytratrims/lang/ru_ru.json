@@ -1,0 +1,16 @@
+{
+  "elytratrims.config.category": "Настройки",
+  "elytratrims.config.category.compat": "Совместимость",
+  "elytratrims.config.compat.smysKeepTrims": "Show Me Your Skin: сохранять отделку",
+  "elytratrims.config.compat.smysKeepTrims.tooltip": "Заставляет отделку элитр игнорировать настройку прозрачности элитр из Show Me Your Skin.",
+  "elytratrims.config.noyacl": "Yet Another Config Lib не установлена",
+  "elytratrims.config.noyacl.message": "Для изменения настроек в игре требуется YACL 3. Хотите установить YACL 3?",
+  "elytratrims.config.texture.animationEasterEgg": "Анимированная пасхалка",
+  "elytratrims.config.texture.animationEasterEgg.tooltip": "Включает забавную пасхалку, которую нужно найти самому.\nОтключение может немного увеличить время загрузки, так что решайте сами.\n",
+  "elytratrims.config.texture.useElytraModel": "Использовать модель элитр",
+  "elytratrims.config.texture.useElytraModel.tooltip": "Отображать 3D-модель предмета «элитры», как у щитов и знамён.",
+  "elytratrims.item.glow": "§7Свечение",
+  "elytratrims.item.model1": "§7§o3D-модель элитр можно настроить",
+  "elytratrims.item.model2": "§7§oв настройках Elytra Trims",
+  "elytratrims.legacy_rp": "Старые текстуры Elytra Trims"
+}

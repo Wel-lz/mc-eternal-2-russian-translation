@@ -1,0 +1,19 @@
+{
+  "name": "Энергетический локомотив",
+  "icon": "littlelogistics:energy_locomotive",
+  "category": "littlelogistics:trains",
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "littlelogistics:energy_locomotive",
+      "scale": 0.4,
+      "offset": 0.5,
+      "text": "Локомотив на энергии Forge; его можно зарядить, когда он стоит у причала с $(l:vessel_charger)зарядником транспорта$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:energy_locomotive",
+      "text": "У локомотива есть дополнительный слот для энергетического предмета; это пригодится, если у локомотива закончилась энергия посреди пути и его нужно перезарядить."
+    }
+  ]
+}

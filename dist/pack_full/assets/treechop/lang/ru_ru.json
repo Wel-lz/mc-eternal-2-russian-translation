@@ -1,0 +1,9 @@
+{
+  "config.jade.plugin_treechop.show_num_chops_remaining": "Счётчик рубок",
+  "config.jade.plugin_treechop.show_tree_block_counts": "Счётчик блоков",
+  "config.waila.plugin_treechop.show_num_chops_remaining": "Счётчик рубок",
+  "config.waila.plugin_treechop.show_tree_block_counts": "Счётчик блоков",
+  "treechop.subtitles.block_chopped": "Блок срублен",
+  "treechop.waila.chopped_x": "Срублено: %s",
+  "treechop.waila.x_out_of_y_chops": "%d/%d ударов"
+}

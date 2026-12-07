@@ -1,0 +1,23 @@
+{
+  "gui.merequester.no_requesters": "Запросчики ME не найдены!",
+  "gui.merequester.requester_terminal": "Терминал запросов ME",
+  "item.merequester.requester_terminal": "Терминал ME Requester",
+  "tooltip.merequester.amount": "Поддерживаемое количество",
+  "tooltip.merequester.batch": "Размер партии",
+  "tooltip.merequester.enter_to_submit": "%s, чтобы отправить",
+  "tooltip.merequester.export": "Экспорт",
+  "tooltip.merequester.export_desc": "Запросчик пытается вывести результаты создания в систему. Если этот статус держится долго, места для вывода нет.",
+  "tooltip.merequester.idle": "Простой",
+  "tooltip.merequester.idle_desc": "Запросчик простаивает, если запрошенное количество уже достигнуто или для этого предмета или жидкости нет шаблона изготовления.",
+  "tooltip.merequester.link": "Создание",
+  "tooltip.merequester.link_desc": "Система сейчас создаёт запрошенный предмет или жидкость.",
+  "tooltip.merequester.locked": "Заблокировано! Выполняется запрос.",
+  "tooltip.merequester.missing": "Не хватает ингредиентов",
+  "tooltip.merequester.missing_desc": "Системе не хватает ингредиентов для создания запрошенного предмета или жидкости. Процесс продолжится, когда ингредиенты появятся.",
+  "tooltip.merequester.requester_desc": "Автоматически поддерживает запас предметов и жидкостей, запрашивая новые создания при необходимости. Должен быть подключён к сети ME, доступ — через терминал ME Requester. При разрушении теряет настройки. Настройки можно копировать с помощью карты памяти.",
+  "tooltip.merequester.shift_for_more": "%s, чтобы узнать больше",
+  "tooltip.merequester.status": "Статус запроса",
+  "tooltip.merequester.submit": "Применить изменения",
+  "tooltip.merequester.toggle": "Переключить запрос",
+  "tooltip.merequester.whole_number": "Должно быть целым числом!"
+}

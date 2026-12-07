@@ -1,0 +1,23 @@
+{
+  "name": "Горизонтальная стена",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/horizontal_wall.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Режим «Горизонтальная стена» работает несколькими способами. С включённым «place on top» он строит область над блоком, на который ты смотришь, или, если смотришь на боковую грань, — в твою сторону. $(br2)С выключенным «place on top» он строит вокруг блока, на который ты смотришь.$(br2)Разные варианты показаны на картинках справа."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Горизонтальная стена",
+      "images": [
+        "buildinggadgets2:textures/book/images/horzwall1.png",
+        "buildinggadgets2:textures/book/images/horzwall3.png",
+        "buildinggadgets2:textures/book/images/horzwall2.png"
+      ],
+      "border": true,
+      "text": "Переключай картинки выше, чтобы увидеть разные варианты"
+    }
+  ]
+}

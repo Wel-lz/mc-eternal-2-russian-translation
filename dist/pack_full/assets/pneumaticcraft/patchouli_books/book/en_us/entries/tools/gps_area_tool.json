@@ -1,0 +1,21 @@
+{
+  "name": "Маркер GPS (область)",
+  "icon": "pneumaticcraft:gps_area_tool",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:plastic",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Маркер GPS (область)/$ — продвинутая версия $(l:tools/gps_tool)маркера GPS/$, способная хранить $(italic)две/$ координаты в мире. Нажми $(thing)ЛКМ/$ по блоку (или воздуху), чтобы изменить первую координату, и $(thing)ПКМ/$ — для второй. Нажав $(thing)ПКМ/$ или $(thing)ЛКМ/$ в воздухе, ты можешь настроить позиции в интерфейсе. Кроме того, можно изменить $(thing)тип области/$, что позволяет просматривать область в разных конфигурациях. "
+    },
+    {
+      "type": "text",
+      "text": "$(item)Маркер GPS (область)/$ поддерживает $(l:programming/variables#global)глобальные переменные/$, как и обычный $(l:tools/gps_tool#variables)маркер GPS/$.$(p)В $(l:programming/programmer)программаторе/$ нажми $(thing)ЛКМ/$ по фону области программирования с $(item)маркером GPS (область)/$, чтобы создать новый элемент пазла $(l:programming/area)Область/$, или нажми $(thing)ЛКМ/$ по существующему элементу пазла $(l:programming/area)Область/$, чтобы перезаписать его."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание маркера GPS (область)",
+      "recipe": "pneumaticcraft:gps_area_tool"
+    }
+  ]
+}

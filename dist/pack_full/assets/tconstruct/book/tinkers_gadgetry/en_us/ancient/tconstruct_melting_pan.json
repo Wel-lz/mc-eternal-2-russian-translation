@@ -1,0 +1,15 @@
+{
+  "tool": "tconstruct:melting_pan",
+  "text": [
+    {
+      "text": "Сковородка плавит твои блоки и хранит жидкость для твоих посохных целей. Её можно найти в подземельях, иглу, у зомби и получить в подарок от крестьян."
+    }
+  ],
+  "properties": [
+    "Mines meltable blocks",
+    "Melting+",
+    "1 Defense Slot",
+    "1 Upgrade Slot",
+    "2 Ability Slots"
+  ]
+}

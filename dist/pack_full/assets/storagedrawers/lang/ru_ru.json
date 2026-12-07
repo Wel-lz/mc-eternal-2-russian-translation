@@ -1,0 +1,11 @@
+{
+  "block.storagedrawers.framed_compacting_drawers_2": "Каркасные уплотняющие ящики (2 уровня)",
+  "block.storagedrawers.framed_compacting_drawers_3": "Каркасные уплотняющие ящики (3 уровня)",
+  "block.storagedrawers.framed_compacting_half_drawers_2": "Каркасные уплотняющие половинные ящики (2 уровня)",
+  "block.storagedrawers.framed_compacting_half_drawers_3": "Каркасные уплотняющие половинные ящики (3 уровня)",
+  "block.storagedrawers.framed_controller": "Каркасный контроллер ящика",
+  "block.storagedrawers.framed_controller_io": "Каркасный контроллер ящика с привязкой",
+  "block.storagedrawers.framing_table": "Стол для каркасов",
+  "block.storagedrawers.mat.framed": "В рамке",
+  "container.storagedrawers.framing_table": "Стол для каркасов"
+}

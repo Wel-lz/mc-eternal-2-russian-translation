@@ -1,0 +1,11 @@
+{
+  "text": "Зольная слизь течёт не в ту сторону, и взрыв у неё тоже не в ту сторону.",
+  "entity": [
+    "Power 2 explosion",
+    "Up to 3 Explosion Damage",
+    "Inverted explosion knockback"
+  ],
+  "block": [
+    "Explosion breaks blocks"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "parent": "integrated_villages:integrated_villages_root",
+  "display": {
+    "icon": {
+      "item": "create:flywheel"
+    },
+    "title": {
+      "translate": "mce2_adv.integrated_villages.airship_village.title",
+      "fallback": "Airship Village"
+    },
+    "description": {
+      "translate": "mce2_adv.integrated_villages.airship_village.description",
+      "fallback": "Is it a bird? Is it a plane? Nope, it's a Minecraft Village."
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "rewards": {
+    "experience": 100
+  },
+  "criteria": {
+    "in_airship_village": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "integrated_villages:airship_village"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "in_airship_village"
+    ]
+  ]
+}

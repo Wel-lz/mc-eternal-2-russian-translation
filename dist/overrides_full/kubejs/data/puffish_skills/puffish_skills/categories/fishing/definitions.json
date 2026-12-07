@@ -1,0 +1,177 @@
+{
+  "root_xp": {
+    "title": "§9Скромный рыболов:§r +10% к опыту за рыбалку",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "goal"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "aquaculture:tackle_box"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "stardew_fishing:exp_multiplier",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "xp_lesser": {
+    "title": "§dБезмятежный рыболов:§r +10% к опыту за рыбалку",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "aquaculture:bobber"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "stardew_fishing:exp_multiplier",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "xp": {
+    "title": "§a§lОпытный рыболов:§r +450% к опыту за рыбалку",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "stardew_fishing:quality_bobber"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "stardew_fishing:exp_multiplier",
+          "value": 4.5,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "line_strength": {
+    "title": "§3Бережный рыболов:§r рыба ускользает на 7% медленнее",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "aquaculture:worm"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "stardew_fishing:line_strength",
+          "value": 0.07,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "treasure": {
+    "title": "§6§lМастер рыбной ловли:§r удвоенный шанс выловить особое сокровище",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "challenge"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "aquaculture:gold_hook"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "stardew_fishing:treasure_chance_bonus",
+          "value": 2.0,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "bobber_size": {
+    "title": "§7Чуткий рыболов:§r +6% к размеру поплавка",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "majruszsaccessories:angler_rune"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "stardew_fishing:bar_size",
+          "value": 0.06,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "lucky_angler": {
+    "title": "§eУдачливый рыболов:§r +5% к шансу выловить особое сокровище",
+    "frame": {
+      "type": "advancement",
+      "data": {
+        "frame": "task"
+      }
+    },
+    "icon": {
+      "type": "item",
+      "data": {
+        "item": "artifacts:anglers_hat"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "stardew_fishing:treasure_chance_bonus",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  }
+}

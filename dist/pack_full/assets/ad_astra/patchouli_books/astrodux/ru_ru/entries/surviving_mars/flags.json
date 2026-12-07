@@ -1,0 +1,18 @@
+{
+  "name": "Флаги",
+  "icon": "ad_astra:blue_flag",
+  "sortnum": 1,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Флаги",
+      "item": "ad_astra:lime_flag",
+      "text": "Флаги — декоративные блоки 16 цветов. По умолчанию после установки на них отображается лицо владельца флага. Можно настроить собственное изображение по ссылке: кликни ПКМ и введи URL в интерфейсе. Тогда на флаге появится картинка из интернета."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:black_flag"
+    }
+  ]
+}

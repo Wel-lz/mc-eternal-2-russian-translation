@@ -1,0 +1,1713 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mining"
+	group: "12BCDDCCCA65FD77"
+	icon: {
+		Count: 1
+		id: "gonefishing:sunken_pickaxe"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "1E2DE0DC5D73868D"
+	images: [
+		{
+			height: 1.0d
+			image: "prehistoricfauna:textures/items/thagomizer_pickaxe.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			height: 12.0d
+			image: "minecraft:textures/misc/scorched_letter.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:textures/item/lantern.png"
+			rotation: 3.0d
+			width: 1.0d
+			x: -2.5357142857142847d
+			y: -1.9464285714285765d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:textures/item/chain.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.4693877551020407d
+			y: -2.5714285714285694d
+		}
+		{
+			height: 1.5d
+			image: "fairylights:entity/letter/exclamation_mark"
+			rotation: 0.0d
+			width: 1.5d
+			x: 5.035714285714278d
+			y: -3.4821428571428648d
+		}
+		{
+			height: 0.8d
+			image: "minecraft:item/golden_pickaxe"
+			rotation: -88.0d
+			width: 0.8d
+			x: 5.499999999999993d
+			y: -1.375000000000007d
+		}
+		{
+			height: 1.0d
+			image: "chipped:block/raw_gold_block/ctm/massive_raw_gold_block_bricks/0"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependency: "1B5CD795ACD7D0E5"
+			height: 1.0d
+			image: "constructs_casting:block/mithril_block"
+			rotation: 0.0d
+			width: 1.0d
+			x: 11.0d
+			y: 4.0d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4789D17B88722641"]
+			description: [
+				"{ftbquests.chapter.mining.quest4156035262804243701.description1}"
+				""
+				"{ftbquests.chapter.mining.quest4156035262804243701.description2}"
+			]
+			hide_until_deps_complete: true
+			id: "39AD340D4971B4F5"
+			rewards: [
+				{
+					count: 8
+					id: "0F0252950C4B16DA"
+					item: "minecraft:lantern"
+					type: "item"
+				}
+				{
+					amount: 25L
+					currency: "eternalcurrencies:coins"
+					id: "1AD33577E76AA501"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			subtitle: "{ftbquests.chapter.mining.quest4156035262804243701.subtitle}"
+			tasks: [{
+				id: "3486D6580A337C12"
+				item: {
+					Count: 1
+					id: "minecraft:iron_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5239A5F8AE9FC855"]
+			id: "16B5F7BDC893B4EE"
+			rewards: [
+				{
+					id: "78BA8632CC0157CD"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					amount: 100L
+					currency: "eternalcurrencies:coins"
+					id: "74854F92028659FF"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "03A405CDF5B8F763"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "{ftbquests.chapter.mining.quest1636486434105046254.subtitle}"
+			tasks: [{
+				id: "6846CE31AE41E313"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["39AD340D4971B4F5"]
+			description: ["{ftbquests.chapter.mining.quest5924949272282777685.description1}"]
+			id: "5239A5F8AE9FC855"
+			rewards: [
+				{
+					count: 3
+					id: "2779D8C032FB8FB8"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "03CCB9B4C2B0C3C7"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+				{
+					amount: 50L
+					currency: "eternalcurrencies:coins"
+					id: "216CAE9C787D3398"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			subtitle: "{ftbquests.chapter.mining.quest5924949272282777685.subtitle}"
+			tasks: [{
+				id: "65193D8BFFCA4291"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
+						}
+					}
+					id: "minecraft:diamond_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39AD340D4971B4F5"]
+			hide_dependency_lines: true
+			id: "106D4AB2F2861EAD"
+			rewards: [
+				{
+					count: 32
+					id: "6C06980C26B6A938"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "40B8A8ED3361ACB8"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+				{
+					amount: 100L
+					currency: "eternalcurrencies:coins"
+					id: "1336B60F93482E27"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			shape: "diamond"
+			size: 0.8d
+			subtitle: "{ftbquests.chapter.mining.quest1183684409501818541.subtitle}"
+			tasks: [
+				{
+					count: 32L
+					id: "5EB238FCA048A3CD"
+					item: "minecraft:raw_gold"
+					type: "item"
+				}
+				{
+					count: 45L
+					id: "0758477ABD826A79"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "26684842E083AB87"
+					item: "minecraft:raw_copper"
+					type: "item"
+				}
+			]
+			title: "{ftbquests.chapter.mining.quest1183684409501818541.title}"
+			x: -0.8d
+			y: -0.8d
+		}
+		{
+			dependencies: ["39AD340D4971B4F5"]
+			hide_dependency_lines: true
+			id: "71B5F14976D96DF4"
+			rewards: [
+				{
+					count: 32
+					id: "2772C64444C341B9"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "1EEC015920382C19"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "44C4194469768FBE"
+					item: {
+						Count: 1
+						id: "majruszsaccessories:lucky_rock"
+						tag: {
+							Bonus: {
+								Boosters: [ ]
+								Value: -0.6f
+							}
+							display: {
+								Name: "{\"translate\":\"name.mce2.mining.1\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					amount: 100L
+					currency: "eternalcurrencies:coins"
+					id: "637A4AA08A9BB73C"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			shape: "diamond"
+			size: 0.8d
+			subtitle: "{ftbquests.chapter.mining.quest8193720394899353076.subtitle}"
+			tasks: [
+				{
+					count: 8L
+					id: "562A186F4BABA0A0"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3AA0A063611EE1F6"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "125049987EB0AE7F"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "41C52D2D76E27B85"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+			title: "{ftbquests.chapter.mining.quest8193720394899353076.title}"
+			x: 0.8d
+			y: -0.8d
+		}
+		{
+			dependencies: ["39AD340D4971B4F5"]
+			hide_dependency_lines: true
+			id: "6BF472202E3C5BEE"
+			rewards: [
+				{
+					count: 8
+					id: "0ECAEE794F7946D4"
+					item: "minecraft:glow_berries"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "39AFC150E6DE8685"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+				{
+					id: "46AFA9B16C50D859"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+				{
+					amount: 100L
+					currency: "eternalcurrencies:coins"
+					id: "63EF4C45B672463C"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			shape: "diamond"
+			size: 0.8d
+			subtitle: "{ftbquests.chapter.mining.quest7778967938915916782.subtitle}"
+			tasks: [{
+				count: 64L
+				id: "7FAC63CEA2FA1521"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"dungeons_libraries:built_in_enchantments": {
+							BuiltInEnchantments: [ ]
+						}
+					}
+					id: "minecraft:coal"
+				}
+				type: "item"
+			}]
+			title: "{ftbquests.chapter.mining.quest7778967938915916782.title}"
+			x: -1.221428571428575d
+			y: -0.3795918367346971d
+		}
+		{
+			dependencies: ["39AD340D4971B4F5"]
+			description: ["{ftbquests.chapter.mining.quest9041398380452631684.description1}"]
+			hide_dependency_lines: true
+			id: "7D797FEC73ABD484"
+			rewards: [
+				{
+					id: "7AF195613837C4EB"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "01E96B87FF3A38DE"
+					item: {
+						Count: 1
+						id: "tconstruct:pickaxe"
+						tag: {
+							Damage: 0
+							HideFlags: 3
+							display: {
+								Lore: [
+									"{\"translate\":\"lore.mce2.bosses.3\"}"
+									"{\"translate\":\"lore.mce2.mining.1\"}"
+									"{\"translate\":\"lore.mce2.mining.2\"}"
+								]
+								Name: "{\"translate\":\"name.mce2.mining.2\"}"
+							}
+							etstlib_tool_uuid: "ec5f2ea8-d0d6-4b26-ba94-9b0853f6a4a5"
+							tic_broken: 0b
+							tic_materials: [
+								"tconstruct:copper"
+								"tconstruct:pig_iron"
+								"tconstruct:electrum"
+							]
+							tic_modifiers: [
+								{
+									level: 1
+									name: "tconstruct:autosmelt"
+								}
+								{
+									level: 3
+									name: "tconstruct:haste"
+								}
+								{
+									level: 1
+									name: "tconstruct:creative_slot"
+								}
+								{
+									level: 1
+									name: "tconstruct:emerald"
+								}
+								{
+									level: 1
+									name: "tconstruct:tasty"
+								}
+								{
+									level: 1
+									name: "tconstruct:shock"
+								}
+								{
+									level: 1
+									name: "tconstruct:pierce"
+								}
+								{
+									level: 1
+									name: "tconstruct:dwarven"
+								}
+							]
+							tic_multipliers: {
+								"tconstruct:attack_damage": 1.25f
+								"tconstruct:mining_speed": 1.25f
+							}
+							tic_persistent: { }
+							tic_persistent_data: {
+								"tconstruct:creative": {
+									upgrades: 1
+								}
+								"tconstruct:haste": 45
+								upgrades: -1
+							}
+							tic_stats: {
+								"tconstruct:attack_damage": 1.7249999f
+								"tconstruct:attack_speed": 1.2f
+								"tconstruct:durability": 346.5f
+								"tconstruct:harvest_tier": "minecraft:iron"
+								"tconstruct:mining_speed": 14.450001f
+							}
+							tic_upgrades: [
+								{
+									level: 1s
+									name: "tconstruct:autosmelt"
+								}
+								{
+									level: 3s
+									name: "tconstruct:haste"
+								}
+								{
+									level: 1s
+									name: "tconstruct:creative_slot"
+								}
+								{
+									level: 1s
+									name: "tconstruct:emerald"
+								}
+							]
+							tic_volatile_data: {
+								abilities: 1
+								"tconstruct:rarity": 1
+								upgrades: 3
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					amount: 100L
+					currency: "eternalcurrencies:coins"
+					id: "6B9F5244C8E30A39"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			shape: "diamond"
+			size: 0.8d
+			subtitle: "{ftbquests.chapter.mining.quest9041398380452631684.subtitle}"
+			tasks: [{
+				block: "minecraft:stone"
+				block_type: 0
+				checkItem: false
+				id: "160C560760F01942"
+				type: "questsadditions:break"
+				value: 4664L
+			}]
+			title: "{ftbquests.chapter.mining.quest9041398380452631684.title}"
+			x: 1.2642857142857196d
+			y: -0.3795918367346971d
+		}
+		{
+			dependencies: [
+				"71B5F14976D96DF4"
+				"106D4AB2F2861EAD"
+				"6BF472202E3C5BEE"
+			]
+			description: ["{ftbquests.chapter.mining.quest6410433765430371974.description1}"]
+			hide_dependency_lines: true
+			id: "58F66F8BB4A5A686"
+			rewards: [
+				{
+					id: "1E4D2B9BFA1499F3"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+				{
+					amount: 50L
+					currency: "eternalcurrencies:coins"
+					id: "134190DC291A8002"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "{ftbquests.chapter.mining.quest6410433765430371974.subtitle}"
+			tasks: [{
+				biome: "minecraft:dripstone_caves"
+				icon: "minecraft:dripstone_block"
+				id: "681D67B3FE0C4388"
+				title: "{ftbquests.chapter.mining.quest6410433765430371974.task.7502266577028137864.title}"
+				type: "biome"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"71B5F14976D96DF4"
+				"106D4AB2F2861EAD"
+				"6BF472202E3C5BEE"
+			]
+			description: ["{ftbquests.chapter.mining.quest3281582345321303253.description1}"]
+			hide_dependency_lines: true
+			id: "2D8A85C1AA11CCD5"
+			rewards: [
+				{
+					command: "/titles add {p}titles:dwarf"
+					elevate_perms: true
+					icon: "titles:title_scroll_uncommon"
+					id: "1751F3FB18D062B6"
+					title: "{ftbquests.chapter.mining.quest3281582345321303253.reward.1680392395764556470.title}"
+					type: "command"
+				}
+				{
+					id: "020296474C359E3C"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+				{
+					amount: 50L
+					currency: "eternalcurrencies:coins"
+					id: "15A0AABCCFCCDF97"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "{ftbquests.chapter.mining.quest3281582345321303253.subtitle}"
+			tasks: [{
+				biome: "minecraft:lush_caves"
+				icon: "minecraft:glow_berries"
+				id: "3FF3FC9541AFDB07"
+				title: "{ftbquests.chapter.mining.quest3281582345321303253.task.4608304561712519943.title}"
+				type: "biome"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["58F45881D48D9534"]
+			description: ["{ftbquests.chapter.mining.quest3460186953449756008.description1}"]
+			hide_dependency_lines: true
+			id: "30050DB388D05568"
+			rewards: [
+				{
+					id: "72BA2CD288243683"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					id: "4C80FF79B6708515"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							type: "blackmarket_cache"
+						}
+					}
+					type: "item"
+				}
+				{
+					amount: 1500L
+					currency: "eternalcurrencies:coins"
+					id: "3D214116C59B03E2"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "{ftbquests.chapter.mining.quest3460186953449756008.subtitle}"
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/discover_primordial_caves"
+					criterion: ""
+					id: "2405B19FE084E32E"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/discover_forlorn_hollows"
+					criterion: ""
+					id: "73F1F7F8116084B9"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/discover_toxic_caves"
+					criterion: ""
+					id: "58669C73C47A14FA"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/discover_abyssal_chasm"
+					criterion: ""
+					id: "267C8A94E3E0D3DE"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/discover_candy_cavity"
+					criterion: ""
+					id: "3492D870FB1E804A"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/discover_magnetic_caves"
+					criterion: ""
+					id: "50875908566D7E2F"
+					type: "advancement"
+				}
+			]
+			title: "{ftbquests.chapter.mining.quest3460186953449756008.title}"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["39AD340D4971B4F5"]
+			description: [
+				"{ftbquests.chapter.mining.quest8033327730336826704.description1}"
+				""
+				"{ftbquests.chapter.mining.quest8033327730336826704.description2}"
+				""
+				"{ftbquests.chapter.mining.quest8033327730336826704.description3}"
+				"{ftbquests.chapter.mining.quest8033327730336826704.description4}"
+				""
+				"{ftbquests.chapter.mining.quest8033327730336826704.description5}"
+			]
+			hide_dependency_lines: true
+			id: "6F7C1D0223058550"
+			rewards: [
+				{
+					count: 3
+					id: "3329E87169F12312"
+					item: "mekanism:block_charcoal"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0F32412E80FC2F0A"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					amount: 100L
+					currency: "eternalcurrencies:coins"
+					id: "21B12599109501E6"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "4915FE1FF748DE62"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.7d
+			subtitle: "{ftbquests.chapter.mining.quest8033327730336826704.subtitle}"
+			tasks: [{
+				id: "310FA1963FDAD265"
+				item: "immersive_machinery:tunnel_digger"
+				type: "item"
+			}]
+			title: "{ftbquests.chapter.mining.quest8033327730336826704.title}"
+			x: -1.9761904761904745d
+			y: 2.761904761904752d
+		}
+		{
+			dependencies: ["5239A5F8AE9FC855"]
+			description: [
+				"{ftbquests.chapter.mining.quest2823051759884533869.description1}"
+				"{ftbquests.chapter.mining.quest2823051759884533869.description2}"
+				""
+				"{ftbquests.chapter.mining.quest2823051759884533869.description3}"
+				"{ftbquests.chapter.mining.quest2823051759884533869.description4}"
+			]
+			hide_dependency_lines: true
+			id: "272D7E9E5275806D"
+			rewards: [
+				{
+					id: "4D6E37CF431CDEB6"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"dungeons_libraries:built_in_enchantments": {
+								BuiltInEnchantments: [ ]
+							}
+						}
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					amount: 100L
+					currency: "eternalcurrencies:coins"
+					id: "6C55239FCEB7B3C3"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			shape: "rsquare"
+			size: 0.7d
+			subtitle: "{ftbquests.chapter.mining.quest2823051759884533869.subtitle}"
+			tasks: [{
+				id: "56AE37E65F02C816"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "mce2:mininggadgets"
+					}
+				}
+				only_from_crafting: true
+				title: "{ftbquests.chapter.mining.quest2823051759884533869.task.6245991195785480214.title}"
+				type: "item"
+			}]
+			title: "{ftbquests.chapter.mining.quest2823051759884533869.title}"
+			x: 2.0d
+			y: 2.761904761904752d
+		}
+		{
+			description: [
+				"{ftbquests.chapter.mining.quest4971210052405956054.description1}"
+				""
+				"{ftbquests.chapter.mining.quest4971210052405956054.description2}"
+				""
+				"{ftbquests.chapter.mining.quest4971210052405956054.description3}"
+				""
+				"{ftbquests.chapter.mining.quest4971210052405956054.description4}"
+			]
+			icon: {
+				Count: 1
+				id: "alexscaves:cave_tablet"
+				tag: {
+					Rainbow: 1b
+				}
+			}
+			id: "44FD49343D820DD6"
+			rewards: [{
+				amount: 50L
+				currency: "eternalcurrencies:coins"
+				id: "017EA6371E3A5BE9"
+				ignore_reward_blocking: true
+				type: "eternalcurrencies:currency"
+			}]
+			subtitle: "{ftbquests.chapter.mining.quest4971210052405956054.subtitle}"
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/root"
+					criterion: ""
+					icon: "minecraft:stripped_oak_log"
+					id: "53C881772ABEEB80"
+					title: "{ftbquests.chapter.mining.quest4971210052405956054.task.6037217649308396416.title}"
+					type: "advancement"
+				}
+				{
+					id: "1F4F38E35DA16E30"
+					item: "alexscaves:spelunkery_table"
+					type: "item"
+				}
+				{
+					advancement: "alexscaves:alexscaves/cave_tablet"
+					criterion: ""
+					id: "71574DF96C9B64BF"
+					title: "{ftbquests.chapter.mining.quest4971210052405956054.task.8167082182924002495.title}"
+					type: "advancement"
+				}
+			]
+			title: "{ftbquests.chapter.mining.quest4971210052405956054.title}"
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["44FD49343D820DD6"]
+			description: [
+				"{ftbquests.chapter.mining.quest6409845484295132468.description1}"
+				""
+				"{ftbquests.chapter.mining.quest6409845484295132468.description2}"
+				""
+				"{ftbquests.chapter.mining.quest6409845484295132468.description3}"
+				"{@pagebreak}"
+				"{ftbquests.chapter.mining.quest6409845484295132468.description4}"
+				""
+				"{ftbquests.chapter.mining.quest6409845484295132468.description5}"
+			]
+			icon: {
+				Count: 1
+				id: "alexscaves:cave_map"
+				tag: {
+					Filled: 1b
+				}
+			}
+			id: "58F45881D48D9534"
+			rewards: [
+				{
+					amount: 150L
+					currency: "eternalcurrencies:coins"
+					id: "5CF2837863AD8D03"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "43098D38126E69A4"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "{ftbquests.chapter.mining.quest6409845484295132468.subtitle}"
+			tasks: [
+				{
+					advancement: "alexscaves:alexscaves/cave_codex"
+					criterion: ""
+					id: "7E6FB54AE3ED3399"
+					title: "{ftbquests.chapter.mining.quest6409845484295132468.task.9110699904449983385.title}"
+					type: "advancement"
+				}
+				{
+					advancement: "alexscaves:alexscaves/cave_map"
+					criterion: ""
+					id: "567F0EEFBE248A92"
+					title: "{ftbquests.chapter.mining.quest6409845484295132468.task.6232716832154094226.title}"
+					type: "advancement"
+				}
+			]
+			title: "{ftbquests.chapter.mining.quest6409845484295132468.title}"
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"Дварфийские глубины — бесконечное &o(и опасное)&r измерение для добычи. "
+				"Здесь можно найти большие залежи руды, мифрила и драконов! Приходи подготовленным!"
+				""
+				"&eСовет:&r в этом измерении ты боишься темноты — кто знает, что таится в тенях..."
+			]
+			id: "07CDE536ABCAB8A8"
+			rewards: [
+				{
+					count: 3
+					id: "200EE2EABB700034"
+					item: "tconstruct:jeweled_apple"
+					type: "item"
+				}
+				{
+					amount: 50L
+					currency: "eternalcurrencies:coins"
+					id: "6884B4BBB21206DB"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Особое измерение для добычи"
+			tasks: [
+				{
+					id: "57654D59A3AB149B"
+					item: "minecraft:raw_gold_block"
+					type: "item"
+				}
+				{
+					id: "5E81DCB981891629"
+					item: {
+						Count: 1
+						id: "hexcasting:jeweler_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&eДварфийские глубины"
+			x: 5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["07CDE536ABCAB8A8"]
+			description: [
+				"Блоки для рамки портала можно создать, нажав &dПКМ&r по &eблоку рудного золота&r с &eювелирным молотком"
+				""
+				"&6Совет&r: этот портал должен быть плоским; подробнее можно узнать через &3Ponder&r!"
+			]
+			id: "73A4291CB69C6AB8"
+			rewards: [
+				{
+					amount: 70L
+					currency: "eternalcurrencies:coins"
+					id: "30C7C7243683F694"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "6A6F908ED1D53F16"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Создай &eблоки древнего дварфийского портала&r"
+			tasks: [{
+				icon: "kubejs:ancient_portal_stone"
+				id: "46C059FC142A1652"
+				observe_type: 0
+				timer: 0L
+				to_observe: "kubejs:ancient_portal_stone"
+				type: "observation"
+			}]
+			title: "&6Портал в Дварфийские глубины!"
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["73A4291CB69C6AB8"]
+			description: [
+				"&3Алмазное сердце&r — редкий предмет, который может выпасть из &eстоунлингов&r под землёй."
+				"Тебе нужно найти такой предмет и использовать его как активатор портала!"
+			]
+			id: "01699A30B1C5B833"
+			rewards: [
+				{
+					amount: 70L
+					currency: "eternalcurrencies:coins"
+					id: "451B927D57EE99F1"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "52EA562B45398528"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "15F1EF5647A86826"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							CustomPotionColor: 16333189
+							CustomPotionEffects: [{
+								Ambient: 0b
+								Amplifier: 1b
+								CurativeItems: [{
+									Count: 1b
+									id: "minecraft:milk_bucket"
+								}]
+								Duration: 33600
+								Id: 326
+								ShowIcon: 1b
+								ShowParticles: 1b
+								"forge:id": "species:tanked"
+								pufferfish_unofficial_additions.modified: 0b
+							}]
+							display: {
+								Name: "{\"translate\":\"name.mce2.barrys_yard_sale.7\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Найди алмазное сердце"
+			tasks: [{
+				id: "311C3CB12A598560"
+				item: "quark:diamond_heart"
+				type: "item"
+			}]
+			title: "&3Внутренняя красота"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["01699A30B1C5B833"]
+			description: [
+				"&6Дварфийские глубины&r могут быть &oочень опасным&r местом: монстры приспособились к суровой среде и стали страшнее своих сородичей из Верхнего мира. Сама тьма царапает твой разум. Какая-то мерзкая магия лишила огнестойкость силы.."
+				""
+				"&eСовет:&r берегись <shake>Шелоб..."
+				"&eСовет:&r Ночное зрение здесь не работает..."
+			]
+			id: "5F16592E377C17AE"
+			rewards: [
+				{
+					amount: 150L
+					currency: "eternalcurrencies:coins"
+					id: "66E6E9C022E202A0"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "67ACEAC496534CE1"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4BC235266ECB06B9"
+					item: "iceandfire:dragonscales_red"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Войди в Дварфийские глубины"
+			tasks: [{
+				dimension: "mce:dwarven_depths"
+				id: "1B81DD838952D76D"
+				type: "dimension"
+			}]
+			title: "&eЯ — гном!"
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F16592E377C17AE"]
+			description: [
+				"Эта странная руда, кажется, твёрже даже алмаза! К тому же рядом с ней ощущается сильное магическое присутствие."
+				""
+				"Похоже, чтобы добыть его, нужна незеритовая кирка! &oУ меня предчувствие&r, что из него можно сделать очень прочную броню и магическое оружие!"
+				""
+				"&6Подсказка:&r мифрил генерируется только в Дварфийских глубинах, и для его добычи нужен уровень добычи не ниже незерита. "
+			]
+			id: "0CB492E8A8951DB3"
+			rewards: [{
+				amount: 75L
+				currency: "eternalcurrencies:coins"
+				id: "16E939B9730588D6"
+				ignore_reward_blocking: true
+				type: "eternalcurrencies:currency"
+			}]
+			secret: true
+			subtitle: "Найди мифриловую руду"
+			tasks: [{
+				icon: "irons_spellbooks:deepslate_mithril_ore"
+				id: "26B4ED81446554D0"
+				observe_type: 0
+				timer: 100L
+				title: "Странная находка"
+				to_observe: "irons_spellbooks:deepslate_mithril_ore"
+				type: "observation"
+			}]
+			title: "&bСтранная находка"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0CB492E8A8951DB3"]
+			description: [
+				"Мифрил — редкий серебристый металл, который легче шёлка и прочнее стали. Из него можно ковать уникальное оружие и мощную броню!"
+				""
+				"&7«Мифрил! Все народы желали его. Его можно ковать, как медь, и полировать, как стекло; а гномы умели делать из него металл, лёгкий и всё же твёрже закалённой стали. Красотой он походил на обычное серебро, но красота мифрила не тускнела и не меркла.»"
+			]
+			id: "1B5CD795ACD7D0E5"
+			rewards: [
+				{
+					amount: 150L
+					currency: "eternalcurrencies:coins"
+					id: "573FA70294C4A816"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "243445D1FC925502"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "47B4021E7027B32C"
+					item: "irons_spellbooks:mithril_scrap"
+					random_bonus: 2
+					type: "item"
+				}
+			]
+			secret: true
+			subtitle: "Крепче стали!"
+			tasks: [{
+				id: "79D6691E382617EC"
+				item: "irons_spellbooks:mithril_scrap"
+				type: "item"
+			}]
+			title: "&bГордость гномов"
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["01699A30B1C5B833"]
+			description: [
+				"Легенда гласит, что сами тени принимают разные обличья и пожирают неподготовленных шахтёров, отважившихся забраться в &6Дварфийские глубины. "
+				""
+				"К счастью для нас, мы &oвсегда&r готовы!"
+				""
+				"Я слышал, что &eмерцающий фонарь&r в основной или второй руке отгоняет тьму и позволяет избежать смерти от темноты. Правда, смерть от всех остальных злобных тварей здесь по-прежнему весьма вероятна..."
+			]
+			hide_until_deps_complete: true
+			id: "02B45BDF4BA650B6"
+			optional: true
+			rewards: [
+				{
+					amount: 150L
+					currency: "eternalcurrencies:coins"
+					id: "1EF536B455B4D62A"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "612DC61787B6410D"
+					item: "iceandfire:dragonscales_red"
+					type: "item"
+				}
+			]
+			subtitle: "Создай &eмерцающий фонарь"
+			tasks: [{
+				id: "0113E1E56F1976CA"
+				item: "kubejs:glimmering_lantern"
+				type: "item"
+			}]
+			title: "&6Тьма внутри"
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1B5CD795ACD7D0E5"]
+			description: ["Гномы были искусными кузнецами: они ковали могучие магические артефакты из мифрила и золота, которые служили тысячи лет.. Но многие из них затерялись во времени.."]
+			hide_until_deps_complete: true
+			id: "5FD5D011656AA6C8"
+			optional: true
+			rewards: [
+				{
+					amount: 250L
+					currency: "eternalcurrencies:coins"
+					id: "1F5F91459EA19996"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "4BB67D6FD761F472"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			subtitle: "Создай &eдварфийское кольцо"
+			tasks: [{
+				id: "461E93B0AC5077C9"
+				item: "kubejs:dwarven_ring"
+				type: "item"
+			}]
+			title: "&6Магия гномов &r&7(артефакт гномов)"
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1B5CD795ACD7D0E5"]
+			description: [
+				"Гномы поклонялись многим богам за долгие эоны, проведённые глубоко под землёй; говорят, это сердце было сосудом для одного из могущественнейших богов.. "
+				""
+				"Говорят, впрочем, что владение им обходится душе владельца очень дорого.."
+			]
+			hide_until_deps_complete: true
+			id: "6FF29F158989387A"
+			optional: true
+			rewards: [
+				{
+					amount: 350L
+					currency: "eternalcurrencies:coins"
+					id: "0BD090FAA6789F71"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "3E4D4840DDC3EBE4"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			subtitle: "Создай &eсердце Лорхана"
+			tasks: [{
+				id: "1728530196833DD9"
+				item: "kubejs:lorkhan_heart"
+				type: "item"
+			}]
+			title: "&dСердце мёртвого бога &r&7(артефакт гномов)"
+			x: 13.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F16592E377C17AE"]
+			description: [
+				"Шелоб — опасное существо, что таится во тьме Дварфийских глубин; если есть возможность, лучше избегай её... &oЕё душа заточена здесь, а потому по-настоящему умереть она не может.. "
+				""
+				"Она проводит время, откладывая паучьи яйца и охотясь на искателей приключений — они ей на вкус как лакомая закуска!"
+			]
+			id: "0AB14603388854DF"
+			invisible: true
+			rewards: [
+				{
+					amount: 150L
+					currency: "eternalcurrencies:coins"
+					id: "2D6819BE8F801EC3"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "154C9B3A3E6AC807"
+					item: {
+						Count: 1
+						id: "ftbquests:lootcrate"
+						tag: {
+							HideFlags: 33
+							display: {
+								Name: "{\"translate\":\"item.mce2.quest_loot\",\"color\":\"yellow\",\"italic\":false}"
+							}
+							type: "quest_loot"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Найди Шелоб (или пусть Шелоб найдёт тебя!)"
+			tasks: [{
+				icon: "goety:snaring_focus"
+				id: "4DF4ACDC0EC09010"
+				observe_type: 5
+				timer: 0L
+				title: "Заметь Шелоб"
+				to_observe: "goety:brood_mother"
+				type: "observation"
+			}]
+			title: "&4<shake>Шелоб!"
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1B5CD795ACD7D0E5"]
+			description: ["Среди множества мощных артефактов, которые гномы делали из мифрила, был и дар полёта. Используя магические свойства мифрила и проведя ритуал, они могли летать в пределах определённого радиуса!"]
+			hide_until_deps_complete: true
+			id: "6E62B800B8B7950F"
+			optional: true
+			rewards: [{
+				amount: 350L
+				currency: "eternalcurrencies:coins"
+				id: "3E4D5375792A59B2"
+				ignore_reward_blocking: true
+				type: "eternalcurrencies:currency"
+			}]
+			shape: "pentagon"
+			subtitle: "Создай &eскрижаль полёта"
+			tasks: [{
+				id: "44D3C6604F460389"
+				item: "ars_nouveau:ritual_flight"
+				type: "item"
+			}]
+			title: "&3Полёт на дому!&r &7(артефакт гномов)"
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1B5CD795ACD7D0E5"]
+			description: [
+				"Гномы ковали могучее оружие из &eчастей оружия&r, изготовленных из &eмифрила&r."
+				""
+				"У этого магического оружия были уникальные свойства и невероятная сила. Может, мы сможем создать что-нибудь подобное сами... "
+			]
+			hide_until_deps_complete: true
+			id: "4A172C10FE75B62F"
+			rewards: [{
+				amount: 250L
+				currency: "eternalcurrencies:coins"
+				id: "288774C799C7230E"
+				ignore_reward_blocking: true
+				type: "eternalcurrencies:currency"
+			}]
+			subtitle: "Создай &eчасти оружия"
+			tasks: [{
+				id: "1B11016257D66C2D"
+				item: "irons_spellbooks:weapon_parts"
+				type: "item"
+			}]
+			title: "&bМощь гномов!"
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"1B5CD795ACD7D0E5"
+				"4A172C10FE75B62F"
+			]
+			description: ["Если напитать &dсумеречный шторм&r с помощью &eсердца грозового дракона&r, он, похоже, становится гораздо мощнее..."]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "72E79CD7E578931C"
+			optional: true
+			rewards: [{
+				id: "11C5F764F0702554"
+				item: {
+					Count: 1
+					id: "irons_spellbooks:twilight_gale"
+					tag: {
+						Damage: 0
+						Enchantments: [{
+							id: "minecraft:sharpness"
+							lvl: 8s
+						}]
+						RepairCost: 1
+						"irons_spellbooks:spell_container": {
+							data: [{
+								id: "irons_spellbooks:volt_strike"
+								index: 0
+								level: 10
+								locked: 1b
+							}]
+							maxSpells: 1
+							mustEquip: 0b
+							spellWheel: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "Улучши сумеречный шторм"
+			tasks: [
+				{
+					consume_items: true
+					id: "41B3CBC8468F3EA3"
+					item: {
+						Count: 1
+						id: "irons_spellbooks:twilight_gale"
+						tag: {
+							Damage: 0
+							"irons_spellbooks:spell_container": {
+								data: [{
+									id: "irons_spellbooks:volt_strike"
+									index: 0
+									level: 5
+									locked: 1b
+								}]
+								maxSpells: 1
+								mustEquip: 0b
+								spellWheel: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4AC2CA184CF0E699"
+					item: "iceandfire:lightning_dragon_heart"
+					type: "item"
+				}
+			]
+			title: "&eУлучшение оружия:&r Сумеречный шторм"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5F16592E377C17AE"]
+			hide_until_deps_complete: true
+			id: "247D7FC0632850F0"
+			rewards: [
+				{
+					amount: 250L
+					currency: "eternalcurrencies:coins"
+					id: "73F997CE84608E8A"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "24B8722C9B0CC6F0"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+			]
+			subtitle: "Убей 15x дварфийских пещерных крыс"
+			tasks: [{
+				entity: "alexscaves:corrodent"
+				icon: "rats:corrupt_rat_skull"
+				id: "354C8B0118FBD3EB"
+				title: "Убей 15x дварфийских пещерных крыс"
+				type: "kill"
+				value: 15L
+			}]
+			title: "&4Грызуны-переростки"
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F16592E377C17AE"]
+			hide_until_deps_complete: true
+			id: "6F3857D330E22C6E"
+			rewards: [
+				{
+					amount: 250L
+					currency: "eternalcurrencies:coins"
+					id: "264C9E0A39F52E16"
+					ignore_reward_blocking: true
+					type: "eternalcurrencies:currency"
+				}
+				{
+					id: "3D9ECFB219139C36"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+			]
+			subtitle: "Убей 15x земляных элементалей"
+			tasks: [{
+				entity: "thermal:basalz"
+				icon: "thermal:basalz_powder"
+				id: "6B1A73AB721CB66B"
+				title: "Убей 15x земляных элементалей"
+				type: "kill"
+				value: 15L
+			}]
+			title: "&4Земляной "
+			x: 6.0d
+			y: 4.0d
+		}
+	]
+	title: "{ftbquests.chapter.mining.title}"
+}

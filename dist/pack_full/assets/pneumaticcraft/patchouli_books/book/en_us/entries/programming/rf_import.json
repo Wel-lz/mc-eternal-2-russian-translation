@@ -1,0 +1,19 @@
+{
+  "name": "Виджет импорта RF",
+  "icon": "pneumaticcraft:textures/progwidgets/rf_import_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "У $(l:tools/drone)дронов/$ есть внутренний буфер на 100,000 FE (энергия Forge).  С помощью этого виджета можно принять энергию из блока, отдающего энергию (например, $(item)энергохранилище Thermal Expansion/$ или $(item)конденсатор Immersive Engineering/$), во внутреннее хранилище дрона.$(p)$(italic)Несмотря на название, этот виджет импортирует FE (энергия Forge), а не RF (поток редстоуна). Название осталось по историческим причинам./$"
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/rf_import_piece.png"
+      ],
+      "text": "$(italic)Я полон энергии/$"
+    }
+  ]
+}

@@ -24,6 +24,47 @@ def snbt_shape(text):
     return re.sub(r'''"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*\'''', '""', text)
 
 
+def write(out, pack_name, pack_sub, overrides_sub, manifest_name, lang_file, description, extra=None):
+    """Write the resource pack (folder and zip), the instance overrides and the manifest of one variant."""
+    for sub in (pack_sub, overrides_sub):
+        shutil.rmtree(DIST / sub, ignore_errors=True)
+    pack = DIST / pack_sub
+    pack.mkdir(parents=True)
+    dump_json(pack / 'pack.mcmeta', {'pack': {'pack_format': 15, 'description': description}})
+    for ns, entries in sorted(out.lang.items()):
+        dump_json(pack / 'assets' / ns / f'lang/{lang_file}.json', dict(sorted(entries.items())))
+    for path, data in out.pack_files.items():
+        target = pack / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+    for path, data in out.overrides.items():
+        target = DIST / overrides_sub / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(data)
+    zip_path = DIST / pack_name
+    with zipfile.ZipFile(zip_path, 'w', zipfile.ZIP_DEFLATED) as z:
+        for file in sorted(pack.rglob('*')):
+            if file.is_file():              # fixed timestamps: the same content always gives the same archive
+                info = zipfile.ZipInfo(file.relative_to(pack).as_posix(), date_time=(2020, 1, 1, 0, 0, 0))
+                info.compress_type = zipfile.ZIP_DEFLATED
+                z.writestr(info, file.read_bytes())
+    with zipfile.ZipFile(zip_path) as z:
+        assert z.testzip() is None
+        assert 'pack.mcmeta' in z.namelist()
+        for n in z.namelist():
+            if n.endswith('.json') or n.endswith('.mcmeta'):
+                json.loads(z.read(n).decode('utf-8'))
+    sha = lambda b: hashlib.sha256(b).hexdigest()
+    manifest = {
+        'resource_pack': {'file': pack_name, 'sha256': sha(zip_path.read_bytes())},
+        'overrides': {path: sha(data) for path, data in sorted(out.overrides.items())},
+    }
+    manifest['language'] = lang_file
+    manifest.update(extra or {})
+    dump_json(DIST / manifest_name, manifest)
+    return manifest
+
+
 def main():
     sources = Sources()
     table = tm.load()
@@ -73,39 +114,8 @@ def main():
             if snbt_shape(original) != snbt_shape(data.decode('utf-8')):
                 problems.append(f'SNBT structure changed: {path}')
 
-    for sub in ('pack', 'overrides'):
-        shutil.rmtree(DIST / sub, ignore_errors=True)
-    pack = DIST / 'pack'
-    pack.mkdir(parents=True)
-    dump_json(pack / 'pack.mcmeta', {'pack': {'pack_format': 15,
-              'description': 'MC Eternal 2: выборочная русская локализация поверх en_us'}})
-    for ns, entries in sorted(out.lang.items()):
-        dump_json(pack / 'assets' / ns / 'lang/en_us.json', dict(sorted(entries.items())))
-    for path, data in out.pack_files.items():
-        target = pack / path
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(data)
-    for path, data in out.overrides.items():
-        target = DIST / 'overrides' / path
-        target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(data)
-    zip_path = DIST / PACK_NAME
-    with zipfile.ZipFile(zip_path, 'w', zipfile.ZIP_DEFLATED) as z:
-        for file in sorted(pack.rglob('*')):
-            if file.is_file():
-                z.write(file, file.relative_to(pack).as_posix())
-    with zipfile.ZipFile(zip_path) as z:
-        assert z.testzip() is None
-        assert 'pack.mcmeta' in z.namelist()
-        for n in z.namelist():
-            if n.endswith('.json') or n.endswith('.mcmeta'):
-                json.loads(z.read(n).decode('utf-8'))
-    sha = lambda b: hashlib.sha256(b).hexdigest()
-    manifest = {
-        'resource_pack': {'file': PACK_NAME, 'sha256': sha(zip_path.read_bytes())},
-        'overrides': {path: sha(data) for path, data in sorted(out.overrides.items())},
-    }
-    dump_json(DIST / 'manifest.json', manifest)
+    write(out, PACK_NAME, 'pack', 'overrides', 'manifest.json', 'en_us',
+          'MC Eternal 2: выборочная русская локализация поверх en_us')
     report = {
         'lang_entries': sum(len(v) for v in out.lang.values()),
         'lang_namespaces': len(out.lang),

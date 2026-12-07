@@ -1,0 +1,19 @@
+{
+  "name": "Виджет уничтожения жидкости",
+  "icon": "pneumaticcraft:textures/progwidgets/void_fluid_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Как и виджет $(l:programming/void_item)Удаление предметов/$, этот виджет мгновенно и безвозвратно уничтожает любую жидкость в баке дрона — осторожно! Очень настоятельно рекомендуется использовать его вместе с $(l:programming/liquid_filter)жидкостным фильтром/$. С фильтром будет уничтожена только жидкость, разрешённая фильтром."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/void_fluid_piece.png"
+      ],
+      "text": "$(italic)Совсем иссяк/$"
+    }
+  ]
+}

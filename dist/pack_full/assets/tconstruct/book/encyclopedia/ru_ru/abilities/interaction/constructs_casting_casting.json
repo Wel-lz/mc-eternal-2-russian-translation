@@ -1,0 +1,13 @@
+{
+  "modifier_id": "constructs_casting:casting",
+  "text": [
+    {
+      "text": "Позволяет инструменту колдовать заклинания по ПКМ."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Максимум 1 уровень",
+    "Требует 1 слот способности"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "create.generic.daytime.am": "ДП",
+  "create.generic.daytime.pm": "ПП",
+  "create.ponder.mod_name": "Создать",
+  "create.schedule.condition.threshold.x_units_of_item": "%3$s: %1$s %2$s",
+  "create.tooltip.keyShift": "Перемещение",
+  "create.track_signal.mode_controlled_by_computer": "Режим сигнала управляется компьютером",
+  "tag.item.create.casing": "Корпуса"
+}

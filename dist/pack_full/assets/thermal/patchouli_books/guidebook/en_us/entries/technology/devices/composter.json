@@ -1,0 +1,23 @@
+{
+  "name": "Порционный компостер",
+  "icon": "thermal:device_composter",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "|mod:thermal_expansion,mod:thermal_cultivation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Порционный компостер — более продвинутая версия компостницы. Он компостирует сразу несколько предметов и выдаёт компост, а не костную муку. Он также генерирует опыт, если установлено $(l:thermal:technology/augments/xp_storage)улучшение концентратора знаний$(/l)."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_composter",
+      "title": "Порционный компостер"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Встроенные компоненты$(/l)$(li)$(l:thermal:technology/augments/item_filter)Предметный фильтр$(/l)$(li)$(l:thermal:technology/augments/xp_storage)Концентратор знаний$(/l)"
+    }
+  ]
+}

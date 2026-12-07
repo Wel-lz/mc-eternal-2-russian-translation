@@ -1,0 +1,19 @@
+{
+  "death.attack.hunters_return.boomerang.item": "%1$s был поражён предметом «%3$s» игрока %2$s",
+  "death.attack.hunters_return.boomerang.player": "%1$s был прибит бумерангом %2$s",
+  "enchantment.hunters_return.bounce.desc": "Это зачарование заставляет бумеранг отскакивать от стен",
+  "entity.hunters_return.boomerang": "Бумеранг",
+  "entity.hunters_return.spin_blade": "Вращающееся лезвие",
+  "hunters_return.config.attackableWhitelist": "Белый список целей для атаки охотников",
+  "hunters_return.config.foodWhitelist": "Белый список еды для охотников",
+  "hunters_return.config.rudeHogSpawnInBastion": "Появление грубого хряка в бастионе",
+  "hunters_return.config.separation": "Разделение",
+  "hunters_return.config.spacing": "Интервал",
+  "hunters_return.config.structureSpacing": "Интервал генерации домов охотников",
+  "item.hunters_return.mini_crossbow": "Мини-арбалет",
+  "item.hunters_return.quiver.empty.description": "Вмещает две стопки разных стрел",
+  "subtitles.hunters_return.hunter.cheer": "Охотник ликует",
+  "subtitles.hunters_return.hunter.death": "Смерть охотника",
+  "subtitles.hunters_return.hunter.hurt": "Охотнику больно",
+  "subtitles.hunters_return.hunter.idle": "Охотник бормочет"
+}

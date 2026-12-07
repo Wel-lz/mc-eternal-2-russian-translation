@@ -1,0 +1,14 @@
+{
+  "block.compressedcreativity.heater": "Нить накала",
+  "compressedcreativity.recipe.blasting.air_blower": "Воздуходувка за лавой",
+  "compressedcreativity.recipe.blasting.industrial_air_blower": "Индустриальная воздуходувка за лавой",
+  "compressedcreativity.recipe.haunting.air_blower": "Воздуходувка за огнём душ",
+  "compressedcreativity.recipe.haunting.industrial_air_blower": "Индустриальная воздуходувка за огнём душ",
+  "compressedcreativity.recipe.smoking.air_blower": "Воздуходувка за огнём",
+  "compressedcreativity.recipe.smoking.industrial_air_blower": "Индустриальная воздуходувка за огнём",
+  "compressedcreativity.recipe.washing.air_blower": "Воздуходувка за текущей водой",
+  "compressedcreativity.recipe.washing.industrial_air_blower": "Индустриальная воздуходувка за текущей водой",
+  "compressedcreativity.tooltip.heat_summary": "Тепловые показатели:",
+  "compressedcreativity.tooltip.temperature": "Температура:",
+  "compressedcreativity.tooltip.temperature_cooling": "Скорость охлаждения:"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Вода",
+  "text": "Вода — не самая полезная жидкость, но может защитить от огня в жарких местах.",
+  "entity": [
+    "2 Water Damage",
+    "Extinguishes Fire"
+  ],
+  "block": [
+    "Breaks blocks broken by water"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Строить к себе",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/build_to_me.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Режим «Строить к себе» строит ряд блоков от грани блока, на которую ты смотришь, до игрока. Ряд может быть горизонтальным или вертикальным, в зависимости от грани.$(br2)Настройка дальности в этом режиме игнорируется.$(br2)Если включить «place on top», ряд будет строиться до головы игрока, а не до ног."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Строить к себе",
+      "images": [
+        "buildinggadgets2:textures/book/images/ghost_render.png"
+      ],
+      "border": true,
+      "text": "Строительство к игроку"
+    }
+  ]
+}

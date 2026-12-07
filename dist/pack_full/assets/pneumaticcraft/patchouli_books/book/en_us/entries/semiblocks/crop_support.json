@@ -1,0 +1,17 @@
+{
+  "name": "Опора для растений",
+  "icon": "pneumaticcraft:crop_support",
+  "category": "pneumaticcraft:semiblocks",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Если поставить на грядку с $(thing)культурой/$, ускоряет рост этой культуры. $(thing)Зелёные частицы/$ показывают, когда $(item)опора для растений/$ ускоряет рост.$(p)Чтобы убрать $(item)опору для растений/$, сломай блок под ним или нажми по нему $(thing)ПКМ, присев/$, с $(l:tools/logistics_configurator)логистическим пневмоключом/$ или другой $(item)опорой для растений/$."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание опоры для растений",
+      "recipe": "pneumaticcraft:crop_support"
+    }
+  ]
+}

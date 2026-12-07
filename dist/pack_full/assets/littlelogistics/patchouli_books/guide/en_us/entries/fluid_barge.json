@@ -1,0 +1,18 @@
+{
+  "name": "Баржа для жидкостей",
+  "icon": "littlelogistics:fluid_barge",
+  "category": "littlelogistics:vessels",
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "littlelogistics:fluid_barge",
+      "scale": 0.6,
+      "offset": 0.5,
+      "text": "Эта баржа перевозит жидкости; загружать её можно с помощью $(l:fluid_hopper)жидкостной воронки$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:fluid_barge"
+    }
+  ]
+}

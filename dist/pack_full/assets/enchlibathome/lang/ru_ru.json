@@ -1,0 +1,13 @@
+{
+  "block.enchlibathome.ender_library": "Александрийская библиотека",
+  "block.enchlibathome.library": "Библиотека зачарований",
+  "enchlibathome.ench.library": "Библиотека зачарований",
+  "info.enchlibathome.library": "Библиотека зачарований — блок, хранящий зачарования. Вставь чародейскую книгу, чтобы поместить её туда. ЛКМ по сохранённому зачарованию извлечёт один его уровень. Shift + клик извлечёт максимально доступный уровень.",
+  "tooltip.enchlib.capacity": "Вместимость уровней: %s",
+  "tooltip.enchlib.cost": "Стоимость в очках: %s",
+  "tooltip.enchlib.extracting": "Извлечение уровня %s",
+  "tooltip.enchlib.item": "Хранит зачарований: %d.",
+  "tooltip.enchlib.max_lvl": "Максимальный доступный уровень: %s",
+  "tooltip.enchlib.points": "Сохранено очков: %s/%s",
+  "tooltip.enchlib.unavailable": "Следующий уровень недоступен"
+}

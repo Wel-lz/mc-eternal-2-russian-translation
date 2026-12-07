@@ -1,0 +1,50 @@
+{
+  "name": "Середина игры",
+  "icon": "irons_spellbooks:scroll_forge",
+  "category": "irons_spellbooks:root",
+  "sortnum": -2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Кузница свитков",
+      "text": "Когда ты доберёшься до ресурсов Незера, перед тобой откроется совершенно новый способ обретения силы: кузница свитков$(br2)На кузнице свитков свитки создают из чернил, бумаги и фокуса. Чернила определяют редкость (а значит, и уровень), а фокус — школу заклинания."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:scroll_forge"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Новые книги заклинаний",
+      "text": "Кроме того, книги заклинаний среднего уровня можно создавать из ресурсов Незера",
+      "recipe": "irons_spellbooks:gold_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:diamond_spell_book",
+      "text": "Кожа хоглина выпадает из хоглинов"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:magic_cloth",
+      "title": "Новые материалы",
+      "text": "Пора начинать создавать и более прочную броню из магической ткани. Чтобы набрать много эссенции волшебства, придётся сосредоточиться на набегах на магические строения."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Броня пугала",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:pumpkin_boots',Count:1b},{id:'irons_spellbooks:pumpkin_leggings',Count:1b},{id:'irons_spellbooks:pumpkin_chestplate',Count:1b},{id:'irons_spellbooks:pumpkin_helmet',Count:1b}],NoBasePlate:1b}"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blank_rune",
+      "title": "Редкие материалы",
+      "text": "Чтобы продолжать развиваться, высматривай рунные камни в магических строениях. Из рунных камней создают ещё более мощную броню. Классовые маги всегда роняют руну своей школы."
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

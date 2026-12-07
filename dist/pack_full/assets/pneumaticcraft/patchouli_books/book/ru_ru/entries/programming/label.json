@@ -1,0 +1,23 @@
+{
+  "name": "Виджет «Метка»",
+  "icon": "pneumaticcraft:textures/progwidgets/label_piece.png",
+  "category": "pneumaticcraft:widget_flow",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот виджет полностью посвящён $(l:programming/flow_control)потоку выполнения программы/$. Метка определяет точку в программе, к которой могут переходить виджеты $(l:programming/jump)«Переход»/$ и $(l:programming/conditions)«Условие»/$. К этому виджету нужно подключить виджет $(l:programming/text)«Текст»/$, чтобы дать ему имя. Все переходы и условия, использующие виджет $(thing)«Текст»/$ с этим именем, будут переходить к этой метке."
+    },
+    {
+      "type": "text",
+      "text": "Виджет $(thing)«Метка»/$ можно использовать для создания $(italic)ветви/$ потока выполнения (вместе с $(l:programming/conditions)условиями/$) или просто для организации разделов программы, чтобы было понятнее, расположив их рядом. Полезный совет: отметь флажок $(bold)«Показать поток»/$ внизу слева в интерфейсе $(l:programming/programmer)программатора/$;  он покажет линии, соединяющие виджеты $(thing)«Переход»/«Условие»/«Метка»/$ с одинаковым названием."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/label_piece.png"
+      ],
+      "text": "$(italic)Виджет «Метка»/$"
+    }
+  ]
+}

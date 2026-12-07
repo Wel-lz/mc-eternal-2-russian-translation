@@ -1,0 +1,14 @@
+{
+  "tool": "tconstruct:fishing_rod",
+  "text": [
+    {
+      "text": "Удочка полезна, чтобы сражаться с близкими целями, не тратя боеприпасы. Если использовать её на воде, в придачу ловится рыба."
+    }
+  ],
+  "properties": [
+    "Short distance ranged weapon",
+    "Damages monsters when reeled back",
+    "Requires no ammo",
+    "Can catch fish"
+  ]
+}

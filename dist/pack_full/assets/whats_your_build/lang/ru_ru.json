@@ -1,0 +1,15 @@
+{
+  "key.wyb.check": "Проверить постройку",
+  "key.wyb.modifier_key": "Ключ-модификатор",
+  "key.wyb.send_build_to_chat": "Отправить постройку в чат",
+  "whats_your_build.wyb_client_config.showYourBuildFor.all": "Все",
+  "whats_your_build.wyb_client_config.showYourBuildFor.no_one": "Никто",
+  "whats_your_build.wyb_client_config.showYourBuildFor.teammates": "Товарищи по команде",
+  "wyb.ask.reject": "Вам нельзя смотреть сборку этого игрока.",
+  "wyb.chat.build": "[Сборка игрока %1$s]",
+  "wyb.chat.click_to_show_build": "Нажмите здесь, чтобы показать сборку.",
+  "wyb.chat.receive_build": "%1$s делится с вами своей сборкой: %2$s",
+  "wyb.compat.screen.tab.curios": "Аксессуары",
+  "wyb.screen.head.player_build": "Сборка игрока",
+  "wyb.screen.tab.armor": "Броня"
+}

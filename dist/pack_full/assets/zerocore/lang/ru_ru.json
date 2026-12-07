@@ -1,0 +1,6 @@
+{
+  "item.zerocore.debugtool": "Отладочный ключ",
+  "zerocore:debugTool.block.tooltip1": "Щёлкните ПКМ по блоку, чтобы показать отладочную информацию",
+  "zerocore:debugTool.block.tooltip2": "%1$sЗапросы по умолчанию выполняются на стороне сервера",
+  "zerocore:debugTool.block.tooltip3": "%1$sПрисесть: %2$sзапрос на стороне клиента"
+}

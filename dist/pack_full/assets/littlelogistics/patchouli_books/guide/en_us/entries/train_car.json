@@ -1,0 +1,19 @@
+{
+  "name": "Вагон",
+  "icon": "littlelogistics:seater_car",
+  "category": "littlelogistics:trains",
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "littlelogistics:seater_car",
+      "scale": 0.6,
+      "offset": 0.5,
+      "text": "Простой вагон, в котором может сидеть один игрок или моб."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:seater_car",
+      "text": "Как и ванильные вагонетки, этот вагон можно разгрузить с помощью активирующих рельсов"
+    }
+  ]
+}

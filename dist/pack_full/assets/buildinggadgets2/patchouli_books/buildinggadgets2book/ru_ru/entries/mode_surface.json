@@ -1,0 +1,37 @@
+{
+  "name": "Surface",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/surface.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Режим «Поверхность» расширяет набор блоков, на который ты смотришь. Пример — на картинках справа.$(br2)Режим «Нечёткий» позволяет гаджету работать с любыми блоками или только с теми же блоками, что и тот, на который ты смотришь."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Приблизительная поверхность",
+      "images": [
+        "buildinggadgets2:textures/book/images/surface5.png",
+        "buildinggadgets2:textures/book/images/surface1.png",
+        "buildinggadgets2:textures/book/images/surface2.png"
+      ],
+      "border": true,
+      "text": "Переключай картинки выше, чтобы увидеть разные варианты"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Этот режим есть и у гаджета замены, и нечёткий режим работает так же. $(br2)Кроме того, связанный режим заменяет только блоки, связанные с теми, на которые ты смотришь. Пояснение — на картинках справа."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Связная поверхность",
+      "images": [
+        "buildinggadgets2:textures/book/images/surface3.png",
+        "buildinggadgets2:textures/book/images/surface4.png"
+      ],
+      "border": true,
+      "text": "Переключай картинки выше, чтобы увидеть разные варианты"
+    }
+  ]
+}

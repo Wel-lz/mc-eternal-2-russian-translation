@@ -1,0 +1,22 @@
+{
+  "advancements.brazier.place_brazier.description": "Поставь жаровню и отгони ночных монстров",
+  "advancements.brazier.place_brazier.title": "Изыди, демон!",
+  "block.brazier.brazier": "Жаровня",
+  "block.brazier.living_lantern": "Живой фонарь",
+  "block.brazier.living_torch": "Живой факел",
+  "block.brazier.spawn_powder": "Проклятый пепел",
+  "category.brazier.light_on_brazier": "Зажечь жаровню",
+  "description.brazier.brazier-1": "Жаровня — мультиблок, похожий на маяк, который не даёт появляться враждебным мобам в определённом радиусе.",
+  "description.brazier.brazier-2": "\nНа ней можно поджечь обычный факел, создав живой факел.\nС живым факелом в руке, приблизившись, можно увидеть контур защищённой области",
+  "entity.brazier.crazed": "Безумец",
+  "entity.brazier.crazed_flame": "Безумное воспламенение",
+  "item.brazier.ash": "Пепел",
+  "item.brazier.crazed_spawn_egg": "Яйцо призыва безумца",
+  "item.brazier.icon": "ПКМ по жаровне",
+  "item.brazier.living_flame": "Живое воспламенение",
+  "item.brazier.warped_nether_wart": "Искажённый незерский нарост",
+  "tag.block.brazier.brazier_base_blocks": "Блоки основания жаровни",
+  "tag.block.brazier.brazier_stripe_blocks": "Блоки полосы жаровни",
+  "tag.item.brazier.ash": "Пепел",
+  "tag.item.brazier.torches": "Факелы"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Вспомогательный кактус",
+  "icon": "thermal:machine_null_augment",
+  "category": "thermal:augments",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/machine_null_augment",
+      "title": "Вспомогательный кактус",
+      "text": "Улучшение «Вспомогательный кактус» автоматически уничтожает все лишние побочные продукты. Лишний продукт — тот, который переполнил бы хранилище сверх обычного допустимого переполнения."
+    }
+  ]
+}

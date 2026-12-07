@@ -1,0 +1,32 @@
+{
+  "name": "Дрон-логистик",
+  "icon": "pneumaticcraft:logistics_drone",
+  "category": "pneumaticcraft:logistics",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Дроны-логистики/$ — особый тип $(l:tools/drone)дронов/$. Это $(thing)дрон/$ более низкого уровня: их нельзя программировать, и они способны выполнять $(italic)только/$ задачи логистики."
+    },
+    {
+      "type": "spotlight",
+      "title": "Автоматическая зарядка",
+      "item": "pneumaticcraft:charging_station",
+      "text": "Как и всем дронам, этим дронам для работы нужно $(l:base_concepts/pressure)давление/$, и при нехватке воздуха они автоматически отправляются на поиски $(l:tools/drone#charging)станции заправки с улучшением «Диспенсер»/$."
+    },
+    {
+      "type": "entity",
+      "entity": "pneumaticcraft:logistics_drone",
+      "offset": -0.3
+    },
+    {
+      "type": "text",
+      "text": "После развёртывания $(item)дрон-логистик/$ работает с любым инвентарём/баком с $(l:logistics/frames)логистической рамкой/$ в кубе 33x33x33 с центром в блоке, где был развёрнут дрон.$(p)Поскольку эти дроны часто перемещают предметы, для скорости передвижения и грузоподъёмности рекомендуются улучшения $(l:base_concepts/upgrades#speed)«Скорость»/$ и $(l:base_concepts/upgrades#inventory)«Инвентарь»/$."
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:logistics_drone",
+      "text": "Создание дрона-логистика"
+    }
+  ]
+}

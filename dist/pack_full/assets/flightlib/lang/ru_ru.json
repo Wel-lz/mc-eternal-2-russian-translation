@@ -1,0 +1,11 @@
+{
+  "flightlib.subtitle.whoosh": "Реактивный ранец свистит",
+  "key.jetpack.toggle_active.description": "Переключить двигатель реактивного ранца",
+  "key.jetpack.toggle_hover.description": "Переключить режим парения",
+  "message.flightlib.control.off": "выключен",
+  "message.flightlib.control.on": "включён",
+  "message.flightlib.control.toggle_active": "Двигатель реактивного ранца: %s",
+  "message.flightlib.control.toggle_hover": "Режим парения реактивного ранца: %s",
+  "overlay.flightlib.control.toggle_active": "Активна",
+  "overlay.flightlib.control.toggle_hover": "Парение"
+}

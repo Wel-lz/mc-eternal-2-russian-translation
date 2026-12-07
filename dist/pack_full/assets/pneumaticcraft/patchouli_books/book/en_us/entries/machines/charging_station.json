@@ -1,0 +1,60 @@
+{
+  "name": "Станция заправки",
+  "icon": "pneumaticcraft:charging_station",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Станция заправки/$ — механизм, в котором можно заряжать (или разряжать) $(l:base_concepts/pressure)пневматические предметы/$. Взаимодействие $(item)станции заправки/$ с пневматическими предметами такое же, как между трубами и механизмами: разница давлений выравнивается. Значит, для полной зарядки предметов тебе понадобится хорошо накачанная $(item)станция заправки/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:charging_station",
+      "text": "Большинство заряжаемых предметов имеют максимальное давление 10 bar. Не бойся взрывов: предметы не взрываются от перезарядки, а просто перестают заряжаться выше 10 bar.$(p)$(thing)Зарядную площадку/$ можно замаскировать с помощью $(l:tools/camo_applicator)камуфликатора/$."
+    },
+    {
+      "type": "text",
+      "title": "Зарядная площадка",
+      "text": "Превратить $(item)станцию заправки/$ в $(thing)зарядную площадку/$ можно, вставив $(l:base_concepts/upgrades#dispenser)улучшение - Диспенсер/$. Она будет (раз)гружать давление:$(li)у предметов, лежащих на земле поверх станции заправки$(li)у предметов, которые несут игроки, стоящие на станции заправки$(li)у всех видов $(l:tools/drone)дронов/$, находящихся прямо над станцией заправки"
+    },
+    {
+      "type": "text",
+      "title": "Управление улучшениями",
+      "text": "$(item)Станция заправки/$ также служит системой управления предметами, принимающими $(l:base_concepts/upgrades)улучшения/$. Чтобы улучшить предмет, помести его в $(item)станцию заправки/$ как обычно и нажми кнопку $(thing)со стрелкой вверх/$ над слотом предмета. Откроется новый интерфейс для вставки улучшений; все подходящие для этого предмета улучшения описаны на боковой вкладке интерфейса."
+    },
+    {
+      "type": "relations",
+      "title": "Заряжаемые предметы",
+      "entries": [
+        "pneumaticcraft:components/air_canister",
+        "pneumaticcraft:tools/pneumatic_wrench",
+        "pneumaticcraft:logistics/logistics_configurator",
+        "pneumaticcraft:tools/camo_applicator",
+        "pneumaticcraft:tools/vortex_cannon",
+        "pneumaticcraft:tools/minigun",
+        "pneumaticcraft:tools/manometer",
+        "pneumaticcraft:armor/pneumatic_helmet",
+        "pneumaticcraft:armor/pneumatic_chestplate",
+        "pneumaticcraft:armor/pneumatic_leggings",
+        "pneumaticcraft:armor/pneumatic_boots"
+      ]
+    },
+    {
+      "type": "relations",
+      "title": "Заряжаемые предметы (продолж.)",
+      "entries": [
+        "pneumaticcraft:tools/drone",
+        "pneumaticcraft:tools/collector_drone",
+        "pneumaticcraft:tools/guard_drone",
+        "pneumaticcraft:tools/harvesting_drone",
+        "pneumaticcraft:logistics/logistics_drone"
+      ]
+    },
+    {
+      "type": "crafting",
+      "text": "Создание станции заправки",
+      "recipe": "pneumaticcraft:charging_station"
+    }
+  ]
+}

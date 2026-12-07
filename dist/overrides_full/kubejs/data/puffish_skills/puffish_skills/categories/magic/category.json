@@ -1,0 +1,11 @@
+{
+  "unlocked_by_default": true,
+  "title": "Магия §7§o(Iron's Заклинания и Книги заклинаний)",
+  "icon": {
+    "type": "item",
+    "data": {
+      "item": "irons_spellbooks:hither_thither_wand"
+    }
+  },
+  "background": "minecraft:textures/block/amethyst_block.png"
+}

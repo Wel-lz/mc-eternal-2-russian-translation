@@ -1,0 +1,18 @@
+{
+  "advancements.mekanism.advanced_qio_drive.title": "Хранилище высокой плотности",
+  "constants.mekanism.debug_title": "Дебаг Mekanism",
+  "constants.mekanism.recipe_warning": "Обнаружены неработающие теги в рецептах Mekanism, подробности смотрите в журналах сервера. Часть рецептов будет недоступна, а механизмы могут не принимать ожидаемые ресурсы.",
+  "death.attack.mekanism.laser.player": "%1$s был испепелён при попытке убежать от %2$s.",
+  "energy.mekanism.forge": "Энергия Forge",
+  "energy.mekanism.joules": "Джоуль",
+  "energy.mekanism.joules.plural": "Джоулей",
+  "gui.mekanism.hud_overlay": "HUD-оверлей:",
+  "logistical_sorter.mekanism.round_robin": "Круг:",
+  "robit_skin.mekanism.ace": "Прайд асексуалов",
+  "robit_skin.mekanism.agender": "Прайд агендеров",
+  "robit_skin.mekanism.aro": "Прайд ароматиков",
+  "robit_skin.mekanism.bi": "Прайд бисексуалов",
+  "robit_skin.mekanism.enby": "Прайд небинарных людей",
+  "robit_skin.mekanism.genderfluid": "Прайд гендерфлюидов",
+  "robit_skin.mekanism.pan": "Прайд пансексуалов"
+}

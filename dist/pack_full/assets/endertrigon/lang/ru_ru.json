@@ -1,0 +1,22 @@
+{
+  "block.endertrigon.baby_dragon_egg.use": "Установите, чтобы призвать ручного детёныша эндер-дракона",
+  "block.endertrigon.dragon_horn.use": "Используйте, чтобы призвать ручных детёнышей эндер-драконов",
+  "endertrigon.subtitle.dragon_horn": "Играет драконий рог",
+  "gui.endertrigon.config.attacksUntilPerch.description": "Определяет, сколько специальных атак плюс число оставшихся кристаллов Энда дракон должен совершить, прежде чем сможет приземлиться.\nДиапазон: 1 ~ 16",
+  "gui.endertrigon.config.attacksUntilPerch.title": "Атак до посадки",
+  "gui.endertrigon.config.category.enabled_custom_phases.title": "Включённые особые фазы",
+  "gui.endertrigon.config.crashPhaseDestroysBlocks.description": "Определяет, должна ли фаза крушения подбрасывать блоки.",
+  "gui.endertrigon.config.crashPhaseDestroysBlocks.title": "Фаза крушения разрушает блоки",
+  "gui.endertrigon.config.enableCrashPlayer.description": "Определяет, включена ли эта особая фаза дракона",
+  "gui.endertrigon.config.enableCrashPlayer.title": "Включить крушение на игрока",
+  "gui.endertrigon.config.enableDiveBombPlayer.description": "Определяет, включена ли эта особая фаза дракона",
+  "gui.endertrigon.config.enableDiveBombPlayer.title": "Включить бомбардировку игрока с пике",
+  "gui.endertrigon.config.enableSnatchPlayer.description": "Определяет, включена ли эта особая фаза дракона",
+  "gui.endertrigon.config.enableSnatchPlayer.title": "Включить похищение игрока",
+  "gui.endertrigon.config.maxBabyEnderDragons.description": "Определяет максимальное число детёнышей эндер-дракона, которых эндер-дракон может призвать во время фазы вылупления (бомбардировки с пике).\nДиапазон: 1 ~ 16",
+  "gui.endertrigon.config.maxBabyEnderDragons.title": "Макс. число детёнышей эндер-дракона",
+  "gui.endertrigon.config.skipLandingPhase.description": "Определяет, должна ли фаза посадки пропускаться с гораздо большей вероятностью. Ускоряет бой, избегая долгих скучных периодов, когда эндер-дракон долго летает, прежде чем приземлиться.",
+  "gui.endertrigon.config.skipLandingPhase.title": "Пропускать фазу посадки",
+  "instrument.endertrigon.dragon_horn": "Зов дракона",
+  "item.endertrigon.dragon_horn": "Рог дракона"
+}

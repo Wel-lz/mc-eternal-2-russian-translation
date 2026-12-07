@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "native": 67840,
+    "ours": 34467,
+    "english": 714,
+    "left:mod_names": 89,
+    "left:character_titles": 100,
+    "native_fixed": 3,
+    "left:developer_tools": 2164,
+    "left:technical": 103,
+    "adv_displayed": 2496,
+    "adv_strings": 4271,
+    "adv_data_overrides": 43,
+    "snbt_strings": 233,
+    "snbt_files": 13,
+    "title_flavor": 3,
+    "puffish_titles": 60,
+    "puffish_titles_ru": 60,
+    "tips_literal": 20,
+    "tips_literal_ru": 20,
+    "book_native": 1291,
+    "book_strings": 3027,
+    "book_files": 856,
+    "book_titles": 79,
+    "book_pages": 129
+  },
+  "lookups": {
+    "full": 29390,
+    "native_text": 2365,
+    "selective": 6826,
+    "dictionary": 158,
+    "missing:quest": 1
+  },
+  "units": {
+    "rework": 1
+  }
+}

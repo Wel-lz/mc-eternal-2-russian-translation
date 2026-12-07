@@ -1,0 +1,20 @@
+{
+  "notenoughcrashes.crashscreen.noModsErrored": "Модов нет. (Сбой всё же может косвенно вызывать мод.)",
+  "notenoughcrashes.gui.loadingCrashyUpload": "Загрузка...",
+  "notenoughcrashes.gui.uploadToCrashy": "Показать журнал сбоя",
+  "notenoughcrashes.midnightconfig.catchGameloop": "Перехватывать сбои во время игры",
+  "notenoughcrashes.midnightconfig.catchGameloopComment1": "Если выключено, NEC не будет пытаться предотвратить закрытие игры при сбое.",
+  "notenoughcrashes.midnightconfig.catchGameloopComment2": "Всегда отключено (даже если в настройках включено), когда установлен Ирис.",
+  "notenoughcrashes.midnightconfig.catchInitializationCrashes": "Перехватывать сбои при инициализации",
+  "notenoughcrashes.midnightconfig.catchInitializationCrashesComment1": "(Только Fabric) Если выключено, игра при сбое инициализации закроется как обычно",
+  "notenoughcrashes.midnightconfig.catchInitializationCrashesComment2": "и не покажет специальный экран сбоя.",
+  "notenoughcrashes.midnightconfig.catchInitializationCrashesComment3": "Всегда отключено (даже если включено), когда установлены определённые моды.",
+  "notenoughcrashes.midnightconfig.crashLimit": "Лимит сбоев",
+  "notenoughcrashes.midnightconfig.crashLimitComment": "Сколько раз за сессию NEC будет пытаться предотвратить закрытие игры.",
+  "notenoughcrashes.midnightconfig.debugModIdentification": "Отладка определения модов",
+  "notenoughcrashes.midnightconfig.debugModIdentificationComment": "Если включено, для разработчика мода будет записываться дополнительная информация.",
+  "notenoughcrashes.midnightconfig.disableReturnToMainMenu": "Отключить возврат в главное меню",
+  "notenoughcrashes.midnightconfig.disableReturnToMainMenuComment1": "Если включено, при сбое кнопка «Вернуться в главное меню» будет отключена,",
+  "notenoughcrashes.midnightconfig.disableReturnToMainMenuComment2": "то есть восстановиться после сбоя будет нельзя.",
+  "notenoughcrashes.midnightconfig.title": "Настройки Not Enough Crashes"
+}

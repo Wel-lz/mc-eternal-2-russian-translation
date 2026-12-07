@@ -1,0 +1,3004 @@
+{
+  "lang_entries": 34601,
+  "lang_namespaces": 358,
+  "pack_files": 1612,
+  "overrides": 67,
+  "counts": {
+    "native": 67840,
+    "ours": 34470,
+    "english": 711,
+    "left:mod_names": 89,
+    "left:character_titles": 100,
+    "native_fixed": 3,
+    "left:developer_tools": 2164,
+    "left:technical": 103,
+    "adv_displayed": 2496,
+    "adv_strings": 4271,
+    "adv_data_overrides": 43,
+    "snbt_strings": 233,
+    "snbt_files": 13,
+    "title_flavor": 3,
+    "puffish_titles": 60,
+    "puffish_titles_ru": 60,
+    "tips_literal": 20,
+    "tips_literal_ru": 20,
+    "book_native": 1291,
+    "book_strings": 3027,
+    "book_files": 856,
+    "book_titles": 79,
+    "book_pages": 129
+  },
+  "lookups": {
+    "full": 29391,
+    "native_text": 2365,
+    "selective": 6826,
+    "dictionary": 158
+  },
+  "problems": [],
+  "latin_left": {
+    "count": 870,
+    "sample": [
+      "language.code: ru_ru",
+      "realms.missing.module.error.text: Сейчас не удалось открыть Realms, повторите попытку позже",
+      "item.jellyfishing.music_disc_jellyfish_fields.desc: WhirlingWinds - Медузьи поля",
+      "aquaculture.message25: Null Pointer Exception: Aquaculture.MessageInABottle (строка) не может быть null.",
+      "screen.config.mod: Меню интеграции сервера BisectHosting",
+      "item.botania.record_gaia_1.desc: Kain Vinosec - Вынести пустоту",
+      "item.botania.record_gaia_2.desc: Kain Vinosec - Борьба за покой",
+      "botania.page.ghostRail1: Spirit Tracks, можно сказать",
+      "botania.page.headCreating3: Если заменить бирку на $(item)завершённую книгу$(0) (копии тоже подойдут), в процесс можно вложить ещё больше сведений:$",
+      "modifier.tinkertantrum.quarky.flavor: ...это мод от Vazkii",
+      "modifier.tinkertantrum.quarky.description: Немного повышает урон за каждый предмет из мода от Vazkii на панели быстрого доступа, в зависимости от размера стопки от",
+      "material.tinkertantrum.enchanted_amethyst.flavor: Теперь можно перестать спрашивать про Veinmining!",
+      "_comment5: Подсказки; здесь можно использовать [Localising Tools]",
+      "effect.immersiveengineering.conductive.description: Пострадавшие существа получают дополнительный урон от электричества, или «флюксового» урона, например от оружия Redstone",
+      "config.darkemodeeverywhere.method_shader_blacklist: Список строк class:method (методов отрисовки), к которым не будет применяться тёмный шейдер.\\nКаждая строка состоит из к",
+      "config.darkemodeeverywhere.method_shader_dump: Если включено, каждые 5 секунд будет выводиться список методов, которые использовались для отрисовки интерфейсов с приме",
+      "config.ding.cat.ding.load.desc: Настройки срабатывания ding при загрузке игры",
+      "config.ding.cat.ding.world.desc: Настройки срабатывания ding при загрузке мира после подключения к серверу",
+      "config.ding.cat.ding.resourcesReload.desc: Настройки срабатывания ding при перезагрузке ресурсов",
+      "item.enderio.redstone_xnor_filter: Редстоунный фильтр «XNOR»",
+      "item.enderio.redstone_xor_filter: Редстоунный фильтр «XOR»",
+      "item.enderio.refined_storage_conduit: Проводник Refined Storage",
+      "gui.fluxnetworks.jei.creatingfluxrecipe: Создание Flux",
+      "general.integratedcrafting.description: Создавай предметы в сетях Integrated Dynamics.",
+      "advancement.integratedcrafting.craft_crafting_interface: Интерфейс Crafting²",
+      "advancement.integratedcrafting.craft_crafting_writer: Писец Crafting²",
+      "info_book.integratedcrafting.introduction.text1: &lIntegrated Crafting&r — дополнение к &lIntegrated Dynamics&r для автокрафта в сетях &lIntegrated Dynamics&r. Автокрафт",
+      "info_book.integratedcrafting.crafting_interface.crafting.text2: Когда запускается задача на создание (например, через &lзаписыватель крафта&r), задействуются один или несколько &lинтер",
+      "info_book.integratedcrafting.crafting_interface.crafting.text3: Однако &lинтерфейс крафта&r &lне&r забирает результаты создания из привязанного механизма. Игрок сам отвечает за то, что",
+      "info_book.integratedcrafting.crafting_interface.configuration.text1: Как и большинство частей &lIntegrated Dynamics&r, &lинтерфейс крафта&r можно настроить: канал, приоритет, частоту тиков ",
+      "info_book.integratedcrafting.crafting_interface.reusable.text1: Если нужно настроить рецепты, которые не расходуют входные предметы полностью, а, например, тратят лишь часть их прочнос",
+      "info_book.integratedcrafting.crafting_interface.dynamic_recipes.text1: Как и &lкарты переменных&r в &lIntegrated Dynamics&r, рецепты, предоставляемые через &lинтерфейсы крафта&r, могут быть п",
+      "info_book.integratedcrafting.crafting_interface.debugging_jobs.text3: Учти: если у тебя установлен &lIntegrated Terminals&r, ты можешь использовать &lтерминал заданий крафта&r, чтобы наглядн",
+      "info_book.integratedcrafting.crafting_writer.text4: Учти: если у тебя установлен &lIntegrated Terminals&r, ты сможешь запускать задачи на создание наглядно из &lтерминала х",
+      "info_book.integratedcrafting.tutorials.introduction.text1: В этом разделе собрано несколько руководств, которые помогут освоить &lIntegrated Crafting&r — дополнение к &lIntegrated",
+      "info_book.integratedcrafting.tutorials.autocrafting_setup.text1: В этом первом руководстве по &lIntegrated Crafting&r мы разберём базовую настройку автокрафта.",
+      "info_book.integratedcrafting.tutorials.autocrafting_trigger.text1: В этом втором руководстве по &lIntegrated Crafting&r мы запустим задачу на создание дубовых досок с помощью &lзаписывате",
+      "info_book.integratedcrafting.tutorials.autocrafting_trigger.text3: Прежде чем велеть &lзаписывателю крафта&r создавать дубовые доски, нужно положить в сеть немного дубовых брёвен. Для это",
+      "gui.integrateddynamics.diagnostics.title: Integrated Dynamics — диагностика сети",
+      "advancement.integrateddynamics.redstone_capturing.desc: Создай карту переменной (variable card) для значения редстоуна типа §6целое число§7.",
+      "advancement.integrateddynamics.redstone_observement.desc: Помести карту переменной (variable card) типа §6целое число§7 в панель дисплея.",
+      "advancement.integrateddynamics.logical_list_building.desc: Составь статический список (List) из §6целых чисел§7 1, 10 и 100.",
+      "advancement.integrateddynamics.recursive_recursion.desc: Создай бесконечный список (List) и выведи его на панель дисплея",
+      "advancement.integrateddynamics.smart_pressure_plate.desc: Создай систему, которая автоматически открывает дверь, когда ты проходишь мимо считывателя сущностей, по совпадению имен",
+      "operator.integrateddynamics.error.index_out_of_bounds: Индекс вне границ. Попытка получить элемент %s списка длиной %s. Используйте оператор getOrDefault, чтобы задать значени",
+      "operator.integrateddynamics.error.reduce.empty: Оператор reduce1 попытался получить первый элемент пустого списка. Используйте вместо него оператор reduce, чтобы задать",
+      "operator.integrateddynamics.number.compact.info: Показывает более короткое и менее точное представление числа (Number)",
+      "operator.integrateddynamics.list.contains_p.info: Возвращает ли хотя бы один элемент списка true для заданного предиката.",
+      "operator.integrateddynamics.list.count_p.info: Сколько раз заданный предикат возвращает true для элементов списка.",
+      "operator.integrateddynamics.nbt.basename: NBT: %s",
+      "operator.integrateddynamics.nbt.compound_value_boolean.info: Значение Boolean в заданном составном NBT-теге по заданному ключу",
+      "operator.integrateddynamics.nbt.compound_value_long.info: Значение Long в заданном составном NBT-теге по заданному ключу",
+      "operator.integrateddynamics.nbt.compound_value_compound.info: Значение Compound в заданном составном NBT-теге по заданному ключу",
+      "operator.integrateddynamics.nbt.compound_value_list_tag.info: Значение NBT List в заданном составном NBT-теге по заданному ключу",
+      "operator.integrateddynamics.nbt.compound_value_list_byte.info: Byte Array в заданном составном NBT-теге по заданному ключу в виде списка целых чисел",
+      "operator.integrateddynamics.nbt.compound_value_list_long.info: Long Array в заданном составном NBT-теге по заданному ключу в виде Long List",
+      "operator.integrateddynamics.nbt.compound_with_boolean.info: Получает копию заданного составного NBT-тега с заданной записью Boolean",
+      "operator.integrateddynamics.nbt.compound_with_short.info: Получает копию заданного составного NBT-тега с заданным целым числом в виде записи short",
+      "operator.integrateddynamics.nbt.compound_with_long.info: Получает копию заданного составного NBT-тега с заданной записью Long",
+      "operator.integrateddynamics.nbt.compound_with_float.info: Получает копию заданного составного NBT-тега с заданным значением «Двойной» в виде записи float",
+      "operator.integrateddynamics.nbt.compound_with_list_tag.info: Получает копию заданного составного NBT-тега с заданной записью NBT List",
+      "operator.integrateddynamics.nbt.compound_with_list_byte.info: Получает копию заданного составного NBT-тега с заданным списком целых чисел в виде записи NBT Byte Array",
+      "operator.integrateddynamics.nbt.compound_with_list_long.info: Получает копию заданного составного NBT-тега с заданной записью NBT Long Array",
+      "operator.integrateddynamics.nbt.as_boolean.info: Получает значение Boolean из заданного NBT-тега Byte",
+      "operator.integrateddynamics.nbt.as_byte.info: Получает целое число из заданного NBT-тега Byte",
+      "operator.integrateddynamics.nbt.as_short.info: Получает целое число из заданного NBT-тега Short",
+      "operator.integrateddynamics.nbt.as_long.info: Получает значение Long из заданного NBT-тега Long",
+      "operator.integrateddynamics.nbt.as_float.info: Получает значение типа «Двойной» из заданного NBT-тега Float",
+      "operator.integrateddynamics.nbt.as_tag_list.info: Получает значение NBT List из заданного NBT-тега List",
+      "operator.integrateddynamics.nbt.as_byte_list.info: Получает значение Byte List из заданного NBT-тега Byte Array",
+      "operator.integrateddynamics.nbt.as_long_list.info: Получает значение Long List из заданного NBT-тега Long Array",
+      "operator.integrateddynamics.nbt.from_boolean.info: Создаёт NBT-тег Byte из заданного значения Boolean",
+      "operator.integrateddynamics.nbt.from_short.info: Создаёт NBT-тег Short из заданного целого числа",
+      "operator.integrateddynamics.nbt.from_byte.info: Создаёт NBT-тег Byte из заданного целого числа",
+      "operator.integrateddynamics.nbt.from_long.info: Создаёт NBT-тег Long из заданного значения Long",
+      "operator.integrateddynamics.nbt.from_float.info: Создаёт NBT-тег «Двойной» из заданного значения Float",
+      "operator.integrateddynamics.nbt.from_tag_list.info: Создаёт NBT-тег List из заданного значения NBT List",
+      "operator.integrateddynamics.nbt.from_byte_list.info: Создаёт NBT-тег Byte Array из заданного списка целых чисел",
+      "operator.integrateddynamics.nbt.from_long_list.info: Создаёт NBT-тег Long Array из заданного значения Long List",
+      "operator.integrateddynamics.operator.reduce1.info: Применяет заданный оператор ко всем элементам списка, сворачивая список в одно значение. reduce1(op, list) эквивалентно ",
+      "operator.integrateddynamics.general.isnull: Равно null",
+      "operator.integrateddynamics.general.isnull.info: Равно ли заданное значение null",
+      "operator.integrateddynamics.general.isnotnull: Не null",
+      "operator.integrateddynamics.general.isnotnull.info: Не равно ли заданное значение null",
+      "info_book.integrateddynamics.introduction.text1: Слишком долго возможности автоматизации были слишком ограниченными. &1Integrated Dynamics&0 стремится стать главным модо",
+      "info_book.integrateddynamics.tutorials.logicOperations.text5: Поскольку &1Integrated Dynamics&0 вычисляет переменные &oлениво&r, эта &lкарта переменной&r со &lСложением&r не содержит",
+      "info_book.integrateddynamics.tutorials.nbt.text3: Затем из считанного тега &4NBT&0 блока &lкафедры&r считай вложенный тег &3Book&0 как составной тег и выведи его.",
+      "info_book.integrateddynamics.tutorials.nbt.text4: На последнем шаге мы считаем поле &3id&0 из этого вложенного тега &3Book&0. Но вместо того чтобы начинать с последнего с",
+      "info_book.integrateddynamics.tutorials.nbt.text5: Чтобы выполнить последнее достижение, создай выражение &lпути NBT&r, которое выбирает поле &3Book&0/&3id&0, примени его ",
+      "info_book.integrateddynamics.tutorials.theValueOfOperators.text1: В &1Integrated Dynamics&0 &2операторы&0 — полноправные граждане. До сих пор мы использовали их только вручную через &lло",
+      "info_book.integrateddynamics.tutorials.challenges.text1: Этот заключительный раздел руководства содержит несколько нетривиальных заданий, показывающих, что ты понимаешь основы &",
+      "info_book.integrateddynamics.manual.networks.text1: &lСети&r &lIntegrated Dynamics&r — основа любой хорошей системы автоматизации. Сеть состоит из набора соединённых &lлоги",
+      "info_book.integrateddynamics.manual.networks.text2: Хотя &lлогические кабели&r могут выглядеть красиво, в некоторых случаях их, скорее всего, захочется спрятать. Это можно ",
+      "info_book.integrateddynamics.manual.logic.value_types.string.text1: Последовательность символов, например &4”aaa”&0, &4“Hi!”&0, &4“x!(àà)ç”&0, ...",
+      "info_book.integrateddynamics.manual.logic.value_types.entity.text1: Ссылка на определённую сущность &lMinecraft&r. Например, &8зомби&0, &8корова&0, &8Player_abc&0 ....",
+      "info_book.integrateddynamics.manual.logic.value_types.recipe.text3: Эти рецепты можно использовать в модах автокрафта, таких как &lIntegrated Crafting&r.",
+      "info_book.integrateddynamics.manual.logic.advanced.nbt_path.text2: Простейшее выражение пути NBT состоит из цепочки &lселекторов полей&r, например &4.fieldName&0 или &4.[”fieldName”]&0.",
+      "info_book.integrateddynamics.manual.logic.advanced.nbt_path.text3: Например, если применить выражение &4”.root.child1.child2”&0 к тегу &3NBT&0 &3{ root: { child1: { child2: ”some value” }",
+      "info_book.integrateddynamics.manual.logic.advanced.nbt_path.text4: Несколько полей можно выбрать, указав массив имён полей или подстановочный знак, например &4[fieldA,fieldB]&0 или &4*&0",
+      "info_book.integrateddynamics.manual.logic.advanced.nbt_path.text5: Например, если применить выражение &4”.a[b1,b2]*”&0 к тегу &3NBT&0 &3{ a: { b1: { c: ”some value” } }}&0, на выходе полу",
+      "info_book.integrateddynamics.manual.logic.advanced.nbt_path.text8: Несколько индексов списка можно выбрать оператором среза: &4[start:end:step]&0. (Обязателен только start, остальные элем",
+      "info_book.integrateddynamics.manual.logic.advanced.nbt_path.text10: Более сложные выражения-фильтры тоже возможны с помощью синтаксиса фильтров, например &4[?(@.childName < 10)]&0 (@ обозн",
+      "info_book.integrateddynamics.manual.parts.reader.network.text1: Считывает сведения о сети &lIntegrated Dynamics&r, на которую направлена часть. Это не обязательно та же сеть, в которой",
+      "info_book.integrateddynamics.manual.machines.energy_battery.text1: Сети &lIntegrated Dynamics&r можно настроить на потребление энергии. Для этого к сети можно подключить &lэнергетические ",
+      "info_book.integrateddynamics.manual.machines.energy_battery.text2: Эти батареи принимают как энергию &lRF&r, так и &lTesla&r.",
+      "info_book.integrateddynamics.manual.machines.generator.text1: Когда тебе нужна энергия &lRF&r или &lTesla&r, можно использовать &lгенератор&r, чтобы получать энергию из &oгорючих&r п",
+      "info_book.integrateddynamics.manual.diagnostics.text2: Чтобы включить этот инструмент, выполни команду &o\\integrateddynamics networkdiagnostics&r — она запустит временный лока",
+      "valuetype.valuetypes.integrateddynamics.thaumcraftaspect: Аспект Thaumcraft",
+      "aspect.integrateddynamics.read.list.thaumcraft.allaspects.info: Возвращает список всех доступных в игре аспектов Thaumcraft.",
+      "operator.operators.integrateddynamics.itemstack.getitemthaumcraftaspects: Аспекты Thaumcraft",
+      "operator.operators.integrateddynamics.itemstack.getitemthaumcraftaspects.info: Список аспектов Thaumcraft у этого предмета",
+      "operator.operators.integrateddynamics.thaumcraft.aspect: Аспект Thaumcraft",
+      "operator.operators.integrateddynamics.thaumcraft.aspect.basename: Аспект Thaumcraft: %s",
+      "operator.operators.integrateddynamics.thaumcraft.aspect.amount.info: Количество vis в аспекте.",
+      "aspect.integrateddynamics.read.boolean.tesla.applicable: Является обработчиком Tesla",
+      "aspect.integrateddynamics.read.boolean.tesla.applicable.info: Определяет, работает ли цель с Tesla",
+      "aspect.integrateddynamics.read.boolean.tesla.isreceiver: Является приёмником Tesla",
+      "aspect.integrateddynamics.read.boolean.tesla.isreceiver.info: Определяет, может ли цель принимать Tesla",
+      "aspect.integrateddynamics.read.boolean.tesla.isprovider: Является источником Tesla",
+      "aspect.integrateddynamics.read.boolean.tesla.isprovider.info: Определяет, может ли цель отдавать Tesla",
+      "aspect.integrateddynamics.read.boolean.tesla.canextract: Можно извлечь Tesla",
+      "aspect.integrateddynamics.read.boolean.tesla.canextract.info: Определяет, можно ли действительно извлечь Tesla из цели; учитывает хранилище",
+      "aspect.integrateddynamics.read.boolean.tesla.caninsert: Можно вставить Tesla",
+      "aspect.integrateddynamics.read.boolean.tesla.caninsert.info: Определяет, можно ли действительно вставить Tesla в цель; учитывает хранилище и ёмкость",
+      "aspect.integrateddynamics.read.boolean.tesla.isfull: Буфер Tesla полон",
+      "aspect.integrateddynamics.read.boolean.tesla.isfull.info: Определяет, полностью ли заполнен буфер Tesla цели",
+      "aspect.integrateddynamics.read.boolean.tesla.isempty: Буфер Tesla пуст",
+      "aspect.integrateddynamics.read.boolean.tesla.isempty.info: Определяет, полностью ли пуст буфер Tesla цели",
+      "aspect.integrateddynamics.read.boolean.tesla.isnonempty: Буфер Tesla не пуст",
+      "aspect.integrateddynamics.read.boolean.tesla.isnonempty.info: Определяет, не пуст ли буфер Tesla цели",
+      "aspect.integrateddynamics.read.long.tesla.amount: Хранимая энергия Tesla",
+      "aspect.integrateddynamics.read.long.tesla.amount.info: Количество Tesla, хранящееся в цели",
+      "aspect.integrateddynamics.read.long.tesla.capacity: Вместимость Tesla",
+      "aspect.integrateddynamics.read.long.tesla.capacity.info: Ёмкость Tesla цели",
+      "aspect.integrateddynamics.read.double.tesla.fillratio: Степень заполнения Tesla",
+      "aspect.integrateddynamics.read.double.tesla.fillratio.info: Количество Tesla в цели, делённое на её ёмкость",
+      "aspect.integrateddynamics.read.string.tesla.amount: Хранимая энергия Tesla",
+      "aspect.integrateddynamics.read.string.tesla.amount.info: Отформатированное количество Tesla, хранящееся в цели",
+      "aspect.integrateddynamics.read.string.tesla.capacity: Вместимость Tesla",
+      "aspect.integrateddynamics.read.string.tesla.capacity.info: Отформатированная ёмкость Tesla цели",
+      "operator.operators.integrateddynamics.itemstack.isteslacontainer: Является контейнером Tesla",
+      "operator.operators.integrateddynamics.itemstack.isteslacontainer.info: Может ли заданный предмет хранить Tesla",
+      "operator.operators.integrateddynamics.itemstack.teslastored: Запас Tesla",
+      "operator.operators.integrateddynamics.itemstack.teslastored.info: Количество Tesla, хранящееся в этом предмете",
+      "operator.operators.integrateddynamics.itemstack.teslacapacity: Вместимость Tesla",
+      "operator.operators.integrateddynamics.itemstack.teslacapacity.info: Максимальное количество Tesla, которое можно хранить в этом предмете",
+      "operator.operators.integrateddynamics.itemstack.isteslareceiver: Является приёмником Tesla",
+      "operator.operators.integrateddynamics.itemstack.isteslareceiver.info: Может ли заданный предмет принимать Tesla",
+      "operator.operators.integrateddynamics.itemstack.isteslaprovider: Является источником Tesla",
+      "operator.operators.integrateddynamics.itemstack.isteslaprovider.info: Может ли заданный предмет отдавать Tesla",
+      "operator.operators.integrateddynamics.itemstack.isteslafull: Буфер Tesla полон",
+      "operator.operators.integrateddynamics.itemstack.isteslafull.info: Заполнен ли заданный предмет энергией Tesla",
+      "operator.operators.integrateddynamics.itemstack.isteslaempty: Буфер Tesla пуст",
+      "operator.operators.integrateddynamics.itemstack.isteslaempty.info: Нет ли в заданном предмете энергии Tesla",
+      "operator.operators.integrateddynamics.itemstack.isteslanonempty: Буфер Tesla не пуст",
+      "operator.operators.integrateddynamics.itemstack.isteslanonempty.info: Есть ли в заданном предмете энергия Tesla",
+      "operator.operators.integrateddynamics.itemstack.teslafillratio: Степень заполнения Tesla",
+      "operator.operators.integrateddynamics.itemstack.teslafillratio.info: Количество Tesla в предмете, делённое на его ёмкость",
+      "aspect.integrateddynamics.read.boolean.refinedstorage.network.applicable.info: Определяет, есть ли у цели сеть Refined Storage.",
+      "general.integratedterminals.description: Терминалы для управления сетями Integrated Dynamics и обзора их состояния.",
+      "parttype.integratedterminals.terminal_crafting_job.tooltip.nohandlers: ВНИМАНИЕ: нет доступных обработчиков создания. Это станет полезным при установке других модов, например Integrated Craft",
+      "info_book.integratedterminals.introduction.text1: &lIntegrated Terminals&r — дополнение к &lIntegrated Dynamics&r для управления сетями &lIntegrated Dynamics&r и обзора и",
+      "info_book.integratedterminals.introduction.text2: Например, &lтерминал хранилища&r позволяет взаимодействовать с твоими &oсетями хранения&r, например с подключёнными &oэн",
+      "info_book.integratedterminals.storage_terminal.usage.text1: В &lтерминале хранилища&r есть вкладки со всеми активными &oсетями хранения&r в текущей подключённой сети, при желании р",
+      "info_book.integratedterminals.storage_terminal.usage.text7: Для уточнения цели поиска можно использовать разные префиксы. По умолчанию поиск идёт по названию ингредиента. Если пост",
+      "info_book.integratedterminals.storage_terminal.autocrafting.text1: &oПримечание: этот раздел применим, только если у тебя установлен мод автокрафта, например Integrated Crafting.&r",
+      "info_book.integratedterminals.crafting_job_terminal.text1: &oПримечание: этот раздел применим, только если у тебя установлен мод автокрафта, например Integrated Crafting.&r",
+      "info_book.integratedterminals.tutorials.introduction.text1: В этом разделе собраны уроки, которые помогут тебе освоить &lIntegrated Terminals&r — дополнение к &lIntegrated Dynamics",
+      "info_book.integratedterminals.tutorials.storage_terminal_filtering.text1: Одна из многих полезных возможностей &lтерминала хранилища&r — &oфильтрация&r ингредиентов. В этом уроке мы разберём два",
+      "info_book.integratedterminals.tutorials.storage_terminal_filtering.text2: В первой части урока мы будем фильтровать предметы, вводя определённую строку в поле поиска. Учти: для быстрого выбора э",
+      "info_book.integratedterminals.tutorials.storage_terminal_filtering.text3: Во второй части урока используется фильтрация по переменной через слоты &lпеременных&r справа внизу в интерфейсе &lтерми",
+      "gui.integratedterminalscompat.terminal_storage.jei.transfer.craft.info_cmd: Cmd+ЛКМ для запуска автокрафта",
+      "general.integratedtunnels.description: Передавай прочие вещи по сетям Integrated Dynamics.",
+      "advancement.integratedtunnels.place_logwood.desc: Поставь любое бревно с помощью мирового экспортёра блоков, используя список тегов 'logs'",
+      "aspect.integratedtunnels.write.boolean.energy.export.info: Экспортирует энергию, если значение — true",
+      "aspect.integratedtunnels.write.boolean.energy.import.info: Импортирует энергию, если значение — true",
+      "aspect.integratedtunnels.write.boolean.item.export.info: Экспортирует предметы, если значение — true",
+      "aspect.integratedtunnels.write.boolean.item.import.info: Импортирует предметы, если значение — true",
+      "aspect.integratedtunnels.write.boolean.fluid.export.info: Экспортирует жидкости, если значение — true",
+      "aspect.integratedtunnels.write.boolean.fluid.import.info: Импортирует жидкости, если значение — true",
+      "aspect.integratedtunnels.write.boolean.world.entity.item.export.info: Экспортирует предметы в сущности перед собой, если значение — true",
+      "aspect.integratedtunnels.write.boolean.world.entity.energy.export.info: Экспортирует энергию в сущности перед собой, если значение — true",
+      "aspect.integratedtunnels.write.boolean.world.entity.fluid.export.info: Экспортирует жидкость в сущности перед собой, если значение — true",
+      "aspect.integratedtunnels.write.boolean.world.entity.energy.import.info: Импортирует энергию из сущностей перед собой, если значение — true",
+      "aspect.integratedtunnels.write.boolean.world.entity.item.import.info: Импортирует предметы из сущностей перед собой, если значение — true",
+      "aspect.integratedtunnels.write.boolean.world.entity.fluid.import.info: Импортирует жидкость из сущностей перед собой, если значение — true",
+      "aspect.integratedtunnels.write.boolean.item.filter.info: Пропускает предметы, если значение — true",
+      "aspect.integratedtunnels.write.boolean.fluid.filter.info: Пропускает жидкости, если значение — true",
+      "aspect.integratedtunnels.write.boolean.energy.filter.info: Пропускает энергию, если значение — true",
+      "info_book.integratedtunnels.introduction.text1: &lIntegrated Tunnels&r — расширение для &lIntegrated Dynamics&r, позволяющее передавать предметы, жидкости и энергию по ",
+      "info_book.integratedtunnels.introduction.text2: Логику &lIntegrated Dynamics&r можно использовать для настройки фильтров любой сложности. &o«Хочу каждый тик отправлять ",
+      "info_book.integratedtunnels.concepts.text1: &lIntegrated Tunnels&r добавляет 3 типа частей для разных видов транспортировки: &oимпортёры&r, &oэкспортёры&r и &oинтер",
+      "info_book.integratedtunnels.concepts.text7: С помощью переменных &lIntegrated Dynamics&r нужно указать, какие предметы переносить. Если хочешь без затей переносить ",
+      "info_book.integratedtunnels.concepts.text8: Учти: если установлен мод автокрафта, например &lIntegrated Crafting&r, в экспортёрах можно будет использовать настройку",
+      "info_book.integratedtunnels.tutorials.introduction.text1: В этом разделе собраны уроки, которые помогут тебе освоить &lIntegrated Tunnels&r — дополнение к &lIntegrated Dynamics&r",
+      "info_book.integratedtunnels.tutorials.place_logwood.text1: Попробуй создать систему на основе &lмирового экспортёра блоков&r, которая будет устанавливать только брёвна. Для этого ",
+      "jeiwg.no_data: JEI WorldGen не удалось загрузить данные генерации мира. Если вы играете на сервере, вероятно, на сервере не установлен ",
+      "gui.jade.by: Создано с помощью %s, автор — Snownee",
+      "gui.jade.configuration: Настройки Jade",
+      "config.jade.hide_from_tab_list_extra_msg: tab,список игроков",
+      "config.jade.tts_mode_extra_msg: tts,озвучивание,озвучить,нажатие,переключение",
+      "config.jade.plugin_jade: Ядро Jade",
+      "config.jade.plugin_jade.mod_name_extra_msg: пространство имён,modid",
+      "config.jade.plugin_minecraft.tnt_stability_desc: Предупреждать игрока об особом TNT, который воспламеняется при ударе.",
+      "__comment: Записи языкового файла выше — только для datagen",
+      "__comment: Записи языкового файла выше — только для datagen",
+      "__comment: Записи языкового файла выше — только для datagen",
+      "text.vampirism.castle_fail: Vampirism не смог найти подходящее место для замка вампиров. Рекомендуется создать новый мир. Также можно попробовать «/",
+      "__comment: Записи языкового файла выше — только для datagen",
+      "item.netherexp.music_disc_buckshot_wonderland.desc: Shroomaniac - Страна чудес дроби",
+      "commands.kiwi.reload.failed: Конфигурация %s не найдена или не предоставлена Kiwi.",
+      "gui.kiwi.cosmetic: Экран косметики Kiwi",
+      "kiwi.config.cosmeticScreenKeybind.desc: Открывает экран косметики Kiwi при удержании K, если у вас есть доступная косметика",
+      "kiwi.config.noMicrosoftTelemetry: Без телеметрии Microsoft",
+      "kiwi.config.noMicrosoftTelemetry.desc: Отключает сбор данных, добавленный Microsoft Mojang",
+      "tip.kiwi.debug_tooltip: ==========\nСпасибо, что пользуешься Kiwi и другими модами Snownee!\nПодсказки с NBT и тегами включены. %s, чтобы отключит",
+      "item.cataclysm.music_disc_netherite_monstrosity.desc: LeoDragon1 - Инферно связанных душ",
+      "item.cataclysm.music_disc_ender_guardian.desc: LeoDragon1 - Страж бездны",
+      "item.cataclysm.music_disc_ignis.desc: LeoDragon1 - Пылающее возмездие",
+      "item.cataclysm.music_disc_the_harbinger.desc: LeoDragon1 - Рок забытых",
+      "item.cataclysm.music_disc_the_leviathan.desc: Yuri_0 - Хищник бездны",
+      "item.cataclysm.music_disc_ancient_remnant.desc: Yuri_O - Самый сухой зверь",
+      "item.cataclysm.music_disc_maledictus.desc: Rotch Gwylt - Маледиктус",
+      "item.cataclysm.music_disc_scylla.desc: Rotch Gwylt - Сцилла",
+      "item.cataclysm.music_disc_the_cataclysmfarer.desc: Yuri_O - Странник Катаклизма",
+      "key.categories.cataclysm: Клавиши Cataclysm",
+      "lat_support: Нравится мод, сделавший квесты возможными? Нажмите, чтобы поддержать проекты LatvianModder!",
+      "ftblibrary.mb: %d mB — %s",
+      "ftblibrary.palette.nord: Тема Nord",
+      "command.mantle.modify_tag.success.add: «%s» успешно добавлено в тег %s «%s». Выполните /reload, чтобы активировать пакет в %s.",
+      "command.mantle.modify_tag.success.remove: «%s» успешно удалено из тега %s «%s». Выполните /reload, чтобы активировать пакет в %s.",
+      "command.mantle.modify_tag.success.clear: Тег %s «%s» успешно очищен. Выполните /reload, чтобы активировать пакет в %s.",
+      "command.mantle.remove_recipes: Успешно удалено рецептов: %s за %s с. Выполните /reload, чтобы активировать пакет в %s",
+      "command.mantle.remove_data.structure.success: Набор структур «%s» успешно опустошён за %s с. Выполните /reload, чтобы активировать пакет в %s",
+      "command.mantle.remove_data.biome_modifier.success: Модификатор биомов «%s» успешно удалён за %s с. Выполните /reload, чтобы активировать пакет в %s",
+      "statedMaterial.moremekanismprocessing._comment4:     из materialType.xxxxx",
+      "statedMaterial.moremekanismprocessing._comment7:     напр.) 'item.moremekanismprocessing.cobalt_ingot' : 'Синий металл'",
+      "statedMaterial.moremekanismprocessing._comment9:     напр.) 'slurry.moremekanismprocessing.clean_cobalt' : 'Очищенный шлам синего металла'",
+      "enhancedcelestials.notification.peaceful_moon.rise: Восходит «Peaceful Moon»... Луна слишком яркая для монстров.",
+      "enhancedcelestials.notification.peaceful_moon.set: «Peaceful Moon» заходит...",
+      "_quark.config.tl_note2: Формат: quark.config.[(категория).]+.(имя).<name|desc>",
+      "entity.rats.rat.griefing: ВНИМАНИЕ: в этом мире отключено разрушение мобами. Крысы могут работать не так, как ожидается! Из-за этого приручённые к",
+      "item.rats.ratlantis_disabled.desc2: Если хочешь, чтобы в твоём мире был контент, связанный с Ратлантисом, включи встроенный датапак при создании мира или по",
+      "pack.rats.rats: Стандартные ресурсы Rats",
+      "itemGroup.tcintegrations.items: Tinkers' Integrations: предметы",
+      "itemGroup.tcintegrations.tools: Tinkers' Integrations: инструменты",
+      "itemGroup.tcintegrations.world: Tinkers' Integrations: мир",
+      "modifier.tcintegrations.terrestrial.description: Полный комплект: пассивно вырабатывает ману. Снижение расхода маны на 20% для всех предметов Tinkers. Пассивная регенера",
+      "modifier.tcintegrations.great_fairy.description: Полный комплект: снижение расхода маны на 10% для всех предметов Tinkers. Когда по тебе бьют, есть шанс, что появится пи",
+      "modifier.tcintegrations.forgotten.description: Даёт увеличение скорости добычи в 1.5 раза и урона в 1.5 раза в измерении Undergarden.",
+      "modifier.tcintegrations.alfheim.description: Полный комплект: дополнительное снижение расхода маны на 10% для всех предметов Tinkers. Шлем: увеличенная дальность дос",
+      "textanimator.test: <typewriter><wiggle>TextAnimator</wiggle> — мод от <wave><rainb>Snownee</rainb></wave>.",
+      "commands.nickname.error.pattern: Ник должен содержать от 3 до 16 символов и состоять только из символов [a-zA-Z0-9_]",
+      "commands.titles.addremovetype.invalid_awards: Нельзя выбрать типы наград за титулы «contributor» или «starting»",
+      "gui.titles.search_tooltip: # для поиска по редкости (#rare или #r)\n@ для поиска по id мода (@titles)",
+      "title.titles.minecraft.story.enter_the_end.flavor: Диспетчер, это... Puddle Jumper.",
+      "dialog.manager.sequence_empty: Последовательность диалога пуста или ID равен null: %s",
+      "dialog.manager.parse_null: Не удалось разобрать JSON диалога: результат равен null",
+      "dialog.mce_dialog.entry.7.text: Спасибо, что досмотрел мою презентацию в PowerPoint! Чудесного тебе дня! С ЛЮБОВЬЮ, ТВОЙ БАРРИ! §d§lЦЕЛУЮ И ОБНИМАЮ",
+      "dialog.mce_dialog.entry.end.text: Спасибо, что досмотрел мою презентацию в PowerPoint! Чудесного тебе дня! ПРОЩАЙ!!! С ЛЮБОВЬЮ, ТВОЙ БАРРИ!",
+      "item.minecraft.music_disc_bounce.desc: fingerspit - Отскок",
+      "item.minecraft.music_disc_lava_chicken.desc: Hyper Potions - Лавовая курица",
+      "jukebox_song.minecraft.bounce: fingerspit - Отскок",
+      "jukebox_song.minecraft.lava_chicken: Hyper Potions - Лавовая курица",
+      "key.ae2.ae2wtlib_stow: Убрать стопку из руки в ME-систему",
+      "item.alekiships.music_disc_pirate_crafting.desc: Captain Thrack - Пиратское ремесло",
+      "item.alexscaves.music_disc_tasty.desc: Ninni - Вкусняшка",
+      "advancements.alexsmobs.root.title: Мобы Alex'а",
+      "gui.ae2.SearchTooltipToolTips: Используйте # для поиска по подсказкам (#looting)",
+      "item.aquamirae.music_disc_forsaken_drownage.desc: Krossy - Забытое утопление",
+      "item.aquamirae.music_disc_horizon.desc: Bertsz - Горизонт",
+      "ars_nouveau.perk.spell_damage.desc: Увеличивает урон твоих заклинаний Ars",
+      "arsdelight.patchouli.automation.page1: Когда заклинания попадают в разделочную доску, они имитируют обработку предметов на ней инструментами в зависимости от э",
+      "arsdelight.patchouli.category_desc: Механики, эффекты и заслуживающие внимания предметы, добавленные Ars Delight, которые взаимодействуют с содержимым Ars N",
+      "arsdelight.patchouli.category_title: Ars Delight — механики",
+      "arsdelight.patchouli.drygmy_weapon.page1: С Ars Delight дрыгмы могут имитировать добычу с сущностей с помощью инструментов, лежащих на аркановом пьедестале прямо ",
+      "arsdelight.patchouli.resources.page1: Ars Delight добавляет несколько ингредиентов, которые игрок может добывать инструментами:$(li)Кора арчвуда$(li)Мясо дика",
+      "tip.cataclysm_dimension.enter: ПКМ при зажатом SHIFT, чтобы войти в измерение.",
+      "effect.cataclysm_spellbooks.intrusion_defense_system_software: ПО IPS",
+      "effect.cataclysm_spellbooks.watcher_timer.description: Время, в течение которого смотритель или роевик DoS остаётся в мире.",
+      "block.chipped.owo_carved_pumpkin: Вырезанная тыква с лицом OwO",
+      "block.chipped.owo_jack_o_lantern: Светильник Джека с лицом OwO",
+      "item.cloudstorage.guide_book.desc: Д-р проф. Алекс Хаан, PhD.",
+      "gui.comforts.config.restMultiplier.description: Если restrictSleeping включено, это значение определяет время ожидания (чем больше число, тем раньше захочется спать).",
+      "gui.comforts.config.sleepingBagBreakChanceLuckMultiplier.description: Значение, которое умножается на удачу игрока и затем прибавляется к sleepingBagBreakChance.",
+      "gui.comforts.config.daySleepingPercentage.description: Какой процент игроков должен спать, чтобы пропустить день.\nЗначение 0 позволит пропустить день, если спит всего 1 игрок,",
+      "jei.compactmachines.shrinking_device: Используй персональное сжимающее устройство (PSD) на механизме, чтобы войти в компактное пространство. Также можно нажат",
+      "fluid.constructs_casting.ice_essence.fluid_effect: Действующее вещество в Gatorade Морозное; полезно, если хочешь охладиться",
+      "modifier.constructs_casting.dragonspells.flavor: На их языке он — Dovahtiinker, драконий кузнец",
+      "controllable.controller.switch_controller: Контроллер Switch",
+      "controllable.controller.switch_joycons: Joy-Con для Switch",
+      "controllable.gui.input_cancel: Нажмите ESC для отмены или подождите %s с",
+      "controllable.gui.layout.press_button: Ожидание нажатия кнопки. Нажмите ESC для отмены",
+      "config.cookingforblockheads.compressedCowJarMilkMultiplier.tooltip: Совместимость с Ex Compressum. Множитель молока за такт для сжатой коровы в банке.",
+      "config.cookingforblockheads.sinkRequiresWater.tooltip: Установите true, если хотите, чтобы воду в раковину нужно было подводить трубами, а не получать бесконечно.",
+      "config.cookingforblockheads.disallowOvenAutomation.tooltip: Установите true, если хотите запретить автоматизацию духовки (трубы и прочее не смогут загружать и извлекать предметы)",
+      "config.cookingforblockheads.ovenRequiresCookingOil.tooltip: Установите true, если хотите, чтобы духовка принимала в качестве топлива только кулинарное масло (требуется Pam's Harves",
+      "config.cookingforblockheads.showIngredientIcon.tooltip: Установите false, если не хотите, чтобы ингредиенты отмечались особым значком в книге рецептов.",
+      "config.cookingforblockheads.allowVeryToastedBread.tooltip: Повторное поджаривание поджаренного хлеба превратит его в древесный уголь (только если нет другого мода с тостами). Уста",
+      "config.craftingtweaks.common.compressRequiresCraftingGrid.tooltip: Установите false, если хотите, чтобы функция сжатия/распаковки работала вне интерфейсов крафта (работает, только если мо",
+      "config.craftingtweaks.common.compressDenylist.tooltip: Список записей вида modid:name, которые не будут создаваться клавишей сжатия.",
+      "config.craftingtweaks.client.mode.tooltip: Значение «DEFAULT» включает и кнопки, и горячие клавиши. «BUTTONS» — только кнопки. «HOTKEYS» — только горячие клавиши. ",
+      "config.craftingtweaks.client.disabledAddons.tooltip: Добавьте сюда id модов, для которых нужно отключить поддержку Crafting Tweaks.",
+      "create.schedule.condition.threshold.x_units_of_item: %3$s: %1$s %2$s",
+      "create_hypertube.ponder.simple_tube.header: Создание Hypertube",
+      "create_hypertube.ponder.simple_tube.text_1: Чтобы соединить трубы Hypertube, просто кликни ПКМ по трубе, держа в руке другую трубу.",
+      "create_hypertube.ponder.simple_tube.text_3: Вот и готово соединение Hypertube!",
+      "create_hypertube.ponder.entrance.text_1: Входы Hypertube подключаются к сети Hypertube и позволяют перемещаться на высокой скорости.",
+      "create_hypertube.ponder.entrance.text_2: Чтобы войти в Hypertube, нужно подать вращение не менее 16 RPM.",
+      "create_hypertube.ponder.accelerator.text_1: Ускорители Hypertube увеличивают скорость существ, движущихся по Hypertube.",
+      "create_hypertube.ponder.accelerator.text_2: Режим BRAKE включается кликом ПКМ по ускорителю.",
+      "create_hypertube.ponder.attachments.text_1: Насадка-сканер позволяет обнаруживать существ, движущихся по Hypertube. (сила сигнала 8 для детёнышей и 15 для взрослых)",
+      "create_hypertube.ponder.tag.hypertube_systems.description: Блоки и предметы для транспортных систем Hypertube.",
+      "item.createbigcannons.delayed_impact_fuze.tooltip.shell_info: Время взрыва: _%ss %sicks_",
+      "item.createbigcannons.delayed_inertia_fuze.tooltip.shell_info: Время взрыва: _%ss %sicks_",
+      "category.createrailwaysnavigator.crn: Create Railways: Навигатор",
+      "gui.createrailwaysnavigator.navigator.title: Create Railways: Навигатор",
+      "damageplayers.creeperconfetti.config.tooltip: Установите true, если хотите, чтобы криперы по-прежнему наносили урон игрокам.",
+      "dankstorage.command.reset_frequency.not_a_dank: Это не Dank",
+      "config.defaultoptions.lockDifficulty.tooltip: Установите true, если сложность новых миров должна быть зафиксирована на значении по умолчанию. Игроки не смогут снять б",
+      "elytratrims.config.compat.smysKeepTrims: Show Me Your Skin: сохранять отделку",
+      "elytratrims.config.compat.smysKeepTrims.tooltip: Заставляет отделку элитр игнорировать настройку прозрачности элитр из Show Me Your Skin.",
+      "elytratrims.config.noyacl: Yet Another Config Lib не установлена",
+      "elytratrims.config.noyacl.message: Для изменения настроек в игре требуется YACL 3. Хотите установить YACL 3?",
+      "sodium.options.use_compact_vertex_format.tooltip: Если включено, для отрисовки чанков используется более компактный формат вершин. Это может значительно снизить расход ви",
+      "sodium.options.use_persistent_mapping.tooltip: Если включено, небольшой объём памяти будет постоянно отображаться как промежуточный буфер для загрузки чанков, что сниж",
+      "sodium.options.buttons.donate: Поддержите Sodium!",
+      "sodium.console.broken_nvidia_driver: Драйверы вашей видеокарты NVIDIA устарели!\n  * Это вызовет серьёзные проблемы с производительностью и вылеты при установ",
+      "sodium.console.pojav_launcher: PojavLauncher не поддерживается при использовании Embeddium.\n  * Вы с очень высокой вероятностью столкнётесь с сильными ",
+      "gui.crackerslib.button.preset.holdShift: Удерживайте SHIFT, чтобы увидеть описание",
+      "item.endrem.black_eye.description: §7§oПиратские предания гласят, что этот предмет позволяет владельцу подчинить океан своей воле.. Достопочтенная Captain ",
+      "%%%%%%Comment%%%%%%: Golden Shower подошло бы лучше, но ладно...",
+      "tooltip.energymeter.mode_desc_1: Определяет режим Energy Meter.",
+      "tooltip.energymeter.accuracy_desc_1: Определяет точность Energy Meter.",
+      "enhanced_boss_bar.config.title: Настройки Enhanced Boss Bar",
+      "enhanced_boss_bar.config.witherstormmod: Cracker's «Буря иссушителя»",
+      "enhanced_boss_bar.config.alexsmobs: Мобы Alex'а",
+      "tool_stat.etstlib.basic_air_capacity.description: Базовая ёмкость для воздуха из Pneumatic Craft.",
+      "modifier.etstlib.energy_shield.description: Блокирует урон за счёт FE, расходуя 10kFE за единицу урона. Если энергии в одной броне недостаточно, для отмены урона ра",
+      "modifier.etstlib.radiation_inflict.description: Наносит 100mSv радиации при атаке с полным зарядом.",
+      "command.flib.help.info: Это команда коремода FutureLibrary. В этом моде много Java-функций для поддержки других модов и подкоманды для поддержки",
+      "ftbchunks.piston_protection.tooltip: Если включено, поршни не могут толкать или тянуть блоки через границы приватов разных команд (кроме случаев, когда блок ",
+      "ftbchunks.team_prop_defaults.def_fake_players: Разрешить Fake игровов",
+      "ftbquests.gui.convert_json: Преобразовать строку в Json",
+      "ftbquests.task.ftbquests.item.match_nbt.tooltip: По умолчанию: предмет должен находиться в теге предметов 'itemfilters:match_nbt'\nЛожь: никогда не проверять NBT\nИстина: ",
+      "ftbquests.ui.backspace_history: Клавиша Backspace для истории просмотра",
+      "ftbquests.ui.backspace_history.tooltip: Если включено, нажатие Backspace при просмотре квеста открывает ранее просмотренный квест.\nЕсли выключено, Backspace раб",
+      "ftbquests.xlate.hilite_missing.tooltip: Если включено, текст квестов без перевода в текущей локали подсвечивается в режиме редактирования, когда язык редактиров",
+      "item.goety.music_disc_crone.desc: Peter Hont - Ведьма",
+      "item.goety.music_disc_wither_necromancer.desc: Peter Hont - Дикий огонь",
+      "block.goety.plushie_11: §aKrakenKru §rИгрушка",
+      "block.goety.plushie_12: §aNightHeron §rИгрушка",
+      "block.goety.plushie_13: §6The D6 §rИгрушка",
+      "block.goety.plushie_14: §aSPDish §rИгрушка",
+      "block.goety.plushie_15: §aCona1r §rИгрушка",
+      "block.goety.plushie_16: §6Pantman687 §rИгрушка",
+      "block.goety.sculptured_statue_1: Статуэтка §aNedeak",
+      "block.goety.sculptured_statue_2: Статуэтка §aMrdrewlego",
+      "block.goety.sculptured_statue_3: Статуэтка §aCodatower",
+      "block.goety.sculptured_statue_5: Статуэтка §aKrakenKru",
+      "block.goety.sculptured_statue_6: Статуэтка §aNightHeron",
+      "block.goety.sculptured_statue_7: Статуэтка §aSPDish",
+      "block.goety.sculptured_statue_8: Статуэтка §aCona1r",
+      "advancements.goety_cataclysm.summon_coralssus.title: Когда коралл подозрителен (sus)",
+      "book.descrip.hex_ars_link:read_glyphs: Считывает все глифы с заданной сущности: это может быть предмет вроде глифа, заклинателя или пергамента, рамки с такими ",
+      "book.descrip.hex_ars_link:cast_spell_as: Применяет заданное заклинание от имени заданного TrueName.$(br)Стоит $(media)1 заряженного кристалла/$ за каждый использ",
+      "text.autoconfig.hexcasting.title: Настройки Hexcasting",
+      "text.autoconfig.hexcasting.option.server.actionDenyList.@Tooltip: Идентификаторы запрещённых действий. Попытка применить одно из них приведёт к осечке. Например, hexcasting:get_caster за",
+      "advancement.hexcasting:lore/experiment1: Заметки об экземпляре Wooleye",
+      "advancement.hexcasting:lore/experiment2: Записи интервью с Wooleye",
+      "matcher.hexcasting.pattern.title: Узор Hex",
+      "matcher.hexcasting.pattern.title.styled: Узор Hex <se,deaqq>",
+      "hexcasting.entry.lore.experiment1: Заметки об экземпляре Wooleye",
+      "hexcasting.entry.lore.experiment2: Записи интервью с Wooleye",
+      "hexcasting.page.creative_unlocker.3: Если переименовать $(#74b3f2)Медиакуб/$ в 'debug media', в окне чата я буду получать сведения о количестве израсходованн",
+      "hexcasting.page.vectors.3.link_text: Кодекс Psi",
+      "hexcasting.page.lore.cardamom3.4: Обычно в таких случаях долго ведут переговоры с мэром или старейшиной деревни, чтобы получить разрешение и договориться ",
+      "gui.horseman.switch_inventory.button.from_horse.tooltip: Инвентарь игрока §8[§7CTRL+%s§8]",
+      "gui.horseman.switch_inventory.button.from_inventory.tooltip: Инвентарь: %s §8[§7CTRL+%s§8]",
+      "horseman.configuration.jeb_horse: Лошадь jeb_",
+      "hourglass.configgui.title: Настройки Hourglass",
+      "item.iceandfire.air_pods: Яблочные AirPods",
+      "item.idas.music_disc_slither.desc: Cama - Скольжение",
+      "text.autoconfig.infinitybuttons.option.alarmSoundType.@Tooltip[1]: RANGE: тревогу слышно в пределах определённого радиуса",
+      "text.autoconfig.infinitybuttons.option.alarmSoundType.@Tooltip[2]: GLOBAL: тревогу слышно в любой точке мира",
+      "text.autoconfig.infinitybuttons.option.alarmSoundRange.@Tooltip: Расстояние в чанках, на котором слышна тревога, если «Тип тревоги» имеет значение «RANGE»",
+      "text.autoconfig.infinitybuttons.title: Настройки Infinity Buttons",
+      "config.inline.extras.modicon.desc: Добавляет значки модов рядом с названиями модов в подсказках предметов; обычно их добавляет jei/emi",
+      "config.inline.extras.chatcap.desc: 1: [item:diamond_sword] 1.5: [item!diamond_sword] 2: [item+diamond_sword] Не даёт крупным изображениям заслонять чат",
+      "config.inline.extras.createinterop: Совместимость с механическим табло Create [mod:create]",
+      "matcher.inline.modicon.title.styled: Значок мода [mod:inline]",
+      "matcher.inline.item.title.styled: Предмет [item:writable_book]",
+      "matcher.inline.entity.title.styled: Сущность [entity:pig]",
+      "matcher.inline.playerface.title.styled: Голова игрока [face:MHF_Steve]",
+      "item.integrated_stronghold.music_disc_forlorn.desc: Cama - Покинутый",
+      "item.integrated_stronghold.disc_fragment_sight.desc: Пластинка - sight",
+      "commands.irons_spellbooks.config.cant_override: Настройка %s уже существует. Удалите файл или добавьте в команду «override», чтобы продолжить.",
+      "jukebox_song.irons_spellbooks.flame_still_burns: Caner Crebes - Пламя всё ещё горит",
+      "jukebox_song.irons_spellbooks.whispers_of_ice: Caner Crebes - Шёпот льда",
+      "item.irons_spellbooks.music_disc_whispers_of_ice.desc: Caner Crebes - Шёпот льда"
+    ]
+  },
+  "namespaces": {
+    "ad_astra": {
+      "native": 660,
+      "ours": 136,
+      "english": 17
+    },
+    "ad_astra_giselle_addon": {
+      "native": 131,
+      "ours": 45,
+      "english": 3
+    },
+    "advancementframes": {
+      "native": 0,
+      "ours": 15,
+      "english": 0
+    },
+    "ae2": {
+      "native": 968,
+      "ours": 24,
+      "english": 7
+    },
+    "ae2ct": {
+      "native": 0,
+      "ours": 17,
+      "english": 0
+    },
+    "ae2insertexportcard": {
+      "native": 0,
+      "ours": 4,
+      "english": 0
+    },
+    "ae2wtlib": {
+      "native": 34,
+      "ours": 10,
+      "english": 0
+    },
+    "alekiships": {
+      "native": 112,
+      "ours": 7,
+      "english": 0
+    },
+    "alexscaves": {
+      "native": 1688,
+      "ours": 21,
+      "english": 2
+    },
+    "alexsdelight": {
+      "native": 0,
+      "ours": 23,
+      "english": 1
+    },
+    "alexsmobs": {
+      "native": 1050,
+      "ours": 4,
+      "english": 6
+    },
+    "allurement": {
+      "native": 18,
+      "ours": 4,
+      "english": 0
+    },
+    "amethyst_tools": {
+      "native": 0,
+      "ours": 20,
+      "english": 0
+    },
+    "appmek": {
+      "native": 15,
+      "ours": 0,
+      "english": 1
+    },
+    "aquaculture": {
+      "native": 274,
+      "ours": 1,
+      "english": 2
+    },
+    "aquamirae": {
+      "native": 240,
+      "ours": 13,
+      "english": 1
+    },
+    "ars_additions": {
+      "native": 0,
+      "ours": 177,
+      "english": 1
+    },
+    "ars_creo": {
+      "native": 0,
+      "ours": 12,
+      "english": 0
+    },
+    "ars_elemental": {
+      "native": 304,
+      "ours": 46,
+      "english": 0
+    },
+    "ars_nouveau": {
+      "native": 1454,
+      "ours": 74,
+      "english": 0
+    },
+    "arsdelight": {
+      "native": 0,
+      "ours": 108,
+      "english": 0
+    },
+    "attributeslib": {
+      "native": 121,
+      "ours": 4,
+      "english": 0
+    },
+    "auroras": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "autumnity": {
+      "native": 142,
+      "ours": 23,
+      "english": 2
+    },
+    "bagus_lib": {
+      "native": 0,
+      "ours": 5,
+      "english": 0
+    },
+    "balm": {
+      "native": 0,
+      "ours": 34,
+      "english": 1
+    },
+    "bedsdontexplode": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "betteradvancements": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "betterarcheology": {
+      "native": 109,
+      "ours": 6,
+      "english": 0
+    },
+    "bettercombat": {
+      "native": 34,
+      "ours": 2,
+      "english": 1
+    },
+    "betterf3": {
+      "native": 196,
+      "ours": 7,
+      "english": 6
+    },
+    "betterfpsdist": {
+      "native": 0,
+      "ours": 2,
+      "english": 0
+    },
+    "bettermenu": {
+      "native": 0,
+      "ours": 11,
+      "english": 1
+    },
+    "bhmenu": {
+      "native": 0,
+      "ours": 57,
+      "english": 0
+    },
+    "biofactory": {
+      "native": 0,
+      "ours": 4,
+      "english": 1
+    },
+    "biomancy": {
+      "native": 577,
+      "ours": 23,
+      "english": 3
+    },
+    "biomeswevegone": {
+      "native": 1028,
+      "ours": 5,
+      "english": 1
+    },
+    "blighted_beasts": {
+      "native": 3,
+      "ours": 50,
+      "english": 0
+    },
+    "blockui": {
+      "native": 0,
+      "ours": 4,
+      "english": 0
+    },
+    "bookshelf": {
+      "native": 27,
+      "ours": 4,
+      "english": 0
+    },
+    "bosses_of_mass_destruction": {
+      "native": 148,
+      "ours": 3,
+      "english": 0
+    },
+    "bossrifts": {
+      "native": 0,
+      "ours": 7,
+      "english": 0
+    },
+    "botania": {
+      "native": 3387,
+      "ours": 23,
+      "english": 36
+    },
+    "bountiful": {
+      "native": 54,
+      "ours": 11,
+      "english": 0
+    },
+    "brazier": {
+      "native": 0,
+      "ours": 20,
+      "english": 0
+    },
+    "brewchew": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "brewinandchewin": {
+      "native": 111,
+      "ours": 15,
+      "english": 0
+    },
+    "brutalbosses": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "buildinggadgets2": {
+      "native": 0,
+      "ours": 108,
+      "english": 3
+    },
+    "cataclysm": {
+      "native": 653,
+      "ours": 42,
+      "english": 2
+    },
+    "cataclysm_dimension": {
+      "native": 0,
+      "ours": 9,
+      "english": 0
+    },
+    "cataclysm_spellbooks": {
+      "native": 371,
+      "ours": 49,
+      "english": 0
+    },
+    "catburger": {
+      "native": 0,
+      "ours": 3,
+      "english": 0
+    },
+    "catloaf": {
+      "native": 6,
+      "ours": 2,
+      "english": 0
+    },
+    "cgs": {
+      "native": 94,
+      "ours": 11,
+      "english": 0
+    },
+    "champions": {
+      "native": 31,
+      "ours": 7,
+      "english": 0
+    },
+    "charginggadgets": {
+      "native": 0,
+      "ours": 4,
+      "english": 0
+    },
+    "charmofundying": {
+      "native": 1,
+      "ours": 6,
+      "english": 0
+    },
+    "chatnotify": {
+      "native": 0,
+      "ours": 5,
+      "english": 1
+    },
+    "chefsdelight": {
+      "native": 0,
+      "ours": 4,
+      "english": 0
+    },
+    "chimes": {
+      "native": 0,
+      "ours": 48,
+      "english": 0
+    },
+    "chipped": {
+      "native": 0,
+      "ours": 7257,
+      "english": 0
+    },
+    "citadel": {
+      "native": 0,
+      "ours": 24,
+      "english": 0
+    },
+    "clockwork": {
+      "native": 0,
+      "ours": 12,
+      "english": 1
+    },
+    "cloth-config2": {
+      "native": 46,
+      "ours": 0,
+      "english": 3
+    },
+    "cloudstorage": {
+      "native": 0,
+      "ours": 122,
+      "english": 2
+    },
+    "codechickenlib": {
+      "native": 0,
+      "ours": 17,
+      "english": 1
+    },
+    "cofh_core": {
+      "native": 213,
+      "ours": 0,
+      "english": 1
+    },
+    "colorfulhearts": {
+      "native": 0,
+      "ours": 16,
+      "english": 1
+    },
+    "colorwheel": {
+      "native": 0,
+      "ours": 22,
+      "english": 0
+    },
+    "combatroll": {
+      "native": 21,
+      "ours": 4,
+      "english": 2
+    },
+    "comfortable_campfires": {
+      "native": 0,
+      "ours": 3,
+      "english": 1
+    },
+    "comforts": {
+      "native": 40,
+      "ours": 35,
+      "english": 0
+    },
+    "commoncapabilities": {
+      "native": 0,
+      "ours": 9,
+      "english": 0
+    },
+    "compactmachines": {
+      "native": 32,
+      "ours": 63,
+      "english": 0
+    },
+    "complicated_bees": {
+      "native": 587,
+      "ours": 89,
+      "english": 125
+    },
+    "compressedcreativity": {
+      "native": 83,
+      "ours": 12,
+      "english": 0
+    },
+    "configured": {
+      "native": 6,
+      "ours": 55,
+      "english": 1
+    },
+    "connectedglass": {
+      "native": 119,
+      "ours": 0,
+      "english": 1
+    },
+    "constructs_casting": {
+      "native": 0,
+      "ours": 447,
+      "english": 0
+    },
+    "controllable": {
+      "native": 0,
+      "ours": 204,
+      "english": 7
+    },
+    "convenientcurioscontainer": {
+      "native": 0,
+      "ours": 5,
+      "english": 0
+    },
+    "cookingforblockheads": {
+      "native": 115,
+      "ours": 43,
+      "english": 0
+    },
+    "cpapireforged": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "crackerslib": {
+      "native": 0,
+      "ours": 37,
+      "english": 1
+    },
+    "crafting_on_a_stick": {
+      "native": 1,
+      "ours": 2,
+      "english": 0
+    },
+    "craftingtweaks": {
+      "native": 20,
+      "ours": 15,
+      "english": 2
+    },
+    "crashutilities": {
+      "native": 0,
+      "ours": 3,
+      "english": 1
+    },
+    "create": {
+      "native": 3597,
+      "ours": 7,
+      "english": 3
+    },
+    "create_hypertube": {
+      "native": 29,
+      "ours": 20,
+      "english": 1
+    },
+    "create_jetpack": {
+      "native": 24,
+      "ours": 1,
+      "english": 0
+    },
+    "create_radar": {
+      "native": 67,
+      "ours": 34,
+      "english": 0
+    },
+    "create_simple_generator": {
+      "native": 3,
+      "ours": 8,
+      "english": 1
+    },
+    "createbigcannons": {
+      "native": 560,
+      "ours": 181,
+      "english": 2
+    },
+    "createrailwaysnavigator": {
+      "native": 475,
+      "ours": 4,
+      "english": 1
+    },
+    "creativecore": {
+      "native": 27,
+      "ours": 7,
+      "english": 0
+    },
+    "creeperconfetti": {
+      "native": 0,
+      "ours": 8,
+      "english": 0
+    },
+    "creeperoverhaul": {
+      "native": 29,
+      "ours": 27,
+      "english": 0
+    },
+    "cristellib": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "crust": {
+      "native": 0,
+      "ours": 89,
+      "english": 1
+    },
+    "cucumber": {
+      "native": 14,
+      "ours": 1,
+      "english": 0
+    },
+    "curios": {
+      "native": 44,
+      "ours": 4,
+      "english": 0
+    },
+    "cyclopscore": {
+      "native": 28,
+      "ours": 12,
+      "english": 0
+    },
+    "daily_rewards": {
+      "native": 31,
+      "ours": 11,
+      "english": 0
+    },
+    "dankstorage": {
+      "native": 0,
+      "ours": 73,
+      "english": 1
+    },
+    "darkmodeeverywhere": {
+      "native": 0,
+      "ours": 11,
+      "english": 0
+    },
+    "deathknell": {
+      "native": 0,
+      "ours": 74,
+      "english": 0
+    },
+    "defaultoptions": {
+      "native": 0,
+      "ours": 4,
+      "english": 1
+    },
+    "delightful": {
+      "native": 139,
+      "ours": 53,
+      "english": 0
+    },
+    "dialog": {
+      "native": 0,
+      "ours": 76,
+      "english": 0
+    },
+    "ding": {
+      "native": 26,
+      "ours": 12,
+      "english": 0
+    },
+    "domesticationinnovation": {
+      "native": 108,
+      "ours": 16,
+      "english": 1
+    },
+    "domum_ornamentum": {
+      "native": 0,
+      "ours": 215,
+      "english": 0
+    },
+    "dragonfight": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "dragonlib": {
+      "native": 0,
+      "ours": 69,
+      "english": 0
+    },
+    "dreadsteel": {
+      "native": 0,
+      "ours": 20,
+      "english": 0
+    },
+    "dummmmmmy": {
+      "native": 2,
+      "ours": 0,
+      "english": 3
+    },
+    "dynamic_fps": {
+      "native": 63,
+      "ours": 8,
+      "english": 0
+    },
+    "elytratrims": {
+      "native": 29,
+      "ours": 14,
+      "english": 1
+    },
+    "embeddium": {
+      "native": 0,
+      "ours": 6,
+      "english": 0
+    },
+    "enchlibathome": {
+      "native": 0,
+      "ours": 11,
+      "english": 2
+    },
+    "enderio": {
+      "native": 428,
+      "ours": 126,
+      "english": 2
+    },
+    "endertrigon": {
+      "native": 7,
+      "ours": 20,
+      "english": 0
+    },
+    "endrem": {
+      "native": 29,
+      "ours": 48,
+      "english": 0
+    },
+    "energymeter": {
+      "native": 0,
+      "ours": 58,
+      "english": 0
+    },
+    "enhanced_boss_bars": {
+      "native": 0,
+      "ours": 26,
+      "english": 4
+    },
+    "enhancedcelestials": {
+      "native": 26,
+      "ours": 10,
+      "english": 0
+    },
+    "entityculling": {
+      "native": 19,
+      "ours": 6,
+      "english": 2
+    },
+    "eternalcurrencies": {
+      "native": 0,
+      "ours": 35,
+      "english": 2
+    },
+    "etstlib": {
+      "native": 0,
+      "ours": 146,
+      "english": 1
+    },
+    "exposure": {
+      "native": 178,
+      "ours": 3,
+      "english": 0
+    },
+    "faewulf_lib": {
+      "native": 0,
+      "ours": 19,
+      "english": 0
+    },
+    "fairylights": {
+      "native": 0,
+      "ours": 80,
+      "english": 0
+    },
+    "farmersdelight": {
+      "native": 286,
+      "ours": 35,
+      "english": 0
+    },
+    "farmersrespite": {
+      "native": 1,
+      "ours": 132,
+      "english": 1
+    },
+    "farmingforblockheads": {
+      "native": 29,
+      "ours": 18,
+      "english": 2
+    },
+    "fastquit": {
+      "native": 19,
+      "ours": 6,
+      "english": 1
+    },
+    "findme": {
+      "native": 1,
+      "ours": 2,
+      "english": 1
+    },
+    "flib": {
+      "native": 0,
+      "ours": 3,
+      "english": 0
+    },
+    "flightlib": {
+      "native": 0,
+      "ours": 9,
+      "english": 0
+    },
+    "fluxnetworks": {
+      "native": 103,
+      "ours": 18,
+      "english": 1
+    },
+    "flywheel": {
+      "native": 0,
+      "ours": 12,
+      "english": 0
+    },
+    "framework": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "ftbchunks": {
+      "native": 261,
+      "ours": 17,
+      "english": 4
+    },
+    "ftbessentials": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "ftblibrary": {
+      "native": 50,
+      "ours": 47,
+      "english": 2
+    },
+    "ftbquests": {
+      "native": 505,
+      "ours": 70,
+      "english": 8
+    },
+    "ftbteams": {
+      "native": 0,
+      "ours": 89,
+      "english": 1
+    },
+    "fzzy_config": {
+      "native": 268,
+      "ours": 1,
+      "english": 9
+    },
+    "gamestages": {
+      "native": 9,
+      "ours": 6,
+      "english": 0
+    },
+    "gateways": {
+      "native": 73,
+      "ours": 7,
+      "english": 3
+    },
+    "geckolib": {
+      "native": 0,
+      "ours": 30,
+      "english": 1
+    },
+    "genindustry_bees": {
+      "native": 0,
+      "ours": 36,
+      "english": 1
+    },
+    "ghastcow": {
+      "native": 0,
+      "ours": 4,
+      "english": 0
+    },
+    "goblintraders": {
+      "native": 0,
+      "ours": 16,
+      "english": 0
+    },
+    "goety": {
+      "native": 3461,
+      "ours": 281,
+      "english": 16
+    },
+    "goety_cataclysm": {
+      "native": 150,
+      "ours": 4,
+      "english": 0
+    },
+    "gonefishing": {
+      "native": 0,
+      "ours": 7,
+      "english": 0
+    },
+    "gtbcs_geomancy_plus": {
+      "native": 0,
+      "ours": 163,
+      "english": 0
+    },
+    "gtbcs_spell_lib": {
+      "native": 0,
+      "ours": 24,
+      "english": 1
+    },
+    "guideapi_vp": {
+      "native": 18,
+      "ours": 11,
+      "english": 0
+    },
+    "guideme": {
+      "native": 0,
+      "ours": 35,
+      "english": 1
+    },
+    "hex_ars_link": {
+      "native": 0,
+      "ours": 19,
+      "english": 0
+    },
+    "hexcasting": {
+      "native": 1073,
+      "ours": 181,
+      "english": 7
+    },
+    "horseman": {
+      "native": 0,
+      "ours": 42,
+      "english": 0
+    },
+    "hourglass": {
+      "native": 0,
+      "ours": 21,
+      "english": 0
+    },
+    "hunters_return": {
+      "native": 6,
+      "ours": 17,
+      "english": 0
+    },
+    "iceandfire": {
+      "native": 1301,
+      "ours": 14,
+      "english": 4
+    },
+    "idas": {
+      "native": 0,
+      "ours": 4,
+      "english": 2
+    },
+    "illager_additions": {
+      "native": 0,
+      "ours": 47,
+      "english": 0
+    },
+    "immersive_aircraft": {
+      "native": 114,
+      "ours": 16,
+      "english": 0
+    },
+    "incubation": {
+      "native": 13,
+      "ours": 2,
+      "english": 2
+    },
+    "infinitybuttons": {
+      "native": 0,
+      "ours": 396,
+      "english": 0
+    },
+    "inline": {
+      "native": 0,
+      "ours": 20,
+      "english": 5
+    },
+    "integrated_stronghold": {
+      "native": 0,
+      "ours": 5,
+      "english": 1
+    },
+    "integratedcrafting": {
+      "native": 0,
+      "ours": 102,
+      "english": 1
+    },
+    "integrateddynamics": {
+      "native": 0,
+      "ours": 1702,
+      "english": 10
+    },
+    "integrateddynamicscompat": {
+      "native": 0,
+      "ours": 213,
+      "english": 0
+    },
+    "integratedterminals": {
+      "native": 0,
+      "ours": 172,
+      "english": 3
+    },
+    "integratedterminalscompat": {
+      "native": 0,
+      "ours": 11,
+      "english": 0
+    },
+    "integratedtunnels": {
+      "native": 0,
+      "ours": 481,
+      "english": 1
+    },
+    "interiors": {
+      "native": 42,
+      "ours": 22,
+      "english": 0
+    },
+    "iris": {
+      "native": 66,
+      "ours": 6,
+      "english": 0
+    },
+    "irons_artifice": {
+      "native": 186,
+      "ours": 22,
+      "english": 1
+    },
+    "irons_lib": {
+      "native": 0,
+      "ours": 76,
+      "english": 0
+    },
+    "irons_patreon_lib": {
+      "native": 0,
+      "ours": 2,
+      "english": 0
+    },
+    "irons_spellbooks": {
+      "native": 1134,
+      "ours": 175,
+      "english": 6
+    },
+    "itemfilters": {
+      "native": 31,
+      "ours": 8,
+      "english": 0
+    },
+    "jade": {
+      "native": 206,
+      "ours": 60,
+      "english": 1
+    },
+    "jadeaddons": {
+      "native": 27,
+      "ours": 3,
+      "english": 2
+    },
+    "jadensnetherexpansiondelight": {
+      "native": 37,
+      "ours": 21,
+      "english": 0
+    },
+    "jaffactory": {
+      "native": 0,
+      "ours": 26,
+      "english": 1
+    },
+    "jeed": {
+      "native": 73,
+      "ours": 119,
+      "english": 0
+    },
+    "jei": {
+      "native": 107,
+      "ours": 16,
+      "english": 5
+    },
+    "jeiworldgen": {
+      "native": 0,
+      "ours": 6,
+      "english": 0
+    },
+    "jellyfishing": {
+      "native": 0,
+      "ours": 180,
+      "english": 1
+    },
+    "jeresources": {
+      "native": 139,
+      "ours": 4,
+      "english": 0
+    },
+    "jolly_boxes": {
+      "native": 0,
+      "ours": 5,
+      "english": 0
+    },
+    "justenoughbreeding": {
+      "native": 4,
+      "ours": 1,
+      "english": 0
+    },
+    "justenoughprofessions": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "kiwi": {
+      "native": 0,
+      "ours": 43,
+      "english": 4
+    },
+    "kubejs": {
+      "native": 0,
+      "ours": 661,
+      "english": 11
+    },
+    "lavafishing": {
+      "native": 0,
+      "ours": 66,
+      "english": 0
+    },
+    "leaderboards": {
+      "native": 0,
+      "ours": 87,
+      "english": 0
+    },
+    "legendarytabs": {
+      "native": 0,
+      "ours": 13,
+      "english": 0
+    },
+    "libx": {
+      "native": 0,
+      "ours": 51,
+      "english": 0
+    },
+    "lionfishapi": {
+      "native": 0,
+      "ours": 4,
+      "english": 0
+    },
+    "littlelogistics": {
+      "native": 0,
+      "ours": 101,
+      "english": 4
+    },
+    "lootr": {
+      "native": 46,
+      "ours": 2,
+      "english": 1
+    },
+    "luggage": {
+      "native": 0,
+      "ours": 10,
+      "english": 2
+    },
+    "lychee": {
+      "native": 8,
+      "ours": 81,
+      "english": 1
+    },
+    "mafglib": {
+      "native": 87,
+      "ours": 5,
+      "english": 0
+    },
+    "majruszdifficulty": {
+      "native": 1,
+      "ours": 19,
+      "english": 0
+    },
+    "majruszlibrary": {
+      "native": 0,
+      "ours": 2,
+      "english": 0
+    },
+    "majruszsaccessories": {
+      "native": 99,
+      "ours": 1,
+      "english": 0
+    },
+    "majruszsdifficulty": {
+      "native": 165,
+      "ours": 21,
+      "english": 0
+    },
+    "mantle": {
+      "native": 0,
+      "ours": 66,
+      "english": 1
+    },
+    "masquerader_mod": {
+      "native": 0,
+      "ours": 31,
+      "english": 0
+    },
+    "mce2_adv": {
+      "native": 0,
+      "ours": 85,
+      "english": 0
+    },
+    "mce2lib": {
+      "native": 0,
+      "ours": 23,
+      "english": 0
+    },
+    "mcjtylib": {
+      "native": 0,
+      "ours": 1,
+      "english": 1
+    },
+    "mcwbridges": {
+      "native": 99,
+      "ours": 51,
+      "english": 0
+    },
+    "mcwbyg": {
+      "native": 0,
+      "ours": 2429,
+      "english": 1
+    },
+    "mcwdoors": {
+      "native": 253,
+      "ours": 1,
+      "english": 0
+    },
+    "mcwfurnitures": {
+      "native": 545,
+      "ours": 60,
+      "english": 0
+    },
+    "mcwlights": {
+      "native": 83,
+      "ours": 54,
+      "english": 0
+    },
+    "mcwpaintings": {
+      "native": 0,
+      "ours": 55,
+      "english": 55
+    },
+    "mcwroofs": {
+      "native": 602,
+      "ours": 7,
+      "english": 0
+    },
+    "mcwtrpdoors": {
+      "native": 186,
+      "ours": 14,
+      "english": 0
+    },
+    "mcwwindows": {
+      "native": 289,
+      "ours": 36,
+      "english": 0
+    },
+    "mekanism": {
+      "native": 1591,
+      "ours": 16,
+      "english": 18
+    },
+    "mekanismgenerators": {
+      "native": 201,
+      "ours": 1,
+      "english": 0
+    },
+    "merequester": {
+      "native": 0,
+      "ours": 21,
+      "english": 1
+    },
+    "midnightlib": {
+      "native": 0,
+      "ours": 9,
+      "english": 3
+    },
+    "mighty_mail": {
+      "native": 0,
+      "ours": 36,
+      "english": 0
+    },
+    "milkablecreepers": {
+      "native": 0,
+      "ours": 4,
+      "english": 0
+    },
+    "minecolonies": {
+      "native": 3710,
+      "ours": 11,
+      "english": 3
+    },
+    "minecraft": {
+      "native": 5964,
+      "ours": 109,
+      "english": 46
+    },
+    "minecraft-cursor": {
+      "native": 61,
+      "ours": 5,
+      "english": 0
+    },
+    "miners_delight": {
+      "native": 12,
+      "ours": 71,
+      "english": 0
+    },
+    "mininggadgets": {
+      "native": 64,
+      "ours": 20,
+      "english": 0
+    },
+    "mmlib": {
+      "native": 0,
+      "ours": 3,
+      "english": 0
+    },
+    "mob_grinding_utils": {
+      "native": 0,
+      "ours": 144,
+      "english": 0
+    },
+    "mobplayeranimator": {
+      "native": 0,
+      "ours": 11,
+      "english": 1
+    },
+    "modonomicon": {
+      "native": 0,
+      "ours": 189,
+      "english": 1
+    },
+    "modpack": {
+      "native": 0,
+      "ours": 4987,
+      "english": 63
+    },
+    "monobank": {
+      "native": 0,
+      "ours": 36,
+      "english": 0
+    },
+    "moremekanismprocessing": {
+      "native": 47,
+      "ours": 7,
+      "english": 1
+    },
+    "moreoverlays": {
+      "native": 34,
+      "ours": 1,
+      "english": 1
+    },
+    "mowziesmobs": {
+      "native": 378,
+      "ours": 1,
+      "english": 1
+    },
+    "multipiston": {
+      "native": 0,
+      "ours": 2,
+      "english": 0
+    },
+    "multiplayerspawners": {
+      "native": 0,
+      "ours": 3,
+      "english": 0
+    },
+    "mutantmonsters": {
+      "native": 105,
+      "ours": 5,
+      "english": 0
+    },
+    "mynethersdelight": {
+      "native": 115,
+      "ours": 2,
+      "english": 0
+    },
+    "mysticaloaktree": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "nebs": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "netherexp": {
+      "native": 550,
+      "ours": 36,
+      "english": 2
+    },
+    "netherportalconfigurator": {
+      "native": 0,
+      "ours": 4,
+      "english": 0
+    },
+    "notenoughcrashes": {
+      "native": 23,
+      "ours": 18,
+      "english": 0
+    },
+    "ntgl": {
+      "native": 176,
+      "ours": 20,
+      "english": 1
+    },
+    "nuke_bay": {
+      "native": 0,
+      "ours": 2,
+      "english": 0
+    },
+    "obscure_api": {
+      "native": 50,
+      "ours": 14,
+      "english": 1
+    },
+    "occultism": {
+      "native": 10,
+      "ours": 1666,
+      "english": 3
+    },
+    "oceansdelight": {
+      "native": 0,
+      "ours": 22,
+      "english": 0
+    },
+    "packmode": {
+      "native": 0,
+      "ours": 9,
+      "english": 0
+    },
+    "particlerain": {
+      "native": 0,
+      "ours": 83,
+      "english": 0
+    },
+    "patchouli": {
+      "native": 86,
+      "ours": 0,
+      "english": 1
+    },
+    "peacefulmoon": {
+      "native": 0,
+      "ours": 3,
+      "english": 0
+    },
+    "petcapturetool": {
+      "native": 0,
+      "ours": 4,
+      "english": 0
+    },
+    "piglinproliferation": {
+      "native": 54,
+      "ours": 33,
+      "english": 0
+    },
+    "placebo": {
+      "native": 5,
+      "ours": 0,
+      "english": 1
+    },
+    "pneumaticcraft": {
+      "native": 1947,
+      "ours": 72,
+      "english": 3
+    },
+    "ponder": {
+      "native": 59,
+      "ours": 2,
+      "english": 1
+    },
+    "ponderjs_generated": {
+      "native": 0,
+      "ours": 73,
+      "english": 0
+    },
+    "powergrid": {
+      "native": 652,
+      "ours": 1,
+      "english": 2
+    },
+    "puffish_attributes": {
+      "native": 29,
+      "ours": 2,
+      "english": 0
+    },
+    "quark": {
+      "native": 1490,
+      "ours": 15,
+      "english": 3
+    },
+    "questsadditions": {
+      "native": 0,
+      "ours": 57,
+      "english": 0
+    },
+    "rage": {
+      "native": 0,
+      "ours": 3,
+      "english": 0
+    },
+    "rainbows": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "ratatouille": {
+      "native": 118,
+      "ours": 12,
+      "english": 0
+    },
+    "rats": {
+      "native": 591,
+      "ours": 433,
+      "english": 2
+    },
+    "relics": {
+      "native": 340,
+      "ours": 39,
+      "english": 0
+    },
+    "repurposed_structures": {
+      "native": 60,
+      "ours": 101,
+      "english": 0
+    },
+    "ribbits": {
+      "native": 33,
+      "ours": 1,
+      "english": 1
+    },
+    "royalvariations": {
+      "native": 106,
+      "ours": 0,
+      "english": 1
+    },
+    "runelic": {
+      "native": 0,
+      "ours": 818,
+      "english": 0
+    },
+    "scannable": {
+      "native": 31,
+      "ours": 5,
+      "english": 1
+    },
+    "scholar": {
+      "native": 0,
+      "ours": 76,
+      "english": 5
+    },
+    "sdrp": {
+      "native": 0,
+      "ours": 23,
+      "english": 1
+    },
+    "secondchanceforge": {
+      "native": 0,
+      "ours": 49,
+      "english": 0
+    },
+    "shadowizardlib": {
+      "native": 0,
+      "ours": 1,
+      "english": 1
+    },
+    "shetiphiancore": {
+      "native": 0,
+      "ours": 100,
+      "english": 1
+    },
+    "simplebackups": {
+      "native": 6,
+      "ours": 1,
+      "english": 0
+    },
+    "simplystacked": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "skillcloaks": {
+      "native": 0,
+      "ours": 93,
+      "english": 0
+    },
+    "smoothboot": {
+      "native": 0,
+      "ours": 13,
+      "english": 1
+    },
+    "sodium": {
+      "native": 0,
+      "ours": 65,
+      "english": 0
+    },
+    "sodiumdynamiclights": {
+      "native": 19,
+      "ours": 15,
+      "english": 0
+    },
+    "sodiumextras": {
+      "native": 97,
+      "ours": 31,
+      "english": 1
+    },
+    "solcarrot": {
+      "native": 57,
+      "ours": 0,
+      "english": 1
+    },
+    "some_assembly_required": {
+      "native": 0,
+      "ours": 66,
+      "english": 1
+    },
+    "sootychimneys": {
+      "native": 13,
+      "ours": 7,
+      "english": 0
+    },
+    "sophisticatedbackpacks": {
+      "native": 250,
+      "ours": 25,
+      "english": 1
+    },
+    "sophisticatedcore": {
+      "native": 282,
+      "ours": 2,
+      "english": 2
+    },
+    "sophisticateditemactions": {
+      "native": 23,
+      "ours": 4,
+      "english": 1
+    },
+    "sophisticatedstorage": {
+      "native": 251,
+      "ours": 38,
+      "english": 0
+    },
+    "sophisticatedtab": {
+      "native": 0,
+      "ours": 22,
+      "english": 1
+    },
+    "sounds": {
+      "native": 121,
+      "ours": 1,
+      "english": 0
+    },
+    "specialmobs": {
+      "native": 0,
+      "ours": 311,
+      "english": 0
+    },
+    "species": {
+      "native": 505,
+      "ours": 3,
+      "english": 2
+    },
+    "stardew_fishing": {
+      "native": 80,
+      "ours": 1,
+      "english": 0
+    },
+    "storagedrawers": {
+      "native": 119,
+      "ours": 9,
+      "english": 1
+    },
+    "structure_layout_optimizer": {
+      "native": 0,
+      "ours": 2,
+      "english": 0
+    },
+    "structurize": {
+      "native": 0,
+      "ours": 223,
+      "english": 2
+    },
+    "stylisheffects": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "supplementaries": {
+      "native": 542,
+      "ours": 3,
+      "english": 2
+    },
+    "table_top_craft": {
+      "native": 276,
+      "ours": 7,
+      "english": 1
+    },
+    "take_back_the_night": {
+      "native": 0,
+      "ours": 3,
+      "english": 0
+    },
+    "tcintegrations": {
+      "native": 0,
+      "ours": 241,
+      "english": 0
+    },
+    "tcompat": {
+      "native": 0,
+      "ours": 714,
+      "english": 0
+    },
+    "tconplanner": {
+      "native": 23,
+      "ours": 27,
+      "english": 0
+    },
+    "tconstruct": {
+      "native": 3242,
+      "ours": 15,
+      "english": 19
+    },
+    "terralith": {
+      "native": 87,
+      "ours": 12,
+      "english": 0
+    },
+    "textanimator": {
+      "native": 0,
+      "ours": 9,
+      "english": 0
+    },
+    "the_bumblezone": {
+      "native": 1325,
+      "ours": 33,
+      "english": 2
+    },
+    "thegreatbelow": {
+      "native": 0,
+      "ours": 31,
+      "english": 1
+    },
+    "thermal": {
+      "native": 968,
+      "ours": 17,
+      "english": 1
+    },
+    "thermal_dynamics": {
+      "native": 0,
+      "ours": 1,
+      "english": 0
+    },
+    "tiab": {
+      "native": 0,
+      "ours": 3,
+      "english": 0
+    },
+    "tinker_in_caves": {
+      "native": 0,
+      "ours": 208,
+      "english": 0
+    },
+    "tinkers_advanced": {
+      "native": 0,
+      "ours": 683,
+      "english": 2
+    },
+    "tinkers_katanas": {
+      "native": 0,
+      "ours": 4,
+      "english": 0
+    },
+    "tinkersjewelry": {
+      "native": 0,
+      "ours": 197,
+      "english": 2
+    },
+    "tinkertantrum": {
+      "native": 0,
+      "ours": 33,
+      "english": 0
+    },
+    "tipsmod": {
+      "native": 79,
+      "ours": 14,
+      "english": 0
+    },
+    "titanium": {
+      "native": 0,
+      "ours": 48,
+      "english": 0
+    },
+    "titles": {
+      "native": 0,
+      "ours": 61,
+      "english": 1
+    },
+    "toastcontrol": {
+      "native": 1,
+      "ours": 0,
+      "english": 1
+    },
+    "tombstone": {
+      "native": 1179,
+      "ours": 5,
+      "english": 0
+    },
+    "trailandtales_delight": {
+      "native": 0,
+      "ours": 43,
+      "english": 2
+    },
+    "transmog": {
+      "native": 0,
+      "ours": 22,
+      "english": 2
+    },
+    "trashcompactor": {
+      "native": 0,
+      "ours": 2,
+      "english": 0
+    },
+    "travelerstitles": {
+      "native": 123,
+      "ours": 22,
+      "english": 12
+    },
+    "treechop": {
+      "native": 49,
+      "ours": 7,
+      "english": 3
+    },
+    "turtlearmor": {
+      "native": 0,
+      "ours": 5,
+      "english": 0
+    },
+    "uniqueaccessories": {
+      "native": 456,
+      "ours": 1,
+      "english": 0
+    },
+    "unlitcampfire": {
+      "native": 0,
+      "ours": 3,
+      "english": 0
+    },
+    "untitledduckmod": {
+      "native": 33,
+      "ours": 40,
+      "english": 0
+    },
+    "vampiresdelight": {
+      "native": 196,
+      "ours": 1,
+      "english": 1
+    },
+    "vampiresneedumbrellas": {
+      "native": 53,
+      "ours": 17,
+      "english": 0
+    },
+    "vampiricageing": {
+      "native": 0,
+      "ours": 38,
+      "english": 0
+    },
+    "vampirism": {
+      "native": 1405,
+      "ours": 26,
+      "english": 0
+    },
+    "vampirismguide": {
+      "native": 206,
+      "ours": 2,
+      "english": 0
+    },
+    "vanillabackport": {
+      "native": 231,
+      "ours": 5,
+      "english": 0
+    },
+    "vc_gliders": {
+      "native": 0,
+      "ours": 23,
+      "english": 0
+    },
+    "veinmining": {
+      "native": 61,
+      "ours": 14,
+      "english": 0
+    },
+    "vista": {
+      "native": 0,
+      "ours": 29,
+      "english": 3
+    },
+    "waystones": {
+      "native": 137,
+      "ours": 108,
+      "english": 3
+    },
+    "whats_your_build": {
+      "native": 0,
+      "ours": 13,
+      "english": 1
+    },
+    "witherreincarnated": {
+      "native": 4,
+      "ours": 12,
+      "english": 0
+    },
+    "xaerobetterpvp": {
+      "native": 77,
+      "ours": 1,
+      "english": 0
+    },
+    "xaerolib": {
+      "native": 10,
+      "ours": 31,
+      "english": 1
+    },
+    "xaerominimap": {
+      "native": 528,
+      "ours": 96,
+      "english": 1
+    },
+    "xaeroworldmap": {
+      "native": 9,
+      "ours": 309,
+      "english": 0
+    },
+    "xercapaint": {
+      "native": 27,
+      "ours": 1,
+      "english": 0
+    },
+    "yet_another_config_lib_v3": {
+      "native": 16,
+      "ours": 10,
+      "english": 0
+    },
+    "zerocore": {
+      "native": 37,
+      "ours": 4,
+      "english": 0
+    },
+    "zeta": {
+      "native": 1,
+      "ours": 0,
+      "english": 1
+    }
+  },
+  "reports": {
+    "adv_unresolved_key": [
+      "connectedglass.advancement.recipes/misc/borderless_glass1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_black1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_black1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_black2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_black2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_black_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_black_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_black_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_black_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_black_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_black_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_blue1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_blue1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_blue2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_blue2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_blue_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_blue_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_blue_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_blue_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_blue_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_blue_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_brown1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_brown1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_brown2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_brown2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_brown_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_brown_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_brown_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_brown_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_brown_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_brown_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_cyan1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_cyan1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_cyan2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_cyan2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_cyan_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_cyan_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_cyan_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_cyan_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_cyan_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_cyan_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_gray1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_gray1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_gray2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_gray2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_gray_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_gray_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_gray_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_gray_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_gray_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_gray_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_green1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_green1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_green2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_green2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_green_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_green_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_green_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_green_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_green_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_green_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_blue1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_blue1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_blue2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_blue2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_blue_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_blue_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_blue_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_blue_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_blue_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_blue_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_gray1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_gray1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_gray2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_gray2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_gray_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_gray_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_gray_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_gray_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_gray_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_light_gray_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_lime1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_lime1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_lime2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_lime2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_lime_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_lime_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_lime_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_lime_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_lime_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_lime_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_magenta1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_magenta1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_magenta2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_magenta2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_magenta_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_magenta_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_magenta_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_magenta_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_magenta_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_magenta_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_orange1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_orange1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_orange2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_orange2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_orange_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_orange_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_orange_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_orange_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_orange_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_orange_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pink1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pink1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pink2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pink2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pink_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pink_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pink_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pink_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pink_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_pink_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_purple1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_purple1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_purple2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_purple2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_purple_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_purple_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_purple_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_purple_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_purple_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_purple_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_red1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_red1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_red2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_red2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_red_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_red_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_red_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_red_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_red_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_red_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_white1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_white1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_white2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_white2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_white_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_white_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_white_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_white_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_white_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_white_pane3.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_yellow1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_yellow1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_yellow2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_yellow2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_yellow_pane1.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_yellow_pane1.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_yellow_pane2.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_yellow_pane2.description",
+      "connectedglass.advancement.recipes/misc/borderless_glass_yellow_pane3.title",
+      "connectedglass.advancement.recipes/misc/borderless_glass_yellow_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_black1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_black1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_black2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_black2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_black_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_black_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_black_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_black_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_black_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_black_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_blue1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_blue1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_blue2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_blue2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_blue_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_blue_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_blue_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_blue_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_blue_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_blue_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_brown1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_brown1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_brown2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_brown2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_brown_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_brown_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_brown_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_brown_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_brown_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_brown_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_cyan1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_cyan1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_cyan2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_cyan2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_cyan_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_cyan_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_cyan_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_cyan_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_cyan_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_cyan_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_gray1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_gray1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_gray2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_gray2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_gray_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_gray_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_gray_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_gray_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_gray_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_gray_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_green1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_green1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_green2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_green2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_green_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_green_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_green_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_green_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_green_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_green_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_blue1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_blue1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_blue2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_blue2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_blue_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_blue_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_blue_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_blue_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_blue_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_blue_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_gray1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_gray1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_gray2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_gray2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_gray_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_gray_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_gray_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_gray_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_gray_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_light_gray_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_lime1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_lime1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_lime2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_lime2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_lime_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_lime_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_lime_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_lime_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_lime_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_lime_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_magenta1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_magenta1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_magenta2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_magenta2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_magenta_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_magenta_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_magenta_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_magenta_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_magenta_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_magenta_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_orange1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_orange1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_orange2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_orange2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_orange_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_orange_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_orange_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_orange_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_orange_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_orange_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_pink1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_pink1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_pink2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_pink2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_pink_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_pink_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_pink_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_pink_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_pink_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_pink_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_purple1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_purple1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_purple2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_purple2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_purple_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_purple_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_purple_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_purple_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_purple_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_purple_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_red1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_red1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_red2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_red2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_red_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_red_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_red_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_red_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_red_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_red_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_white1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_white1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_white2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_white2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_white_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_white_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_white_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_white_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_white_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_white_pane3.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_yellow1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_yellow1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_yellow2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_yellow2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_yellow_pane1.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_yellow_pane1.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_yellow_pane2.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_yellow_pane2.description",
+      "connectedglass.advancement.recipes/misc/clear_glass_yellow_pane3.title",
+      "connectedglass.advancement.recipes/misc/clear_glass_yellow_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_black1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_black1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_black2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_black2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_black_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_black_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_black_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_black_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_black_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_black_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_blue1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_blue1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_blue2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_blue2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_blue_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_blue_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_blue_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_blue_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_blue_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_blue_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_brown1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_brown1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_brown2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_brown2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_brown_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_brown_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_brown_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_brown_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_brown_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_brown_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_cyan1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_cyan1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_cyan2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_cyan2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_cyan_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_cyan_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_cyan_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_cyan_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_cyan_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_cyan_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_gray1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_gray1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_gray2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_gray2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_gray_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_gray_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_gray_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_gray_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_gray_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_gray_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_green1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_green1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_green2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_green2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_green_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_green_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_green_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_green_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_green_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_green_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_blue1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_blue1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_blue2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_blue2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_blue_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_blue_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_blue_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_blue_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_blue_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_blue_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_gray1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_gray1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_gray2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_gray2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_gray_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_gray_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_gray_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_gray_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_gray_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_light_gray_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_lime1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_lime1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_lime2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_lime2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_lime_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_lime_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_lime_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_lime_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_lime_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_lime_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_magenta1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_magenta1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_magenta2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_magenta2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_magenta_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_magenta_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_magenta_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_magenta_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_magenta_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_magenta_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_orange1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_orange1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_orange2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_orange2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_orange_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_orange_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_orange_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_orange_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_orange_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_orange_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pink1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pink1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pink2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pink2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pink_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pink_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pink_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pink_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pink_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_pink_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_purple1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_purple1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_purple2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_purple2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_purple_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_purple_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_purple_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_purple_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_purple_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_purple_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_red1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_red1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_red2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_red2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_red_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_red_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_red_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_red_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_red_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_red_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_white1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_white1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_white2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_white2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_white_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_white_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_white_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_white_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_white_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_white_pane3.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_yellow1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_yellow1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_yellow2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_yellow2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_yellow_pane1.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_yellow_pane1.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_yellow_pane2.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_yellow_pane2.description",
+      "connectedglass.advancement.recipes/misc/scratched_glass_yellow_pane3.title",
+      "connectedglass.advancement.recipes/misc/scratched_glass_yellow_pane3.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass1.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass1.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_black2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_black2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_blue2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_blue2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_brown2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_brown2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_cyan2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_cyan2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_gray2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_gray2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_green2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_green2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_light_blue2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_light_blue2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_light_gray2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_light_gray2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_lime2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_lime2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_magenta2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_magenta2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_orange2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_orange2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_pink2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_pink2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_purple2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_purple2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_red2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_red2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_white2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_white2.description",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_yellow2.title",
+      "connectedglass.advancement.recipes/misc/tinted_borderless_glass_yellow2.description",
+      "connectedglass.advancement.recipes/misc/vanilla_black_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_black_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_black_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_black_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_blue_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_blue_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_blue_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_blue_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_brown_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_brown_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_brown_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_brown_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_cyan_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_cyan_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_cyan_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_cyan_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_gray_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_gray_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_gray_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_gray_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_green_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_green_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_green_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_green_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_light_blue_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_light_blue_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_light_blue_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_light_blue_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_light_gray_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_light_gray_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_light_gray_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_light_gray_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_lime_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_lime_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_lime_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_lime_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_magenta_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_magenta_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_magenta_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_magenta_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_orange_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_orange_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_orange_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_orange_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_pink_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_pink_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_pink_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_pink_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_purple_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_purple_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_purple_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_purple_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_red_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_red_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_red_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_red_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_tinted_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_tinted_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_white_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_white_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_white_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_white_stained_glass_pane.description",
+      "connectedglass.advancement.recipes/misc/vanilla_yellow_stained_glass.title",
+      "connectedglass.advancement.recipes/misc/vanilla_yellow_stained_glass.description",
+      "connectedglass.advancement.recipes/misc/vanilla_yellow_stained_glass_pane.title",
+      "connectedglass.advancement.recipes/misc/vanilla_yellow_stained_glass_pane.description",
+      "advancements.occultism.craft_dimensional_matrix.title",
+      "advancements.occultism.craft_dimensional_matrix.description",
+      "advancements.occultism.craft_dimensional_mineshaft.title",
+      "advancements.occultism.craft_dimensional_mineshaft.description",
+      "advancements.occultism.craft_familiar_ring.title",
+      "advancements.occultism.craft_familiar_ring.description",
+      "advancements.occultism.craft_infused_lenses.title",
+      "advancements.occultism.craft_infused_lenses.description",
+      "advancements.occultism.craft_infused_pickaxe.title",
+      "advancements.occultism.craft_infused_pickaxe.description",
+      "advancements.occultism.craft_miner_afrit_deeps.title",
+      "advancements.occultism.craft_miner_afrit_deeps.description",
+      "advancements.occultism.craft_miner_djinni_ores.title",
+      "advancements.occultism.craft_miner_djinni_ores.description",
+      "advancements.occultism.craft_miner_foliot_unspecialized.title",
+      "advancements.occultism.craft_miner_foliot_unspecialized.description",
+      "advancements.occultism.craft_miner_marid_master.title",
+      "advancements.occultism.craft_miner_marid_master.description",
+      "advancements.occultism.craft_satchel.title",
+      "advancements.occultism.craft_satchel.description",
+      "advancements.occultism.craft_soul_gem.title",
+      "advancements.occultism.craft_soul_gem.description",
+      "advancements.occultism.craft_stabilizer_tier1.title",
+      "advancements.occultism.craft_stabilizer_tier1.description",
+      "advancements.occultism.craft_stabilizer_tier2.title",
+      "advancements.occultism.craft_stabilizer_tier2.description",
+      "advancements.occultism.craft_stabilizer_tier3.title",
+      "advancements.occultism.craft_stabilizer_tier3.description",
+      "advancements.occultism.craft_stabilizer_tier4.title",
+      "advancements.occultism.craft_stabilizer_tier4.description",
+      "advancements.occultism.craft_stable_wormhole.title",
+      "advancements.occultism.craft_stable_wormhole.description",
+      "advancements.occultism.craft_storage_controller_base.title",
+      "advancements.occultism.craft_storage_controller_base.description",
+      "advancements.occultism.craft_storage_remote.title",
+      "advancements.occultism.craft_storage_remote.description",
+      "advancements.occultism.familiar_bat.title",
+      "advancements.occultism.familiar_bat.description",
+      "advancements.occultism.familiar_beaver.title",
+      "advancements.occultism.familiar_beaver.description",
+      "advancements.occultism.familiar_beholder.title",
+      "advancements.occultism.familiar_beholder.description",
+      "advancements.occultism.familiar_blacksmith.title",
+      "advancements.occultism.familiar_blacksmith.description",
+      "advancements.occultism.familiar_chimera.title",
+      "advancements.occultism.familiar_chimera.description",
+      "advancements.occultism.familiar_cthulhu.title",
+      "advancements.occultism.familiar_cthulhu.description",
+      "advancements.occultism.familiar_deer.title",
+      "advancements.occultism.familiar_deer.description",
+      "advancements.occultism.familiar_devil.title",
+      "advancements.occultism.familiar_devil.description",
+      "advancements.occultism.familiar_dragon.title",
+      "advancements.occultism.familiar_dragon.description",
+      "advancements.occultism.familiar_fairy.title",
+      "advancements.occultism.familiar_fairy.description",
+      "advancements.occultism.familiar_greedy.title",
+      "advancements.occultism.familiar_greedy.description",
+      "advancements.occultism.familiar_guardian.title",
+      "advancements.occultism.familiar_guardian.description",
+      "advancements.occultism.familiar_headless.title",
+      "advancements.occultism.familiar_headless.description",
+      "advancements.occultism.familiar_mummy.title",
+      "advancements.occultism.familiar_mummy.description",
+      "advancements.occultism.familiar_otherworld_bird.title",
+      "advancements.occultism.familiar_otherworld_bird.description",
+      "advancements.occultism.familiar_parrot.title",
+      "advancements.occultism.familiar_parrot.description",
+      "advancements.occultism.possess_enderman.title",
+      "advancements.occultism.possess_enderman.description",
+      "advancements.occultism.possess_endermite.title",
+      "advancements.occultism.possess_endermite.description",
+      "advancements.occultism.possess_ghast.title",
+      "advancements.occultism.possess_ghast.description",
+      "advancements.occultism.possess_skeleton.title",
+      "advancements.occultism.possess_skeleton.description",
+      "advancements.occultism.summon_afrit_crusher.title",
+      "advancements.occultism.summon_afrit_crusher.description",
+      "advancements.occultism.summon_afrit_rain_weather.title",
+      "advancements.occultism.summon_afrit_rain_weather.description",
+      "advancements.occultism.summon_afrit_thunder_weather.title",
+      "advancements.occultism.summon_afrit_thunder_weather.description",
+      "advancements.occultism.summon_djinni_clear_weather.title",
+      "advancements.occultism.summon_djinni_clear_weather.description",
+      "advancements.occultism.summon_djinni_crusher.title",
+      "advancements.occultism.summon_djinni_crusher.description",
+      "advancements.occultism.summon_djinni_day_time.title",
+      "advancements.occultism.summon_djinni_day_time.description",
+      "advancements.occultism.summon_djinni_manage_machine.title",
+      "advancements.occultism.summon_djinni_manage_machine.description",
+      "advancements.occultism.summon_djinni_night_time.title",
+      "advancements.occultism.summon_djinni_night_time.description",
+      "advancements.occultism.summon_foliot_cleaner.title",
+      "advancements.occultism.summon_foliot_cleaner.description",
+      "advancements.occultism.summon_foliot_lumberjack.title",
+      "advancements.occultism.summon_foliot_lumberjack.description",
+      "advancements.occultism.summon_foliot_otherstone_trader.title",
+      "advancements.occultism.summon_foliot_otherstone_trader.description",
+      "advancements.occultism.summon_foliot_sapling_trader.title",
+      "advancements.occultism.summon_foliot_sapling_trader.description",
+      "advancements.occultism.summon_foliot_transport_items.title",
+      "advancements.occultism.summon_foliot_transport_items.description",
+      "advancements.occultism.summon_marid_crusher.title",
+      "advancements.occultism.summon_marid_crusher.description",
+      "advancements.occultism.summon_wild_afrit.title",
+      "advancements.occultism.summon_wild_afrit.description",
+      "advancements.occultism.summon_wild_hunt.title",
+      "advancements.occultism.summon_wild_hunt.description"
+    ]
+  }
+}

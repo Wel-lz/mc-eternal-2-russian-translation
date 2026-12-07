@@ -1,0 +1,9 @@
+{
+  "gui.config.enabled": "Включены",
+  "gui.content": "Доволен",
+  "gui.ingredient.latest": "Недавние ингредиенты:",
+  "gui.perm.add": "Добавить группу",
+  "gui.perm.open": "Открыть права",
+  "minecraft.blocks": "Блоки",
+  "minecraft.blocks.counting": "Блоков: %s"
+}

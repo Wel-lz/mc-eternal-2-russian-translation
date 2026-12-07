@@ -1,0 +1,13 @@
+{
+  "entity_model_features.config.variable_explanation.mobplayeranimator.is_playeranimator_animation_active": "Если у существа активна анимация Player Animator",
+  "text.autoconfig.mobplayeranimator.option.client.emf_animation_halt_animation_blacklist": "Чёрный список анимаций, останавливающих анимации EMF",
+  "text.autoconfig.mobplayeranimator.option.client.emf_animation_halt_animation_blacklist.@Tooltip": "Анимации Player Animator из этого списка не будут останавливать анимации EMF, если активны только они.",
+  "text.autoconfig.mobplayeranimator.option.client.emf_animation_halt_blacklist": "Чёрный список остановки анимаций EMF",
+  "text.autoconfig.mobplayeranimator.option.client.emf_animation_halt_blacklist.@Tooltip": "У этих сущностей анимации EMF не будут останавливаться, когда активна анимация Player Animator",
+  "text.autoconfig.mobplayeranimator.option.client.emf_force_vanilla_models": "Принудительно использовать ванильные модели EMF",
+  "text.autoconfig.mobplayeranimator.option.client.emf_force_vanilla_models.@Tooltip": "Для этих сущностей EMF будет использовать ванильную модель вместо остановки их анимаций, когда активна анимация Player Animator.",
+  "text.autoconfig.mobplayeranimator.option.client.guess_emf_part_modifier_animated_groups": "Угадывать группы анимации для модификаторов частей EMF",
+  "text.autoconfig.mobplayeranimator.option.client.guess_emf_part_modifier_animated_groups.@Tooltip": "Если для модификатора частей EMF не указана группа анимации, позволяет внутренней системе угадать её.",
+  "text.autoconfig.mobplayeranimator.option.client.is_emf_animation_halt_enabled": "Остановка анимаций EMF",
+  "text.autoconfig.mobplayeranimator.option.client.is_emf_animation_halt_enabled.@Tooltip": "Останавливает воспроизведение анимаций Entity Model Features, когда активна анимация Player Animator."
+}

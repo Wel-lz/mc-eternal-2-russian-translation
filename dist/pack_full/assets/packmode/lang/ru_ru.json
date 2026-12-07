@@ -1,0 +1,11 @@
+{
+  "packmode.command.changed": "Новый режим сборки: %s, сервер будет перезагружен",
+  "packmode.command.current": "Текущий режим сборки: %s",
+  "packmode.command.invalid": "Недопустимый выбор режима сборки",
+  "packmode.command.list": "Все допустимые режимы сборки",
+  "packmode.midnightconfig.currentPackMode": "Меняйте это, только если знаете, что делаете.",
+  "packmode.midnightconfig.packMode": "Изменить текущий режим сборки",
+  "packmode.midnightconfig.packModes": "Список возможных режимов сборки",
+  "packmode.midnightconfig.possiblePackModes": "Нажмите на число и вставьте или удалите текст, чтобы добавить или убрать режимы сборки.",
+  "packmode.midnightconfig.title": "Настройки PackMode"
+}

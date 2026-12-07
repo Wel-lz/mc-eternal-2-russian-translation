@@ -1,0 +1,11 @@
+{
+  "text": "Всегда мечтал стать гастом? Это поможет тебе пройти часть пути.",
+  "entity": [
+    "Power 1 explosion",
+    "Up to 2 Explosion Damage"
+  ],
+  "block": [
+    "Explosion breaks blocks",
+    "Explosion causes fires"
+  ]
+}

@@ -54,8 +54,27 @@ def collect_refs(sources):
     return refs
 
 
+def twin(path):
+    """Path of the Russian counterpart of an English book file (the same path when the format has no language folder)."""
+    return path.replace('/en_us/', '/ru_ru/').replace('/en_us_0/', '/ru_ru_0/')
+
+
 def books(sources, names, tr, out):
+    native = set()
+    if out.full:
+        native = {p for (p,) in sources.db.execute(
+            "select distinct path from names where path like 'assets/%/ru_ru/%' or path like 'assets/%/ru_ru_0/%'")}
+
+    def emit(path, data):
+        out.pack_files[path] = data
+        if out.full and twin(path) != path:
+            out.pack_files[twin(path)] = data       # ru_ru is what the game reads; en_us covers loaders without fallback
+        out.count['book_files'] += 1
+
     for path, data in sorted(book_files(sources).items()):
+        if out.full and twin(path) in native:
+            out.count['book_native'] += 1           # the mod ships this page in Russian: it is left as it is
+            continue
         if path.endswith('.json'):
             try:
                 obj = read_json(data)
@@ -66,12 +85,13 @@ def books(sources, names, tr, out):
             flat = path.endswith('/language.json')
 
             def value(text, where):
-                if not re.search('[A-Za-z]{2}', text) or text in sources.en or names.is_name(text):
+                if not re.search('[A-Za-z]{2}', text) or text in sources.en or (names.is_name(text) and not out.full):
                     return text
-                if ID_LIKE.match(text) and ' ' not in text:
+                heading = where.rsplit('#', 1)[-1] in ('name', 'title')
+                if ID_LIKE.match(text) and ' ' not in text and not (out.full and heading and names.is_name(text)):
                     # One-word strings are usually ids. Generic one-word page titles of Patchouli books are
                     # translated from a hand-made list; one-word object names are not in it and stay English.
-                    if '/patchouli_books/' in path and where.rsplit('#', 1)[-1] in ('name', 'title') and text in TITLES:
+                    if '/patchouli_books/' in path and heading and text in TITLES:
                         out.count['book_titles'] += 1
                         changed[0] = True
                         return TITLES[text]
@@ -94,8 +114,7 @@ def books(sources, names, tr, out):
 
             new = walk(obj)
             if changed[0]:
-                out.pack_files[path] = (json.dumps(new, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
-                out.count['book_files'] += 1
+                emit(path, (json.dumps(new, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
         else:
             try:
                 text = data.decode('utf-8-sig')
@@ -110,5 +129,4 @@ def books(sources, names, tr, out):
                 ru = ru.replace('\r\n', '\n')
                 if '\r\n' in text:                 # keep the line-ending style of the source page
                     ru = ru.replace('\n', '\r\n')
-                out.pack_files[path] = ru.encode('utf-8')
-                out.count['book_files'] += 1
+                emit(path, ru.encode('utf-8'))

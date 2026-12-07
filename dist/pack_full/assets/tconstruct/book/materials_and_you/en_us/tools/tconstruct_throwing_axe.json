@@ -1,0 +1,19 @@
+{
+  "tool": "tconstruct:throwing_axe",
+  "text": [
+    {
+      "text": "Метательные топоры — метательные снаряды, бьющие сильнее, но с меньшей дальностью."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Метательные топоры тоже не могут получать модификаторы, но кому они нужны?",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Quick, disposable ranged option",
+    "Does not require another tool to fire"
+  ]
+}

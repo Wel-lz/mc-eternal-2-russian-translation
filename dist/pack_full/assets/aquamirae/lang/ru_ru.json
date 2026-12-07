@@ -1,0 +1,15 @@
+{
+  "effect.aquamirae.poison_immunity": "Иммунитет к отравлению",
+  "effect.aquamirae.poison_immunity.desc": "У тебя иммунитет к яду.",
+  "effect.aquamirae.poison_immunity.description": "У тебя иммунитет к яду.",
+  "entity.aquamirae.abyssal_scyphoid": "Сцифоид бездны",
+  "generator.aquamirae.endless_ice_maze": "Ледяной лабиринт (бесконечный)",
+  "item.aquamirae.abyssal_scyphoid_spawn_egg": "Яйцо призыва сцифоида бездны",
+  "item.aquamirae.jellyfish_jelly": "Желе медузы",
+  "item.aquamirae.music_disc_forsaken_drownage.desc": "Krossy - Забытое утопление",
+  "item.aquamirae.music_disc_horizon.desc": "Bertsz - Горизонт",
+  "item.minecraft.lingering_potion.effect.poison_immunity": "Туманное зелье иммунитета к отравлению",
+  "item.minecraft.potion.effect.poison_immunity": "Зелье иммунитета к отравлению",
+  "item.minecraft.splash_potion.effect.poison_immunity": "Взрывное зелье иммунитета к отравлению",
+  "item.minecraft.tipped_arrow.effect.poison_immunity": "Стрела иммунитета к отравлению"
+}

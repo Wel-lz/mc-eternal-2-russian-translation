@@ -1,0 +1,4 @@
+{
+  "text.autoconfig.bettercombat.option.client.mineWithWeaponBlacklist": "Чёрный список оружия для добычи",
+  "text.autoconfig.bettercombat.option.client.mineWithWeaponBlacklist.@Tooltip": "Оружие, ID которого соответствует этому регулярному выражению, никогда не будет использоваться для добычи блоков"
+}

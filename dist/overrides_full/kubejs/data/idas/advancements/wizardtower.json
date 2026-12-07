@@ -1,0 +1,45 @@
+{
+  "parent": "idas:idas_root",
+  "display": {
+    "icon": {
+      "item": "create:rose_quartz"
+    },
+    "title": {
+      "translate": "mce2_adv.idas.wizardtower.title",
+      "fallback": "Wizard Tower"
+    },
+    "description": {
+      "translate": "mce2_adv.idas.wizardtower.description",
+      "fallback": "A Mage's Spire"
+    },
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "rewards": {
+    "experience": 50
+  },
+  "criteria": {
+    "in_wizardtower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "idas:wizard_tower"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "in_wizardtower"
+    ]
+  ]
+}

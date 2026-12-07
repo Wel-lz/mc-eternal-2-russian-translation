@@ -1,0 +1,13 @@
+{
+  "tool": "tinkers_katanas:katana",
+  "text": [
+    {
+      "text": "Более крутой вариант меча."
+    }
+  ],
+  "properties": [
+    "Sweeping attacks",
+    "Moderate speed, low damage",
+    "Looks really cool"
+  ]
+}

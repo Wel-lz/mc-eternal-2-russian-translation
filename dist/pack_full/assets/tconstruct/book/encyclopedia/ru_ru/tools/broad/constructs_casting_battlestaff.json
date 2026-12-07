@@ -1,0 +1,16 @@
+{
+  "tool": "constructs_casting:battlestaff",
+  "text": [
+    {
+      "text": "Боевой посох — гибридное оружие ближнего боя и магии. С ним сильно бьют и удары ближнего боя, и магические атаки."
+    }
+  ],
+  "properties": [
+    "+2 Attack Damage",
+    "1.0 Attack Speed",
+    "150% Durability",
+    "Casting",
+    "2 Upgrade Slots",
+    "1 Ability Slot"
+  ]
+}

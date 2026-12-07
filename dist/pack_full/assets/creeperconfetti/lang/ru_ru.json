@@ -1,0 +1,10 @@
+{
+  "cheerchance.creeperconfetti.config": "Шанс ликования",
+  "cheerchance.creeperconfetti.config.tooltip": "Вероятность (в процентах), с которой воспроизводится звук ликования.",
+  "confettichance.creeperconfetti.config": "Шанс конфетти",
+  "confettichance.creeperconfetti.config.tooltip": "Процентный шанс того, что крипер взорвётся конфетти.",
+  "creeperconfetti.config.title": "Настройки Creeper Confetti",
+  "creeperconfetti.subtitle.confetti": "Звуки конфетти",
+  "damageplayers.creeperconfetti.config": "Наносит урон игрокам",
+  "damageplayers.creeperconfetti.config.tooltip": "Установите true, если хотите, чтобы криперы по-прежнему наносили урон игрокам."
+}

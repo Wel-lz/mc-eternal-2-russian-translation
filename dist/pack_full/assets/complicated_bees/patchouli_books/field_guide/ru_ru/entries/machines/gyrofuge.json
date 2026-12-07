@@ -1,0 +1,109 @@
+{
+  "name": "Gyrofuge",
+  "icon": "complicated_bees:gyrofuge_base",
+  "category": "complicated_bees:machines",
+  "advancement": "complicated_bees:advanced_products",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:complicated_bees:machines/mellarium)Меллариум$() может производить тысячи сот за каждый пчелиный тик. Чтобы всё это переработать, понадобится что-то помощнее обычной центрифуги (а то и несколько!).$(br2)Тут-то и появляется гирофуга — мультиблочное решение твоих проблем с перепроизводством."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Гирофуга (без улучшений) перерабатывает соты вдвое быстрее и даёт базовый множитель 1.5x к шансу продуктов. Гирофугу можно улучшать модулями, как и меллариум.$(br2)Также важно отметить, что $(l)небазовые блоки гирофуги нельзя ставить в верхний слой$() гирофуги.$(br2)Кроме того, гирофуга потребляет небольшой ручеёк энергии, даже когда ничего не делает."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "BBB",
+            "BBB",
+            "BBB"
+          ],
+          [
+            "###",
+            "#B#",
+            "###"
+          ],
+          [
+            "###",
+            "#0#",
+            "###"
+          ]
+        ],
+        "mapping": {
+          "B": "complicated_bees:gyrofuge_base",
+          "#": "#complicated_bees:multiblock/gyrofuge",
+          "0": "#complicated_bees:multiblock/gyrofuge"
+        }
+      },
+      "text": "Старайся не строить их на границах чанков и вплотную друг к другу."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_base",
+      "text": "Сами панели гирофуги можно создать на столе кузнеца, объединив железный слиток, панель пасеки и редстоуновый факел."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_energy_cell",
+      "title": "Энергохранилище",
+      "text": "Чтобы гирофуга принимала энергию, понадобится как минимум один такой блок.$(br2)Входные и выходные люки пытаются передавать столько предметов, сколько помещается в гирофугу, каждые 4 тика."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_input_hatch",
+      "recipe2": "complicated_bees:gyrofuge_output_hatch",
+      "title": "Люки"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_basic_processing_unit",
+      "text": "Блоки обработки увеличивают количество предметов, перерабатываемых за раз.",
+      "title": "Блоки обработки"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_processing_unit",
+      "recipe2": "complicated_bees:gyrofuge_advanced_processing_unit",
+      "title": "Блоки обработки"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_basic_speed_unit",
+      "text": "Блоки скорости увеличивают скорость, с которой гирофуга перерабатывает предметы.",
+      "title": "Блоки скорости"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_speed_unit",
+      "recipe2": "complicated_bees:gyrofuge_advanced_speed_unit",
+      "title": "Блоки скорости"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_basic_efficiency_unit",
+      "text": "Блоки эффективности повышают энергоэффективность гирофуги.",
+      "title": "Блоки эффективности"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_efficiency_unit",
+      "recipe2": "complicated_bees:gyrofuge_advanced_efficiency_unit",
+      "title": "Блоки эффективности"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_basic_extraction_unit",
+      "text": "Блоки извлечения увеличивают шанс выхода предметов, перерабатываемых в гирофуге.",
+      "title": "Блоки извлечения"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:gyrofuge_extraction_unit",
+      "recipe2": "complicated_bees:gyrofuge_advanced_extraction_unit",
+      "title": "Блоки извлечения"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "guideapi.test.blocks.compressed_blocks": "Сжатые блоки",
+  "guideapi.test.blocks.compressed_blocks.hint": "Состоит из сжатых предметов",
+  "guideapi.test.blocks.compressed_blocks.text": "Создаётся из {0} слитков",
+  "guideapi.test.category": "Тестовая категория",
+  "guideapi.test.entry": "Тестовая запись, которая очень-очень-очень длинная",
+  "guideapi.test.format": "Это т\nестовое форматиро\nвание",
+  "guideapi.test.items.apple.text": "Яблоки полезны",
+  "guideapi.test.items.ingots": "Слитки",
+  "guideapi.test.items.ingots.text": "В игре много слитков",
+  "guideapi.test.string": "Некоторая переведённая строка содержимого",
+  "text.open.failed": "Что-то помешало вам открыть эту книгу"
+}

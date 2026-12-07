@@ -1,0 +1,23 @@
+{
+  "name": "Виджет «Условие: сущность»",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_entity_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)«Условие»/$.$(p)Виджет $(thing)«Условие: сущность»/$ позволяет подсчитывать сущности в подключённом виджете $(l:programming/area)«Область»/$. Их можно фильтровать, подключив необязательный виджет $(l:programming/text)«Текст»/$, используемый как $(l:base_concepts/entity_filter)фильтр сущностей/$."
+    },
+    {
+      "type": "text",
+      "text": "Помни, что все виджеты $(l:programming/area)«Область»/$, подключённые к этому виджету, должны иметь тип области $(thing)«Коробка»/$: это единственная поддерживаемая форма. Однако другие формы можно получить, используя белые и чёрные списки областей."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_entity_piece.png"
+      ],
+      "text": "$(italic)Виджет «Условие: сущность»/$"
+    }
+  ]
+}

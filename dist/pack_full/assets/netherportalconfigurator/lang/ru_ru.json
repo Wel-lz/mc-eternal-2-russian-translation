@@ -1,0 +1,6 @@
+{
+  "advancement.netherportalconfigurator.portal_unlocked.desc": "Теперь у тебя есть постоянный доступ в Незер!",
+  "advancement.netherportalconfigurator.portal_unlocked.title": "Адский странник!",
+  "message.netherportalconfigurator.config_error": "§8[Nether Portal Configurator] Недопустимый предмет: %s",
+  "message.netherportalconfigurator.portal_denied": "§7Для активации портала Незера нужен особый предмет! Найдите §r§d%s§7, прежде чем пробовать снова!"
+}

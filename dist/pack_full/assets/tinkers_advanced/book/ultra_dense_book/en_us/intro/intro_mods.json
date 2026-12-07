@@ -1,0 +1,25 @@
+{
+  "title": "Tinkers' Advanced-Mods",
+  "text": [
+    {
+      "text": "Чтобы лучше подходить для разных сценариев использования, Tinkers' Advanced разделён на несколько модов."
+    },
+    {
+      "text": "\n• Tinkers' Advanced-Core (TiAcCr) : необходимая библиотека для других дополнений TiAc.",
+      "paragraph": true
+    },
+    {
+      "text": "\n• Tinkers' Advanced-Material (TiAcMe) : содержит материалы и совместимость."
+    },
+    {
+      "text": "\n• Tinkers' Advanced-Tool (TiAcT) : содержит инструменты футуристичного вида."
+    },
+    {
+      "text": "\n• Tinkers' Advanced-Utilities (TiAcU) : содержит полезные устройства."
+    },
+    {
+      "text": "Если эти моды установлены, их содержимое будет показано в этой книге.",
+      "paragraph": true
+    }
+  ]
+}

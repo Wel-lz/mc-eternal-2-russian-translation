@@ -1,0 +1,23 @@
+{
+  "name": "Виджет «Условие: координата»",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_coordinate_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)«Условие»/$.$(p)Виджет $(thing)«Условие: координата»/$ сравнивает две $(l:programming/coordinate)координаты/$. К этим координатам можно применять разные проверки, причём отдельно по каждой оси (X/Y/Z). Можно проверять совпадение только одной оси у обеих координат, или двух, или всех трёх."
+    },
+    {
+      "type": "text",
+      "text": "Сравниваемые оси определяются флажками в интерфейсе виджета. Аналогично условие ('=', '>=') определяется переключателями в интерфейсе.$(p)Сравнение координат также отображается в интерфейсе текстом (например, $(thing)x1 <= x2 and z1 <= z2/$)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_coordinate_piece.png"
+      ],
+      "text": "$(italic)Виджет «Условие: координата»/$"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "item.petcapturetool.capture_tool": "Портативная сфера для питомцев",
+  "item.petcapturetool.capture_tool.contained_entity": "Содержит: %1$s",
+  "item.petcapturetool.capture_tool.desc": "Ударь существо, чтобы подобрать его, используй на блоке, чтобы выпустить.",
+  "message.petcapturetool.never_capturable": "%1$s нельзя поймать."
+}

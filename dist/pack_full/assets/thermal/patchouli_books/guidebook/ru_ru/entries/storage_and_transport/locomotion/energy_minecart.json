@@ -1,0 +1,27 @@
+{
+  "name": "Вагонетка с энергетической ячейкой",
+  "icon": "thermal:energy_minecart",
+  "read_by_default": true,
+  "flag": "mod:thermal_locomotion",
+  "category": "thermal:locomotion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вагонетку с энергетической ячейкой можно использовать для хранения потока редстоуна (RF). Изначально вагонетка имеет ёмкость 1,000,000RF и максимальную скорость передачи 1,000rf/t, что можно улучшить с помощью улучшений. Используй интерфейс, чтобы наполнять и опустошать предметы, хранящие RF."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:energy_cell_frame",
+      "B.recipe": "thermal:energy_minecart"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Следи за новостями: появятся рельсы передачи, которые откроют интересные возможности для логистики!"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Встроенные компоненты$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Расширенная RF катушка$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Стабилизированная RF катушка$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)Многопоточная RF катушка$(/l)"
+    }
+  ]
+}

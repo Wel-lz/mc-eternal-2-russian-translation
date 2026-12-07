@@ -1,0 +1,29 @@
+{
+  "name": "Термопневматический завод",
+  "icon": "pneumaticcraft:thermopneumatic_processing_plant",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:refinery",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Термопневматический обрабатывающий завод/$ использует $(l:base_concepts/pressure)давление/$ и/или $(l:base_concepts/heat)тепло/$ для переработки материалов. У него несколько применений:$(li)100mB $(thing)сжиженного газа/$ и 1 единица $(item)угля/$ дают 1000mB $(l:components/plastic)пластика/$. Для этого нужно тепло, но не давление.$(li)1000mB $(thing)дизеля/$ и 1 единица $(item)редстоуновой пыли/$ дают 1000mB $(l:components/lubricant)смазки/$. Здесь тоже нужно тепло, но не давление."
+    },
+    {
+      "type": "text",
+      "text": "$(li)$(item)Термопневматический обрабатывающий завод/$ можно использовать для крекинга более тяжёлых видов топлива, получаемых в $(l:manufacturing/refinery)очистительном заводе/$, в более лёгкие с выходом 80%:$(li)Дизель -> керосин$(li)Керосин -> бензин$(li)Бензин -> сжиженный газ$(p)Для этого нужны и тепло, и давление."
+    },
+    {
+      "type": "link",
+      "flag": "mod:crafttweaker",
+      "title": "CraftTweaker",
+      "text": "У $(thing)термопневматического обрабатывающего завода/$ есть поддержка $(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$: рецепты можно добавлять и удалять. Подробности смотри по ссылке ниже.",
+      "url": "https://docs.blamejared.com/1.16/en/mods/PneumaticCraft-Repressurized/ThermoPlant",
+      "link_text": "Документация CraftTweaker"
+    },
+    {
+      "type": "crafting",
+      "text": "Создание термопневматического обрабатывающего завода",
+      "recipe": "pneumaticcraft:thermopneumatic_processing_plant"
+    }
+  ]
+}

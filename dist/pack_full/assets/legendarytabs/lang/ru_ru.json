@@ -1,0 +1,15 @@
+{
+  "tooltip.legendarytabs.tab.backpack.description": "Рюкзак",
+  "tooltip.legendarytabs.tab.body_damage.description": "Здоровье тела",
+  "tooltip.legendarytabs.tab.diet.description": "Рацион",
+  "tooltip.legendarytabs.tab.ftb_quests.description": "Квесты",
+  "tooltip.legendarytabs.tab.ftb_teams.description": "Команды",
+  "tooltip.legendarytabs.tab.inventory.description": "Инвентарь",
+  "tooltip.legendarytabs.tab.journey_map.description": "Карта",
+  "tooltip.legendarytabs.tab.map_atlases.description": "Карта",
+  "tooltip.legendarytabs.tab.passive_skill_tree.description": "Древо навыков",
+  "tooltip.legendarytabs.tab.pufferfish_skills.description": "Древо навыков",
+  "tooltip.legendarytabs.tab.reskillable.description": "Умения",
+  "tooltip.legendarytabs.tab.reskillable_reimagined.description": "Умения",
+  "tooltip.legendarytabs.tab.xaeros_map.description": "Карта"
+}

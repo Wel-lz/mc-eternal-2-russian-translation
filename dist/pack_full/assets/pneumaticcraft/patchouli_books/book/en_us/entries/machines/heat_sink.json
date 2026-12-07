@@ -1,0 +1,30 @@
+{
+  "name": "Радиатор",
+  "icon": "pneumaticcraft:heat_sink",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Радиатор/$ — блок для отвода $(l:base_concepts/heat)тепла/$.$(p)Осторожно: $(item)радиатор/$, нагретый выше 60°C или охлаждённый ниже -60°C, обжигает при касании!$(p)$(item)Радиаторы/$ рассеивают тепло только от блока, с которым соединены напрямую. Чтобы подключить много $(item)радиаторов/$, используй $(l:machines/heat_pipe)тепловые трубы/$ для создания дополнительных поверхностей."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/heat_sinks.png"
+      ],
+      "border": "true",
+      "text": "$(italic)$(l:compressors/advanced_liquid_compressor)Продвинутый жидкостный компрессор/$ $(italic)с несколькими радиаторами/$"
+    },
+    {
+      "type": "text",
+      "title": "Активное охлаждение",
+      "text": "Эффективность $(item)радиатора/$ можно повысить, поместив его в зону действия $(l:tubes/air_grate_module#active_cooling)модуля воздушной решётки/$. Радиус действия модуля отображается, когда ты присоединяешь его к $(l:tubes/pressure_tubes)напорной трубе/$. Эффективность охлаждения суммируется при использовании нескольких модулей воздушной решётки."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание радиатора",
+      "recipe": "pneumaticcraft:heat_sink"
+    }
+  ]
+}

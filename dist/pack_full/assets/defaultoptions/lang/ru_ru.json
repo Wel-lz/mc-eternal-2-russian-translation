@@ -1,0 +1,6 @@
+{
+  "config.defaultoptions.defaultDifficulty": "Сложность по умолчанию",
+  "config.defaultoptions.defaultDifficulty.tooltip": "Сложность, выбираемая по умолчанию для новых миров.",
+  "config.defaultoptions.lockDifficulty": "Зафиксировать сложность",
+  "config.defaultoptions.lockDifficulty.tooltip": "Установите true, если сложность новых миров должна быть зафиксирована на значении по умолчанию. Игроки не смогут снять блокировку без внешних инструментов! Наверное, плохая идея. Не рекомендую. Зачем я вообще добавил эту опцию?"
+}

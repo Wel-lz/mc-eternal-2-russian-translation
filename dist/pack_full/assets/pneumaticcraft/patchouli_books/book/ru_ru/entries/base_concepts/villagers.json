@@ -1,0 +1,17 @@
+{
+  "name": "Крестьяне-механики",
+  "icon": "minecraft:emerald",
+  "category": "pneumaticcraft:base_concepts",
+  "pages": [
+    {
+      "type": "text",
+      "text": "До тебя дошли слухи о $(thing)крестьянине/$, у которого есть интересные компоненты $(pncr). Говорят, он попал в аварию с $(l:manufacturing/pressure_chamber)камерой давления/$? Как бы то ни было, сейчас он предпочитает сидеть в собственном доме, который можно найти в деревнях. А если нет, безработных крестьян может заманить $(l:machines/charging_station)станция заправки/$..."
+    },
+    {
+      "type": "entity",
+      "name": "Mechanic",
+      "entity": "minecraft:villager{VillagerData:{profession:'pneumaticcraft:mechanic'}}",
+      "text": "$(italic)Не фанат $(l:tools/amadron_tablet)Amadron/$."
+    }
+  ]
+}

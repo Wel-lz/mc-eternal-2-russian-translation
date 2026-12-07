@@ -1,0 +1,17 @@
+{
+  "name": "СТОП! Червь",
+  "icon": "pneumaticcraft:stop_worm",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это особый компонент, который используется только при попытке взлома $(l:machines/security_station)станций безопасности/$. Его нельзя создать: он встречается только в добыче из подземелий или (редко) как обмен у крестьянина."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:stop_worm",
+      "text": "Если применить $(thing)СТОП! Червь/$ во время взлома, он временно заморозит $(l:components/network_components#diagnostic)подпрограмму диагностики/$ станции, не давая ей отслеживать тебя."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "config.farmingforblockheads.chickenNestRange": "Радиус гнезда для кур",
+  "config.farmingforblockheads.chickenNestRange.tooltip": "Радиус, в котором гнездо для кур подбирает снесённые яйца.",
+  "config.farmingforblockheads.feedingTroughMaxAnimals": "Макс. число животных у кормушки",
+  "config.farmingforblockheads.feedingTroughMaxAnimals.tooltip": "Максимальное количество животных (каждого вида), после которого кормушка перестаёт кормить.",
+  "config.farmingforblockheads.feedingTroughRange": "Радиус кормушки",
+  "config.farmingforblockheads.feedingTroughRange.tooltip": "Радиус, в котором кормушка может кормить животных.",
+  "config.farmingforblockheads.fertilizerBonusCropChance": "Шанс дополнительного урожая от зелёного удобрения",
+  "config.farmingforblockheads.fertilizerBonusCropChance.tooltip": "Шанс получить дополнительный урожай при использовании зелёного удобрения.",
+  "config.farmingforblockheads.fertilizerBonusGrowthChance": "Шанс дополнительного прироста от красного удобрения",
+  "config.farmingforblockheads.fertilizerBonusGrowthChance.tooltip": "Шанс получить дополнительный прирост при использовании красного удобрения.",
+  "config.farmingforblockheads.fertilizerRegressionChance": "Шанс деградации удобрения",
+  "config.farmingforblockheads.fertilizerRegressionChance.tooltip": "Шанс того, что удобренная пашня снова станет обычной пашней (за каждый предоставленный бонус).",
+  "config.farmingforblockheads.merchantNames": "Имена торговцев",
+  "config.farmingforblockheads.merchantNames.tooltip": "Список имён, которые может носить торговец.",
+  "config.farmingforblockheads.treatMerchantsLikeBabies": "Считать торговцев детёнышами",
+  "config.farmingforblockheads.treatMerchantsLikeBabies.tooltip": "Если включено, торговцы считаются детёнышами (только на техническом уровне), что может устранить эксплойты, основанные на добыче с торговцев (например, кровь)",
+  "entity.farmingforblockheads.merchant": "Торговец",
+  "farmingforblockheads.subtitle.falling": "Что-то падает с большой высоты"
+}

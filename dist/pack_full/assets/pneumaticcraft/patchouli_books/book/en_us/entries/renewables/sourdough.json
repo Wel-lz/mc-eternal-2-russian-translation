@@ -1,0 +1,33 @@
+{
+  "name": "Сыворотка",
+  "icon": "pneumaticcraft:sourdough",
+  "category": "pneumaticcraft:renewables",
+  "advancement": "pneumaticcraft:yeast_culture",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Закваску/$ можно создать из $(l:renewables/yeast_culture)дрожжевой культуры/$ и $(thing)пшеничной муки/$. Её можно приготовить в $(item)хлеб на закваске/$, который по питательности (и вкусу!) превосходит скучный обычный $(item)хлеб/$, или использовать для создания $(item)лосося темпура/$."
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:sourdough",
+      "text": "$(italic)Ты месишь это/$"
+    },
+    {
+      "type": "pneumaticcraft:pressure_chamber",
+      "recipe": "pneumaticcraft:pressure_chamber/wheat_flour"
+    },
+    {
+      "type": "smelting",
+      "recipe": "pneumaticcraft:sourdough_bread"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:raw_salmon_tempura"
+    },
+    {
+      "type": "pneumaticcraft:thermo_plant",
+      "recipe": "pneumaticcraft:thermo_plant/salmon_tempura"
+    }
+  ]
+}

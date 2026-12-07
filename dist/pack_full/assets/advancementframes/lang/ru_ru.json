@@ -1,0 +1,17 @@
+{
+  "advancementframes.display_source.stat": "Значение статистики",
+  "advancementframes.gui.advancements": "Выберите достижение для отображения",
+  "advancementframes.gui.statistics": "Выберите статистику для отображения",
+  "advancementframes.message.advancement": "%1$s получает достижение %2$s",
+  "advancementframes.message.stat": "%1$s по %2$s: %3$s",
+  "block.advancementframes.advancement_frame": "Рамка достижения",
+  "block.advancementframes.stat_frame": "Рамка статистики",
+  "stat.advancementframes.broken": "Сломано: %s",
+  "stat.advancementframes.crafted": "Создано: %s",
+  "stat.advancementframes.dropped": "Выброшено: %s",
+  "stat.advancementframes.killed": "Убито: %s",
+  "stat.advancementframes.killed_by": "Убийца: %s",
+  "stat.advancementframes.mined": "Добыто: %s",
+  "stat.advancementframes.picked_up": "Подобрано: %s",
+  "stat.advancementframes.used": "Использовано: %s"
+}

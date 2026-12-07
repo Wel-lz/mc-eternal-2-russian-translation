@@ -1,0 +1,15 @@
+{
+"<Unknown>": "<Неизвестно>",
+"<None>": "<Нет>",
+"<blank>": "<пусто>",
+"§r§7<Press §f§oCtrl§r§7..>": "§r§7<Нажмите §f§oCtrl§r§7..>",
+"§r§7<Press §f§oShift§r§7..>": "§r§7<Нажмите §f§oShift§r§7..>",
+"§r§7<Press §f§oShift§r§7 or §f§oCtrl§r§7..>": "§r§7<Нажмите §f§oShift§r§7 или §f§oCtrl§r§7..>",
+"<Right-Click to drain from item>": "<ПКМ — слить из предмета>",
+"<Left-Click to fill from item>": "<ЛКМ — залить из предмета>",
+"<Not hovering with a tank>": "<Курсор не наведён на резервуар>",
+"Not Powered by Rats!": "Работает не на крысах!",
+"&7Space Exploration": "&7Освоение космоса",
+"Confetti Sounds": "Звуки конфетти",
+"Hold a Glimmering Lantern for protection from the Dwarven Depths' Harmful Darkness!": "Держи в руке мерцающий фонарь: он защитит от губительной тьмы Дварфийских глубин!"
+}

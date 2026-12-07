@@ -1,0 +1,14 @@
+{
+  "ars_creo.display_source.for_source_status": "для состояния источника",
+  "ars_creo.display_source.source_count": "Исток: %s",
+  "ars_creo.display_source.source_jar": "Количество источника",
+  "ars_creo.display_source.turret": "Заклинание",
+  "ars_creo.display_source.turret.for_turret_status": "для состояния турели",
+  "ars_creo.display_source.turret.no_spell": "Заклинание не задано.",
+  "ars_creo.display_source.turret.not_enough_space": "нет места",
+  "ars_creo.display_source.turret.spell_name": "Заклинание: %s",
+  "ars_creo.display_source.turret_target": "Турель заклинаний",
+  "ars_creo.page.behaviors": "Ars Creo добавляет особое поведение на механизмах Create для блоков из Ars Nouveau, включая заклинательные турели и кувшины с истоком. Основная заклинательная турель — выпускает заклинание на механизме при взаимодействии. Таймерная турель — выпускает заклинание с заданным интервалом. Зачарованная заклинательная турель — выпускает заклинание при заходе на каждый новый блок. Кувшин с истоком — может расходоваться турелями на механизме.",
+  "ars_creo.page.starbuncle_wheel": "Вырабатывает вращательную силу для Create. Если поставить перед колесом блок золота, RPM вырастут.",
+  "block.ars_creo.starbuncle_wheel": "Колесо звездоуха"
+}

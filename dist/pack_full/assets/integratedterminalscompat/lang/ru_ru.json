@@ -1,0 +1,13 @@
+{
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.emisync": "Синхронизация поиска с EMI",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.emisync.info": "Синхронизировать поле поиска с EMI.",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.jeisync": "Синхронизация поиска с JEI",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.jeisync.info": "Синхронизировать поле поиска с JEI.",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.reisync": "Синхронизация поиска с REI",
+  "gui.integratedterminalscompat.terminal_storage.craftinggrid.reisync.info": "Синхронизировать поле поиска с REI.",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craft.info": "Ctrl+ЛКМ для запуска автокрафта",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craft.info_cmd": "Cmd+ЛКМ для запуска автокрафта",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craftable": "Предметы с автокрафтом",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.craftable_partial": "Предметы с частичным автокрафтом",
+  "gui.integratedterminalscompat.terminal_storage.jei.transfer.missing": "Недостающие предметы"
+}

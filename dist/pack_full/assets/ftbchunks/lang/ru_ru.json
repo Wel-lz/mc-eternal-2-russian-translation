@@ -1,0 +1,19 @@
+{
+  "ftbchunks.piston_protection": "Защита поршней",
+  "ftbchunks.piston_protection.tooltip": "Если включено, поршни не могут толкать или тянуть блоки через границы приватов разных команд (кроме случаев, когда блок входит в приват или выходит из привата с режимом редактирования блоков «Публичный»)\nЕсли параметр 'disable_protection' равен true, эта настройка игнорируется.",
+  "ftbchunks.team_prop_defaults": "Свойства команды по умолчанию",
+  "ftbchunks.team_prop_defaults.def_allow_explosions": "Разрешить урон от взрывов",
+  "ftbchunks.team_prop_defaults.def_block_edit": "Запретить изменение блоков",
+  "ftbchunks.team_prop_defaults.def_block_edit_interact": "Режим редактирования/взаимодействия с блоками",
+  "ftbchunks.team_prop_defaults.def_block_interact": "Запретить взаимодействие с блоками",
+  "ftbchunks.team_prop_defaults.def_claim_visibility": "Видимость владений",
+  "ftbchunks.team_prop_defaults.def_entity_attack": "Режим атаки неодушевленных сущностей",
+  "ftbchunks.team_prop_defaults.def_entity_interact": "Режим взаимодействия с сущностями",
+  "ftbchunks.team_prop_defaults.def_fake_player_ids": "Разрешить фальшивых игроков по ID",
+  "ftbchunks.team_prop_defaults.def_fake_players": "Разрешить Fake игровов",
+  "ftbchunks.team_prop_defaults.def_mob_griefing": "Разрешить разрушительные действия мобов",
+  "ftbchunks.team_prop_defaults.def_named_fake_players": "Именованные фальшивые игроки",
+  "ftbchunks.team_prop_defaults.def_player_visibility": "Режим местоположения",
+  "ftbchunks.team_prop_defaults.def_pvp": "Разрешить PvP-бои",
+  "sidebar_button.ftbchunks.chunks": "FTB Chunks: карта"
+}

@@ -1,0 +1,18 @@
+{
+  "entity.goblintraders.goblin_trader": "Гоблин-торговец",
+  "entity.goblintraders.vein_goblin_trader": "Жильный гоблин-торговец",
+  "item.goblintraders.goblin_trader_spawn_egg": "Яйцо призыва гоблина-торговца",
+  "item.goblintraders.vein_goblin_trader_spawn_egg": "Яйцо призыва жильного гоблина-торговца",
+  "item.minecraft.lingering_potion.effect.absorption": "Туманное зелье поглощения",
+  "item.minecraft.lingering_potion.effect.dolphins_grace": "Туманное зелье грации дельфина",
+  "item.minecraft.potion.effect.absorption": "Зелье поглощения",
+  "item.minecraft.potion.effect.dolphins_grace": "Зелье грации дельфина",
+  "item.minecraft.splash_potion.effect.absorption": "Взрывное зелье поглощения",
+  "item.minecraft.splash_potion.effect.dolphins_grace": "Взрывное зелье грации дельфина",
+  "mob_spawner.type.creeper": "Крипер",
+  "mob_spawner.type.skeleton": "Скелет",
+  "mob_spawner.type.zombie": "Зомби",
+  "stat.goblintraders.trade_with_goblin": "Торговля с гоблинами",
+  "subtitle.goblintraders.goblin_trader.annoyed_grunt": "Недовольное ворчание",
+  "subtitle.goblintraders.goblin_trader.idle_grunt": "Спокойное ворчание"
+}

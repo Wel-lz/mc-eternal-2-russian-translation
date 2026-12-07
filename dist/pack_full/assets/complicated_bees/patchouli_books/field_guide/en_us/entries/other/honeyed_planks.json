@@ -1,0 +1,16 @@
+{
+  "name": "Медовые Доски",
+  "icon": "complicated_bees:honeyed_planks",
+  "category": "complicated_bees:other",
+  "advancement": "complicated_bees:recipes/building_blocks/honeyed_planks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Если покрыть дерево мёдом, оно изменит цвет, и в твоей постройке появится золотой отблеск.$(br2)Из него можно создавать обычные разновидности плит, лестниц, дверей и тому подобного."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:honeyed_planks"
+    }
+  ]
+}

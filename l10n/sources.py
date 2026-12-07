@@ -46,6 +46,7 @@ class Sources:
         self.origin = {}    # key -> (namespace, source label)
         self.ns = {}        # key -> set of namespaces whose en_us.json defines the key
         self.ru = {}        # key -> native Russian text
+        self.base = {}      # key -> English text of the mod itself, before the modpack's own overrides
         self.kube_keys = set()
         self.bad = []
         ven, vru = vanilla_lang()
@@ -81,8 +82,8 @@ class Sources:
         active = json.loads(next(s for s in options.splitlines() if s.startswith('resourcePacks:'))[14:])
         self.active_packs = active
         for setting in active:
-            if not setting.startswith('file/'):
-                continue
+            if not setting.startswith('file/') or setting.startswith('file/MCE2-RU-'):
+                continue                    # our own packs hold translations, not English sources
             for path, data in self.db.execute('select path, data from files where root=?', ('resourcepacks/' + setting[5:],)):
                 m = LANG.fullmatch(path)
                 if m and m[2] == 'en_us':
@@ -95,7 +96,16 @@ class Sources:
                         if isinstance(v, str):
                             self._put(k, v, m[1], setting)
 
+    def native(self, key):
+        """The mod's own Russian text of a key - unless the modpack replaced the English text it was made from
+        (a renamed item, a rewritten tooltip): then the mod's Russian describes something the pack no longer says."""
+        if key in self.base and self.base[key] != self.en.get(key):
+            return None
+        return self.ru.get(key)
+
     def _put(self, key, value, ns, label):
+        if label != 'kubejs' and not label.startswith('file/'):
+            self.base[key] = value
         self.en[key] = value
         self.origin[key] = (ns, label)
         self.ns.setdefault(key, set()).add(ns)
