@@ -1,0 +1,71 @@
+name: Ошибка перевода
+description: Неверный, неточный или непереведённый текст, обрезанная подпись
+title: "[Перевод] "
+labels: ["ошибка перевода"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо, что сообщаете! Одна строка — одно сообщение, а если похожих строк много (например, вся глава квестов), их можно собрать в одно.
+        Ошибки самой сборки и модов (вылеты, баги, баланс) сюда не относятся — о них пишите автору сборки или авторам модов.
+  - type: dropdown
+    id: variant
+    attributes:
+      label: Вариант русификатора
+      options:
+        - Выборочный (язык игры English, названия английские)
+        - Полный (язык игры русский)
+        - Не знаю
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия сборки и русификатора
+      description: Версия MC Eternal 2 — в приложении CurseForge; версия русификатора — на странице выпуска, откуда вы его скачали.
+      placeholder: "MC Eternal 2 1.3.1, русификатор 1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: place
+    attributes:
+      label: Где встретился текст
+      options:
+        - Квест
+        - Книга или руководство
+        - Достижение
+        - Дерево навыков
+        - Название или подсказка предмета
+        - Интерфейс или настройки мода
+        - Сообщение в чате
+        - Ponder
+        - Другое
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Где именно
+      description: Глава и название квеста, книга и страница, предмет, мод.
+      placeholder: "Глава The Great Below, квест «Потерял Wither Heart?»"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Как написано сейчас
+      description: Скопируйте текст или перепишите его как есть.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Как должно быть
+      description: Ваш вариант или что именно не так. Если знаете английский оригинал — приведите и его.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Снимок экрана
+      description: Перетащите картинку в это поле. Особенно нужен, если подпись обрезана или текст не помещается.

@@ -136,7 +136,9 @@
 
 ### Нашёл ошибку или непереведённую строку. Куда писать?
 
-В [Issues](https://github.com/Wel-lz/mc-eternal-2-russian-translation/issues). Укажите вариант, место, где встретился текст (квест, книга, предмет), и приложите снимок экрана.
+В [Issues](https://github.com/Wel-lz/mc-eternal-2-russian-translation/issues/new/choose), по форме «Ошибка перевода»: она спросит вариант, место, где встретился текст, и как он должен звучать. Исправление можно прислать и сразу pull request'ом — как это сделать, написано в [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Вылеты, баги и баланс самой сборки — это вопросы к её автору ([страница MC Eternal 2](https://www.curseforge.com/minecraft/modpacks/mc-eternal-2), там же ссылка на Discord) или к авторам модов.
 
 ## Известные ограничения
 
@@ -176,6 +178,7 @@
 | [l10n/](l10n/) | конвейер: извлечение, проверки, сборка, установка с откатом |
 | [LOCALIZATION_SCOPE.md](LOCALIZATION_SCOPE.md) | выборочный вариант: границы перевода, состояние работ, схема конвейера |
 | [FULL_LOCALIZATION.md](FULL_LOCALIZATION.md) | полный вариант: откуда берётся текст, что проверено, ограничения |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | как сообщить об ошибке и прислать исправление |
 | [TRANSLATION_RULES.md](TRANSLATION_RULES.md) | общие правила перевода |
 | [l10n/TRANSLATOR.md](l10n/TRANSLATOR.md), [l10n/TRANSLATOR_FULL.md](l10n/TRANSLATOR_FULL.md) | памятки переводчика для двух вариантов |
 | [upstream_pr/](upstream_pr/) | подготовка PR с русскими языковыми файлами в репозиторий автора сборки |
@@ -198,9 +201,13 @@ python -X utf8 l10n/install.py --instance <папка сборки> --rollback
 
 Это любительский перевод, не связанный с авторами MC Eternal 2 и модов. Права на исходные тексты, названия и файлы сборки принадлежат их авторам. Если вы правообладатель и возражаете против размещения — напишите в Issues, материалы будут убраны.
 
+Скрипты конвейера в [l10n/](l10n/) распространяются по [лицензии MIT](LICENSE). На исходные тексты сборки и модов, в том числе в составе ресурс-паков и файлов данных, эта лицензия не распространяется.
+
 ## English
 
 Unofficial Russian translation of the [MC Eternal 2](https://www.curseforge.com/minecraft/modpacks/mc-eternal-2) modpack (Minecraft 1.20.1, Forge), made for modpack version 1.3.1. Each variant is a resource pack plus a few dozen data files that translate quests, advancements, skill trees, guide books, Ponder scenes and item explanations into Russian.
 
 - **Selective** ([download](https://github.com/Wel-lz/mc-eternal-2-russian-translation/releases/latest/download/MC-Eternal-2-RU-Selective.zip)): item, block and mob names and the interface stay English on purpose, so everything mentioned in a quest can be searched in JEI by the same name. Keep the game language set to English (US). Checked in game.
 - **Full** ([download](https://github.com/Wel-lz/mc-eternal-2-russian-translation/releases/latest/download/MC-Eternal-2-RU-Full.zip)): names and mod interfaces are Russian as well; set the game language to Русский (Россия). It relies on the mods' own Russian translations where they exist and adds the rest. Checked in game.
+
+Translation mistakes: please use the [issue form](https://github.com/Wel-lz/mc-eternal-2-russian-translation/issues/new/choose); questions about the modpack itself go to its author. The scripts in `l10n/` are MIT-licensed; the modpack's and mods' texts belong to their authors.

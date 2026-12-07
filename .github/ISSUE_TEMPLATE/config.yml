@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Вопросы и ошибки самой сборки MC Eternal 2
+    url: https://www.curseforge.com/minecraft/modpacks/mc-eternal-2
+    about: Вылеты, баги и баланс — к автору сборки (Discord по ссылке на странице сборки) или в трекеры самих модов.
+  - name: Как установить русификатор
+    url: https://github.com/Wel-lz/mc-eternal-2-russian-translation#установка
+    about: Установка, переход между вариантами, удаление и частые вопросы.
