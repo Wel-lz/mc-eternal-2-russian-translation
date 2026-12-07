@@ -14,7 +14,7 @@
 | Версия сборки | MC Eternal 2 **1.3.1** |
 | Игра | Minecraft **1.20.1**, Forge 47.4.2 |
 | Выборочный вариант | проверен в игре |
-| Полный вариант | бета: проверен автоматически, в игре ещё не запускался |
+| Полный вариант | проверен в игре |
 
 ## Какой вариант выбрать
 
@@ -30,11 +30,11 @@
 | Поиск в JEI | по английским названиям | по русским названиям |
 | Вики, видео и рецепты из интернета | названия совпадают с игрой | названия приходится сопоставлять |
 | Откуда русский текст | в основном переведён заново по единым правилам | две трети — переводы авторов модов и Mojang, остальное переведено заново |
-| Проверка в игре | пройдена | не проводилась |
+| Проверка в игре | пройдена | пройдена |
 
 **Выборочный** подойдёт, если вы пользуетесь английскими вики и видео, играете на сервере с теми, у кого игра английская, или просто привыкли к английским названиям: всё, что упомянуто в квесте, ищется в JEI под тем же именем.
 
-**Полный** подойдёт, если хочется, чтобы английского в игре почти не осталось. Плата за это — разное качество переводов самих модов (мы их не вычитывали) и то, что вариант пока не проверен в игре: возможны слишком длинные подписи.
+**Полный** подойдёт, если хочется, чтобы английского в игре почти не осталось. Плата за это — разное качество переводов самих модов: мы их не вычитывали.
 
 Оба варианта ставятся одинаково и не трогают миры, прогресс и JAR-файлы модов. Одновременно включать их нельзя.
 
@@ -155,7 +155,7 @@
 
 Полный вариант:
 
-- **В игре не запускался.** Русский текст длиннее английского, поэтому в окнах с жёсткой вёрсткой подписи могут обрезаться или наезжать друг на друга.
+- Русский текст длиннее английского, поэтому в окнах с жёсткой вёрсткой отдельные подписи могут обрезаться. Проверка в игре была общей: не каждый экран каждого мода просмотрен.
 - Две трети текста — переводы авторов модов. Они разного качества: встречается обращение на «вы», а один и тот же материал два мода могут называть по-разному. Мы исправляли их только там, где сборка изменила английский текст.
 - Интерфейс инструментов для авторов сборок и разработчиков оставлен английским.
 - Моды со своим шрифтом без кириллицы выводят русский текст стандартным шрифтом.
@@ -203,4 +203,4 @@ python -X utf8 l10n/install.py --instance <папка сборки> --rollback
 Unofficial Russian translation of the [MC Eternal 2](https://www.curseforge.com/minecraft/modpacks/mc-eternal-2) modpack (Minecraft 1.20.1, Forge), made for modpack version 1.3.1. Each variant is a resource pack plus a few dozen data files that translate quests, advancements, skill trees, guide books, Ponder scenes and item explanations into Russian.
 
 - **Selective** ([download](https://github.com/Wel-lz/mc-eternal-2-russian-translation/releases/latest/download/MC-Eternal-2-RU-Selective.zip)): item, block and mob names and the interface stay English on purpose, so everything mentioned in a quest can be searched in JEI by the same name. Keep the game language set to English (US). Checked in game.
-- **Full** ([download](https://github.com/Wel-lz/mc-eternal-2-russian-translation/releases/latest/download/MC-Eternal-2-RU-Full.zip)): names and mod interfaces are Russian as well; set the game language to Русский (Россия). It relies on the mods' own Russian translations where they exist and adds the rest. Beta: checked by scripts only, not yet played.
+- **Full** ([download](https://github.com/Wel-lz/mc-eternal-2-russian-translation/releases/latest/download/MC-Eternal-2-RU-Full.zip)): names and mod interfaces are Russian as well; set the game language to Русский (Россия). It relies on the mods' own Russian translations where they exist and adds the rest. Checked in game.
