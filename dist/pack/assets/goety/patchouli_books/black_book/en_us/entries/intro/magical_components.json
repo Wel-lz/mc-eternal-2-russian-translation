@@ -1,0 +1,42 @@
+{
+  "name": "Магические компоненты",
+  "icon": "goety:magic_emerald",
+  "category": "goety:intro",
+  "sortnum": 3,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Имея в руках свой примитивный Totem, ты обнаружил, что с его помощью можно создавать совершенно новые предметы для всевозможных магических приспособлений и фокусов! Хотя наверняка есть и $(l:intro/cursed_infuser)более дешёвый способ$() получить эти предметы..."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:cursed_ingot_craft",
+      "recipe2": "goety:empty_focus_craft"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:shade/shade_stone_craft",
+      "recipe2": "goety:haunted/haunted_sapling_craft"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:savage_tooth_craft"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "У Totem Evoker на месте глаз, похоже, вставлены Emeralds. Тебе кажется, что эти Emeralds не такие, как обычно. Нет ли способа их «активировать»?"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:magic_emerald_craft",
+      "recipe2": "goety:soul_emerald"
+    },
+    {
+      "anchor": "totem",
+      "type": "patchouli:crafting",
+      "recipe": "goety:totem_of_souls",
+      "text": "Наконец-то ты создал настоящее подобие Evoker's Totem. Этот Totem вмещает куда больше Soul Energy, чем Totem of Roots."
+    }
+  ]
+}

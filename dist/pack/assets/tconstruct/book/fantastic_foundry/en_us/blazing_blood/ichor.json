@@ -1,0 +1,16 @@
+{
+  "title": "Ichor",
+  "item": [
+    "tconstruct:ichor_slime_ball",
+    "tconstruct:ichor_congealed_slime",
+    "tconstruct:ichor_slime",
+    "tconstruct:ichor_slime_crystal",
+    "tconstruct:ichor_slime_crystal_block"
+  ],
+  "text": [
+    {
+      "text": "Blazing Blood можно получить, расплавив Ichor, хотя это менее удобно: чтобы расплавить его, нужно более горячее топливо. Но в итоге это всё же выгодно, так что может пригодиться для пополнения запасов после того, как ты получишь Blazing Blood из другого источника.",
+      "paragraph": true
+    }
+  ]
+}

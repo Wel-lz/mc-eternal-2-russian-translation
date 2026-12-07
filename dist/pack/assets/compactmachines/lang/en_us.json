@@ -1,0 +1,20 @@
+{
+  "advancement.compactmachines.claimed_machine_giant.desc": "Заяви права на Compact Machine размера Giant.",
+  "advancement.compactmachines.claimed_machine_large.desc": "Заяви права на Compact Machine размера Large.",
+  "advancement.compactmachines.claimed_machine_max.desc": "Заяви права на Compact Machine размера Maximum.",
+  "advancement.compactmachines.claimed_machine_normal.desc": "Заяви права на Compact Machine размера Normal.",
+  "advancement.compactmachines.claimed_machine_small.desc": "Заяви права на Compact Machine размера Small.",
+  "advancement.compactmachines.claimed_machine_tiny.desc": "Заяви права на Compact Machine размера Tiny.",
+  "advancement.compactmachines.foundations.desc": "Получи разрушаемый блок стены.",
+  "advancement.compactmachines.got_shrinking_device.desc": "Получи Personal Shrinking Device",
+  "advancement.compactmachines.how_did_you_get_here": "Как ты сюда попал?!",
+  "advancement.compactmachines.how_did_you_get_here.desc": "В какой машине находится игрок?!",
+  "advancement.compactmachines.recursion.desc": "Чтобы понять рекурсию, нужно сначала понять рекурсию.",
+  "jei.compactmachines.machines": "Механизмы используются для создания карманных измерений. Создай механизм и поставь его в мире, затем зайди внутрь с помощью Personal Shrinking Device.",
+  "jei.compactmachines.shrinking_device": "Используй Personal Shrinking Device (PSD) на механизме, чтобы войти в компактное пространство. Также можно нажать ПКМ в Overworld, чтобы узнать больше.",
+  "tooltip.compactmachines.details.psd": "Служит внутриигровой документацией и позволяет войти в Compact Machines.",
+  "tooltip.compactmachines.details.solid_wall": "Внимание! Неразрушаемо для игроков не в творческом режиме!",
+  "tooltip.compactmachines.hint.hold_shift": "Удерживайте Shift для просмотра деталей.",
+  "tooltip.compactmachines.machine.size": "Размер: %1$sx%1$sx%1$s",
+  "tooltip.compactmachines.tutorial_apply_room_upgrade": "Используй на привязанном блоке механизма, чтобы применить улучшение."
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Инструменты",
+  "description": "Как улучшить инструменты:$(li)Помести улучшаемый предмет в Workbench$(li)Переключи Workbench в режим Augment$(li)Помести улучшения в слоты предмета$(li)Переключи Workbench в режим Recharge/Refill и/или убери предмет из Workbench$(li)Profit",
+  "icon": "thermal:wrench",
+  "parent": "thermal:equipment",
+  "sortnum": 1
+}

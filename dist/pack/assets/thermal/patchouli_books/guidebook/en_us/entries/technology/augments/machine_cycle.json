@@ -1,0 +1,15 @@
+{
+  "name": "Cyclical Processing",
+  "icon": "thermal:machine_cycle_augment",
+  "category": "thermal:augments",
+  "read_by_default": true,
+  "flag": "mod:thermal_expansion",
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/machine_cycle_augment",
+      "title": "Cyclical Processing",
+      "text": "Улучшение Cyclical Processing позволяет возвращать подходящие выходные предметы механизма обратно в его входные слоты. Полезно для автоматизации."
+    }
+  ]
+}

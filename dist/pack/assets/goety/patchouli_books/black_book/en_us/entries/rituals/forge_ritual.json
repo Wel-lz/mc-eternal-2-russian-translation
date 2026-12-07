@@ -1,0 +1,24 @@
+{
+  "name": "Ритуал кузницы",
+  "icon": "minecraft:anvil",
+  "category": "goety:rituals",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)1 Cauldron, полный Lava $(li)2 Furnace или Blast Furnace $(li)1 Anvil"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/forge_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Кузница вокруг Dark Altar позволяет создавать определённые предметы и улучшать твой магический арсенал."
+    }
+  ]
+}

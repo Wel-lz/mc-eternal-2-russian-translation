@@ -1,0 +1,30 @@
+{
+  "name": "Уникальные книги заклинаний",
+  "icon": "irons_spellbooks:evoker_spell_book",
+  "category": "irons_spellbooks:root",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Уникальные книги заклинаний",
+      "text": "Уникальные книги Spell Book — редкая добыча с некоторых мобов; в них уже вписаны заклинания, которые нельзя удалить или изменить. Не каждую книгу Spell Book можно изготовить — недаром это называют тайным искусством."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Уникальные улучшения",
+      "item": "irons_spellbooks:arcane_anvil",
+      "text": "Заклинания в уникальной книге Spell Book заблокированы, но их можно улучшить. Объединив на Arcane Anvil уникальную книгу Spell Book со свитком более высокого уровня того же заклинания, что в книге, ты повысишь уровень заблокированного заклинания."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:evoker_spell_book",
+      "text": "Книга, полная базовой магии иллэджеров, Grimoire of Evokation может выпасть из Evokers или их более могущественных родственников-заклинателей, Archevokers."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:necronomicon_spell_book",
+      "text": "Древняя книга со множеством тёмных заклинаний; её можно получить, только забрав у владельца-нежити."
+    }
+  ]
+}

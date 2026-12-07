@@ -1,0 +1,21 @@
+{
+  "advancements.adventure.night_lich_defeat.description": "Победи босса Night Lich",
+  "advancements.adventure.night_lich_defeat.title": "Победитель ночи",
+  "advancements.adventure.void_blossom_defeat.description": "Победи босса Void Blossom",
+  "advancements.adventure.void_blossom_defeat.title": "Экстремальная прополка",
+  "advancements.end.obsidilith_defeat.description": "Победи босса Obsidilith",
+  "advancements.end.obsidilith_defeat.title": "Обсидиановый ликвидатор",
+  "advancements.nether.gauntlet_defeat.description": "Победи босса Nether Gauntlet",
+  "advancements.nether.gauntlet_defeat.title": "Долой перчатку",
+  "block.bosses_of_mass_destruction.void_lily.tooltip": "Куда ведёт пыльца?",
+  "item.bosses_of_mass_destruction.brimstone_nectar.tooltip": "Сбрасывает близлежащие структуры боссов при использовании",
+  "item.bosses_of_mass_destruction.charged_ender_pearl.tooltip": "Повторно используется и даёт",
+  "item.bosses_of_mass_destruction.charged_ender_pearl.tooltip2": "сопротивление после телепортации",
+  "item.bosses_of_mass_destruction.crystal_fruit.tooltip": "Даёт краткую регенерацию и сопротивление",
+  "item.bosses_of_mass_destruction.earthdive_spear.tooltip": "Позволяет телепортироваться на короткое расстояние сквозь твёрдые блоки",
+  "item.bosses_of_mass_destruction.levitation_block.tooltip": "После установки даёт творческий полёт в колонне 7x7",
+  "item.bosses_of_mass_destruction.mob_ward.tooltip": "При размещении мобы не будут появляться в радиусе 64 блоков",
+  "item.bosses_of_mass_destruction.monolith_block.tooltip_0": "При размещении на 30% увеличивает мощность взрыва",
+  "item.bosses_of_mass_destruction.monolith_block.tooltip_1": "в радиусе 64 блока. Этот эффект не накапливается",
+  "item.bosses_of_mass_destruction.soul_star.tooltip": "Куда он ведёт?"
+}

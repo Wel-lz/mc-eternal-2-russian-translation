@@ -1,0 +1,24 @@
+{
+  "name": "Nullifier",
+  "icon": "thermal:device_nullifier",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "|mod:thermal_expansion,mod:thermal_dynamics",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Nullifier — устройство, которое уничтожает все помещённые в него предметы и жидкости. Предметы/жидкости, поступающие автоматически (например, из воронок), уничтожаются мгновенно, а предметы, вставленные вручную через интерфейс, временно хранятся, пока не нажата кнопка мусорки. Совместим с улучшениями типа фильтра, ограничивающими то, что он может принимать."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_nullifier",
+      "title": "Nullifier",
+      "text": "Управление редстоуном влияет только на автоматическую вставку предметов/жидкостей. Ручное удаление через интерфейс всегда можно выполнить, независимо от настройки управления редстоуном."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/item_filter)Item Filter$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Foundry",
+  "image": {
+    "file": "tconstruct:book/images/blaze_smeltery.png",
+    "width": 128,
+    "height": 73
+  },
+  "text": [
+    {
+      "text": "Настоящий Master Tinker просто привёз бы Foundry к Blaze. Подкинь топлива, и она поглотит этих глупцов, прежде чем они поймут, что происходит. Полагаю, если уж на то пошло, можно и в той неполноценной Smeltery.",
+      "paragraph": true
+    }
+  ]
+}

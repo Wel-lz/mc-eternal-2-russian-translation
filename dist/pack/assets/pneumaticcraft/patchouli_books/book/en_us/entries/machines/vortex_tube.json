@@ -1,0 +1,22 @@
+{
+  "name": "Vortex Tube",
+  "icon": "pneumaticcraft:vortex_tube",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Vortex Tube/$ — устройство, основанное на $(l:https://en.wikipedia.org/wiki/vortex_tube)реальной физике/$. Оно разделяет поступающий в него $(l:base_concepts/pressure)воздух/$ на $(l:base_concepts/heat)горячую и холодную/$ части, нагревая один конец трубки и охлаждая противоположный. Учти, что между горячей и холодной сторонами есть тепловая связь, поэтому когда хочешь использовать тепло, эффективнее сбрасывать холодную сторону, и наоборот, если нужен холод. Это можно сделать с помощью $(l:machines/heat_sink)Heat Sink/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:vortex_tube",
+      "text": "Когда ты ставишь или поворачиваешь $(thing)Vortex Tube/$, её горячий конец будет направлен на тебя. Учти, что у каждого конца есть узкая красная или синяя полоса, показывающая, какой где.$(p)Для работы $(thing)Vortex Tube/$ требуется сжатый воздух. Чем выше давление, тем больше разница температур, но и воздух расходуется быстрее."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Vortex Tube",
+      "recipe": "pneumaticcraft:vortex_tube"
+    }
+  ]
+}

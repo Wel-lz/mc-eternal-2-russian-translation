@@ -1,0 +1,14 @@
+{
+  "modifier_id": "tinkertantrum:ferromagnetic",
+  "text": [
+    {
+      "text": "Предмет становится Ferromagnetic и подвержен силам Magnetic."
+    }
+  ],
+  "more_text_space": false,
+  "effects": [
+    "Для использования с Galena Gauntlet требуется уровень II+",
+    "Второй уровень требует слот способности и другой рецепт",
+    "Уровни выше II не дают дополнительного эффекта"
+  ]
+}

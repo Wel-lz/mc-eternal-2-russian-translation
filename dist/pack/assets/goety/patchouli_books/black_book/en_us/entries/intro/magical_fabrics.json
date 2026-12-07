@@ -1,0 +1,28 @@
+{
+  "name": "Магические ткани",
+  "icon": "goety:dark_fabric",
+  "category": "goety:intro",
+  "sortnum": 5,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Lapis Lazuli, похоже, — главный компонент для использования магии. Если соединить его с несколькими нитями, получится особая нить, проводящая магию лучше обычной. Соединяя эти особые нити с красителем или другим компонентом, ты можешь создавать особые ткани."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_fabric",
+      "recipe2": "goety:magic_fabric"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:occult_fabric",
+      "recipe2": "goety:spirit_fabric"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:gale_fabric",
+      "recipe2": "goety:chill_fabric"
+    }
+  ]
+}

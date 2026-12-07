@@ -1,0 +1,28 @@
+{
+  "name": "Топливо получше",
+  "icon": "ad_astra:cryo_freezer",
+  "sortnum": 6,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Cryo Freezer",
+      "item": "ad_astra:cryo_freezer",
+      "text": "Топливо добыть непросто: нужно отправляться в океан на поиски нефтяных фонтанов. Cryo Freezer открывает новый способ получить лучшее топливо — Cryo Fuel. Cryo Fuel намного эффективнее Refined Fuel: для запуска ракеты хватит одного ведра."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Его получают из предметов Ice Shard, которые встречаются под землёй на холодных планетах в виде руды. Ice Shard нужно положить в Cryo Freezer, и он превратится в 25 mB Cryo Fuel. Кроме того, в топливо можно превратить лёд, Packed Ice и Blue Ice. Когда у тебя будет минимум два ведра (одно для запуска, другое для обратного пути), поставь вёдра в слот Rocket Fuel."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:cryo_freezer"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Cryo Fuel",
+      "item": "ad_astra:cryo_fuel_bucket",
+      "text": "Помимо того, что Cryo Fuel — отличное топливо, у него есть и другие свойства. Если его разлить, он наносит урон всему, что находится внутри, как лава. Он также замораживает воду, позволяя получить бесконечный источник льда."
+    }
+  ]
+}

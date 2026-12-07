@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:vein_hammer",
+  "text": [
+    {
+      "text": "Vein Hammer добывает каменные блоки и соседние блоки того же типа на расстоянии до 2 блоков."
+    },
+    {
+      "text": "Каждый модификатор Expander увеличивает максимальную дистанцию на 1 блок.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+3 Attack Damage",
+    "125% Attack Multiplier",
+    "0.85 Attack Speed",
+    "30% Mining Multiplier",
+    "500% Durability Multiplier",
+    "Piercing II"
+  ]
+}

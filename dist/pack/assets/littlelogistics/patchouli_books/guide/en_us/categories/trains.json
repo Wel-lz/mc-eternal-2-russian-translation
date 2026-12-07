@@ -1,0 +1,5 @@
+{
+  "name": "Поезда",
+  "description": "Вагоны похожи на вагонетки, но их можно соединять с помощью $(l:spring)Vehicle Chains$(). Подключи локомотив, чтобы он тянул состав.",
+  "icon": "littlelogistics:steam_locomotive"
+}

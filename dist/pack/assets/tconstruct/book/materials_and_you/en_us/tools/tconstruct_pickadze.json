@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:pickadze",
+  "text": [
+    {
+      "text": "Правильное название этого инструмента — кирка-мотыга, но людям нравится привычное."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "С ним можно проложить путь к славе."
+    }
+  ],
+  "properties": [
+    "Creates paths",
+    "Mines stone blocks and similar",
+    "Breaks soft dirts and gravel",
+    "Harvest level limited to wood"
+  ]
+}

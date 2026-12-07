@@ -1,0 +1,22 @@
+{
+  "name": "Eerie Pickaxe",
+  "icon": "goety:eerie_pickaxe",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Eerie Pickaxe — мощный инструмент, увеличивающий дальность досягаемости на 3 блока. Блок, разрушенный этой киркой, тут же отправляет содержимое к владельцу вместе со всеми шарами опыта поблизости. Впрочем, неспроста эту кирку назвали Eerie..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:eerie_pickaxe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Кирку можно чинить на наковальне с помощью $(l:intro/magical_components)Cursed Metal Ingot$()."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:eerie_pickaxe": 1
+  }
+}

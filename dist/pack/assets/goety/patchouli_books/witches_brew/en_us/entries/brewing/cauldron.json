@@ -1,0 +1,64 @@
+{
+  "name": "Другое применение Cauldron",
+  "icon": "goety:witch_cauldron",
+  "category": "goety:brewing",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Наши Cauldron не только для варок! Иногда можно сварить похлёбку или мази, которыми натирают тело ради некоторых эффектов!"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:nightshade_blossom",
+      "text": "Чтобы начать готовить не варево, а нечто другое, вместо Henbane Flower бросай старую добрую Nightshade! Как и Henbane, её семена получают, срезая траву и папоротники $(l:brewing/brewing_steps#boline)болином$(), а растят на пашне!"
+    },
+    {
+      "type": "goety:cauldron",
+      "recipe": "goety:cauldron/resilience_lotion"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эта мазь укрепит твою кожу и кости при нанесении, и ты будешь получать меньше урона от входящих атак!"
+    },
+    {
+      "type": "goety:cauldron",
+      "recipe": "goety:cauldron/aging_cream"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Клянусь, некоторые другие бабули в ковене на самом деле не так стары, как выглядят! Наверняка они мажутся этим кремом, чтобы кожа была морщинистее!"
+    },
+    {
+      "type": "goety:cauldron",
+      "anchor": "flying_ointment",
+      "recipe": "goety:cauldron/flying_ointment"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ХА-ХА-ХА-ХА! Старая добрая Flying Ointment! От неё и впрямь чувствуешь, что летишь, и силы так и прут! С метлой работает на ура, ха-ха-ха!"
+    },
+    {
+      "type": "goety:cauldron",
+      "recipe": "goety:cauldron/mushroom_stew"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Говорила же, что из этого можно сварить похлёбку!"
+    },
+    {
+      "type": "goety:cauldron",
+      "recipe": "goety:cauldron/candle"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Некоторым ведьмам для свечей из котла нужна навороченная установка, а мы тут обходимся куском верёвки, и откуда-то получаются идеальные восковые цилиндры!"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:nightshade_blossom": 1,
+    "goety:resilience_lotion": 2,
+    "goety:aging_cream": 4,
+    "goety:flying_ointment": 6
+  }
+}

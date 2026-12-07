@@ -1,0 +1,29 @@
+{
+  "name": "Wight",
+  "icon": "goety:shadow_essence",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_wight",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Странная сущность, появляющаяся рядом с существами с большим количеством soul energy."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wight"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:shadow_essence",
+      "title": "Essence of Shadow",
+      "text": "Когда их убивают, они роняют странные «эссенции», которые словно всасывают свет. Возможно, их можно использовать для создания определённых предметов."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Некоторые из тех, кто видел одного из них и выжил, считают их порождением $(l:world/crypts)тёмного и холодного места$()..."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shadow_essence": 2
+  }
+}

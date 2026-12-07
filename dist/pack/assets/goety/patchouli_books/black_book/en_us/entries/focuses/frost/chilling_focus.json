@@ -1,0 +1,19 @@
+{
+  "name": "Chilling Focus",
+  "icon": "goety:chilling_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус не только повышает твои очки брони, но и замораживает любое существо, атакующее тебя в ближнем бою. Заклинание можно также наложить на союзное существо, посмотрев на него и сотворив заклинание сидя."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/chilling_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/frost_staff)Frost Staff$(), эффект накладывается на ближайших союзников вокруг заклинателя или цели."
+    }
+  ]
+}

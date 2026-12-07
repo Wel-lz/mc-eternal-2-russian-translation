@@ -1,0 +1,20 @@
+{
+  "name": "Grim Infuser",
+  "icon": "goety:grim_infuser",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_haunting_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Улучшенная версия скромного $(l:intro/cursed_infuser)Cursed Infuser$(): он не только превращает Obsidian в Crypt Stone, но и принимает и насыщает несколько предметов сразу. Работает так же, как предшественник."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:grim_infuser"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grim_infuser": 1
+  }
+}

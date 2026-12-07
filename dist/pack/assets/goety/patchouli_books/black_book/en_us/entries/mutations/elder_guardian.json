@@ -1,0 +1,24 @@
+{
+  "name": "Elder Guardian",
+  "icon": "minecraft:tide_armor_trim_smithing_template",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Guardians — странные существа, которые могут быть, а могут и не быть чем-то вроде плотяных големов, подобно Creepers и Shulkers. В отличие от тех двоих, вероятно, эти существа могут стареть и в очень преклонном возрасте становиться сильнее."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_guardian_to_elder_guardian"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "С помощью мистического Aging Cream ты можешь состарить Guardian до Elder Guardian, сделав его не только больше и сильнее, но и научив магически накладывать Mining Fatigue III на ближайших неальянсных существ, подобных тебе."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:elder_guardian_servant",
+      "scale": 0.5
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Soul Candlestick",
+  "icon": "goety:soul_candlestick",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Некоторым устройствам нужна большая порция Soul Energy, но они не могут брать энергию напрямую из $(l:intro/cursed_cage)Cursed Cage$(). После опытов ты нашёл способ заставить такие устройства вытягивать энергию из нескольких Cursed Cage вместо одной. Такие устройства обычно работают тем быстрее, чем больше Candlesticks и заполненных Cages находится рядом с ними, как правило в пределах 8 блоков."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:soul_candlestick",
+      "text": "Ставится поверх заполненной $(l:intro/cursed_cage)Cursed Cage$()."
+    }
+  ]
+}

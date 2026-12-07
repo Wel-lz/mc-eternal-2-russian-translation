@@ -1,0 +1,22 @@
+{
+  "name": "Stairs",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/stairs.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Режим Stairs строит лестницу либо вверх и от тебя, либо вверх и к тебе — в зависимости от того, выше ты блока, на который смотришь, или ниже.$(br2)Честно говоря, получается криво и запутанно, и режим не помешало бы переписать."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Stairs",
+      "images": [
+        "buildinggadgets2:textures/book/images/stairs1.png",
+        "buildinggadgets2:textures/book/images/stairs2.png"
+      ],
+      "border": true,
+      "text": "Переключай картинки выше, чтобы увидеть разные варианты"
+    }
+  ]
+}

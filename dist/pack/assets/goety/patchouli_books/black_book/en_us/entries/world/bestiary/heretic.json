@@ -1,0 +1,21 @@
+{
+  "name": "Heretics",
+  "icon": "goety:infernal_tome",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_heretic",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Родичи Witch, эти приверженцы выкрикивают в цели нечестивые песнопения, вызывая взрывы пламени под ногами и призывая существо из Nether из последнего вздоха находящегося рядом существа."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:heretic",
+      "text": "Они устойчивы к магии, как и их родичи Witch."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если Villager спит возле активного Nether Portal, есть шанс, что он превратится в Heretic."
+    }
+  ]
+}

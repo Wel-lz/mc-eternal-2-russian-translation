@@ -1,0 +1,406 @@
+{
+  "rejected": [],
+  "warned": [
+    {
+      "id": "tip00551",
+      "en": "When Mouse Wheel scrolled",
+      "ru": "При прокрутке колёсика мыши",
+      "warn": [
+        "name not kept verbatim: Wheel"
+      ]
+    },
+    {
+      "id": "tip01012",
+      "en": "x%1$s Chance To Bleed",
+      "ru": "x%1$s шанс вызвать кровотечение",
+      "warn": [
+        "name not kept verbatim: Bleed"
+      ]
+    },
+    {
+      "id": "tip01047",
+      "en": "§kPrevents all actions for a short duration. Fire damage will remove the effect early.§r",
+      "ru": "§kPrevents all actions for a short duration. Fire damage will remove the effect early.§r",
+      "warn": [
+        "possible untranslated fragment: 'damage will remove the effect '"
+      ]
+    },
+    {
+      "id": "tip01049",
+      "en": "§kA small boost to regeneration and damage resistance.§r",
+      "ru": "§kA small boost to regeneration and damage resistance.§r",
+      "warn": [
+        "possible untranslated fragment: 'small boost to regeneration and damage '"
+      ]
+    },
+    {
+      "id": "tip01624",
+      "en": "Enables Wall Climbing",
+      "ru": "Позволяет лазать по стенам",
+      "warn": [
+        "name not kept verbatim: Climbing"
+      ]
+    },
+    {
+      "id": "tip01744",
+      "en": "A heavily fortified spellbook geared towards defense rather than spell power. Equip in Spellbook Slot to (re)load Spell Slots for inscription.",
+      "ru": "Сильно укреплённая книга заклинаний, рассчитанная скорее на защиту, чем на силу заклинаний. Экипируй в слот книги заклинаний, чтобы (пере)загрузить слоты заклинаний для надписей.",
+      "warn": [
+        "name not kept verbatim: Spellbook"
+      ]
+    },
+    {
+      "id": "tip01745",
+      "en": "A moist spellbook which possesses great upgrade potential, but lacks raw power/defense. Equip in Spellbook Slot to (re)load Spell Slots for inscription.",
+      "ru": "Влажная книга заклинаний с большим потенциалом улучшения, но без особой грубой силы и защиты. Экипируй в слот книги заклинаний, чтобы (пере)загрузить слоты заклинаний для надписей.",
+      "warn": [
+        "name not kept verbatim: Spellbook"
+      ]
+    },
+    {
+      "id": "tip01746",
+      "en": "A lighter spellbook more inclined towards unique traits rather than raw power or defense. Equip in Spellbook Slot to (re)load Spell Slots for inscription.",
+      "ru": "Более лёгкая книга заклинаний, склонная скорее к уникальным свойствам, чем к грубой силе или защите. Экипируй в слот книги заклинаний, чтобы (пере)загрузить слоты заклинаний для надписей.",
+      "warn": [
+        "name not kept verbatim: Spellbook"
+      ]
+    },
+    {
+      "id": "tip01748",
+      "en": "_Matches items_ against a set of _attributes_ or _categories_. Can be used in _Filter Slots_ of Create's Components",
+      "ru": "_Сверяет предметы_ с набором _атрибутов_ или _категорий_. Можно использовать в _слотах фильтра_ компонентов Create",
+      "warn": [
+        "name not kept verbatim: Filter"
+      ]
+    },
+    {
+      "id": "tip01755",
+      "en": "_Matches items_ against a collection of _items_ or _other filters_. Can be used in _Filter Slots_ of Create's Components",
+      "ru": "_Сверяет предметы_ с набором _предметов_ или _других фильтров_. Можно использовать в _слотах фильтра_ компонентов Create",
+      "warn": [
+        "name not kept verbatim: Filter"
+      ]
+    },
+    {
+      "id": "tip01756",
+      "en": "_Kinetic components_ show added _Stress Impact_ or _Capacity_. _Stressometers_ show statistics of their _attached kinetic network_. Some other blocks reveal information such as item and fluid content.",
+      "ru": "_Кинетические компоненты_ показывают добавляемую _нагрузку_ или _ёмкость_. _Стрессометры_ показывают статистику _подключённой кинетической сети_. Некоторые другие блоки показывают информацию, например о содержимом предметов и жидкостей.",
+      "warn": [
+        "name not kept verbatim: Kinetic"
+      ]
+    },
+    {
+      "id": "tip01764",
+      "en": "_Matches packaged items_ by their targeted _address_. Can be used in _Filter Slots_ of Create's Components",
+      "ru": "_Сверяет упакованные предметы_ по их _адресу_ доставки. Можно использовать в _слотах фильтра_ компонентов Create",
+      "warn": [
+        "name not kept verbatim: Filter"
+      ]
+    },
+    {
+      "id": "tip01766",
+      "en": "Select two _corner points_ using _R-Click_. Hold _Ctrl_ and Scroll to select locations mid-air.",
+      "ru": "Выбери две _угловые точки_ с помощью _ПКМ_. Удерживай _Ctrl_ и крути колёсико, чтобы выбирать места в воздухе.",
+      "warn": [
+        "name not kept verbatim: Scroll"
+      ]
+    },
+    {
+      "id": "tip01790",
+      "en": "Detonation Distance: _%s blocks_",
+      "ru": "Дистанция детонации: _%s блоков_",
+      "warn": [
+        "name not kept verbatim: Distance"
+      ]
+    },
+    {
+      "id": "tip02030",
+      "en": "+1 Spell Projectile Ricochet",
+      "ru": "+1 к рикошету Spell Projectile",
+      "warn": [
+        "name not kept verbatim: Ricochet"
+      ]
+    },
+    {
+      "id": "tip02035",
+      "en": "§2Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.\n\nNullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris.\n\nInteger in mauris eu nibh euismod gravida.",
+      "ru": "§2Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.\n\nNullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris.\n\nInteger in mauris eu nibh euismod gravida.",
+      "warn": [
+        "possible untranslated fragment: 'varius, turpis et commodo pharetra, est eros biben'"
+      ]
+    },
+    {
+      "id": "tip02060",
+      "en": "§lBoulder Lift§r§7\nRight-click earthen ground to lift a boulder\nPunch boulder to fire it as projectile\nCharge right-click to lift bigger boulders\n",
+      "ru": "§lПодъём валуна§r§7\nПКМ по земле — поднять валун\nУдар по валуну — выстрелить им как снарядом\nЗажми ПКМ, чтобы поднять валуны побольше\n",
+      "warn": [
+        "name not kept verbatim: Punch"
+      ]
+    },
+    {
+      "id": "tip02176",
+      "en": "On Shield Bash:",
+      "ru": "При ударе щитом:",
+      "warn": [
+        "name not kept verbatim: Shield"
+      ]
+    },
+    {
+      "id": "tip02451",
+      "en": "{I}Press {U} to read. > §dUnknown effect",
+      "ru": "{I}Нажми {U}, чтобы прочитать. > §dНеизвестный эффект",
+      "warn": [
+        "name not kept verbatim: Unknown"
+      ]
+    },
+    {
+      "id": "tip02454",
+      "en": "{I}Press {U} to open. > Forgotten pirate clothes that smell like rotten oysters...",
+      "ru": "{I}Нажми {U}, чтобы открыть. > Забытая пиратская одежда, пахнущая гнилыми устрицами...",
+      "warn": [
+        "name not kept verbatim: Forgotten"
+      ]
+    },
+    {
+      "id": "tip02867",
+      "en": "Break the reality that 'Target is invulnerable'",
+      "ru": "Сломай реальность, в которой «цель неуязвима»",
+      "warn": [
+        "name not kept verbatim: Target"
+      ]
+    },
+    {
+      "id": "tip02891",
+      "en": "Increased protection from dragon breath attacks.",
+      "ru": "Повышенная защита от атак дыханием дракона.",
+      "warn": [
+        "name not kept verbatim: Increased protection from dragon breath attacks"
+      ]
+    },
+    {
+      "id": "tip03878",
+      "en": "In the Warped Forest,\nGlow of wings in misty blue—\nWarped Bee hums softly.",
+      "ru": "В Warped Forest,\nСвет крыльев в голубой дымке —\nWarped Bee тихо гудит.",
+      "warn": [
+        "name not kept verbatim: Glow"
+      ]
+    },
+    {
+      "id": "tip04124",
+      "en": "Sort by Hunger Restored",
+      "ru": "Сортировать по восполняемой сытости",
+      "warn": [
+        "name not kept verbatim: Hunger"
+      ]
+    },
+    {
+      "id": "tip04133",
+      "en": "§7Full Set: Immunity to damage from Fire, Spikes and Lightning§r",
+      "ru": "§7Полный комплект: иммунитет к урону от огня, шипов и молнии§r",
+      "warn": [
+        "name not kept verbatim: Lightning"
+      ]
+    },
+    {
+      "id": "tip04134",
+      "en": "§7While Blocking: Incinerates all projectiles and burns melee attackers§r",
+      "ru": "§7При блокировании: испепеляет все снаряды и обжигает атакующих в ближнем бою§r",
+      "warn": [
+        "name not kept verbatim: Blocking"
+      ]
+    },
+    {
+      "id": "tip04280",
+      "en": "Cooling speed x%2$s when original cooling speed <%1$ss. Otherwise Cooling speed x%3$s.",
+      "ru": "Скорость охлаждения x%2$s, если исходная скорость охлаждения <%1$sс. Иначе скорость охлаждения x%3$s.",
+      "warn": [
+        "name not kept verbatim: Cooling"
+      ]
+    },
+    {
+      "id": "tip04283",
+      "en": "-Tinkers' Advanced // Guide Book-",
+      "ru": "-Tinkers' Advanced // Книга-руководство-",
+      "warn": [
+        "name not kept verbatim: Guide"
+      ]
+    },
+    {
+      "id": "tip04301",
+      "en": "Dodge chance %s / Knockback resistance %s",
+      "ru": "Шанс уклонения %s / сопротивление отбрасыванию %s",
+      "warn": [
+        "name not kept verbatim: Knockback"
+      ]
+    },
+    {
+      "id": "tip04308",
+      "en": "Attack damage %s / Armor %s / Arrow damage %s",
+      "ru": "Урон атаки %s / Броня %s / Урон стрел %s",
+      "warn": [
+        "name not kept verbatim: Arrow"
+      ]
+    },
+    {
+      "id": "tip04309",
+      "en": "Attack damage %s / Arrow damage %s / Movement speed %s",
+      "ru": "Урон атаки %s / Урон стрел %s / Скорость передвижения %s",
+      "warn": [
+        "name not kept verbatim: Arrow"
+      ]
+    },
+    {
+      "id": "tip04310",
+      "en": "Attack damage %s / Arrow damage %s",
+      "ru": "Урон атаки %s / Урон стрел %s",
+      "warn": [
+        "name not kept verbatim: Arrow"
+      ]
+    },
+    {
+      "id": "tip04312",
+      "en": "Arrow damage %s / Arrow velocity %s",
+      "ru": "Урон стрел %s / Скорость стрел %s",
+      "warn": [
+        "name not kept verbatim: Arrow"
+      ]
+    },
+    {
+      "id": "tip04317",
+      "en": "Bee HP %s / Attack damage %s / Flight speed %s",
+      "ru": "HP пчёл %s / Урон атаки %s / Скорость полёта %s",
+      "warn": [
+        "name not kept verbatim: Flight"
+      ]
+    },
+    {
+      "id": "tipr4_00257",
+      "en": "The %1$s can place up to %2$d blocks at the side of a building facing you and lasts %3$s.\n\nHold down %5$s and scroll to change placement restriction (Horizontal, Vertical, North/South, East/West, No lock).\n\nOpen the option screen with %6$s§9+Right click§0.\n\n§5§nUNDO§0§r\nHolding down §9Sneak+§0%4$s while looking at a blocks will show you the last blocks you placed with a green border around them. §9Sneak+§0%4$s§9+Right clicking§0 any of them will undo the operation, giving you all the items back. If you used the Destruction core, it will restore the blocks.\n\n§5§nCONTAINERS§0§r\nShulker boxes, bundles and many containers from other mods can provide building blocks for the wand.\n\n§5§nOFFHAND PRIORITY§0§r\nHaving blocks in your offhand will place them instead of the block you're looking at.",
+      "ru": "%1$s может поставить до %2$d блоков со стороны постройки, обращённой к тебе, и действует %3$s.\n\nЗажми %5$s и крути колесо мыши, чтобы изменить ограничение установки (горизонтальное, вертикальное, север/юг, восток/запад, без блокировки).\n\nОткрой экран настроек с помощью %6$s§9+ПКМ§0.\n\n§5§nОТМЕНА§0§r\nЕсли зажать §9Присесть+§0%4$s, глядя на блоки, ты увидишь последние поставленные блоки с зелёной рамкой вокруг них. §9Присесть+§0%4$s§9+ПКМ§0 по любому из них отменит операцию и вернёт тебе все предметы. Если ты использовал Destruction Core, блоки будут восстановлены.\n\n§5§nКОНТЕЙНЕРЫ§0§r\nShulker Box, Bundle и многие контейнеры из других модов могут поставлять жезлу строительные блоки.\n\n§5§nПРИОРИТЕТ ВТОРОЙ РУКИ§0§r\nБлоки во второй руке будут ставиться вместо блока, на который ты смотришь.",
+      "warn": [
+        "name not kept verbatim: Holding"
+      ]
+    },
+    {
+      "id": "tipr4_00263",
+      "en": "[Ctrl]-Scroll to change the distance.",
+      "ru": "[Ctrl] + колесо мыши, чтобы изменить расстояние.",
+      "warn": [
+        "name not kept verbatim: Scroll"
+      ]
+    },
+    {
+      "id": "tipr4_00265",
+      "en": "Point at the Schematic and [CTRL]-Scroll to flip it.",
+      "ru": "Наведись на Schematic и крути колесо мыши с [CTRL], чтобы отразить её.",
+      "warn": [
+        "name not kept verbatim: Scroll"
+      ]
+    },
+    {
+      "id": "tipr4_00266",
+      "en": "Point at the Schematic and [CTRL]-Scroll to push it.",
+      "ru": "Наведись на Schematic и крути колесо мыши с [CTRL], чтобы подвинуть её.",
+      "warn": [
+        "name not kept verbatim: Scroll"
+      ]
+    },
+    {
+      "id": "tipr4_00267",
+      "en": "[CTRL]-Scroll to move it up/down.",
+      "ru": "[CTRL] + колесо мыши, чтобы двигать вверх/вниз.",
+      "warn": [
+        "name not kept verbatim: Scroll"
+      ]
+    },
+    {
+      "id": "tipr4_00269",
+      "en": "[CTRL]-Scroll to rotate by 90 Degrees.",
+      "ru": "[CTRL] + колесо мыши, чтобы повернуть на 90 градусов.",
+      "warn": [
+        "name not kept verbatim: Scroll"
+      ]
+    },
+    {
+      "id": "tipr4_00298",
+      "en": "Randomly Teleporting and Clearing 1 Debuff",
+      "ru": "Случайная телепортация и снятие 1 дебаффа",
+      "warn": [
+        "name not kept verbatim: Clearing"
+      ]
+    },
+    {
+      "id": "tipr4_00515",
+      "en": "Each time you are hit, you have a chance to gain a beneficial effect.\nSlot: Armor\nChance: 1%% per level\nDuration: 2 seconds per level",
+      "ru": "Каждый раз, когда тебя бьют, есть шанс получить полезный эффект.\nСлот: броня\nШанс: 1%% за уровень\nДлительность: 2 секунды за уровень",
+      "warn": [
+        "name not kept verbatim: Duration"
+      ]
+    },
+    {
+      "id": "tipr4_00524",
+      "en": "Each time you are hit, you have a chance to receive the Bone Shield effect, reducing damage and reflecting part back to the attacker.\nSlot: Chest\nChance: 10%% per level\nDamage: 5%% per level of damage received\nDuration: 3 seconds + 2 per level",
+      "ru": "Каждый раз, когда тебя бьют, есть шанс получить эффект Bone Shield: он снижает урон и отражает его часть обратно атакующему.\nСлот: нагрудник\nШанс: 10%% за уровень\nУрон: 5%% за уровень полученного урона\nДлительность: 3 секунды + 2 за уровень",
+      "warn": [
+        "name not kept verbatim: Duration"
+      ]
+    },
+    {
+      "id": "tipr4_00528",
+      "en": "Each hit to a creature applies an effect that reduces a percentage of health over time.\nDamage is halved against players with bad alignment.\nUndeads can't be affected by Decrepitude.\nSlot: Weapon\nDamage: 1%% per level\nDuration: 2 seconds per level",
+      "ru": "Каждый удар по существу накладывает эффект, который со временем отнимает процент здоровья.\nПротив игроков с плохим мировоззрением урон вдвое меньше.\nНа нежить Decrepitude не действует.\nСлот: оружие\nУрон: 1%% за уровень\nДлительность: 2 секунды за уровень",
+      "warn": [
+        "name not kept verbatim: Duration"
+      ]
+    },
+    {
+      "id": "tipr4_00535",
+      "en": "Each hit to a creature applies a damaging and freezing effect.\nSlot: Weapon\nDuration: 4 seconds + 1 per level\nDamage: 1 per level once frozen",
+      "ru": "Каждый удар по существу накладывает эффект, наносящий урон и замораживающий.\nСлот: оружие\nДлительность: 4 секунды + 1 за уровень\nУрон: 1 за уровень, пока цель заморожена",
+      "warn": [
+        "name not kept verbatim: Duration"
+      ]
+    },
+    {
+      "id": "tipr4_00543",
+      "en": "Each hit to a creature applies a healing-reducing effect.\nSlot: Weapon\nHealing Reduction: 10%% per level\nDuration: 3 seconds + 2 per level",
+      "ru": "Каждый удар по существу накладывает эффект, снижающий лечение.\nСлот: оружие\nСнижение лечения: 10%% за уровень\nДлительность: 3 секунды + 2 за уровень",
+      "warn": [
+        "name not kept verbatim: Duration"
+      ]
+    },
+    {
+      "id": "tipr4_00550",
+      "en": "Each hit to a creature steals part of a magical effect from the creature.\nSlot: Weapon\nDuration stolen: 30 seconds per level",
+      "ru": "Каждый удар по существу крадёт часть магического эффекта у цели.\nСлот: оружие\nУкраденная длительность: 30 секунд за уровень",
+      "warn": [
+        "name not kept verbatim: Duration"
+      ]
+    },
+    {
+      "id": "tipr4_00553",
+      "en": "Each hit to a creature applies a random harmful effect.\nThis enchantment is incompatible with Magic Siphon.\nSlot: Weapon\nDuration: 2 seconds per level",
+      "ru": "Каждый удар по существу накладывает случайный вредный эффект.\nЭто зачарование несовместимо с Magic Siphon.\nСлот: оружие\nДлительность: 2 секунды за уровень",
+      "warn": [
+        "name not kept verbatim: Duration"
+      ]
+    },
+    {
+      "id": "tipr4_00574",
+      "en": "Each time you are hit, you have a chance to conjure a Spectral Wolf or increase the remaining time of a nearby Spectral Wolf.\nSlot: Head\nChance: 5%% per level\nDuration: 5 seconds per level",
+      "ru": "Каждый раз, когда тебя бьют, есть шанс призвать Spectral Wolf или увеличить оставшееся время существующего Spectral Wolf поблизости.\nСлот: шлем\nШанс: 5%% за уровень\nДлительность: 5 секунд за уровень",
+      "warn": [
+        "name not kept verbatim: Duration"
+      ]
+    },
+    {
+      "id": "tipr5_00011",
+      "en": "Found in the nether. Only visible while the status §6Third§r §6Eye§r is active. See §6Dictionary§r §6of§r §6Spirits§r for more information.",
+      "ru": "Встречается в измерении The Nether. Виден только при активном статусе §6Third§r §6Eye§r. Подробности смотри в §6Dictionary§r §6of§r §6Spirits§r.",
+      "warn": [
+        "name not kept verbatim: Third Eye"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

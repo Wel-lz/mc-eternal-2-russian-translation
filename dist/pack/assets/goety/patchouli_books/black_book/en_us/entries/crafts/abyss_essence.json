@@ -1,0 +1,15 @@
+{
+  "name": "Эссенции Abyss",
+  "icon": "goety_cataclysm:abyss_essence",
+  "category": "goety:cataclysm/crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти эссенции выпадают из Leviathan и знаменуют твою победу над великим зверем, давая тебе власть над её подданными."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_cataclysm:abyss_essence"
+    }
+  ]
+}

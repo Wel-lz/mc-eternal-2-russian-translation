@@ -1,0 +1,21 @@
+{
+  "create_hypertube.ponder.accelerator.header": "Hypertube Accelerator",
+  "create_hypertube.ponder.accelerator.text_1": "Hypertube Accelerator увеличивают скорость существ, движущихся по Hypertube.",
+  "create_hypertube.ponder.accelerator.text_2": "Режим BRAKE включается кликом ПКМ по Accelerator.",
+  "create_hypertube.ponder.attachments.header": "Hypertube Attachment",
+  "create_hypertube.ponder.attachments.text_1": "Scanner Attachment позволяет обнаруживать существ, движущихся по Hypertube. (сила сигнала 8 для детёнышей и 15 для взрослых)",
+  "create_hypertube.ponder.attachments.text_2": "Attachment можно ставить и на Accelerator, причём сразу на любых сторонах.",
+  "create_hypertube.ponder.attachments.text_3": "Redstone Detector Attachment позволяет менять режим Accelerator и входа сигналом Redstone.",
+  "create_hypertube.ponder.entrance.header": "Hypertube Entrance",
+  "create_hypertube.ponder.entrance.text_1": "Hypertube Entrance подключаются к сети Hypertube и позволяют перемещаться на высокой скорости.",
+  "create_hypertube.ponder.entrance.text_2": "Чтобы войти в Hypertube, нужно подать вращение не менее 16 RPM.",
+  "create_hypertube.ponder.entrance.text_3": "Чем быстрее оно вращается, тем быстрее ты поедешь.",
+  "create_hypertube.ponder.entrance.text_4": "Режим входа меняется кликом ПКМ с Wrench.",
+  "create_hypertube.ponder.simple_tube.header": "Создание Hypertube",
+  "create_hypertube.ponder.simple_tube.text_1": "Чтобы соединить трубы Hypertube, просто кликни ПКМ по трубе, держа в руке другую трубу.",
+  "create_hypertube.ponder.simple_tube.text_2": "Затем поставь вторую трубу.",
+  "create_hypertube.ponder.simple_tube.text_3": "Вот и готово соединение Hypertube!",
+  "create_hypertube.ponder.simple_tube.text_4": "Можно соединять уже установленные трубы.",
+  "create_hypertube.ponder.simple_tube.text_5": "Количество сегментов трубы меняется с помощью Wrench.",
+  "create_hypertube.ponder.tag.hypertube_systems.description": "Блоки и предметы для транспортных систем Hypertube."
+}

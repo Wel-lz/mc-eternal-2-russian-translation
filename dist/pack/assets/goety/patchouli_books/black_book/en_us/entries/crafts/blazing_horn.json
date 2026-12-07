@@ -1,0 +1,17 @@
+{
+  "name": "Blazing Horn",
+  "icon": "goety:blazing_horn",
+  "category": "goety:crafts",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "До тебя доходили слухи о могущественных чародеях, что некогда бродили по Nether Fortress. Говорят, особое заклинание способно призвать одного из них, если прочесть его внутри такой крепости."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:blazing_horn",
+      "text": "С помощью Goat's Horn и силы Nether ты можешь воспроизвести это заклинание и призвать одно из таких существ."
+    }
+  ]
+}

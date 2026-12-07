@@ -1,0 +1,31 @@
+{
+  "name": "Crude Oil",
+  "icon": "pneumaticcraft:oil_bucket",
+  "category": "pneumaticcraft:base_concepts",
+  "pages": [
+    {
+      "type": "text",
+      "text": "В $(pncr) единственная генерация мира — $(thing)Crude Oil/$. Она генерируется подобно озёрам воды; разница в том, что озёра нефти гораздо чаще появляются глубоко под землёй, чем на поверхности. Поэтому очень рекомендуется использовать помощь таких инструментов, как $(l:tools/seismic_sensor)Seismic Sensor/$."
+    },
+    {
+      "type": "text",
+      "text": "У Crude Oil две цели: её $(l:manufacturing/refinery)перерабатывают/$ в высококачественное топливо, которое можно использовать в $(l:compressors/liquid_compressor)Liquid Compressors/$, а также делают из неё $(l:components/plastic)Plastic/$ и $(l:components/lubricant)Lubricant/$.$(p)$(item)Plastic/$ используется во многих рецептах $(pncr), а $(item)Lubricant/$ необходим для создания $(l:base_concepts/upgrades#speed)Speed Upgrades/$."
+    },
+    {
+      "type": "text",
+      "text": "Найдя Crude Oil, её нужно добыть и транспортировать. Рекомендуемый способ добычи нефти в $(pncr) — $(l:machines/gas_lift)Gas Lift/$, хотя можно использовать и жидкостные насосы из других модов. Если качаешь далеко от базы, одно из решений для транспортировки на ранней стадии — простой $(l:machines/tanks)Small Tank/$, который вмещает до 32,000mB жидкости и сохраняет содержимое при разрушении. (Для этой цели можно использовать даже Gas Lift, так как он тоже сохраняет жидкость внутри.)"
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/oil_pumping.png"
+      ],
+      "text": "$(italic)Откачка нефти с помощью Gas Lift, над которым стоит Liquid Hopper/$"
+    },
+    {
+      "type": "text",
+      "title": "Интеграция с модами",
+      "text": "$(pncr), конечно, не единственный мод, добавляющий $(thing)нефть/$; её добавляют и несколько других модов (включая $(thing)BuildCraft/$ и $(thing)Immersive Petroleum/$).$(p)В зависимости от настроек генерации мира нефть $(pncr) может быть недоступна; однако $(l:manufacturing/refinery)Refinery/$ умеет работать с жидкостью «oil» из других модов."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Void Robes",
+  "icon": "goety:void_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Void Robes наделяют владельца силой Энда. Владелец с некоторым шансом уклоняется от атак с помощью телепортации, невосприимчив к Void Touched и свободно проходит сквозь Void Blocks. Мантии также удешевляют заклинания Void."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:void_robe"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:void_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Void Crown вдвое сокращает время сотворения заклинаний Void и не даёт некоторым слугам Void исчезать со временем, как Vexes. Она также позволяет владельцу смотреть на Endermen, не вызывая у них агрессии."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:void_robe": 1,
+    "goety:void_crown": 2
+  }
+}

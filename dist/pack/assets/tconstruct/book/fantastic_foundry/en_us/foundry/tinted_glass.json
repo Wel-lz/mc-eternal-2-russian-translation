@@ -1,0 +1,14 @@
+{
+  "title": "Tinted Scorched Glass",
+  "item": "tconstruct:scorched_tinted_glass",
+  "text": [
+    {
+      "text": "Хочешь, чтобы в твоей Foundry было темно и Blaze появлялись чаще? Используй Scorched Tinted Glass вместо обычного тонированного стекла: оно совершенно прозрачное, но при этом не пропускает свет.",
+      "paragraph": true
+    },
+    {
+      "text": "Стекло нельзя использовать для пола Foundry.",
+      "paragraph": true
+    }
+  ]
+}

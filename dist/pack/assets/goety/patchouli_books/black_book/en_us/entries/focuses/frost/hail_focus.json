@@ -1,0 +1,22 @@
+{
+  "name": "Hail Focus",
+  "icon": "goety:hail_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призывает высоко над целевым блоком или существом облако снега, из которого сыплется морозный снег, наносящий небольшой урон и накладывающий Freezing на 5 секунд."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/hail_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/frost_staff)Frost Staff$(), Hail Cloud будет следовать за подходящей целью."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:hail_focus": 1
+  }
+}

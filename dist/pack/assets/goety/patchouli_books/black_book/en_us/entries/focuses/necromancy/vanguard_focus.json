@@ -1,0 +1,23 @@
+{
+  "name": "Vanguard Focus",
+  "icon": "goety:vanguard_focus",
+  "category": "goety:focuses/necromancy",
+  "advancement": "goety:goety/read_front_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты нашёл способ с помощью этого фокуса призывать верных стражей из-за гроба. Тебя не покидает чувство, что это заклинание было украдено у древнего короля и переосмыслено."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/vanguard_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/necro_staff)Necro Staff$(), за раз призывается больше vanguards."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:vanguard_focus": 1
+  }
+}

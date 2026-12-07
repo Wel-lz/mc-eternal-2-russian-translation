@@ -1,0 +1,23 @@
+{
+  "name": "Ring of the Dragon",
+  "icon": "goety:ring_of_the_dragon",
+  "category": "goety:crafts/garment",
+  "advancement": "minecraft:end/dragon_breath",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ring of the Dragon, когда его носят, вызывает взрыв на твоём прежнем месте, когда ты телепортируешься заклинаниями, ender pearls или chorus fruits, после чего наступает короткая перезарядка."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ring_of_the_dragon"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Кольцо можно зачаровать на Radius, чтобы увеличить размер взрыва."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ring_of_the_dragon": 1
+  }
+}

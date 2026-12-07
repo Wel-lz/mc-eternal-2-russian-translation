@@ -1,0 +1,37 @@
+{
+  "name": "Logistics Module",
+  "icon": "pneumaticcraft:logistics_module",
+  "category": "pneumaticcraft:tubes",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот мощный модуль служит для подключения инвентарей к $(l:logistics/overview)логистической системе/$, что фактически позволяет передавать предметы и жидкости под контролем через трубы Pressure Tube.$(p)Инвентарь или Fluid Tank, на который направлен модуль, должен быть оснащён $(l:logistics/frames)Logistics Frame/$.$(p)Logistics Module не принимает $(l:tubes/module_expansion_card)Module Expansion Card/$."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/logistics_module.png"
+      ],
+      "border": "true",
+      "text": "Два Logistics Module, соединяющих сундуки с рамками $(l:logistics/frames#passive_provider)Passive Provider/$ и $(l:logistics/frames#requester)Requester/$."
+    },
+    {
+      "type": "text",
+      "text": "Сеть Logistics Module образуется всеми модулями, соединёнными друг с другом $(l:tubes/pressure_tubes)Pressure Tubes/$; обрати внимание, что любые механизмы, использующие воздух, $(italic)не/$ входят в сеть.$(p)Канал можно выбрать в интерфейсе модуля или нажав ПКМ с любым $(item)красителем/$; между собой общаются только Logistics Module одного цвета, так что в каждой сети у тебя фактически 16 $(thing)каналов/$."
+    },
+    {
+      "type": "text",
+      "text": "Logistics Module нужно $(l:base_concepts/pressure)давление/$; для работы модулей требуется 3 бара. Расход воздуха пропорционален произведению расстояния, перемещаемого количества и константы. Это значит, что для перемещения полного стака предметов нужно больше воздуха, и ещё больше — для перемещения на большое расстояние. Воздух расходуется в $(italic)принимающем/$ Logistics Module, поскольку воздух течёт к этому модулю."
+    },
+    {
+      "type": "text",
+      "text": "Индикаторы показывают состояние:$(p)$(li)$(#f00)Красный/$: недостаточно давления, подай не менее 3 бар.$(li)$(#f80)Оранжевый/$: больше 3 бар, но давления не хватает, чтобы перенести предметы или жидкости на такое расстояние.$(li)$(#0f0)Зелёный/$: давления достаточно, режим ожидания.$(li)$(#00f)Синий (пульсирует)/$: предметы или жидкости перемещаются."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Logistics Module",
+      "recipe": "pneumaticcraft:logistics_module"
+    }
+  ]
+}

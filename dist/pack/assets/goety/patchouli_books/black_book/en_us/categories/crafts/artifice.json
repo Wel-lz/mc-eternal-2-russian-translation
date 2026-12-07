@@ -1,0 +1,7 @@
+{
+  "name": "Приспособления",
+  "description": "Использование и управление Soul Energy.",
+  "icon": "goety:soul_absorber",
+  "parent": "goety:crafts",
+  "sortnum": 3
+}

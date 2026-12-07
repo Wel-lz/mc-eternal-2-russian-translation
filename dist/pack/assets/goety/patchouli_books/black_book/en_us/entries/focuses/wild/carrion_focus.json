@@ -1,0 +1,26 @@
+{
+  "name": "Carrion Focus",
+  "icon": "goety:carrion_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью Rotten Flesh ты можешь увеличить и раздуть некоторых мух, призванных $(l:focuses/wild/swarm_focus)Swarm Focus$(), превратив их в $(l:summons/carrion_flies)Carrion Flies$(). Когда любая из них убивает свою цель, из трупа вырастают личинки, которые тоже следуют за тобой."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/carrion_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wild_staff)Wild Staff$(), призывается больше Carrion Flies, а Wild Robe усиливает их, повышая их здоровье и урон."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Добавлено по предложению @NUTTAR"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:carrion_focus": 1
+  }
+}

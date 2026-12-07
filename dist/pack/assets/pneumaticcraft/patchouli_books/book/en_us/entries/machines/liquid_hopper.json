@@ -1,0 +1,28 @@
+{
+  "name": "Liquid Hopper",
+  "icon": "pneumaticcraft:liquid_hopper",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Liquid Hopper/$ — устройство для перекачки жидкостей. Как и $(l:machines/omnidirectional_hopper)Omnidirectional Hopper/$, его вход и выход могут смотреть в любую сторону, а правила установки и поворота у него те же. Чтобы увеличить скорость перекачки, можно добавить $(l:base_concepts/upgrades#speed)Speed Upgrades/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:liquid_hopper",
+      "text": "$(item)Liquid Hopper/$ также пытается откачать жидкости из предметов, лежащих на земле перед стороной $(9)входа/$, и заполнить жидкостью предметы перед стороной $(6)выхода/$, например вёдра с водой, вёдра с лавой или модовые ёмкости для жидкостей."
+    },
+    {
+      "type": "text",
+      "title": "Dispenser Upgrade",
+      "flag": "pneumaticcraft:liquidHopperDispenser",
+      "text": "Если в $(item)Liquid Hopper/$ вставлен $(l:base_concepts/upgrades#dispenser)Dispenser Upgrade/$, он будет засасывать любой жидкий блок (1000mB) на стороне $(9)входа/$ и выливать 1000mB любой хранимой жидкости на стороне $(6)выхода/$. Это можно использовать, например, как водяной насос."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Liquid Hopper",
+      "recipe": "pneumaticcraft:liquid_hopper"
+    }
+  ]
+}

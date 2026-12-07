@@ -1,0 +1,22 @@
+{
+  "name": "Spooky Focus",
+  "icon": "goety:spooky_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wraiths — отнюдь не самые распространённые из нежити; они начали появляться лишь недавно. С помощью Spirit Fabrics ты можешь призвать одного и подчинить своей воле."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/spooky_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/necro_staff)Necro Staff$(), за раз призывается больше wraiths."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:spooky_focus": 1
+  }
+}

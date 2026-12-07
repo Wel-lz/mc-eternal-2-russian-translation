@@ -1,0 +1,16 @@
+{
+  "title": "Hepatizon Basin",
+  "text": [
+    {
+      "text": "Надёжное устройство для отливки."
+    },
+    {
+      "text": "Как и вариант Scorched, всегда требует форму."
+    },
+    {
+      "text": "Создаётся отливкой 3 слитков Molten Hepatizon на Rose Gold Basin.",
+      "paragraph": true
+    }
+  ],
+  "item": "tinkers_advanced:hepatizon_casting_basin"
+}

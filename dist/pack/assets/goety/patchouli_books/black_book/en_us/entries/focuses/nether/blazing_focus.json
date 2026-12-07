@@ -1,0 +1,24 @@
+{
+  "name": "Blazing Focus",
+  "icon": "goety:blazing_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "goety:goety/read_bygone_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хотя мятеж Blazes остаётся отчасти загадкой, даже после изучения способов их создания ты сумел сделать фокус, призывающий такого, у которого на теле нет мятежного стержня."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/blazing_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/nether_staff)Nether Staff$(), за раз призывается больше blazes."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blazing_focus": 1
+  }
+}

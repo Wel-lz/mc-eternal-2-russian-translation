@@ -1,0 +1,16 @@
+{
+  "name": "Memory Essence",
+  "icon": "pneumaticcraft:memory_essence_bucket",
+  "category": "pneumaticcraft:base_concepts",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Memory Essence/$ — жидкость, воплощающая воспоминания и опыт игрока в жидком виде. Её можно извлечь и сохранить на потом, либо для ванильного зачарования, либо для определённых процессов создания в $(pncr).$(p)Получить $(item)Memory Essence/$ можно двумя способами:$(li)1. С помощью $(l:tools/memory_stick)Memory Stick/$$(li)2. С помощью $(l:machines/aerial_interface)Aerial Interface/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:memory_essence_bucket",
+      "text": "$(italic)Are you experienced/$"
+    }
+  ]
+}

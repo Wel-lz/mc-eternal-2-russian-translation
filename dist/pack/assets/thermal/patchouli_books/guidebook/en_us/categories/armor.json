@@ -1,0 +1,8 @@
+{
+  "name": "Armor",
+  "flag": "|mod:thermal_innovation,mod:thermal_cultivation",
+  "description": "Может, это и не вершина моды, но своё дело они делают.",
+  "icon": "thermal:hazmat_boots",
+  "parent": "thermal:equipment",
+  "sortnum": 2
+}

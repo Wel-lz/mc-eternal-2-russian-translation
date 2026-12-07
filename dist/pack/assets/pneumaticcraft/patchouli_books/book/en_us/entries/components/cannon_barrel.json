@@ -1,0 +1,17 @@
+{
+  "name": "Cannon Barrel",
+  "icon": "pneumaticcraft:cannon_barrel",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это компонент для создания других устройств. Сам по себе он бесполезен."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Cannon Barrel",
+      "recipe": "pneumaticcraft:cannon_barrel"
+    }
+  ]
+}

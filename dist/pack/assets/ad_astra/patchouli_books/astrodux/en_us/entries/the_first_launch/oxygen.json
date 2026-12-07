@@ -1,0 +1,34 @@
+{
+  "name": "Oxygen",
+  "icon": "ad_astra:oxygen_loader",
+  "sortnum": 5,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Теперь можно запускать ракету, но, скорее всего, ты очень быстро погибнешь: на Луне нет кислорода. Чтобы выжить на Луне, тебе понадобится Space Suit с кислородом и достаточный запас кислорода."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:space_helmet",
+      "recipe2": "ad_astra:space_suit"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:space_pants",
+      "recipe2": "ad_astra:space_boots"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Oxygen",
+      "item": "ad_astra:oxygen_bucket",
+      "text": "Кислород нужно извлекать из воды. Для этого понадобится Oxygen Loader. Создай его, налей воду в левый бак и смотри, как она превращается в кислород. Повторяй процесс много раз, пока кислорода не станет достаточно."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Oxygen Loader",
+      "recipe": "ad_astra:oxygen_loader",
+      "text": "Затем кислород можно собрать в ведро, скафандр или газовый баллон Gas Tank. Когда кислорода хватит, ты окажешься в шаге от запуска своей первой ракеты!"
+    }
+  ]
+}

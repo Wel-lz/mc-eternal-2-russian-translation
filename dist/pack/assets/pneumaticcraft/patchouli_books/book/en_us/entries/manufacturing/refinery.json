@@ -1,0 +1,52 @@
+{
+  "name": "Refinery",
+  "icon": "pneumaticcraft:refinery",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:oil_bucket",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Refinery/$ — мультиблочный механизм, использующий $(l:base_concepts/heat)тепло/$ для переработки $(l:base_concepts/oil)Oil/$ в различные виды топлива. Он начинает работать при 100°C. Чем выше температура, тем быстрее идёт переработка. Можно получить следующие виды топлива, от самого лёгкого к самому тяжёлому:$(li)$(thing)LPG (Liquefied Petroleum Gas)/$$(li)$(thing)Gasoline/$$(li)$(thing)Kerosene/$$(li)$(thing)Diesel/$"
+    },
+    {
+      "type": "text",
+      "text": "$(thing)Refinery/$ — мультиблочная конструкция: поставь $(item)Refinery Controller/$, затем положи 2-4 $(item)Refinery Outputs/$ сверху или сбоку от Controller. $(p)Разные размеры мультиблока дают разный выход; при 10mB нефти на входе:$(p)$(bold)2 Outputs/$$(li)$(thing)LPG/$ (2mB)$(li)$(thing)Diesel/$ (4mB)$(br)$(bold)3 Outputs/$$(li)$(thing)LPG/$ (2mB)$(li)$(thing)Kerosene/$ (3mB)$(li)$(thing)Diesel/$ (2mB)"
+    },
+    {
+      "type": "text",
+      "text": "$(bold)4 Outputs/$$(li)$(thing)LPG/$ (2mB)$(li)$(thing)Gasoline/$ (3mB)$(li)$(thing)Kerosene/$ (3mB)$(li)$(thing)Diesel/$ (2mB)$(p)Самое лёгкое топливо всегда оказывается в верхнем $(item)Refinery Output/$, самое тяжёлое — в нижнем.  Если добавить ещё $(item)Refinery Outputs/$ к существующей стопке, мультиблок постарается автоматически переместить уже имеющиеся жидкости в правильные блоки, чтобы система продолжала работать."
+    },
+    {
+      "type": "text",
+      "text": "Все получаемые жидкости можно использовать как топливо в $(l:compressors/liquid_compressor)Liquid Compressor/$ (чем легче топливо, тем оно качественнее).$(p)Но есть ещё два очень важных применения:$(li)$(thing)LPG/$ используется для производства жидкого $(l:components/plastic)Plastic/$$(li)$(thing)Diesel/$ используется для производства $(l:components/lubricant)Lubricant/$ для $(l:base_concepts/upgrades#speed)Speed Upgrades/$.$(p)Для обоих процессов нужна $(l:manufacturing/thermopneumatic_processing_plant)Thermopneumatic Processing Plant/$."
+    },
+    {
+      "type": "text",
+      "title": "Поддержка Comparator",
+      "text": "$(item)Refinery/$ работает с $(item)Comparator/$: подключённый Comparator выдаёт сигнал силой 15, когда у $(item)Refinery/$ есть работа, и 0, когда нет. Работа есть, когда есть $(thing)Oil/$ для переработки $(italic)и/$ место в выходных баках для продуктов переработки.$(p)Это можно использовать, например, чтобы автоматически отключать подачу воздуха на $(l:machines/vortex_tube)Vortex Tube/$ и экономить воздух."
+    },
+    {
+      "type": "text",
+      "title": "Советы по настройке",
+      "text": "Поскольку $(item)Refinery/$ — мультиблок со множеством граней, открытых воздуху, он может довольно быстро терять $(l:base_concepts/heat)тепло/$, если плохо изолирован. Поэтому настоятельно рекомендуется закрыть все неиспользуемые грани мультиблока, чтобы повысить эффективность. Подойдут любые блоки, не проводящие тепло, включая полублоки вроде $(item)плит/$ или $(item)люков/$, но особенно рекомендуется $(l:machines/thermal_lagging)Thermal Lagging/$."
+    },
+    {
+      "type": "text",
+      "text": "Для нагрева $(item)Refinery/$ можно использовать $(l:machines/vortex_tube)Vortex Tube/$ или ставить горячие жидкости (Lava...) или блоки (Magma...) рядом с любыми блоками $(item)Refinery/$.  Учти, что такие жидкости и блоки расходуются (их тепло вытягивается), поэтому, возможно, стоит автоматизировать производство и размещение этих ресурсов."
+    },
+    {
+      "type": "link",
+      "flag": "mod:crafttweaker",
+      "title": "CraftTweaker",
+      "text": "У $(item)Refinery/$ есть поддержка $(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$: рецепты можно добавлять и удалять. Подробности смотри по ссылке ниже.",
+      "url": "https://docs.blamejared.com/1.16/en/mods/PneumaticCraft-Repressurized/Refinery",
+      "link_text": "Документация CraftTweaker"
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Refinery",
+      "recipe": "pneumaticcraft:refinery",
+      "recipe2": "pneumaticcraft:refinery_output"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Graverobber's Shovel",
+  "icon": "goety:graverobber_shovel",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Лопата, подходящая могильщикам и грабителям могил: ломая блоки вроде земли, она ломает 2 блока вместо одного, позволяя на ходу раскапывать могилы. Своё название она получила из-за того, что при разрушении блоков вроде земли или песка с шансом 10%% выкапывает останки."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:graverobber_shovel"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Лопату можно чинить на наковальне с помощью $(l:intro/magical_components)Cursed Metal Ingot$()."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:graverobber_shovel": 1
+  }
+}

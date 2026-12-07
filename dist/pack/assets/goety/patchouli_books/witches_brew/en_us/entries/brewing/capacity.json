@@ -1,0 +1,20 @@
+{
+  "name": "Capacity",
+  "icon": "minecraft:nether_wart",
+  "category": "goety:brewing",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Brew может содержать больше эффектов и усилений, чем обычные старые зелья, но для этого ему нужна достаточная ёмкость! Положишь ингредиентов больше, чем ёмкость варева, и получишь горячую кашу! Обычно простое варево вмещает один ингредиент! Но есть способы увеличить ёмкость варева!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Я должна прояснить! Эти ингредиенты нужно класть по порядку, чтобы увеличить ёмкость варева, так что нечего срезать путь и бросать последний ингредиент! И помни, что первым в Cauldron нужно положить $(item)Henbane Flower$(), чтобы начать варку!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Порядок ёмкости$()$(br)$(li)$(item)Henbane Flower$() - +1 $(li)$(item)Nether Wart$() - +2 $(li)$(item)Snap Fungus$() - +2 $(li)$(item)Awakened Emerald$() - +2 $(li)$(item)Concentrated Emerald$() - +2 $(li)$(item)Withered Manuscript$() - +4 $(li)$(item)Ruby of Souls$() - +6"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Radiant Explosives",
+  "icon": "thermal:glowstone_tnt",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "category": "thermal:explosives",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Radiant Explosives при взрыве рассеивают в воздухе мелкие частицы светокамня, создавая облако на 10 с, которое освещает область вокруг. Первичный взрыв наносит урон нежити и поджигает её. Радиус взрыва взрывных блоков — 9 блоков, гранат — 5 блоков.$(br2)$(o)По сути, это блестящие бомбы.$()"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:glowstone_tnt",
+      "B.recipe": "thermal:glowstone_grenade_4"
+    },
+    {
+      "flag": "&mod:thermal_innovation,mod:thermal_locomotion",
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:glowstone_tnt_minecart",
+      "title": "Radiant Explosive Minecart"
+    }
+  ]
+}

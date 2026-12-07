@@ -1,0 +1,18 @@
+{
+  "name": "Abyssal Mine Focus",
+  "icon": "goety_cataclysm:abyssal_mine_focus",
+  "category": "goety:cataclysm/focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хотя эти эфирные фиолетовые мины не оставляют облаков кислоты, они не только многочисленнее, но и накладывают Abyssal Fear на каждую жертву, рядом с которой взорвались."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:focus/abyssal_mine_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:abyssal_mine_focus": 1
+  }
+}

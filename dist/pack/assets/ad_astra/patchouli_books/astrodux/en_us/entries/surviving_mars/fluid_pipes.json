@@ -1,0 +1,29 @@
+{
+  "name": "Fluid Pipes",
+  "icon": "ad_astra:ostrum_fluid_pipe",
+  "sortnum": 4,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Fluid Pipes",
+      "item": "ad_astra:ostrum_fluid_pipe",
+      "text": "Fluid Pipes похожи на кабели, но передают жидкость, а не энергию. Чтобы ими пользоваться, создай несколько Fluid Pipes и Wrench. Затем кликай ПКМ по трубе с Wrench, чтобы переключать режимы трубы: «нет», «обычный», «приём» и «откачка»."
+    },
+    {
+      "type": "patchouli:crafting",
+      "text": "Трубы в режиме «приём» получают жидкость из сети, а трубы в режиме «откачка» закачивают жидкость в сеть.",
+      "recipe": "ad_astra:desh_fluid_pipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:ostrum_fluid_pipe",
+      "recipe2": "ad_astra:wrench"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:fluid_pipe_duct",
+      "text": "Как и у кабелей, у Fluid Pipes есть блок-канал Fluid Duct для безопасной передачи жидкостей в герметичные конструкции и из них."
+    }
+  ]
+}

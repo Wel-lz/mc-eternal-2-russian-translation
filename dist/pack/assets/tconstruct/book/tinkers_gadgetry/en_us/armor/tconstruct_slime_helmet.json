@@ -1,0 +1,18 @@
+{
+  "tool": "tconstruct:slime_helmet",
+  "text": [
+    {
+      "text": "Я обнаружил, что Enderslime можно использовать для имитации эффектов монстров, если взять подходящий фокус, например череп."
+    },
+    {
+      "text": "Черепа, которые я испытал, описаны в следующем разделе книги.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "High Durability",
+    "5 Upgrade Slots",
+    "0 Defense Slots",
+    "1 Ability Slot"
+  ]
+}

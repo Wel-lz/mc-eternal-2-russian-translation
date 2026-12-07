@@ -1,0 +1,34 @@
+{
+  "name": "Snap Fungus",
+  "icon": "goety:snap_warts",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты открыл новый вид грибов, растущий только на Crimson или Warped Stems/Hyphae, — Snap Fungus. Этот гриб — шар, полный токсинов, и невозможно удержаться, чтобы не подбросить его вверх. Попав во что-нибудь, он взрывается, с некоторым шансом оставляя небольшое ядовитое облако. Любопытно, что взрыв не вредит ни бросившему, ни его слугам."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:snap_warts"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:snap_fungus",
+      "text": "Похоже, бросать их можно лишь ограниченным числом за раз. С одной стороны, можно метнуть сразу несколько, с другой — потом несколько секунд метнуть больше нельзя."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:blast_fungus",
+      "text": "Ты также нашёл способ усилить грибы, объединив 4 из них с Ghast Tear. Взрывы таких грибов имеют больший радиус, но больше не оставляют ядовитых облаков."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:berserk_fungus",
+      "text": "Положив Snap Fungi вместе с Lily of the Valley в Brewing Stand, ты создал Berserk Fungus. В отличие от двух других грибов, он бросается как снежки и яйца и даёт попавшему эффекты Strength, Speed и — к несчастью для таких, как ты, — Nausea."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:snap_fungus": 2,
+    "goety:berserk_fungus": 4
+  }
+}

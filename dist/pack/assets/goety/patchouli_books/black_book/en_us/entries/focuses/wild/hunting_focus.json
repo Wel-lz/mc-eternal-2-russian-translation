@@ -1,0 +1,19 @@
+{
+  "name": "Hunting Focus",
+  "icon": "goety:hunting_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:summons/black_wolves)Чёрные волки$() — сверхъестественные, или демонические, псы из фольклора, которых, как говорят, видели по всему Overworld. С этим фокусом ты можешь призывать их на помощь. На вершинах гор ты призовёшь $(l:summons/twilight_goats)сумеречных коз$() — свирепых кузенов обычных коз. Под водой ты призовёшь $(l:summons/snappers)Snappers$() — свирепых существ, похожих на пираний, которые будут грызть твоих врагов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/hunting_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wild_staff)Wild Staff$(), призывается больше волков, а Wild Robe усиливает их: их когти и укусы накладывают на цель проклятие. Если колдовать с $(l:crafts/staff/wind_staff)Wind Staff$(), ты призовёшь Twilight Goats. Если колдовать с $(l:crafts/staff/abyss_staff)Abyss Staff$(), ты призовёшь Snappers... даже на суше. Snappers телепортируются к тебе, только если колдовать сидя под водой."
+    }
+  ]
+}

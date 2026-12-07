@@ -1,0 +1,17 @@
+{
+  "name": "Air Compressor",
+  "icon": "pneumaticcraft:air_compressor",
+  "category": "pneumaticcraft:compressors",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Air Compressor/$ — простой генератор, который производит $(l:base_concepts/pressure)сжатый воздух/$. Он сжигает любое твёрдое топливо, которое принимает ванильная $(item)Furnace/$, и вырабатывает $(ttcolor)$(t:This can be increased by installing Speed Upgrades)базовые/$ 10mL воздуха/тик.$(p)Он $(italic)не/$ принимает $(item)Lava Buckets/$ и вообще любые вёдра с жидким топливом; для этого используй $(l:compressors/liquid_compressor)Liquid Compressor/$."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание $(item)Air Compressor/$",
+      "recipe": "pneumaticcraft:air_compressor"
+    }
+  ]
+}

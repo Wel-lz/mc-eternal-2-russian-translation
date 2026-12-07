@@ -1,0 +1,33 @@
+{
+  "name": "Mini Ghasts",
+  "icon": "goety:mini_ghast_spawn_egg",
+  "category": "goety:summons",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Меньше своих крупных собратьев, эти миниатюрные ghast не умеют извергать гигантские лавовые бомбы, но вместо этого плюются маленькими огненными шарами, как Blaze."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:mini_ghast",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "text": "Эти гигантские, но хрупкие существа парят вокруг призывателя, изрыгая лавовые бомбы, и в отличие от своих природных собратьев, смотрящих прямо перед собой, правильно разворачиваются к целям."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "entity": "goety:ghast_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "recipe": "goety:thrall/summon_ghast_servant_thrall"
+    }
+  ]
+}

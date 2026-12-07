@@ -1,0 +1,25 @@
+{
+  "name": "Ритуал Expert Nether",
+  "icon": "minecraft:nether_bricks",
+  "category": "goety:rituals",
+  "advancement": "minecraft:story/enter_the_nether",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)Находиться в измерении Nether $(li)4 Wither Skeleton Skull $(li)32 Nether Bricks / Red Nether Bricks $(li)8 Nether Wart"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/expert_nether.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wither Skeleton — обугленные останки первоначальных обитателей Крепости, тех, кого Nether Cultist называли «Nephilim», преданных собственными огненными созданиями. Даже в смерти они хранят магическую силу и, возможно, сохранили даже тайные знания для высшей магии. Быть может, Warts, растущие из мук проклятых, тоже хранят знания своих жертв."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Dark Scroll",
+  "icon": "goety:dark_scroll",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/get_totem",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "До тебя доходили шепотки о Высокопоставленном Illager и о том, как он порой взывает к другим Illager или отвечает на их зов, чтобы раздавать команды и советы. Ты думаешь, что у него есть нечто очень мощное, что может усилить твои магические способности."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_scroll",
+      "text": "С помощью Evoker's Totem ты можешь обманом заставить одного из таких Illager откликнуться на твой зов."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "(Рекомендуемое снаряжение: Enchanted Armor)"
+    }
+  ]
+}

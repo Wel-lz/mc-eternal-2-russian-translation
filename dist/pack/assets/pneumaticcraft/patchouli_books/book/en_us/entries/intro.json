@@ -1,0 +1,60 @@
+{
+  "name": "Добавляем креативность",
+  "icon": "create:cogwheel",
+  "category": "pneumaticcraft:compressed_creativity",
+  "advancement": "create:andesite_alloy",
+  "priority": "true",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Ты когда-нибудь думал: $(o)«Эти пневматические машины так круты, вот бы сделать их ещё круче»$()? Не переживай, теперь можно объединить твои установки из PneumaticCraft и Create!"
+    },
+    {
+      "type": "spotlight",
+      "item": "compressedcreativity:rotational_compressor",
+      "text": "$(l:pneumaticcraft:rotational_compressor)Rotational Compressor$() — тип компрессора, который использует вращение из Create для создания давления."
+    },
+    {
+      "type": "spotlight",
+      "item": "create:copper_backtank",
+      "text": "$(l:pneumaticcraft:copper_backtank)Copper Backtank$() получил дополнительные возможности: у него есть пневматические функции и в виде предмета, и в виде блока."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:charging_upgrade",
+      "text": "$(l:base_concepts/upgrades#charging)Charging Upgrade$() получил дополнительную функцию: теперь он снабжает воздухом инструменты Create, например $(item)Extendo Grip$() и $(item)Potato Cannon$()."
+    },
+    {
+      "type": "spotlight",
+      "item": "compressedcreativity:air_blower",
+      "text": "$(l:pneumaticcraft:air_blower)Air Blower$() — механизм, который использует сжатый воздух для создания воздушного потока, подобно $(item)Encased Fan$()."
+    },
+    {
+      "type": "spotlight",
+      "item": "compressedcreativity:industrial_air_blower",
+      "text": "$(l:pneumaticcraft:industrial_air_blower)Industrial Air Blower$() — версия $(item)Air Blower$() с дополнительными возможностями, например более высокой скоростью обработки и возможностью менять тип обработки с помощью разных $(l:pneumaticcraft:industrial_air_blower_meshes)Meshes$()."
+    },
+    {
+      "type": "spotlight",
+      "title": "Сетки",
+      "item": "compressedcreativity:mesh_splashing",
+      "text": "$(l:pneumaticcraft:industrial_air_blower_meshes)Meshes$() дают Industrial Air Blower дополнительные функции"
+    },
+    {
+      "type": "spotlight",
+      "item": "compressedcreativity:compressed_air_engine",
+      "text": "$(l:pneumaticcraft:compressed_air_engine)Compressed Air Engine$() — кинетический двигатель, работающий на сжатом воздухе. Он расходует воздух, даже когда не работает, так что следи, чтобы давления хватало!"
+    },
+    {
+      "type": "spotlight",
+      "item": "compressedcreativity:mechanical_visor_upgrade",
+      "text": "Если установить в $(l:armor/pneumatic_helmet)Pneumatic Helmet$(), $(l:pneumaticcraft:mechanical_visor_upgrade)Mechanical Visor Upgrade$() даёт функции Engineer's Goggles."
+    },
+    {
+      "type": "spotlight",
+      "title": "Plastic Brackets",
+      "item": "compressedcreativity:orange_plastic_bracket",
+      "text": "$(l:pneumaticcraft:brackets)Plastic Bracket$() — новый цветной тип кронштейнов, который поддерживает валы, трубы, шестерни и даже Pressure Tubes!"
+    }
+  ]
+}

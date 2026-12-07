@@ -1,0 +1,18 @@
+{
+  "name": "Grave Gloves",
+  "icon": "goety:grave_glove",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Косы — штука занятная, но ими так медленно орудовать, что это мешает им стать надёжным оружием. Используя останки мёртвых и Necroturgy, ты создал перчатки, позволяющие эффективнее владеть косами и повышающие скорость атаки на 50%%."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:grave_glove"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grave_glove": 1
+  }
+}

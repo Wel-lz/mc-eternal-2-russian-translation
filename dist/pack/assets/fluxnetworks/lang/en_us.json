@@ -1,0 +1,7 @@
+{
+  "tooltip.fluxnetworks.flux_controller": "Включает беспроводную зарядку в вашей флаксовой сети",
+  "tooltip.fluxnetworks.flux_dust": "Получается при сжатии Redstone Dust вместе с Bedrock и Obsidian",
+  "tooltip.fluxnetworks.flux_plug": "Извлекает энергию из соседних тайлов. Добавление энергии в вашу флаксовую сеть",
+  "tooltip.fluxnetworks.flux_point": "Передаёт энергию в соседние тайлы. Удаление энергии из вашей флаксовой сети",
+  "tooltip.fluxnetworks.flux_storage": "Хранит энергию для вашей флаксовой сети"
+}

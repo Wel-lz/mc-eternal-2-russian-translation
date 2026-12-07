@@ -1,0 +1,30 @@
+{
+  "name": "Ravaged",
+  "icon": "goety:savage_tooth",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Тебе открылись тайны создания Ravager. Как ты давно подозревал, Ravager получаются из обычных Villager с помощью магии. Однако превращение происходит не мгновенно. Villager становится так называемым Ravaged и должен съесть большое количество плоти, прежде чем превратится в полноценного Ravager."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_villager_to_ravaged"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ravaged можно кормить, бросая в него Rotten Flesh или натравливая его на любого Villager (а, как ни странно, и на Illager), чтобы он убивал жертву. Неудивительно, что больше всего плоти дают Villager. Когда Ravaged превратится, ему понадобится особое седло, которое не только позволит ездить на нём верхом, но и сделает его сильнее."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:ravaged",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Полностью выросшие Ravager могут входить в $(l:goety:mutations/illager_servants)рейдерский отряд$(), но лидерами быть не могут."
+    }
+  ]
+}

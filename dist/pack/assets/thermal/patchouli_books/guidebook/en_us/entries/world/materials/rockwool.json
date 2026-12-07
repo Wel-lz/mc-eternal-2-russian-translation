@@ -1,0 +1,16 @@
+{
+  "name": "Slag and Rockwool",
+  "icon": "thermal:slag",
+  "read_by_default": true,
+  "category": "thermal:materials",
+  "flag": "mod:thermal_expansion",
+  "pages": [
+    {
+      "type": "thermal:2_item_page",
+      "title": "Slag and Rockwool",
+      "item1": "thermal:slag",
+      "item2": "tag:thermal:rockwool",
+      "text": "Slag — богатое минералами вещество, получаемое переплавкой Gravel в $(l:thermal:technology/machines/smelter)Induction Smelter$(/l). Rockwool — волокнистый материал, создаваемый прядением расплавленных минеральных материалов, например Slag, в печи. Это огнеупорная и чуть более взрывоустойчивая версия обычной Wool."
+    }
+  ]
+}

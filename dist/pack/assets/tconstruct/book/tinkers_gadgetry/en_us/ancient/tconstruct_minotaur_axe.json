@@ -1,0 +1,15 @@
+{
+  "tool": "tconstruct:minotaur_axe",
+  "text": [
+    {
+      "text": "Minotaur Axe — особое оружие, увеличивающее урон при атаке во время бега. Его можно найти в руках мобов Minotaur из лабиринтов."
+    }
+  ],
+  "properties": [
+    "High Damage",
+    "Low Attack Speed",
+    "Bonus charging damage",
+    "3 Upgrade Slots",
+    "1 Ability Slot"
+  ]
+}

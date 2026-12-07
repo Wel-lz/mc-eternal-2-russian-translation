@@ -1,0 +1,22 @@
+{
+  "name": "Illusive Robes",
+  "icon": "goety:illusion_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью Occult Fabrics ты можешь создать комплект Illusive Robes, который делает тебя невосприимчивым к эффекту Blindness и, когда он действует, делает тебя невидимым, из-за чего тебя почти невозможно обнаружить мобам и подобным тебе."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:illusion_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Мантия также усиливает заклинание Mirror: атаки твоих Doppelgangers действительно ранят цели, хотя и несильно."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:illusion_robe_mirror": 1
+  }
+}

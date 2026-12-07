@@ -1,0 +1,25 @@
+{
+  "name": "Heresiarchs",
+  "icon": "goety:malefic_helm",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_heresiarch",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти нечестивые жрецы ведут паству тех, кто поклонялся Great Flame. Их знание тёмного царства даёт им адские способности."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:heresiarch",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:malefic_helm",
+      "text": "После смерти они роняют свой рогатый Bone Helmet, дающий владельцу некоторые преимущества, пока он не сломан. Одно из них — новообращённые Heretic и Maverick будут служить тебе. Другое — Witch, Warlock, Reprobate и другие Cultist становятся нейтральными к владельцу. Шлем также можно чинить костями. Из-за размера его нельзя носить как аксессуар."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:malefic_helm": 2
+  }
+}

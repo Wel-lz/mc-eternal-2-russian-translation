@@ -1,0 +1,28 @@
+{
+  "name": "Ghastly Focus",
+  "icon": "goety:ghastly_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус позволяет призывать миниатюрных Ghasts: они менее разрушительны, но всё равно опасно плюются огнём."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/ghastly_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/nether_staff)Nether Staff$(), за раз призывается больше ghasts."
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "text": "Если сотворять это заклинание в Nether Robes, вместо Mini-Ghasts будут призваны Ghast Servants, правда, в меньшем количестве, даже если колдовать с Nether Staff."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ghastly_focus": 1
+  }
+}

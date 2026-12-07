@@ -1,0 +1,14 @@
+{
+  "tool": "tconstruct:scythe",
+  "text": [
+    {
+      "text": "Scythe — самый широкий друг искателя приключений. Предпочитаешь пробираться сквозь густые джунгли, спускаться в глубокие пещеры, кишащие пауками, или просто собирать урожай? Scythe всегда прикроет тебя, пока ты прорубаешься сквозь заросли. "
+    }
+  ],
+  "properties": [
+    "Advanced harvesting tool",
+    "3x3 AoE harvesting and tilling",
+    "Effective on all types of foliage",
+    "AoE attack capabilities"
+  ]
+}

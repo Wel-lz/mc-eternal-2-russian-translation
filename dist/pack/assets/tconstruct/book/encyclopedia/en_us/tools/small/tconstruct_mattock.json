@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:mattock",
+  "text": [
+    {
+      "text": "Mattock — фермерский инструмент, эффективный против брёвен, земли, гравия и песка. Он также быстрее работает по дереву."
+    },
+    {
+      "text": "Модификаторы Expander заставляют добывать и соседние блоки того же типа, а радиус зависит от числа модификаторов.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+1.5 Attack Damage",
+    "110% Attack Modifier",
+    "0.9 Attack Speed",
+    "110% Mining Multiplier",
+    "125% Durability Multiplier",
+    "Tills dirt"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Приспособления",
+  "description": "Использование и управление Soul Energy.",
+  "icon": "goety_cataclysm:fabricator",
+  "parent": "goety:cataclysm/crafts",
+  "sortnum": 3
+}

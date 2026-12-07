@@ -1,0 +1,18 @@
+{
+  "name": "Item Filter",
+  "icon": "thermal:item_filter_augment",
+  "category": "thermal:augments",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/item_filter_augment",
+      "title": "Item Filter",
+      "text": "Улучшение Item Filter позволяет механизму, устройству или предмету снаряжения выборочно принимать предметы. Фильтр настраивается в отдельном интерфейсе, который открывается ПКМ с Shift по блоку или предмету, в который он установлен, либо через вкладку в интерфейсе блока."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В фильтр можно добавить до 15 предметов, с опциями переключения между белым/чёрным списком и учётом/игнорированием NBT."
+    }
+  ]
+}

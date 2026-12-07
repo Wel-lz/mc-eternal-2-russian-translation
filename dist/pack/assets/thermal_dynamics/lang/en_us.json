@@ -1,0 +1,20 @@
+{
+  "info.thermal.energy_limiter_attachment.0": "Ограничивает количество проходящей через него энергии.",
+  "info.thermal.energy_limiter_attachment.1": "Можно настроить так, чтобы в каждом направлении пропускалось разное количество.",
+  "info.thermal.energy_limiter_attachment.2": "Удерживайте §e§oShift§r и/или §e§oCtrl§r для точной настройки количества.",
+  "info.thermal.fluid_filter_attachment.0": "Положи в слоты предметы с жидкостью, чтобы добавить эту жидкость в список фильтра.",
+  "info.thermal.fluid_filter_attachment.1": "Для точной настройки фильтрации можно использовать доп. опции.",
+  "info.thermal.fluid_filter_attachment.2": "С помощью Redstone Control можно временно отключить фильтрацию.",
+  "info.thermal.fluid_servo_attachment.0": "Положи в слоты предметы с жидкостью, чтобы добавить эту жидкость в список фильтра.",
+  "info.thermal.fluid_servo_attachment.1": "Для точной настройки фильтрации можно использовать доп. опции.",
+  "info.thermal.fluid_servo_attachment.2": "Redstone Control используется для включения извлечения.",
+  "info.thermal.fluid_turbo_servo_attachment.0": "Намного более быстрый Servo с ограниченной фильтрацией.",
+  "info.thermal.fluid_turbo_servo_attachment.1": "Положи в слот фильтра предметы с жидкостью.",
+  "info.thermal.fluid_turbo_servo_attachment.2": "Доп. опции можно использовать для точной настройки фильтрации и объёма извлечения.",
+  "info.thermal.fluid_turbo_servo_attachment.3": "Redstone Control используется для включения извлечения.",
+  "info.thermal.item_buffer.0": "Ограничивает количество и поток предметов.",
+  "info.thermal.item_buffer.1": "Установите нужные предметы и их количество, используя левую сетку.",
+  "info.thermal.item_buffer.2": "Latch I/O разрешает извлечение, только когда все предметы на месте.",
+  "info.thermal.item_buffer.3": "Очень полезен для поддержания определённых соотношений предметов.",
+  "info.thermal.item_buffer.4": "Очень полезен для поддержания определённых соотношений предметов."
+}

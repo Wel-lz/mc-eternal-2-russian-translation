@@ -1,0 +1,17 @@
+{
+  "title": "Композитное литьё",
+  "image": {
+    "file": "tconstruct:book/images/compositecast.png",
+    "width": 177,
+    "height": 50
+  },
+  "text": [
+    {
+      "text": "Композитное литьё позволяет создавать новые материалы, выливая жидкость на предмет или блок на Casting Table или Casting Basin."
+    },
+    {
+      "text": "Примечательные материалы — Slimewood и Nahuatl: их делают, выливая Slime или Molten Obsidian соответственно на деревянные детали инструментов.",
+      "paragraph": true
+    }
+  ]
+}

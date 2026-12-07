@@ -1,0 +1,20 @@
+{
+  "item.archers_paradox.blaze_arrow.desc": "При попадании поджигает цель и ближайшие блоки.",
+  "item.archers_paradox.challenge_arrow.desc": "Не наносит урона, служит для проверки мастерства лучника. Каждый выстрел делает сложнее.",
+  "item.archers_paradox.diamond_arrow.desc": "Повышенный урон, пробивает одну цель.",
+  "item.archers_paradox.displacement_arrow.desc": "Создаёт временную область, которая телепортирует предметы.",
+  "item.archers_paradox.ender_arrow.desc": "Телепортирует стрелка (и цель).",
+  "item.archers_paradox.explosive_arrow.desc": "Создаёт взрыв при попадании.",
+  "item.archers_paradox.frost_arrow.desc": "При попадании охлаждает цель и замораживает ближайшие блоки.",
+  "item.archers_paradox.glowstone_arrow.desc": "Немного оживляет обстановку.",
+  "item.archers_paradox.lightning_arrow.desc": "При попадании обрушивает удар молнии.",
+  "item.archers_paradox.phantasmal_arrow.desc": "Летит прямо, пробивая всё насквозь.",
+  "item.archers_paradox.prismarine_arrow.desc": "Улучшенный полёт под водой.",
+  "item.archers_paradox.quartz_arrow.desc": "Слегка повышенный урон и отбрасывание.",
+  "item.archers_paradox.redstone_arrow.desc": "На короткое время заряжает всё в определённом радиусе.",
+  "item.archers_paradox.shulker_arrow.desc": "Наводится на цель.",
+  "item.archers_paradox.slime_arrow.desc": "Отскакивает несколько раз. Малый урон, сильное отбрасывание.",
+  "item.archers_paradox.spore_arrow.desc": "Распыляет споры грибов.",
+  "item.archers_paradox.training_arrow.desc": "Не наносит урона, служит для тренировки. Каждый выстрел делает сложнее.",
+  "item.archers_paradox.verdant_arrow.desc": "Делает мир чуть более роскошным."
+}

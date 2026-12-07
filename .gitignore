@@ -1,0 +1,32 @@
+# Ссылка на экземпляр игры и резервные копии его файлов: личные данные, в репозиторий не входят
+/instance
+/backup/
+
+# Локальный кэш ресурсов модов и промежуточные данные перевода
+/work/cache.sqlite
+/work/chunks/
+/work/out/
+
+# Архивы для выпуска: публикуются в Releases
+/dist/*.zip
+/dist/release/
+
+# Черновики предыдущего этапа (не используются)
+/.mt/
+/mt.py
+/build_adv.py
+/build_books.py
+/build_quests.py
+/buildparts/
+/dist_codex_mt/
+
+__pycache__/
+*.pyc
+
+# Служебные файлы инструментов и редакторов (журналы сессий, локальные настройки)
+.claude/
+.vscode/
+.idea/
+*.log
+.env
+.env.*

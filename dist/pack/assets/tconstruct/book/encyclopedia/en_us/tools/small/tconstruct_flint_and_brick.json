@@ -1,0 +1,19 @@
+{
+  "tool": "tconstruct:flint_and_brick",
+  "text": [
+    {
+      "text": "Flint and Brick — ручной инструмент, который сразу идёт с модификатором Firestarter."
+    },
+    {
+      "text": "Expanded увеличивает радиус огня, а Fireprimer увеличивает его ещё сильнее.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+0 Attack Damage",
+    "1.0 Attack Speed",
+    "100 Durability",
+    "Fiery 1",
+    "Firestarting"
+  ]
+}

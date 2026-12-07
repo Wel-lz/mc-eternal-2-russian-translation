@@ -1,0 +1,18 @@
+{
+  "name": "Earth Charge",
+  "icon": "thermal:earth_charge",
+  "category": "thermal:charges",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Earth Charge мгновенно разрушает земляные блоки: землю, траву, камень и т. п. Его также можно использовать в крафте, чтобы превращать некоторые вещи в пыль и разбирать некоторые блоки-хранилища, например блок кварца на четыре кварца. Если выстрелить им из раздатчика, он полетит по прямой и наложит на попавших мобов эффект $(l:thermal:world/mobs/basalz)Sundered$(/l) и сильно отбросит их."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:earth_charge_3",
+      "title": "Earth Charge",
+      "text": "$(o)Говорят, когда-то они были достаточно мощными, чтобы разрушать бедрок.$()"
+    }
+  ]
+}

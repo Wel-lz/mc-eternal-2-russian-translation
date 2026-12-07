@@ -1,0 +1,44 @@
+{
+  "name": "Cursed Infusion",
+  "icon": "goety:cursed_infuser",
+  "category": "goety:intro",
+  "sortnum": 4,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Создавать предметы с помощью Totem — это хорошо, но некоторые вещи требуют уйму ресурсов, и ты задумался: нельзя ли получать их дешевле? В ходе исследований ты выяснил, что из Lapis Lazulis можно сделать нечто вроде сифона — способ притягивать к нему некую магическую энергию."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "После опытов и исследований тебе пришла идея устройства, названного 'Cursed Infuser'. Оно будет вытягивать магические энергии снизу и насыщать ими предметы, помещённые на него. Некоторые объекты хранят магическую энергию, но есть один, у которого её, похоже, бесконечно много. Spawners."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:cursed_infuser",
+      "text": "Если поставить Cursed Infuser на Spawner, он начнёт вытягивать энергию Spawner и насыщать ею некоторые предметы. Ты понятия не имеешь, что питает эти чудовищные механизмы, но, возможно, infuser подкинет кое-какие подсказки."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "C": "goety:cursed_infuser",
+          "S": "minecraft:spawner"
+        },
+        "symmetrical": true
+      },
+      "enable_visualize": false
+    }
+  ]
+}

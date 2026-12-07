@@ -1,0 +1,18 @@
+{
+  "name": "Soul Shield Amulet",
+  "icon": "goety:star_amulet",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Soul Shield Amulet имитирует щит Wither, когда тот ослабел. Если у владельца здоровье не больше половины максимального, стрелы будут отскакивать от него. Если же кто-то способен летать, как в Creative, не находясь в нём, при поднятом щите он окажется прикован к земле."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:star_amulet"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:star_amulet": 1
+  }
+}

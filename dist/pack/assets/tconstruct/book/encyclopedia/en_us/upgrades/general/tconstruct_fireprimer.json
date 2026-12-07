@@ -1,0 +1,13 @@
+{
+  "modifier_id": "tconstruct:fireprimer",
+  "text": [
+    {
+      "text": "Увеличивает область действия Flint and Brick на 1. Равносильно 1 уровню Expanded, но занимает только слот улучшения."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Максимум 1 уровень",
+    "Требуется 1 слот улучшения"
+  ]
+}

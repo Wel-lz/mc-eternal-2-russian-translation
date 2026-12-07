@@ -1,0 +1,12 @@
+{
+  "name": "Vessel Detector",
+  "icon": "littlelogistics:vessel_detector",
+  "category": "littlelogistics:blocks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:vessel_detector",
+      "text": "Выдаёт redstone-сигнал, когда судно находится в пределах 3 блоков в заданном направлении. Нужна прямая линия воды."
+    }
+  ]
+}

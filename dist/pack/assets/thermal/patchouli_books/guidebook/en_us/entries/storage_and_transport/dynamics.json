@@ -1,0 +1,39 @@
+{
+  "name": "Где Itemducts?",
+  "icon": "thermal:iron_gear",
+  "read_by_default": true,
+  "category": "thermal:storage_and_transport",
+  "flag": "mod:thermal_expansion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dynamics пока в разработке. Сейчас в нём есть Fluxducts и Fluiducts, которых более чем достаточно для транспортировки энергии и жидкостей. На следующих страницах описаны другие рекомендуемые моды с трубами для транспортировки предметов."
+    },
+    {
+      "type": "patchouli:link",
+      "title": "XNet",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/xnet",
+      "link_text": "Ссылка на CurseForge",
+      "text": "XNet — мощный мод, который может переносить предметы, жидкости, RF и многое другое по одному кабелю. Каждой сети нужен контроллер, через который сеть настраивается: входы, выходы, фильтрация, размер стопки и т. д. на нескольких каналах. Придётся немного разобраться, но степень контроля почти не имеет равных."
+    },
+    {
+      "type": "patchouli:link",
+      "title": "Refined Pipes",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/refined-pipes",
+      "link_text": "Ссылка на CurseForge",
+      "text": "Для ощущений, больше напоминающих Dynamics из 1.12, попробуй Refined Pipes. Трубы и экстракторы бывают разных уровней с разной скоростью. Для тех, кто уже знаком с динамикой 1.12, этот мод будет как дом родной."
+    },
+    {
+      "type": "patchouli:link",
+      "title": "Integrated Tunnels",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/integrated-tunnels",
+      "link_text": "Ссылка на CurseForge",
+      "text": "Integrated Dynamics — крайне мощный мод, способный оценивать множество характеристик мобов, инвентарей и т. д. Tunnels — дополнение, позволяющее сетям также импортировать и экспортировать предметы из инвентарей. Вместе они обеспечивают предельную точность, фильтрацию и контроль. Но учти: этот мод освоить сложнее остальных."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Контентные моды с трубами",
+      "text": "Следующие моды предлагают разные варианты транспортировки, но также добавляют много другого отличного контента, который может тебя заинтересовать. Если тебе нужен мод, который $(o)только$() добавляет способы передачи предметов/жидкостей/энергии, обратись к предыдущим страницам.$(li)$(l:https://www.curseforge.com/minecraft/mc-mods/create)Create$()$(li)$(l:https://www.curseforge.com/minecraft/mc-mods/immersive-engineering)Immersive Engineering$()$(li)$(l:https://www.curseforge.com/minecraft/mc-mods/rats)забавный мод про крыс$()"
+    }
+  ]
+}

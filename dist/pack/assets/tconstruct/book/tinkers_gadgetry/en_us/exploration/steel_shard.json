@@ -1,0 +1,10 @@
+{
+  "title": "Steel Shards",
+  "item": "tconstruct:steel_shard",
+  "text": [
+    {
+      "text": "Steel Shards выпадают из редких Skyslime со стальным ядром. Их также иногда можно найти в Skyslime Geode или Earthslime Geode, но они не вырастают заново. Помимо формы осколков, сталь можно получить как побочный продукт Iron Ore, но так не получится восстановить Steel Shards для наконечников стрел.",
+      "paragraph": true
+    }
+  ]
+}

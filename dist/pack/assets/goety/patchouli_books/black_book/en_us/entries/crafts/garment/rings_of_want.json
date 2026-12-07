@@ -1,0 +1,22 @@
+{
+  "name": "Ring of Want",
+  "icon": "goety:ring_of_want",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ring of Want позволяет существам выдавать больше добычи, когда их убивают твои заклинания или призванные тобой существа. Чтобы кольцо работало, его нужно зачаровать: оно принимает зачарование Wanting, которое действует подобно Looting."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ring_of_want"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если носить Ring of Want с Wanting III или выше, твои Fangs с шансом 25%% (100%%, если это игрок) выбивают голову или череп существа."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ring_of_want": 1
+  }
+}

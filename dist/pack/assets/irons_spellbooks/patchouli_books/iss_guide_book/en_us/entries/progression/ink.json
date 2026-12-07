@@ -1,0 +1,38 @@
+{
+  "name": "Чернила",
+  "icon": "irons_spellbooks:epic_ink",
+  "category": "irons_spellbooks:root",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:common_ink",
+      "text": "Самые распространённые из чернил (отсюда и название), Common Ink, позволяют создавать заклинания самого низкого уровня. Если низший уровень заклинания выше обычного, Common Ink для него не подойдёт. То же верно и для всех остальных чернил."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:uncommon_ink",
+      "text": "Uncommon Ink встречается реже, чем Common Ink, и позволяет создавать чуть более мощные заклинания."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:rare_ink",
+      "text": "Rare Ink можно регулярно находить в магических сундуках с сокровищами или получать с убитых мобов-заклинателей."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:epic_ink",
+      "text": "Лучшее место для Epic Ink и всех остальных чернил высокой редкости — магические сокровища или убийство мобов-заклинателей."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:legendary_ink",
+      "text": "Самые редкие чернила, Legendary Ink, позволяют создавать самые мощные заклинания. Помни: у некоторых заклинаний несколько легендарных уровней, и чтобы получить их, нужен Arcane Anvil."
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

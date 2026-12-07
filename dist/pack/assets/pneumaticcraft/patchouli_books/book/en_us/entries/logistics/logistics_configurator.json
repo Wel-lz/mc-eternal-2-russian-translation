@@ -1,0 +1,22 @@
+{
+  "name": "Logistics Configurator",
+  "icon": "pneumaticcraft:logistics_configurator",
+  "category": "pneumaticcraft:logistics",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Основное назначение $(item)Logistics Configurator/$ — помогать в настройке $(l:logistics/overview)Logistics System/$.$(p)Нажав $(thing)ПКМ/$ им по любой $(l:logistics/frames)Logistic Frame/$, можно настроить различные фильтры.$(p)$(thing)Присесть + ПКМ/$ убирает рамку с инвентаря, к которому она прикреплена."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:logistics_configurator",
+      "text": "$(item)Logistics Configurator/$ также можно использовать, чтобы убирать (нажав $(thing)присесть + ПКМ/$) другие прикрепляемые устройства, такие как $(l:semiblocks/transfer_gadget)Transfer Gadget/$ и $(l:semiblocks/crop_support)Crop Support/$."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Logistics Configurator",
+      "recipe": "pneumaticcraft:logistics_configurator"
+    }
+  ]
+}

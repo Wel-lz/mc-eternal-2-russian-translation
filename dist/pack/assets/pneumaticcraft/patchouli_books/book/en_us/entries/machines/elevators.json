@@ -1,0 +1,58 @@
+{
+  "name": "Elevators",
+  "icon": "pneumaticcraft:elevator_base",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:plastic",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Elevator/$ — механизм для вертикальной перевозки любых сущностей: предметов, мобов, животных или игроков.$(p)Внизу нужно поставить $(item)Elevator Base/$. Можно поставить несколько баз друг на друга.$(p)Поверх них ставятся $(item)Elevator Frames/$, служащие опорой для лифта."
+    },
+    {
+      "type": "text",
+      "text": "Высота, на которую может выдвинуться $(thing)Elevator/$, зависит и от числа $(item)Elevator Bases/$, и от числа $(item)Elevator Frames/$. Максимальная высота $(thing)Elevator/$ — меньшее из значений:$(li)1 x число $(item)Elevator Frames/$, поставленных друг на друга, или$(li)$(ttcolor)$(t:You can change this multiplier in mod config - see 'I:elevatorBaseBlocksPerBase')6 x/$ число $(item)Elevator Bases/$, поставленных друг на друга"
+    },
+    {
+      "type": "text",
+      "text": "$(thing)Elevator/$ может работать в одном из двух режимов:$(li)$(bold)Redstone/$: $(#f00)сигнал красного камня/$, поданный на любую $(item)Elevator Base/$, задаёт высоту лифта пропорционально силе сигнала (нет сигнала = 0% выдвижения, полный сигнал = 100%).$(li)$(bold)Elevator Caller/$: $(l:machines/elevators#caller)Elevator Caller/$ позволяет управлять лифтом более гибко."
+    },
+    {
+      "type": "text",
+      "title": "Мультиблочные Elevators",
+      "text": "Можно создавать более крупные $(thing)Elevators/$, ставя несколько $(item)Elevator Bases/$ рядом по горизонтали. Когда верхняя $(item)Elevator Base/$ каждого соединённого $(thing)Elevator/$ находится на одной высоте, $(thing)Elevators/$ делят этажи (заданные $(l:machines/elevators#caller)Elevator Callers/$) и вход красного камня и тем самым действуют как единый мультиблок."
+    },
+    {
+      "type": "text",
+      "title": "Экономия воздуха",
+      "text": "В $(item)Elevator Base/$ можно вставить до четырёх $(l:base_concepts/upgrades#charging)Charging Upgrades/$, которые позволяют возвращать израсходованный воздух при спуске лифта (обычно спуск не тратит воздух, но и не восстанавливает его).$(p)Платой за это становится более медленный спуск: с 4 улучшениями возвращается 60% воздуха, затраченного на подъём на такую же высоту, но спуск замедляется на 40%."
+    },
+    {
+      "type": "text",
+      "anchor": "caller",
+      "title": "Elevator Caller",
+      "text": "$(item)Elevator Callers/$, поставленные рядом с $(item)Elevator Frames/$, управляют высотой $(thing)Elevator/$. Когда ты ставишь $(item)Elevator Frame/$, он подсчитывает, сколько есть $(thing)этажей/$, заданных другими $(item)Elevator Callers/$.$(p)$(thing)Этажам/$ можно давать названия в интерфейсе $(item)Elevator Base/$; названия этажей отображаются кнопками на каждом $(item)Elevator Caller/$. Нажав на кнопку, можно вызвать $(thing)Elevator/$ на этот этаж."
+    },
+    {
+      "type": "text",
+      "title": "Elevator Caller (продолж.)",
+      "text": "Кроме того, $(item)Elevator Caller/$ излучает $(#f00)сигнал красного камня/$, когда $(thing)Elevator/$ находится на его этаже, а если подать на Caller $(#f00)импульс красного камня/$, он вызовет $(thing)Elevator/$ на свой этаж.$(p)Наконец, $(item)Elevator Caller/$ можно замаскировать под другие блоки с помощью инструмента $(l:tools/camo_applicator)Camouflage Applicator/$."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/elevator.png"
+      ],
+      "border": "true",
+      "text": "$(italic)Elevator 3x3 с двумя видимыми Elevator Callers/$"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:elevator_base_1",
+      "recipe2": "pneumaticcraft:elevator_frame"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:elevator_caller"
+    }
+  ]
+}

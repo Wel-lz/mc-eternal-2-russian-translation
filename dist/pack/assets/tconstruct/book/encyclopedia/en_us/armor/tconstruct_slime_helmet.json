@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:slime_helmet",
+  "text": [
+    {
+      "text": "Slimeskull — шлем, копирующий способности монстров. Создаётся, если вылить Enderslime на голову моба, а эффекты определяются типом головы."
+    },
+    {
+      "text": "Подробнее о вариантах — в разделе книги о Slimeskull.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+362 Bonus Durability",
+    "5 Upgrade Slots",
+    "0 Defense Slots",
+    "1 Ability Slot",
+    "1 Skull Trait",
+    "Mob Disguise"
+  ]
+}

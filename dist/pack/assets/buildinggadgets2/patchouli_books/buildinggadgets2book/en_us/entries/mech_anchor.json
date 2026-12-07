@@ -1,0 +1,21 @@
+{
+  "name": "Anchor",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/anchor.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Anchor позволяет «зафиксировать» блок, на который ты смотришь, чтобы можно было свободно двигаться и осматриваться. Для этого есть горячая клавиша, а ещё функцию можно включить в меню настроек. $(br2)Пока постройка закреплена, можно в любой момент кликнуть ПКМ, чтобы построить её.$(br2)Примечание: изменение дальности может не вступить в силу, пока ты не уберёшь и не поставишь якорь заново."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Anchor",
+      "images": [
+        "buildinggadgets2:textures/book/images/anchor1.png"
+      ],
+      "border": true,
+      "text": "Закрепи свой предпросмотр!"
+    }
+  ]
+}

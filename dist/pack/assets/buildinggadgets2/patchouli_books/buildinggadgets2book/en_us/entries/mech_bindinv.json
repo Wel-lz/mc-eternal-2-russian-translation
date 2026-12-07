@@ -1,0 +1,34 @@
+{
+  "name": "Bind Inventory",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/bind_inventory.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Привязка к инвентарю позволяет взаимодействовать с ним: доставать и класть предметы.  Сначала включи режим «bind inventory» в меню настроек гаджета. Затем кликни Shift + ПКМ по сундуку или другому инвентарю. $(br2)Синяя рамка вокруг инвентаря означает успех. Чтобы отвязаться, кликни Shift + ПКМ по блоку без инвентаря (например, траве)."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Bind Inventory",
+      "images": [
+        "buildinggadgets2:textures/book/images/bindinv.png"
+      ],
+      "border": true,
+      "text": "Привязка к сундуку!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Также можно привязаться к системе Applied Energistics 2, подключившись к её беспроводной точке доступа.  $(br2)У гаджета будет неограниченная дальность, так что об улучшениях дальности можно не беспокоиться!"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Bind Inventory",
+      "images": [
+        "buildinggadgets2:textures/book/images/bindinv_ae.png"
+      ],
+      "border": true,
+      "text": "Привязка к AE2!"
+    }
+  ]
+}

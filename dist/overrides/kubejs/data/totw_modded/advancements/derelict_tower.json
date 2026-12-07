@@ -1,0 +1,37 @@
+{
+  "parent": "totw_modded:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:cracked_deepslate_bricks"
+    },
+    "title": {
+      "translate": "mce2_adv.totw_modded.derelict_tower.title",
+      "fallback": "I found it like this..."
+    },
+    "description": {
+      "translate": "mce2_adv.totw_modded.derelict_tower.description",
+      "fallback": "Find a Ancient Tower"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "derelict": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "totw_modded:derelict"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "derelict"
+    ]
+  ]
+}

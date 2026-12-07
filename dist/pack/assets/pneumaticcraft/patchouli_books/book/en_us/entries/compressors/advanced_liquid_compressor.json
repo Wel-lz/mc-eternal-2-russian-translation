@@ -1,0 +1,17 @@
+{
+  "name": "Advanced Liquid Compressor",
+  "icon": "pneumaticcraft:advanced_liquid_compressor",
+  "category": "pneumaticcraft:compressors",
+  "advancement": "pneumaticcraft:advanced_pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Advanced Liquid Compressor/$ — версия $(l:compressors/liquid_compressor)Liquid Compressor/$ $(l:base_concepts/pressure_tiers)уровня 2/$ с максимальным безопасным давлением 20 bar. Он вырабатывает базовые 50mL воздуха/тик и может быть улучшен с помощью $(l:base_concepts/upgrades#speed)Speed Upgrades/$.$(p)Однако этот генератор нужно $(l:base_concepts/heat)охлаждать/$, так как с ростом температуры его эффективность падает вплоть до того, что воздух перестаёт вырабатываться совсем."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание $(item)Advanced Liquid Compressor/$",
+      "recipe": "pneumaticcraft:advanced_liquid_compressor"
+    }
+  ]
+}

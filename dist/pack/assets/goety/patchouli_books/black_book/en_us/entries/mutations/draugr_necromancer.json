@@ -1,0 +1,33 @@
+{
+  "name": "Draugr Necromancer",
+  "icon": "cataclysm:black_steel_ingot",
+  "category": "goety:cataclysm/mutations",
+  "advancement": "goety:goety/unlock_necromancer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты нашёл способ создавать Draugr Necromancers, стреляющих стрелами из призрачной энергии и призывающих Draugrs на службу. Ритуал совершается не над Skeletons, а над Draugrs."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:convert_draugr_to_draugr_necromancer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Их можно научить призывать также Elite Draugrs и Royal Draugrs, нажав по ним ПКМ с соответствующими фокусами. Других типов слуг-нежити они призывать не могут. Если нажать по ним ПКМ пустой рукой, Necromancer призовёт для тебя Undead Servants. Лечатся они так же, как обычные Draugr Servants."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:draugr_necromancer_servant",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_cataclysm:soul_jar_draugr",
+      "text": "Если Draugr Necromancer погибнет, а у тебя есть $(l:crafts/empty_soul_jar)Empty Soul Jar$(), его душа наполнит её; если нажать ею ПКМ по Draugr, он оживёт, используя этого Draugr как новое тело."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:soul_jar_draugr": 4
+  }
+}

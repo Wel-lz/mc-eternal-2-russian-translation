@@ -1,0 +1,19 @@
+{
+  "name": "Fanged Dagger",
+  "icon": "goety:fanged_dagger",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fanged Dagger может казаться не слишком впечатляющим, но у него высокая скорость атаки по сравнению с мечами, и он отравляет цели. Когда существо убито, владелец получает больше Soul Energy, чем раньше."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:fanged_dagger"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Кинжал можно чинить на наковальне с помощью $(l:intro/magical_components)Cursed Metal Ingot$(). Добавлено по предложению pantman687"
+    }
+  ]
+}

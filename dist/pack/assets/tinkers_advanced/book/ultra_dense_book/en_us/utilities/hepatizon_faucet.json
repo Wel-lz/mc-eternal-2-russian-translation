@@ -1,0 +1,13 @@
+{
+  "title": "Hepatizon Faucet",
+  "text": [
+    {
+      "text": "Кран с предельной скоростью (но кому это нужно?)."
+    },
+    {
+      "text": "Создаётся отливкой 1 слитка Molten Hepatizon на Rose Gold Faucet.",
+      "paragraph": true
+    }
+  ],
+  "item": "tinkers_advanced:hepatizon_faucet"
+}

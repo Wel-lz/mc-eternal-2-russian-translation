@@ -1,0 +1,22 @@
+{
+  "name": "Guardian Focus",
+  "icon": "goety:guardian_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Каким-то образом тебе удалось создать заклинание, призывающее стражей монументов и подчиняющее их твоей воле."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/guardian_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/abyss_staff)Abyss Staff$(), будут призваны сразу два стража."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:guardian_focus": 1
+  }
+}

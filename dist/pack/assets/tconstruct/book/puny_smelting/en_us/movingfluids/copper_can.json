@@ -1,0 +1,16 @@
+{
+  "title": "Copper Cans",
+  "text": [
+    {
+      "text": "Copper Can (и вёдра!) можно использовать, чтобы переносить жидкости вручную."
+    },
+    {
+      "text": "Copper Can вмещает жидкость на 1 слиток.",
+      "paragraph": true
+    },
+    {
+      "text": "Copper Can складываются в стопки до 16.",
+      "paragraph": true
+    }
+  ]
+}

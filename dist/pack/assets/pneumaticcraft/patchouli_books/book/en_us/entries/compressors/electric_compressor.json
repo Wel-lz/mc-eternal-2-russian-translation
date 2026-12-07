@@ -1,0 +1,26 @@
+{
+  "name": "Electric Compressor",
+  "icon": "pneumaticcraft:electric_compressor",
+  "category": "pneumaticcraft:compressors",
+  "advancement": "pneumaticcraft:advanced_pressure_tube",
+  "flag": "pneumaticcraft:electricCompressorEnabled",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Electric Compressor/$ может вырабатывать сжатый воздух из $(thing)EU IndustrialCraft 2/$. По умолчанию его эффективность — 40%, но её можно $(ttcolor)$(t:See 'I:electricCompressorEfficiency')изменить в конфиге/$.$(p)Он ведёт себя как механизм IC2 уровня 1, поэтому взорвётся, если получит >32 EU/t. Однако можно добавить IC2 $(item)Transformer Upgrades/$, чтобы допустить более высокое напряжение, как в обычных механизмах IC2."
+    },
+    {
+      "type": "text",
+      "text": "Выход энергии в mL/тик равен:$(p)  $(formula)input rate / E * 400/$$(p)где $(formula)E/$ — эффективность.$(p)Например, при стандартной эффективности 40% и входе 32EU/тик выработка сжатого воздуха равна $(formula)32 / 40 * 400 = 320mL/tick./$"
+    },
+    {
+      "type": "text",
+      "text": "На эффективность влияет и $(l:base_concepts/heat)тепло/$ механизма. Механизм нужно охлаждать, так как с ростом температуры эффективность падает вплоть до того, что воздух перестаёт вырабатываться совсем."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание $(item)Electric Compressor/$",
+      "recipe": "pneumaticcraft:electric_compressor"
+    }
+  ]
+}

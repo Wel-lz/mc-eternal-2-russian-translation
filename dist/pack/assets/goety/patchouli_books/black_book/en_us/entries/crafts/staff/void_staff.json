@@ -1,0 +1,18 @@
+{
+  "name": "Void Staff",
+  "icon": "goety:void_staff",
+  "category": "goety:crafts/staff",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Пока Void и Энд кружатся вокруг этого потустороннего посоха, твои заклинания Void становятся ещё могущественнее."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:void_staff"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:void_staff": 1
+  }
+}

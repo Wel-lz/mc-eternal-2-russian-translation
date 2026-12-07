@@ -1,0 +1,13 @@
+{
+  "title": "Earthslime Islands",
+  "image": {
+    "file": "tconstruct:book/images/islands/earthslime.png",
+    "width": 180,
+    "height": 84
+  },
+  "text": [
+    {
+      "text": "Earthslime Islands иногда встречаются в океанах The Overworld и выглядят не такими чужеродными, как их родственники Skyslime. Это не единственный способ найти обычную зелёную слизь, но трава заставляет её появляться гораздо чаще."
+    }
+  ]
+}

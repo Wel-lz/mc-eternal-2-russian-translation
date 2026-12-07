@@ -1,0 +1,24 @@
+{
+  "name": "Получение Steel",
+  "icon": "ad_astra:etrionic_blast_furnace",
+  "sortnum": 2,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Etrionic Blast Furnace",
+      "item": "ad_astra:etrionic_blast_furnace",
+      "text": "Etrionic Blast Furnace — улучшенная версия плавильной печи. У неё два режима: плавка и сплавление. Плавка работает как в обычной плавильной печи, но с 4 слотами, то есть в 4 раза эффективнее. Сплавление объединяет материалы в сплав."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:etrionic_blast_furnace"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Steel",
+      "item": "ad_astra:steel_ingot",
+      "text": "Steel получают в Etrionic Blast Furnace, объединяя железо и уголь. На каждую пару железа и угля выходит 1 Steel Ingot. Steel необходим для большинства рецептов и является основным материалом твоей первой ракеты."
+    }
+  ]
+}

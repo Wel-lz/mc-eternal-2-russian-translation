@@ -1,0 +1,22 @@
+{
+  "name": "Biomine Focus",
+  "icon": "goety:biomine_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус позволяет призывать биомины — яйцеподобные структуры, которые взрываются ядовитым газом, когда их лопают или когда рядом оказывается неальянсное существо."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/biomine_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/abyss_staff)Abyss Staff$(), будет призвано больше биомин."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:biomine_focus": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "modifier_id": "tconstruct:redirected",
+  "text": [
+    {
+      "text": "Повышает уровень одной из особенностей снаряда, как правило первой детали Arrow Head."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Максимум 1 уровень",
+    "Slotless"
+  ]
+}

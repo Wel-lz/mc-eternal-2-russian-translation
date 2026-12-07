@@ -1,0 +1,13 @@
+{
+  "title": "Enderslime Islands",
+  "image": {
+    "file": "tconstruct:book/images/islands/enderslime.png",
+    "width": 180,
+    "height": 87
+  },
+  "text": [
+    {
+      "text": "Enderslime Islands можно найти на внешних островах Энда (The End): это место размножения Enderslime. Я полагаю, когда-то они были такими же, как Skyslime, пока их путешествия не привели в Энд. Иногда на них находят металл, привезённый из странствий."
+    }
+  ]
+}

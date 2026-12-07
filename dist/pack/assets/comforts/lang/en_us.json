@@ -1,0 +1,5 @@
+{
+  "item.comforts.hammock.placement.tooltip": "Для установки требуется %s.",
+  "item.comforts.rope_and_nail.placement.tooltip": "Используется для установки гамаков.",
+  "item.comforts.sleeping_bag.auto_use.tooltip": "Автоматически пытается уснуть.\nЧтобы поставить, используй в приседе."
+}

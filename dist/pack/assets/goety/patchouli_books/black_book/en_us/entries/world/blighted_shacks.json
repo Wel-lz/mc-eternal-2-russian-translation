@@ -1,0 +1,23 @@
+{
+  "name": "Blighted Shacks",
+  "icon": "goety:rotten_log",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "До твоих ушей дошли слухи о старых гниющих лачугах. Говорят, в этих ветхих логовах живут древние могущественные ведьмы, изучающие и варящие всевозможную тёмную магию. Но когда ты находишь такие лачуги, там нет никакой древней ведьмы, лишь странный предмет Crystal Ball... интересно, что будет, если им воспользоваться..."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/blighted_shack.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/blighted_shack"
+    }
+  ]
+}

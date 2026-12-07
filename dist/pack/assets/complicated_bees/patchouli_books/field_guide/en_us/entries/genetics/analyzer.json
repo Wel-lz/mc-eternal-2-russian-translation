@@ -1,0 +1,28 @@
+{
+  "name": "The Analyzer",
+  "icon": "complicated_bees:analyzer",
+  "category": "complicated_bees:genetics",
+  "advancement": "complicated_bees:apiary",
+  "turnin": "complicated_bees:analyzer",
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Analyzer позволяет подробно изучить гены пчелы, а также увидеть её неактивные гены; больше никаких $(l:complicated_bees:genetics/dominant)коварных рецессивных признаков$(), портящих твоё идеальное скрещивание!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:analyzer",
+      "title": "The Erudite Analyzer",
+      "text": "Возьми его в руку и используй, чтобы открыть интерфейс анализатора."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы проанализировать пчелу, помести её в слот пчелы, а капли мёда — в другой слот, чтобы успокоить её. После этого перед тобой раскроется весь геном пчелы. Ты увидишь её активные и неактивные гены, доминантность или рецессивность каждого гена, особый забавный текст и многое другое!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Используй эти сведения и $(l:complicated_bees:genetics/genetics)решётки Пеннета$(), чтобы направлять скрещивание и вывести совершенную пчелу!"
+    }
+  ]
+}

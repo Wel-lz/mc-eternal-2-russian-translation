@@ -1,0 +1,27 @@
+{
+  "name": "Dark Wand",
+  "icon": "goety:dark_wand",
+  "category": "goety:intro",
+  "sortnum": 6,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Похоже, магические существа вроде Evokers творят заклинания пением и взмахами. Они, видимо, знают заклинания наизусть благодаря долгим занятиям и ритуалам. К счастью, ты нашёл способ творить заклинания без долгой учёбы — с помощью жезла."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_wand",
+      "text": "С помощью недавно открытых Magic Fabrics ты можешь использовать Soul Energy для сотворения заклинаний."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Однако для сотворения заклинания жезлу нужен $(l:focuses)Focus$(). Когда Focus вставлен в жезл, остаётся лишь сосредоточиться на заклинании и иметь достаточно Soul Energy. Чтобы вставить Focus в Wand, нажми клавишу Open Wand Focus Slot (по умолчанию: Z), держа Wand, и добавь фокус через инвентарь. Если фокусов слишком много, может понадобиться создать $(l:crafts/garment/focus_bag)Focus Bag$(). Чтобы начать создавать фокусы, сначала нужно сделать Empty Focus."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:empty_focus_craft",
+      "recipe2": "goety:empty_focus_craft2"
+    }
+  ]
+}

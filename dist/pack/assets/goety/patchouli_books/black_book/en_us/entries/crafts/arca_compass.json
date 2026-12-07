@@ -1,0 +1,20 @@
+{
+  "name": "Arca Compass",
+  "icon": "goety:arca_compass",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/craft_arca",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Сражаться с врагом, владеющим собственной Arca, может быть настоящим мучением: на её поиски уходит много времени и догадок. К счастью, ты придумал, как находить Arca врага с помощью особого компаса."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:arca_compass"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если убить врага, держа компас в любой руке, компас привяжется к игроку. Если игрок перемещает, ставит или привязывает Arca, компас автоматически указывает на её местоположение."
+    }
+  ]
+}

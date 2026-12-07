@@ -1,0 +1,17 @@
+{
+  "tool": "tconstruct:travelers_leggings",
+  "text": [
+    {
+      "text": "Traveler's Pants — сбалансированные поножи со средней защитой и средним числом слотов улучшений и защиты."
+    }
+  ],
+  "properties": [
+    "75% Durability Modifier",
+    "75% Plating Stats",
+    "2 Upgrade Slots",
+    "2 Defense Slots",
+    "1 Ability Slot",
+    "2 Material Traits",
+    "Insulated"
+  ]
+}

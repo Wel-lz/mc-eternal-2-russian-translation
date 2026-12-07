@@ -1,0 +1,16 @@
+{
+  "item.itemfilters.always_false.description": "Не соответствовать предметам",
+  "item.itemfilters.always_true.description": "Соответствовать всем предметам",
+  "item.itemfilters.and.description": "Соответствовать всем фильтрам",
+  "item.itemfilters.block.description": "Проверяет, является ли предмет блоком",
+  "item.itemfilters.custom.description": "Чтобы работал, нужен мод или скрипт, обычно KubeJS",
+  "item.itemfilters.damage.description": "Проверяет урон предмета",
+  "item.itemfilters.id_regex.description": "Проверяет ID предмета с помощью регулярных выражений",
+  "item.itemfilters.max_count.description": "Проверяет максимальное количество предметов",
+  "item.itemfilters.mod.description": "Используйте ID моба",
+  "item.itemfilters.or.description": "Соответствовать одному из фильтров",
+  "item.itemfilters.strong_nbt.description": "Соответствовать, если все NBT равны",
+  "item.itemfilters.tag.description": "Названия тегов, например 'minecraft:wool' или 'forge:cobblestone'",
+  "item.itemfilters.weak_nbt.description": "Совпадает, если присутствует только указанная часть NBT",
+  "item.itemfilters.xor.description": "Соответствовать только одному из двух фильров, но не обоим"
+}

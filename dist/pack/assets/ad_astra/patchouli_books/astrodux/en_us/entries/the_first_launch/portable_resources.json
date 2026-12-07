@@ -1,0 +1,29 @@
+{
+  "name": "Портативные ресурсы",
+  "icon": "ad_astra:gas_tank",
+  "sortnum": 6,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Gas Tanks",
+      "item": "ad_astra:gas_tank",
+      "text": "Oxygen Tanks позволяют хранить кислород в удобной переносной форме. Несмотря на название, в них можно хранить любую жидкость. Если зажать ПКМ, кислород будет распределяться по предметам в твоём инвентаре, в первую очередь по броне."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:gas_tank",
+      "recipe2": "ad_astra:large_gas_tank"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Etrionic Capacitor",
+      "item": "ad_astra:etrionic_capacitor",
+      "text": "Etrionic Capacitor — предмет вроде батареи для хранения энергии в переносной форме. Его можно поставить в слот энергии механизма, чтобы питать его, а также, как и газовые баллоны, распределять по инвентарю, зажав ПКМ. У него два режима: Sequential и Round Robin. Sequential распределяет энергию по одному предмету за раз, а Round Robin — равномерно. Режим переключается ПКМ в приседе."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:etrionic_capacitor"
+    }
+  ]
+}

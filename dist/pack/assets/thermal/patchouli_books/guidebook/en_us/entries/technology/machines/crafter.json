@@ -1,0 +1,24 @@
+{
+  "name": "Sequential Fabricator",
+  "icon": "thermal:machine_crafter",
+  "category": "thermal:machines",
+  "read_by_default": true,
+  "flag": "mod:thermal_expansion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sequential Fabricator — механизм, который автоматически создаёт предметы. Когда рецепт в сетке крафта задан, он берёт предметы и жидкости из своего внутреннего инвентаря и создаёт по рецепту. Рецепты, где берётся ведро определённой жидкости и остаётся пустое ведро, можно создавать, используя жидкость из внутреннего бака."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:machine_crafter",
+      "title": "Sequential Fabricator",
+      "text": "Учти: у этого механизма сейчас нет защиты от переполнения каким-либо одним ингредиентом! Устройство пакетной подачи появится вместе с Thermal Dynamics, так что следи за новостями!"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/item_filter)Item Filter$(/l)$(li)$(l:thermal:technology/augments/xp_storage)Knowledge Concentrator$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Expanded RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)High-Flux RF Coil$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)Expanded Tank Construction$(/l)$(li)$(l:thermal:technology/augments/machine_speed)Flux Linkage Amplifier$(/l)$(li)$(l:thermal:technology/augments/machine_efficiency)Flux Efficiency$(/l)"
+    }
+  ]
+}

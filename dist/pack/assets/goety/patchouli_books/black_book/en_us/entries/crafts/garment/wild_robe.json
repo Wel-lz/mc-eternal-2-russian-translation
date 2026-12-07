@@ -1,0 +1,31 @@
+{
+  "name": "Wild Robes",
+  "icon": "goety:wild_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wild Robes позволяют куда эффективнее использовать силу природы. Например, слуги, плюющиеся ядом, вместо него будут накладывать Acid Venom, действующий даже на нежить. Соответственно, мантии дают и невосприимчивость к яду и к этому веному!"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wild_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Существа, рождённые магией Wild, медленно лечатся за счёт Soul Energy своего призывателя, если тот носит эту мантию."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wild_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wild Crown вдвое сокращает время сотворения заклинаний Wild и не даёт твоим слугам Wild исчезать со временем, как Vexes."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:wild_robe": 1,
+    "goety:wild_crown": 3
+  }
+}

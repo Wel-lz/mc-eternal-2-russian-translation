@@ -1,0 +1,23 @@
+{
+  "name": "Виджет Item Filter",
+  "icon": "pneumaticcraft:textures/progwidgets/item_filter_piece.png",
+  "category": "pneumaticcraft:widget_other",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Виджет $(thing)Item Filter/$ используется исключительно как $(thing)параметр/$ для других виджетов. С его помощью можно указать, какие блоки и предметы можно подбирать / ставить / добывать и т. д.$(p)Для начала нажми $(thing)ПКМ/$ по виджету. Затем можно либо найти предмет в игре, нажав $(thing)Search Item.../$, либо выбрать предмет из своего инвентаря, нажав $(thing)Search Inventory.../$"
+    },
+    {
+      "type": "text",
+      "text": "Затем можно применить дополнительные параметры фильтра, управляющие тем, как выполняется сопоставление; как эти параметры работают, показано во всплывающих подсказках флажков в интерфейсе.$(p)Как обычно, если поставить этот виджет $(italic)справа/$ от родительского, он работает как белый список, а если $(italic)слева/$ — как чёрный."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/item_filter_piece.png"
+      ],
+      "text": "$(italic)Виджет Item Filter/$"
+    }
+  ]
+}

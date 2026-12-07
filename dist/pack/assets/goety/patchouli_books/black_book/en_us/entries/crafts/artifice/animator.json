@@ -1,0 +1,27 @@
+{
+  "name": "Animator",
+  "icon": "goety:animator",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/craft_animation_core",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призывать големов и конструкты с помощью $(l:crafts/cores)Animation Core$() — столь утомительное занятие, особенно когда приходится делать это постоянно. После исследований и опытов тебе удалось создать устройство, которое оживляет големов за тебя."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:animator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Animator нужно ставить на заполненную $(l:intro/cursed_cage)Cursed Cage$(), и в него также нужно поместить привязанный $(l:crafts/waystone)Waystone$(). Для оживления голема или конструкта требуется Soul Energy, количество которой зависит от расстояния от привязанного места до Animator. Привязанное место должно быть там, где призыватель использовал бы Animation Core, чтобы призвать голема. Для запуска механизма нужен сигнал красного камня, при условии что оба требования выполнены."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Waystone ставится в механизм так же, как Totem ставится в Cursed Cage. Если посмотреть на заполненный Animator, присев, отобразятся координаты, владелец и требуемое количество Soul Energy. Если кликнуть по нему ПКМ пустой рукой, присев, будет показано привязанное место."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:animator": 1
+  }
+}

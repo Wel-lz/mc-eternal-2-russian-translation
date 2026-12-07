@@ -1,0 +1,22 @@
+{
+  "name": "Ice Storm Focus",
+  "icon": "goety:ice_storm_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Это заклинание призывает ледяной шар, медленно проходящий сквозь предметы, замораживая и раня ближайших существ. По мере движения шар растёт."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/ice_storm_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/frost_staff)Frost Staff$(), начальный размер Ice Storm увеличивается."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ice_storm_focus": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Aquatic Entangler",
+  "icon": "thermal:device_fisher",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "mod:thermal_cultivation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Aquatic Entangler — устройство, которое пассивно ловит рыбу, когда стоит в водоёме. Скорость ловли зависит от биома, погоды и конфигурации улучшений, но базовая скорость — 1 улов раз в несколько минут. Ускорить её могут $(l:thermal:technology/augments/integral_components)Integral Components$(/l) и $(l:thermal:technology/augments/area_radius)Radial Enhancement$(/l). По желанию в него можно положить $(l:thermal:world/materials/bait)наживку$(/l), чтобы повысить скорость или изменить, какие предметы он ловит."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_fisher",
+      "title": "Aquatic Entangler",
+      "text": "Entangler также «выловит» (каламбур задуман) 1–3 опыта за каждый улов, если установлено улучшение $(l:thermal:technology/augments/xp_storage)Knowledge Concentrator$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/item_filter)Item Filter$(/l)$(li)$(l:thermal:technology/augments/xp_storage)Knowledge Concentrator$(/l)$(li)$(l:thermal:technology/augments/area_radius)Radial Enhancement$(/l)"
+    }
+  ]
+}

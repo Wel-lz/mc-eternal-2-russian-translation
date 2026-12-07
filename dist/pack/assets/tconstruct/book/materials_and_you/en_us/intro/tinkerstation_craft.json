@@ -1,0 +1,9 @@
+{
+  "title": "Создание Tinker Station",
+  "recipe": "tconstruct:tables/tinker_station",
+  "description": [
+    {
+      "text": "Надеюсь, у тебя ещё остались шаблоны. Если нет, всегда можно сделать новые."
+    }
+  ]
+}

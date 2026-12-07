@@ -1,0 +1,59 @@
+{
+  "name": "Enderling Servants",
+  "icon": "minecraft:ender_pearl",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Подвид Enderman, эти странные существа гораздо лучше поддаются привязке к призывателю, чем их почти неукротимый родич."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Все Enderling способны телепортироваться, но в отличие от Enderman, делают это реже, а некоторые исчезают из боя на пару секунд, чтобы запутать врагов. Они также уязвимы для воды."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_watchling_thrall"
+    },
+    {
+      "anchor": "watchling",
+      "type": "patchouli:entity",
+      "entity": "goety:watchling_servant",
+      "text": "К сожалению, по какой-то тайной причине книга не способна правильно показать их глаза."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Watchling Servant — простые громилы, которые атакуют, телепортируясь перед врагом и размахивая руками. Их можно призвать ритуалом или заклинанием с $(l:focuses/void/watching_focus)Watching Focus$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_blastling_thrall"
+    },
+    {
+      "anchor": "blastling",
+      "type": "patchouli:entity",
+      "entity": "goety:blastling_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Blastling Servant — самые крепкие Enderling по здоровью; они атакуют, выпуская залп горячей слизи во врагов, но временно убегают или телепортируются прочь, если враг приблизится. Их можно призвать ритуалом или заклинанием с $(l:focuses/void/blasting_focus)Blasting Focus$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_snareling_thrall"
+    },
+    {
+      "anchor": "snareling",
+      "type": "patchouli:entity",
+      "entity": "goety:snareling_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Snareling Servant — странные, но коварные. Сначала они пытаются выстрелить в врага Snareling Goop, которая при попадании на время опутывает его, а затем телепортируются или бегут к врагу и атакуют руками. Если они не опутаны, то временно пытаются убежать или телепортироваться прочь, когда враг приближается. Их можно призвать ритуалом или заклинанием с $(l:focuses/void/snaring_focus)Snaring Focus$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Их можно лечить, скармливая им Chorus Fruit или надевая $(l:crafts/garment/void_robe)Void Robe с soul energy$()."
+    }
+  ]
+}

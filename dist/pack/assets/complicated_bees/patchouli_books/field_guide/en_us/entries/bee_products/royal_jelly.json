@@ -1,0 +1,13 @@
+{
+  "name": "Royal Jelly",
+  "icon": "complicated_bees:royal_jelly",
+  "category": "complicated_bees:bee_products",
+  "advancement": "complicated_bees:apiary",
+  "turnin": "complicated_bees:royal_jelly",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Royal Jelly — особое вещество, которым кормят будущих пчелиных цариц. Его получают центрифугированием некоторых видов сот; оно используется во множестве рецептов, служит исследовательским материалом для $(l:machines/microscope)Microscope$() и топливом для Mellarium Mutator."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:dagger",
+  "text": [
+    {
+      "text": "Dagger — быстрое точное оружие, которым можно пользоваться в обеих руках. Одинаковые кинжалы можно сложить по 2, пока они не повреждены, и тогда модификаторы обойдутся дешевле."
+    },
+    {
+      "text": "Silky даёт стрижку.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+3 Attack Damage",
+    "65% Attack Modifier",
+    "2.0 Attack Speed",
+    "75% Durability Multiplier",
+    "Padded I",
+    "Offhand attack"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "tool": "tconstruct:plate_leggings",
+  "text": [
+    {
+      "text": "Моя нога, моя нога."
+    },
+    {
+      "text": "Эти штаны дают отличную защиту для любых твоих боевых нужд!",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Higher Durability",
+    "Higher Armor",
+    "2 Upgrade Slots",
+    "3 Defense Slots",
+    "2 Material Traits"
+  ]
+}

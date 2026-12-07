@@ -1,0 +1,25 @@
+{
+  "name": "Vanguard Servant",
+  "icon": "goety:vanguard_servant_spawn_egg",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_front_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти древние воины когда-то служили некроманту, укравшему частицу тёмной магии. Их глефы достают дальше большинства мечей и могут ранить нескольких врагов перед ними. Их щиты могут сломаться после одного удара, но этот удар поглотят полностью."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:vanguard_servant",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если у них нет щита, нажми по ним ПКМ с любым Wooden Planks, чтобы вернуть им щит, пока они не атакуют.$(br)Этих существ можно призвать с помощью $(l:focuses/necromancy/vanguard_focus)Vanguard Focus$() либо ритуалом, который призывает их без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_vanguard_thrall"
+    }
+  ]
+}

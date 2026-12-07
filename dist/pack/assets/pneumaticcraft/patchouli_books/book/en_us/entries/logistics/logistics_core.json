@@ -1,0 +1,25 @@
+{
+  "name": "Logistics Core",
+  "icon": "pneumaticcraft:logistics_core",
+  "category": "pneumaticcraft:logistics",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это базовый компонент для создания всех предметов и устройств, связанных с $(l:logistics/overview)Logistics/$."
+    },
+    {
+      "type": "relations",
+      "entries": [
+        "pneumaticcraft:logistics/frames",
+        "pneumaticcraft:logistics/logistics_drone",
+        "pneumaticcraft:tubes/logistics_module"
+      ]
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Logistics Core",
+      "recipe": "pneumaticcraft:logistics_core"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+---
+navigation:
+  parent: items-blocks-machines/items-blocks-machines-index.md
+  title: Spatial Cells
+  icon: spatial_storage_cell_128
+  position: 410
+categories:
+- tools
+item_ids:
+- ae2:spatial_storage_cell_2
+- ae2:spatial_storage_cell_16
+- ae2:spatial_storage_cell_128
+- ae2:spatial_cell_component_2
+- ae2:spatial_cell_component_16
+- ae2:spatial_cell_component_128
+---
+
+# Spatial Storage Cells
+
+  <Row>
+    <ItemImage id="spatial_storage_cell_2" scale="4" />
+
+    <ItemImage id="spatial_storage_cell_16" scale="4" />
+
+    <ItemImage id="spatial_storage_cell_128" scale="4" />
+  </Row>
+
+Spatial Storage Cell используются, чтобы [хранить физические объёмы пространства](../ae2-mechanics/spatial-io.md). 
+Они применяются в <ItemLink id="spatial_io_port" />.
+
+В отличие от [Storage Cell](../items-blocks-machines/storage_cells.md), пространственные ячейки переформатировать нельзя.
+
+Ещё раз: **ПОСЛЕ ИСПОЛЬЗОВАНИЯ ПРОСТРАНСТВЕННУЮ ЯЧЕЙКУ НЕЛЬЗЯ СБРОСИТЬ, ПЕРЕФОРМАТИРОВАТЬ ИЛИ ИЗМЕНИТЬ ЕЁ РАЗМЕР.** Если нужны другие размеры, создай новую ячейку.
+
+
+## Рецепты
+
+  <Row>
+    <Recipe id="network/cells/spatial_storage_cell_2_cubed_storage" />
+
+    <Recipe id="network/cells/spatial_storage_cell_16_cubed_storage" />
+
+    <Recipe id="network/cells/spatial_storage_cell_128_cubed_storage" />
+  </Row>
+
+# Корпуса
+
+Ячейки можно создать из пространственного компонента и корпуса либо по рецепту корпуса вокруг пространственного компонента:
+
+<Row>
+  <Recipe id="network/cells/spatial_storage_cell_2_cubed" />
+
+  <Recipe id="network/cells/spatial_storage_cell_2_cubed_storage" />
+</Row>
+
+Сами по себе корпуса создаются так:
+
+  <RecipeFor id="item_cell_housing" />
+
+# Пространственные компоненты
+
+Пространственные компоненты — ядро пространственных ячеек. Каждый уровень увеличивает размеры объёма, который можно
+хранить, в 8 раз.
+
+  <Row>
+    <RecipeFor id="spatial_cell_component_2" />
+
+    <RecipeFor id="spatial_cell_component_16" />
+
+    <RecipeFor id="spatial_cell_component_128" />
+  </Row>

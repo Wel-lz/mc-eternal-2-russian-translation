@@ -1,0 +1,9 @@
+{
+  "tooltip.solcarrot.cheap": "Эта пища недостаточно питательна для улучшения вашего здоровья.",
+  "tooltip.solcarrot.cheap.eaten": "Съедено: Нет заметного эффекта",
+  "tooltip.solcarrot.disabled.blacklist": "Эта еда находится в чёрном списке и не может улучшить ваше здоровье.",
+  "tooltip.solcarrot.disabled.eaten": "Съедено: Нет заметного эффекта",
+  "tooltip.solcarrot.disabled.whitelist": "Этой еды нет в белом списке, поэтому она не может улучшить ваше здоровье.",
+  "tooltip.solcarrot.hearty.eaten": "Съедено: помогло в добавлении сердец",
+  "tooltip.solcarrot.hearty.not_eaten": "Еще не пробовали! Каково это на вкус?"
+}

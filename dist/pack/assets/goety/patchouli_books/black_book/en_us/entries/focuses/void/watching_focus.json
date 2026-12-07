@@ -1,0 +1,22 @@
+{
+  "name": "Watching Focus",
+  "icon": "goety:watching_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты чувствуешь, как этот фокус смотрит на тебя в ответ. С ним ты призовёшь существо Энда — $(l:summons/enderling_servants#watchling)гротескную человекоподобную массу из глаз и тьмы$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/watching_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/void_staff)Void Staff$(), за раз призывается больше watchlings."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:watching_focus": 1
+  }
+}

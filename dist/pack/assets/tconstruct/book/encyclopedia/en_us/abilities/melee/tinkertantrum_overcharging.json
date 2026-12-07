@@ -1,0 +1,14 @@
+{
+  "modifier_id": "tinkertantrum:overcharging",
+  "text": [
+    {
+      "text": "Атаки накапливают Overslime на надетой броне через определённое число ударов."
+    }
+  ],
+  "more_text_space": false,
+  "effects": [
+    "Один уровень",
+    "Требует 1 слот способности",
+    "Не добавляет Overslime броне без Slime"
+  ]
+}

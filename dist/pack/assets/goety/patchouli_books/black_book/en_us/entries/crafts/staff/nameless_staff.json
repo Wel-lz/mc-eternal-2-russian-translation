@@ -1,0 +1,36 @@
+{
+  "name": "Nameless Staff",
+  "icon": "goety:nameless_staff",
+  "category": "goety:crafts/staff",
+  "advancement": "goety:goety/read_forbidden_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью запретных текстов ты нашёл способ обуздать силу ночи и создать могучий посох, дарующий тебе превосходство в некромантии."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:heart_of_the_night"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:nameless_staff"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l:focuses/soul_bolt_focus)Soul Bolts$(), выпущенные из этого посоха, превращаются в более мощные Necro Bolts. Если сотворить $(l:focuses/illusion_focus)Mirror Spell$(), надев $(l:crafts/garment/nameless_set)Nameless Set$(), твои двойники выстрелят в цель одним Necro Bolt."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:haunted_mirror",
+      "title": "Смена цвета",
+      "advancement": "goety:goety/read_haunting_scroll",
+      "text": "Также можно изменить цвет сферы на посохе: нажми ПКМ краской по Haunted Mirror, держа его во второй руке. Чтобы убрать особый цвет, нажми ПКМ по зеркалу ведром воды, тоже держа его во второй руке."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:heart_of_the_night": 1,
+    "goety:nameless_staff": 2
+  }
+}

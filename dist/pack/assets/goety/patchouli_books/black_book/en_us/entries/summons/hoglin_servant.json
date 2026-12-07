@@ -1,0 +1,38 @@
+{
+  "name": "Hoglin Servants",
+  "icon": "minecraft:porkchop",
+  "advancement": "minecraft:story/enter_the_nether",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hoglin — отличные слуги, подбрасывающие врагов в воздух мощными клыками. Также годятся в ездовые, причём почему-то без седла, если не обращать внимания на их низкую скорость."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Но хотя эти Hoglin верны и храбры, они всё равно ненавидят Warped Fungus и порталы Nether. Вне Nether они также превращаются в зомби, и верное существо становится всеубивающим и НЕверным Zoglin. Верного hoglin можно призвать с помощью $(l:focuses/wild/mauling_focus)Mauling Focus$(), находясь в Nether, либо ритуалом, который призывает или обращает его без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_hoglin_servant_thrall"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_hoglin_to_hoglin_servant"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:hoglin_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ по верному Hoglin Servant с Crimson Roots или Weeping Vines вылечит его."
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "text": "Если добыть и надеть $(l:crafts/garment/nether_robe)Nether Robe$(), зомбификация перестанет действовать на твоих Hoglin. Использование $(l:focuses/wild/mauling_focus)Mauling Focus$() с $(l:crafts/staff/nether_staff)Nether Staff$() призовёт их в любом измерении."
+    }
+  ]
+}

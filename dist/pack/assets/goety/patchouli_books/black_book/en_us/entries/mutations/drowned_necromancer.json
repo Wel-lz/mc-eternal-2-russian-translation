@@ -1,0 +1,32 @@
+{
+  "name": "Drowned Necromancer",
+  "icon": "goety:abyss_staff",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/unlock_necromancer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты открыл более мощный вариант обычных Necromancers: он сохраняет плоть и обладает огромной властью над океаном, выпуская потоки паровых снарядов и вызывая вокруг себя падающие трезубцы. Ритуал совершается не над Skeletons, а над Drowned."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_drowned_to_drowned_necromancer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Как и обычных Necromancers, их можно научить призывать не только Drowned. Нажатие ПКМ с некоторыми фокусами Necromancy позволяет им призывать больше типов слуг. Если нажать по ним ПКМ пустой рукой, Necromancer призовёт для тебя Undead Servants. Лечатся они так же, как обычные Drowned Servants."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:drowned_necromancer_servant"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:soul_jar{Drowned: 1b}",
+      "text": "Если Drowned Necromancer погибнет, а у тебя есть $(l:crafts/empty_soul_jar)Empty Soul Jar$(), его душа наполнит её; если нажать ею ПКМ по Drowned, он оживёт, используя этого Drowned как новое тело."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:soul_jar{Drowned: 1b}": 4
+  }
+}

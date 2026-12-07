@@ -1,0 +1,18 @@
+{
+  "name": "Earth Shake Focus",
+  "icon": "goety_cataclysm:earth_shake_focus",
+  "category": "goety:cataclysm/focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призывает крошечные ударные волны, расходящиеся от ног заклинателя и ранящие врагов на своём пути."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:focus/earth_shake_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:earth_shake_focus": 1
+  }
+}

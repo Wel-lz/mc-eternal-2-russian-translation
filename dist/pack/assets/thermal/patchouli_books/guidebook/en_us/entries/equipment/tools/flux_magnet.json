@@ -1,0 +1,24 @@
+{
+  "name": "FluxoMagnet",
+  "icon": "thermal:flux_magnet",
+  "category": "thermal:tools",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "FluxoMagnet — инструмент, который использует RF, чтобы притягивать ближайшие предметы в инвентарь игрока. ПКМ с ним в руке засасывает ближайшие предметы. Нажми '$(k:cofh.mode_change_increment)', чтобы включить режим автопритяжения, при котором ближайшие предметы притягиваются автоматически. Его можно заряжать и улучшать в Tinker's Workbench."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:flux_magnet",
+      "title": "FluxoMagnet",
+      "text": "Его можно зачаровать на $(l:thermal:world/holding)Holding$(/l), чтобы увеличить ёмкость RF."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/item_filter)Item Filter$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Expanded RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)High-Flux RF Coil$(/l)$(li)$(l:thermal:technology/augments/area_radius)Radial Enhancement$(/l)"
+    }
+  ]
+}

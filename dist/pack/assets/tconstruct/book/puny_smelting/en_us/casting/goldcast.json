@@ -1,0 +1,13 @@
+{
+  "title": "Gold Casts",
+  "image": {
+    "file": "tconstruct:book/images/gold_pick.png",
+    "width": 170,
+    "height": 90
+  },
+  "text": [
+    {
+      "text": "Gold Casts можно использовать многократно. Чтобы сделать его, просто вылей слиток Molten Gold на деталь инструмента, лежащую на Casting Table. Деталь инструмента при этом расходуется."
+    }
+  ]
+}

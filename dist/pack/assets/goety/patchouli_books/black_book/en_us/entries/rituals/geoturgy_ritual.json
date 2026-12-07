@@ -1,0 +1,24 @@
+{
+  "name": "Ритуал геотургии",
+  "icon": "minecraft:deepslate_bricks",
+  "category": "goety:rituals",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)Altar находится на высоте 32 или ниже, не открыт небу $(br)$(l)ИЛИ$()$() $(li)1 Smithing Table $(li)8 блоков Amethyst $(li)16 блоков Deepslate"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/geoturgy_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если поставить Altar глубоко под землёй и окружить его глубинным сланцем и аметистами, ты сможешь обуздать землю для создания всевозможных самоцветов и магии."
+    }
+  ]
+}

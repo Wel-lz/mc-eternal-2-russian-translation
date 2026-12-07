@@ -1,0 +1,38 @@
+{
+  "name": "Viziers",
+  "icon": "goety:soul_ruby",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_vizier",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Один из самых высокопоставленных Illager, Vizier, похоже, владеют мощным рубином, усиливающим заклинания и магию."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:vizier",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В бою они несколько раз бросаются на цель с Iron Sword, прежде чем призвать Fangs ей под ноги. Когда они ранены, призывается Irk — дальнобойный родич Vex, — чтобы защитить хозяина."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:irk"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Когда Vizier достаточно ранен или вокруг много Irk, он читает заклинание, которое высасывает жизненную силу всех окружающих Irk, исцеляя себя."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:soul_ruby",
+      "title": "Ruby of Souls",
+      "text": "Когда его убивают, убийца получает Bad Omen максимального уровня. Ходят слухи, что Vizier дарят осколки своего могучего рубина некоторым Evoker."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:soul_ruby": 5
+  }
+}

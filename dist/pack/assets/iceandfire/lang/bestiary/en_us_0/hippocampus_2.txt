@@ -1,0 +1,14 @@
+Hippocampus можно заставить сесть,
+взаимодействуя с ним, держа в
+руке палку.
+
+
+
+
+
+Убитый Hippocampus роняет
+чешую Shiny Scales.
+
+Из чешуи Shiny Scales и бутылки
+воды на Brewing Stand можно
+сварить зелье Water Breathing.

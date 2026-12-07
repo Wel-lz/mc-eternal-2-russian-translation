@@ -1,0 +1,17 @@
+{
+  "name": "Crop Support",
+  "icon": "pneumaticcraft:crop_support",
+  "category": "pneumaticcraft:semiblocks",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Если поставить на грядку с $(thing)культурой/$, ускоряет рост этой культуры. $(thing)Зелёные частицы/$ показывают, когда $(item)Crop Support/$ ускоряет рост.$(p)Чтобы убрать $(item)Crop Support/$, сломай блок под ним или нажми по нему $(thing)ПКМ, присев/$, с $(l:tools/logistics_configurator)Logistics Configurator/$ или другим $(item)Crop Support/$."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Crop Support",
+      "recipe": "pneumaticcraft:crop_support"
+    }
+  ]
+}

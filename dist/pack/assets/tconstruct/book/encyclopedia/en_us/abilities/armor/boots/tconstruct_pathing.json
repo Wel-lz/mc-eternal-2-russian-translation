@@ -1,0 +1,14 @@
+{
+  "modifier_id": "tconstruct:pathing",
+  "text": [
+    {
+      "text": "Приминает траву под ногами, оставляя за собой тропинку. Expanded увеличивает область действия."
+    }
+  ],
+  "more_text_space": true,
+  "tool_filter": "tconstruct:modifiable/armor/boots",
+  "effects": [
+    "Максимум 1 уровень",
+    "Требует 1 слот способности"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Redstone Module",
+  "icon": "pneumaticcraft:redstone_module",
+  "category": "pneumaticcraft:tubes",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот модуль обменивается $(#f00)сигналами редстоуна/$ с другими Redstone Module на соединённых трубах, фактически используя трубу как проводник редстоуна.$(p)Через интерфейс модуля, или нажав ПКМ по модулю с любым $(item)красителем/$, можно выбрать до 16 независимых каналов.$(p)Нажми ПКМ по модулю $(item)гаечным ключом/$, чтобы переключить его между режимами ввода и вывода."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/redstone_module.png"
+      ],
+      "border": "true"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:module_expansion_card",
+      "text": "Если применить к модулю $(l:tubes/module_expansion_card)Module Expansion Card/$, станет доступна дополнительная обработка сигнала. Когда модуль в $(thing)режиме вывода/$, можно нажать по нему ПКМ, чтобы открыть интерфейс и выбрать режим для выходного сигнала, например инвертировать сигнал, применить к нему И/ИЛИ/исключающее ИЛИ с другим каналом...$(p)Действие каждого режима подробно описано в интерфейсе модуля."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Redstone Module",
+      "recipe": "pneumaticcraft:redstone_module"
+    }
+  ]
+}

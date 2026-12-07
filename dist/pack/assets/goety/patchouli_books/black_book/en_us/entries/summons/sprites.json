@@ -1,0 +1,20 @@
+{
+  "name": "Sprites",
+  "icon": "minecraft:glass",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты слышал сказания о огнях, танцующих в топях и болотах и заманивающих путников на смерть. Сначала ты думал, что они просто водят жертв кругами, пока те не выбьются из сил и не умрут с голоду. Оказалось, что вместо голода они просто бьют их током до смерти."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:sprite",
+      "scale": 0.75
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_sprite_thrall"
+    }
+  ]
+}

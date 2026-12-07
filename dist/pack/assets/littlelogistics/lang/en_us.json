@@ -1,0 +1,7 @@
+{
+  "item.littlelogistics.conductors_wrench.description": "Позволяет поворачивать ванильные рельсы и настраивать блоки Little Logistics.",
+  "item.littlelogistics.fishing_barge.description": "Лучший улов — на длинных маршрутах по глубокой открытой воде",
+  "item.littlelogistics.locomotive_route.description": "ПКМ по рельсу — добавить его в маршрут или убрать из него.",
+  "item.littlelogistics.spring.description": "Используется для сцепки транспорта. Если поезд загружен не полностью, сцепленный транспорт будет ждать, чтобы не порвать цепь.",
+  "item.littlelogistics.tug_route.description": "ПКМ — добавить узел в конец маршрута, ПКМ в том же месте — убрать. Shift + ПКМ — открыть меню."
+}

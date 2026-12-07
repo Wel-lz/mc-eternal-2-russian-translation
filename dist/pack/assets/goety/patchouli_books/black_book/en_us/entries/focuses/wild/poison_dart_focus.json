@@ -1,0 +1,19 @@
+{
+  "name": "Poison Dart Focus",
+  "icon": "goety:poison_dart_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Выпускает Poison Quill в направлении взгляда заклинателя. Существа, поражённые Poison Quill, будут отравлены."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/poison_dart_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wild_staff)Wild Staff$(), будет выпущен шип, пронзающий несколько целей."
+    }
+  ]
+}

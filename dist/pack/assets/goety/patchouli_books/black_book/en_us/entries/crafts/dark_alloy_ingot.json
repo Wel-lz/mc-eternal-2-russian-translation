@@ -1,0 +1,38 @@
+{
+  "name": "Dark Alloy Ingots",
+  "icon": "goety:dark_ingot",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/craft_necro_brazier",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты сделал это: тебе удалось направить энергии Deep Dark в металл, который чинит себя, используя Soul Energy. На создание одного слитка нужно очень много Soul Energy, но ты справился. Металл оказался очень податливым и практичным и почти так же хорошо зачаровывается, как Gold. Кроме того, он замедляет и ослабляет любое существо, по которому им ударили."
+    },
+    {
+      "type": "goety:brazier",
+      "recipe": "goety:dark/dark_ingot"
+    },
+    {
+      "type": "goety:brazier",
+      "recipe": "goety:dark/dark_ingot_2"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark/dark_sword",
+      "recipe2": "goety:dark/dark_pickaxe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark/dark_axe",
+      "recipe2": "goety:dark/dark_shovel"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark/dark_hoe"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:dark_ingot": 1
+  }
+}

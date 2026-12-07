@@ -1,0 +1,22 @@
+{
+  "name": "Trembling Focus",
+  "icon": "goety:trembling_focus",
+  "category": "goety:focuses/wind",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание испускает вокруг заклинателя круговой порыв ветра, отбрасывающий неальянсных существ на некоторое расстояние и ненадолго замедляющий их."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/trembling_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wind_staff)Wind Staff$(), область действия увеличивается."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:trembling_focus": 1
+  }
+}

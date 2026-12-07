@@ -1,0 +1,18 @@
+{
+  "name": "End Walk Focus",
+  "icon": "goety:end_walk_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус обращается к энергиям Энда, даря тебе подлинную невидимость, скрывающую даже броню, на короткое время. Однако взаимодействие с любым существом или блоком не только прервёт невидимость, но и телепортирует тебя обратно туда, где ты сотворил заклинание."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/end_walk_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:end_walk_focus": 1
+  }
+}

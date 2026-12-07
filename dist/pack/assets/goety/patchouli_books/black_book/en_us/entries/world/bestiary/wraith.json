@@ -1,0 +1,46 @@
+{
+  "name": "Wraiths",
+  "icon": "goety:ectoplasm",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_wraith",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Загадочные тени, призывающие под ноги цели пламя, которое не жжёт, а леденит душу. Они также умеют телепортироваться, но делают это, лишь если цель рядом."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wraith",
+      "text": "Несмотря на огненные силы, они не невосприимчивы к огню."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:ectoplasm",
+      "title": "Ectoplasm",
+      "text": "Wraith с некоторым шансом роняют Ectoplasm. Ectoplasm полезна для создания некротургических артефактов и заклинаний."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/kill_a_muck_wraith",
+      "entity": "goety:muck_wraith"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/kill_a_muck_wraith",
+      "text": "Разновидность wraith: вместо ледяного пламени они призывают на врагов облака кислотного газа."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/kill_a_border_wraith",
+      "entity": "goety:border_wraith"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/kill_a_border_wraith",
+      "text": "Разновидность wraith: эти призраки не умеют телепортироваться и призывают меньше Ice Bouquet, чем их родичи. Зато они способны дохнуть ледяным пламенем на цель, если она подойдёт близко."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ectoplasm": 2
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Module Expansion Card",
+  "icon": "pneumaticcraft:module_expansion_card",
+  "category": "pneumaticcraft:tubes",
+  "advancement": "pneumaticcraft:printed_circuit_board",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Module Expansion Card/$ — съёмная плата, которую можно подключить к $(l:tubes/tube_modules)Tube Modules/$, чтобы по-разному расширить их функциональность. Нажми $(thing)ПКМ/$ картой по модулю трубы, чтобы применить её.$(p)Подробности о том, как улучшается каждый модуль, смотри на страницах отдельных модулей трубы."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Module Expansion Card",
+      "recipe": "pneumaticcraft:module_expansion_card"
+    }
+  ]
+}

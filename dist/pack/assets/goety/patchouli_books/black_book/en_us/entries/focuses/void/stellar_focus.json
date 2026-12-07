@@ -1,0 +1,23 @@
+{
+  "name": "Stellar Focus",
+  "icon": "goety:stellar_focus",
+  "category": "goety:focuses/void",
+  "advancement": "goety:goety/kill_an_ender_keeper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Отголоски пустоты позволяют создать заклинание, которое при концентрации непрерывно призывает снаряды: через секунду после появления они наводятся на местоположение врага и взрываются вспышкой энергии пустоты."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/stellar_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/void_staff)Void Staff$(), призывается больше снарядов."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:stellar_focus": 1
+  }
+}

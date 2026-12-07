@@ -1,0 +1,17 @@
+{
+  "name": "Propolis",
+  "icon": "complicated_bees:propolis",
+  "category": "complicated_bees:bee_products",
+  "advancement": "complicated_bees:apiary",
+  "turnin": "complicated_bees:propolis",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Прополис, он же пчелиный клей, — смолоподобный материал, который служит защитным барьером внутри некоторых видов пчелиных гнёзд. Его получают центрифугированием некоторых видов сот, а при центрифугировании самого прополиса можно получить нити и (редко) слизь."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:string_from_silk"
+    }
+  ]
+}

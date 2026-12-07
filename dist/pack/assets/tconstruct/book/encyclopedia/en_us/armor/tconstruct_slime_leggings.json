@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:slime_leggings",
+  "text": [
+    {
+      "text": "Slimeshell использует силу шалкера, увеличивая инвентарь и защиту."
+    },
+    {
+      "text": "Создаётся, если вылить Enderslime на Shulker Shell, а чинится с помощью Popped Chorus.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "630 Durability",
+    "5 Upgrade Slots",
+    "0 Defense Slots",
+    "1 Ability Slot",
+    "Pockets",
+    "Shulking I"
+  ]
+}

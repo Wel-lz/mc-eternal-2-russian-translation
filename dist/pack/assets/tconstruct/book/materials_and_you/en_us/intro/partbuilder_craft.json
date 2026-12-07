@@ -1,0 +1,10 @@
+{
+  "title": "Создание Part Builder",
+  "recipe": "tconstruct:tables/part_builder",
+  "grid_size": "small",
+  "description": [
+    {
+      "text": "Когда создашь несколько шаблонов, сделай Part Builder, чтобы приступить к созданию инструментов."
+    }
+  ]
+}

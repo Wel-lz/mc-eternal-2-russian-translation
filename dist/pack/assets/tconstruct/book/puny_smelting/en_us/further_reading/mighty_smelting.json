@@ -1,0 +1,13 @@
+{
+  "title": "Mighty Smelting",
+  "image": {
+    "file": "tconstruct:book/images/book_mighty_smelting.png",
+    "width": 128,
+    "height": 64
+  },
+  "text": [
+    {
+      "text": "В одну книгу вместилось слишком много крутизны, так что пришлось написать вторую. Когда освоишь Melter, расплавь немного Grout и вылей на книгу, чтобы получить продолжение."
+    }
+  ]
+}

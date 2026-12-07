@@ -1,0 +1,20 @@
+{
+  "name": "Connected Textures Mod",
+  "icon": "thermal:enderium_gear",
+  "category": "thermal:links",
+  "read_by_default": true,
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:link",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ctm",
+      "link_text": "CTM",
+      "text": "Знал ли ты, что некоторые текстуры, например Enderium Glass, соединяются и красиво смотрятся, если установлен CTM? Знал? Молодец. Не знал? Чего ты ждёшь?!"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thermal:enderium_ingot",
+      "text": "Интересный факт! Enderium получил своё название из-за свойств Ender, искривляющих пространство-время!"
+    }
+  ]
+}

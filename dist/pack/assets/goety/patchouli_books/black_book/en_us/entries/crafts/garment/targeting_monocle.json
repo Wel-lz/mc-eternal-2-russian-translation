@@ -1,0 +1,22 @@
+{
+  "name": "Targeting Monocle",
+  "icon": "goety:targeting_monocle",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Попасть заклинаниями по врагам бывает непросто: они способны увернуться от твоих Magical Fangs одним шагом. С этим моноклем ты можешь захватить ближайших врагов, нажав клавишу 'Activate Curio', и точнее поражать их заклинанием."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:targeting_monocle"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Нажатие клавиши 'Activate Curio' в активном состоянии переключает цель на другого ближайшего врага. Если нажать клавишу, присев, монокль отключится."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:targeting_monocle": 1
+  }
+}

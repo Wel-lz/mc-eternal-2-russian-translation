@@ -1,0 +1,17 @@
+{
+  "tool": "tconstruct:hand_axe",
+  "text": [
+    {
+      "text": "Hand Axe — простой рубящий инструмент. Эффективен против дерева и листвы. Подходит и как оружие, и как инструмент, и как то и другое. Выбор за тобой."
+    },
+    {
+      "text": "\n"
+    }
+  ],
+  "properties": [
+    "Basic mining tool",
+    "Effective on wood",
+    "Breaks leaves really fast",
+    "Strips woods logs with ease"
+  ]
+}

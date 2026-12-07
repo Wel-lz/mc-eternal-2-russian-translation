@@ -1,0 +1,39 @@
+{
+  "name": "Ravager Armor",
+  "icon": "goety:iron_ravager_armor",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Читая свиток о тайнах $(l:mutations/ravaged)Ravagers$(), ты придумал создать специальную броню, дополняющую их и без того $(l:crafts/ominous_saddle)бронированные сёдла$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Для брони такого огромного зверя нужно много Iron и других металлов, но она даст значительную защиту только что превращённому $(l:mutations/ravaged)Ravager$(). Однако перед надеванием брони на $(l:mutations/ravaged)Ravager$() необходимо $(l:crafts/ominous_saddle)оседлать$(). До тебя дошли слухи, что ты не первый, кому пришла мысль бронировать Ravagers..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:iron_ravager_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:gold_ravager_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:diamond_ravager_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:netherite_ravager_armor"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:iron_ravager_armor": 2,
+    "goety:gold_ravager_armor": 3,
+    "goety:diamond_ravager_armor": 4,
+    "goety:netherite_ravager_armor": 5
+  }
+}

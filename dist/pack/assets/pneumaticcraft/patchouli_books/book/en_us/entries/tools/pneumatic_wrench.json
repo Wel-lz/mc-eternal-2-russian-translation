@@ -1,0 +1,21 @@
+{
+  "name": "Pneumatic Wrench",
+  "icon": "pneumaticcraft:pneumatic_wrench",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Pneumatic Wrench — это $(thing)гаечный ключ/$ для $(pncr). Его можно использовать для самых разных задач, включая:$(p)$(li)$(thing)ПКМ/$ по ванильным и модовым блокам, чтобы повернуть их$(li)$(thing)ПКМ, присев/$, по механизмам $(pncr), чтобы получить их в виде предметов с сохранением всех установленных улучшений и воздуха в механизме."
+    },
+    {
+      "type": "text",
+      "text": "$(li)$(thing)ПКМ/$ по $(l:base_concepts/drones)Drone/$, чтобы разобрать их, выбросив в виде предмета.$(li)$(thing)ПКМ/$ по $(l:tubes/pressure_tubes)Pressure Tubes/$, чтобы закрыть или снова открыть секции и изолировать их друг от друга.$(p)Перед использованием $(item)Pneumatic Wrench/$ нужно накачать давлением в $(l:machines/charging_station)Charging Station/$."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Pneumatic Wrench",
+      "recipe": "pneumaticcraft:pneumatic_wrench"
+    }
+  ]
+}

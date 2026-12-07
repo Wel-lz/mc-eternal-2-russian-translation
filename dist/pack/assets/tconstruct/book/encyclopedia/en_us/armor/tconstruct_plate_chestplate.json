@@ -1,0 +1,15 @@
+{
+  "tool": "tconstruct:plate_chestplate",
+  "text": [
+    {
+      "text": "Plate Chestplate — защитный нагрудник с высокой защитой, малым числом слотов способностей и большим числом слотов защиты."
+    }
+  ],
+  "properties": [
+    "Material controlled stats",
+    "40% Unarmed Attack",
+    "2 Upgrade Slot",
+    "3 Defense Slots",
+    "2 Material Traits"
+  ]
+}

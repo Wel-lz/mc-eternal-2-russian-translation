@@ -1,0 +1,48 @@
+{
+  "name": "Redstone Monstrosity",
+  "icon": "goety:redstone_monstrosity_head",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_terminus_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В древние времена один монарх с помощью внешней силы создал могучее оружие, ещё сильнее и страшнее Redstone Golem, а затем по неизвестным причинам изгнал его. Однако процесс создания был записан, возможно, тайно, что позволяет тебе воссоздать это ужасное чудовище."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:redstone_monstrosity",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:redstone_monstrosity",
+      "text": "Нажми ПКМ с Animation Core по центральному $(l:goety:crafts/monstrous_core)Monstrous Core$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:reinforced_redstone_block"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stone Bricks для формы можно заменить другими подобными блоками, например Deepslate Bricks. Monstrosity — пожалуй, одно из сильнейших существ, что ты создал, его мощь не сравнится с другими слугами. Их можно чинить, нажимая по ним ПКМ с Redstone Block."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:redstone_monstrosity_head",
+      "text": "Если чудовище падёт в бою или по приказу, оно роняет свою голову. Голова позволяет оживить чудовище дешевле. Однако голова помнит своего изначального создателя и хозяина, и воскрешённое чудовище будет подчиняться только его приказам."
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:redstone_monstrosity_revive",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Redstone Monstrosity могут входить в $(l:goety:mutations/illager_servants)рейдерский отряд$(), но лидерами быть не могут."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:reinforced_redstone_block": 3
+  }
+}

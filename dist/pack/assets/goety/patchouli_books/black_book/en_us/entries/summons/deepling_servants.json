@@ -1,0 +1,84 @@
+{
+  "name": "Deepling Servants",
+  "icon": "cataclysm:lionfish",
+  "category": "goety:cataclysm/summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Последователи Leviathan, странные существа, напоминающие обитателей End, но не способные к телепортации и процветающие в воде."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:deepling_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_deepling_servant_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Обычный Deepling, способный метать коралловые копья издалека или орудовать ими в ближнем бою. При необходимости ему можно дать Coral Spear."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:deepling_angler_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_deepling_angler_servant_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Deepling с удочками и Lionfish на поводке. Их окраска и способность отравлять врагов заставляют гадать, как эти двое связаны между собой."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Использование Shears на их Lionfish отвяжет её, после чего она будет следовать за тобой и подчиняться. Если у рыболова нет Lionfish, он поймает другую спустя 10 минут (по умолчанию), если находится в воде и у него ещё есть удочка. Ловля новой понемногу уменьшает прочность его удочки, но ему можно дать другую."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:deepling_brute_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:convert_deepling_servant_to_deepling_brute"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Могучие Deepling, обладающие большей ловкостью и силой, чем их обычные собратья. При необходимости им можно дать Coral Bardiche"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:deepling_priest_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:convert_deepling_servant_to_deepling_priest"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Даже когда они у тебя в подчинении, ты не знаешь, поклоняются ли эти носители ослепляющего света Leviathan или тому существу, что питает Altar of Amethyst. При необходимости им можно дать Athame"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:deepling_warlock_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:convert_deepling_servant_to_deepling_warlock"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В отличие от родичей-Priest, эти Deepling обращаются к силе Leviathan, чтобы вызывать из земли лучи бездонной энергии. Зато они не питают страсти ни к грибам, ни к крошечным паукообразным с бородавками. При необходимости им можно дать Athame"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Всех разновидностей Deepling можно лечить, надев Abyss Robe или покормив их рыбой."
+    }
+  ]
+}

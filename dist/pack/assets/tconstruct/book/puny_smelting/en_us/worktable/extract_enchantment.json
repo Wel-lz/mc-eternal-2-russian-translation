@@ -1,0 +1,13 @@
+{
+  "title": "Извлечение зачарования",
+  "image": {
+    "file": "tconstruct:book/images/worktable/extract_enchantment.png",
+    "width": 147,
+    "height": 64
+  },
+  "text": [
+    {
+      "text": "Друг подарил тебе инструмент с жалким «зачарованием»? Не всё потеряно. С помощью Enderslime Crystal и Dragon's Breath можно превратить зачарование на инструменте или книге в Modifier Crystal. Это можно повторять, пока не снимешь с предмета все зачарования."
+    }
+  ]
+}

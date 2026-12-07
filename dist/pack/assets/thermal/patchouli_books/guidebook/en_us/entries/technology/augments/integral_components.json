@@ -1,0 +1,26 @@
+{
+  "name": "Integral Components",
+  "icon": "thermal:upgrade_augment_3",
+  "category": "thermal:augments",
+  "sortnum": -1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Улучшения уровня повышают общие характеристики механизмов, устройств, динамо и инструментов: они умножают базовое хранилище/передачу RF, хранилище/передачу жидкости и расход/выработку RF/t. Этот общий коэффициент суммируется с другими модификаторами улучшений, даже если они подчёркнуты. Однако, как и для всех остальных подчёркнутых модификаторов, применяется только наибольший коэффициент."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Например, $(l:thermal:technology/machines/furnace)Redstone Furnace$(/l) с Resonant Integral Components и Hardened Integral Components и с $(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l) получит 24x хранилище RF, 8x передачу RF и 4x базовый RF/t.$(br2)Hardened, Reinforced и Resonant Integral Components имеют коэффициенты 2x, 3x и 4x соответственно."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/upgrade_augment_1",
+      "B.recipe": "thermal:augments/upgrade_augment_2"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/upgrade_augment_3"
+    }
+  ]
+}

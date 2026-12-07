@@ -1,0 +1,14 @@
+{
+  "title": "Tinted Seared Glass",
+  "item": "tconstruct:seared_tinted_glass",
+  "text": [
+    {
+      "text": "Твоя Smeltery слишком яркая? Попробуй сохранить темноту внутри с помощью Seared Tinted Glass: оно удерживает свет внутри, но при этом полностью прозрачно — это магия.",
+      "paragraph": true
+    },
+    {
+      "text": "Стекло нельзя использовать для пола Smeltery.",
+      "paragraph": true
+    }
+  ]
+}

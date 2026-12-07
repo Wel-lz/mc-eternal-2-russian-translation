@@ -1,0 +1,93 @@
+{
+  "name": "Bound Illagers",
+  "icon": "minecraft:totem_of_undying",
+  "category": "goety:summons",
+  "advancement": "goety:goety/kill_a_evoker",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vindicator можно поднять как Zombie, а Pillager — как Skeleton, но чтобы по-настоящему создать нежить из могущественных Evoker и других заклинателей Illager, нужно быть более... духовным в своих стремлениях."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_evoker"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В отличие от двух других, Bound Evoker парят над землёй и не подвержены гравитации. Несмотря на призрачный вид, они не проходят сквозь стены и по-прежнему уязвимы для обычного оружия."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_evoker"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_geomancer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Больше не привязанные к земле, эти заклинатели-нежить всё же сохраняют власть над землёй."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_geomancer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_iceologer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bound Iceologer так же холодны, как и при жизни, но на этот раз их Ice Chunk падают на чужую голову, а не на твою."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_iceologer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_cryologer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Такие же слезливые, как и при жизни, Cryologer-нежить обрушивают град и воздвигают стены на врагов. Почему-то, несмотря на плаксивый вид, они кажутся менее несчастными и более безразличными к своей участи, чем остальные связанные иллагеры."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_cryologer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_wind_caller",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти Illager и после смерти сохраняют власть над ветром, с приятной оговоркой: теперь они по-настоящему летают, а не медленно падают на землю."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_wind_caller"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bound_storm_caster"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Даже смерть не способна остановить бурю внутри этих грабителей, и они охотно являют её врагам."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bound_storm_caster"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Этих связанных духов можно лечить, нажимая по ним ПКМ с Ectoplasm."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Поскольку они сохранили рассудок, этим душам можно дать твой $(l:goety:mutations/illager_servants#banner)личный баннер$(), и они смогут вести твоих $(l:goety:mutations/illager_servants)слуг Illager$()."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Разновидности Skeleton",
+  "icon": "minecraft:bone",
+  "category": "goety:world/bestiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Похоже, кучи костей умеют проявлять свою ярость и другими способами."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:rattled"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти бредущие нежити стреляют стрелами, вызывающими у жертвы Spasms. Они, похоже, появляются только во время гроз под открытым небом или когда молния ударяет в Skeleton (не Wither). Они получают вдвое меньше урона от шока или молний."
+    }
+  ]
+}

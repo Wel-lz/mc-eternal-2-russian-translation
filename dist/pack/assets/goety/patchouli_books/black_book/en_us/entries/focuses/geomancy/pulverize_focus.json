@@ -1,0 +1,19 @@
+{
+  "name": "Pulverize Focus",
+  "icon": "goety:pulverize_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Если вставить этот фокус в жезл или посох, нажатием ПКМ по блоку можно измельчать некоторые блоки в потрескавшиеся версии, а также в гравий и затем в песок."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/pulverize_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/geo_staff)Geo Staff$(), будут измельчаться блоки 3x3 (без зачарований)."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "kubejs:contract"
+    },
+    "title": {
+      "translate": "mce2_adv.minecraft.adventure.contract_advancement.title",
+      "fallback": "Dubious Legal Matters"
+    },
+    "description": {
+      "translate": "mce2_adv.minecraft.adventure.contract_advancement.description",
+      "fallback": "I hope you got legal advice before signing this damn thing.."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "background": "minecraft:textures/gui/advancements/backgrounds/nether.png",
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Ministrous Focus",
+  "icon": "goety:ministrous_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание призывает $(l:summons/ministrosities)Stone Ministrosity$() — простого голема, который быстро двигается и впивается зубами во врагов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/ministrous_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/geo_staff)Geo Staff$(), будут призваны дополнительные Ministrosities. Если колдовать в $(l:crafts/garment/geo_robe)Geo Robes$(), вместо них призываются Redstone Ministrosities."
+    }
+  ]
+}

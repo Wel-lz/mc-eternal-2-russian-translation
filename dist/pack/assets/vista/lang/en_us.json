@@ -1,0 +1,9 @@
+{
+  "advancements.husbandry.vista.absolute_cinema.description": "Включи Cassette на Television с большим экраном.",
+  "advancements.husbandry.vista.absolute_cinema.title": "Абсолютное кино",
+  "message.vista.viewfinder.control": "Нажми %1$s, чтобы спешиться, %2$s — чтобы заблокировать/разблокировать",
+  "tooltip.vista.cassette.tape": "Лента: %s",
+  "tooltip.vista.hollow_cassette.linked": "Привязано к [%1$s, %2$s, %3$s]",
+  "tooltip.vista.hollow_cassette.linked_away": "Привязано где-то в %s",
+  "tooltip.vista.hollow_cassette.linked_unknown": "Привязано к недопустимому месту"
+}

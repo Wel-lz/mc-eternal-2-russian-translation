@@ -1,0 +1,22 @@
+{
+  "name": "Rotting Focus",
+  "icon": "goety:rotting_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Подлинный первый шаг к Necroturgy — призвать Zombie и повелевать им. Zombies бывают нескольких разновидностей, и фокус позволяет призвать вариант в зависимости от места и окружения, где сотворено заклинание."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/rotting_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/necro_staff)Necro Staff$(), за раз призывается больше зомби."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:rotting_focus": 1
+  }
+}

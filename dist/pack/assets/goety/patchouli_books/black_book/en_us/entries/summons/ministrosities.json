@@ -1,0 +1,35 @@
+{
+  "name": "Ministrosities",
+  "icon": "minecraft:stone",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Крохотный голем, который не только радостно носится вокруг, но и рвёт врагов каменной пастью."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_ministrosity_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:stone_ministrosity"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Этих существ можно призвать с помощью $(l:focuses/geomancy/ministrous_focus)Ministrous Focus$(). Их можно лечить, нажимая по ним ПКМ с Stone."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_redstone_ministrosity_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:redstone_ministrosity"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если призвать их, надев $(l:crafts/garment/geo_robe)Geo Robe$(), или ритуалом, эти министрозности сильнее своих каменных собратьев и невосприимчивы к огню."
+    }
+  ]
+}

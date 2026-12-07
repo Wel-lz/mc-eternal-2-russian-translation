@@ -1,0 +1,23 @@
+{
+  "name": "Vertical Column",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/vertical_column.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Режим Vertical Column доступен и для Building Gadget, и для Exchanging Gadget.$(br2)Он строит вверх или вниз, если ты смотришь на верх или низ блока, а если смотришь на боковую грань — строит и вверх, и вниз вокруг неё."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Vertical Column",
+      "images": [
+        "buildinggadgets2:textures/book/images/vertcolumn1.png",
+        "buildinggadgets2:textures/book/images/vertcolumn3.png",
+        "buildinggadgets2:textures/book/images/vertcolumn2.png"
+      ],
+      "border": true,
+      "text": "Переключай картинки выше, чтобы увидеть разные варианты"
+    }
+  ]
+}

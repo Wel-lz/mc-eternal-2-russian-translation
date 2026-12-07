@@ -1,0 +1,39 @@
+{
+  "name": "Улучшения механизмов",
+  "icon": "complicated_bees:basic_upgrade",
+  "category": "complicated_bees:machines",
+  "advancement": "complicated_bees:propolis",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Когда достаточно пчёл производят соты, особенно в промышленных масштабах, захочется улучшить свои машины. Незаменимый прополис и некоторые другие материалы позволят создать особые модули, которыми можно улучшать машины!$(br2)Все улучшения машин перемножаются, как и рамки."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:basic_upgrade",
+      "title": "Basic Upgrade",
+      "text": "Это улучшение — основа всех остальных; само по себе оно немного повышает и эффективность, и скорость."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:waxed_upgrade",
+      "recipe2": "complicated_bees:honeyed_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:silky_upgrade",
+      "recipe2": "complicated_bees:twisted_upgrade"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:royal_upgrade",
+      "title": "Royal Upgrade",
+      "text": "Это улучшение — основа некоторых очень мощных улучшений высшего уровня; само по себе оно умеренно повышает эффективность и скорость."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:endenic_upgrade",
+      "recipe2": "complicated_bees:withered_upgrade"
+    }
+  ]
+}

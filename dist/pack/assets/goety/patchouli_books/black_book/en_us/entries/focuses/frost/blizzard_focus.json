@@ -1,0 +1,22 @@
+{
+  "name": "Blizzard Focus",
+  "icon": "goety:blizzard_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Наполнив Arrow Rain Focus силой мороза, ты вызываешь дождь из Ice Spikes вместо стрел."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/blizzard_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/frost_staff)Frost Staff$(), вместо них пойдёт дождь из ледяных копий — более крупной и пронзающей версии Ice Spikes."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blizzard_focus": 1
+  }
+}

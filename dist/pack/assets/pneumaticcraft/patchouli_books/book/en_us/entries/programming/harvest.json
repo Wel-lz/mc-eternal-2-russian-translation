@@ -1,0 +1,29 @@
+{
+  "name": "Виджет Harvest",
+  "icon": "pneumaticcraft:textures/progwidgets/harvest_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Drone будет собирать любую выросшую культуру или дерево в указанной $(l:programming/area)области/$. Предметы, выпавшие из блоков культур, $(italic)не/$ подбираются; добавь отдельный виджет $(l:programming/pickup_item)Pick Up Item/$ или используй иной способ сбора предметов, например отдельный $(item)Drone/$.$(p)Можно подключить необязательный $(l:programming/item_filter)Item Filter/$, чтобы ограничить, какие культуры собирать (фильтруй по семенам культуры)."
+    },
+    {
+      "type": "text",
+      "title": "Инструменты",
+      "text": "Можно заставить $(item)Drone/$ $(l:programming/inventory_import)импортировать/$ $(item)Hoe/$. Если Drone оснащён Hoe, культуры будут автоматически пересаживаться (при этом расходуется прочность Hoe).$(p)Можно заставить $(item)Drone/$ собирать урожай $(italic)только/$ с Hoe, отметив флажок $(item)Requires Hoe/$ в окне настройки виджета; тогда, если Hoe сломается, дрон сможет взять другой, прежде чем продолжить сбор."
+    },
+    {
+      "type": "text",
+      "title": "Ограничение числа собираемых блоков",
+      "text": "Число действий сбора урожая можно ограничить, нажав $(thing)ПКМ/$ по виджету $(thing)Harvest/$.$(p)Например, при значении 1 $(item)Drone/$ будет собирать только один блок при каждом выполнении виджета и после сбора этого блока перейдёт к следующему виджету."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/harvest_piece.png"
+      ],
+      "text": "$(italic)Прочь с моей земли/$"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "modifier_id": "tconstruct:knockback",
+  "text": [
+    {
+      "text": "Даёт 1 отбрасывание за уровень, что отбрасывает моба примерно на 2 блока. У большинства инструментов исходное отбрасывание — 0.4."
+    },
+    {
+      "text": "Делает Flinging, Springing и Bonking на 25% эффективнее за уровень.",
+      "paragraph": true
+    }
+  ],
+  "more_text_space": true,
+  "tool_filter": "tconstruct:modifiable/melee",
+  "effects": [
+    "Максимум 3 уровня",
+    "Требуется 1 слот улучшения за уровень"
+  ]
+}

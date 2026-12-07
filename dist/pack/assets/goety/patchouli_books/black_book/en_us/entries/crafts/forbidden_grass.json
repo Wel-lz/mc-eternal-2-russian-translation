@@ -1,0 +1,18 @@
+{
+  "name": "Forbidden Grass",
+  "icon": "goety:forbidden_grass",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/gain_fragment",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Блок Forbidden Grass Block призывает ночных тварей, обитающих в биоме, где он установлен. Мобы появляются на нём быстрее, но в целом подчиняются обычным правилам появления, например уровню освещённости. Блок горит на солнце и загорается от соседних горящих блоков, после чего превращается обратно в Dirt."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:forbidden_grass",
+      "text": "Блок выпадает как Dirt, если добывать его без Silk Touch."
+    }
+  ]
+}

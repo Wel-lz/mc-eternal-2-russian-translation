@@ -1,0 +1,18 @@
+{
+  "name": "Kyría Focus",
+  "icon": "goety_cataclysm:kyria_focus",
+  "category": "goety:cataclysm/focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Когда фокус вставлен в жезл или посох, на твой зов отвечает спесивая морская знать."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:focus/kyria_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:kyria_focus": 1
+  }
+}

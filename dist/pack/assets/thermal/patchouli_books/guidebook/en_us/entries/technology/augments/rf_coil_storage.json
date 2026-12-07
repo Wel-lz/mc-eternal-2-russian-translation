@@ -1,0 +1,14 @@
+{
+  "name": "Stabilized RF Coil",
+  "icon": "thermal:rf_coil_storage_augment",
+  "category": "thermal:augments",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/rf_coil_storage_augment",
+      "title": "Stabilized RF Coil",
+      "text": "Улучшение Stabilized RF Coil умножает хранилище RF на 6, а передачу RF на 2."
+    }
+  ]
+}

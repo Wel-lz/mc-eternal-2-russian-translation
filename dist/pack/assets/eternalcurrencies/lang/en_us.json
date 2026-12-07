@@ -1,0 +1,4 @@
+{
+  "item.eternalcurrencies.debit_card.tooltip.linked": "Привязана к аккаунту: %1$s",
+  "item.eternalcurrencies.debit_card.tooltip.unlinked": "Не привязана. Используй, чтобы привязать к твоему текущему аккаунту!"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Scorched Soul Glass",
+  "item": "tconstruct:scorched_soul_glass",
+  "text": [
+    {
+      "text": "Просто смотреть недостаточно, хочешь коснуться расплавленных металлов? Искупаться в них? Soul Glass создаёт барьер, который можешь пройти ты, но не жидкости.",
+      "paragraph": true
+    },
+    {
+      "text": "Стекло нельзя использовать для пола Foundry.",
+      "paragraph": true
+    }
+  ]
+}

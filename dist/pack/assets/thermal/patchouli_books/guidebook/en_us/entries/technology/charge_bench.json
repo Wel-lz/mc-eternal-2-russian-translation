@@ -1,0 +1,24 @@
+{
+  "name": "Energetic Infuser",
+  "icon": "thermal:charge_bench",
+  "category": "thermal:technology",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Energetic Infuser — блок, который может заряжать до 9 предметов одновременно. Его главные преимущества перед $(l:thermal:technology/tinker_bench)Tinker's Bench$(/l) — более высокая скорость зарядки и возможность автоматически вставлять и извлекать предметы (например, воронкой)."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:charge_bench",
+      "title": "Energetic Infuser",
+      "text": "$(o)Древние тексты сообщают о существовании механизма с таким же названием, который когда-то мог вливать Redstone Flux прямо в предметы, а не только в инструменты. Однако это, кажется, противоречит всякой логике.$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/item_filter)Item Filter$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Expanded RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)High-Flux RF Coil$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Kerosene Lamp",
+  "icon": "pneumaticcraft:kerosene_lamp",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:refinery",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Kerosene Lamp/$ — мощный источник света, работающий на... угадай, на чём: на $(l:manufacturing/refinery)Kerosene/$. Она похожа на дальнобойные источники света, к которым ты, возможно, привык, например на $(thing)Arcane Lamp из Thaumcraft)/$.$(p)$(italic)Технически лампа работает на любом горючем топливе, но Kerosene эффективнее любого другого топлива в этой лампе, даже LPG./$"
+    },
+    {
+      "type": "text",
+      "text": "У $(item)Kerosene Lamp/$ радиус по умолчанию 10 блоков. Его можно изменить в интерфейсе, максимум до 30 блоков. Учти: чем больше радиус, тем больше топлива расходует лампа, причём в квадратичной зависимости. Если удвоить радиус, расход топлива вырастет в 4 раза!$(p)Но в целом лампа расходует мало топлива. На 1000mB Kerosene при радиусе по умолчанию 10 блоков лампа проработает около $(ttcolor)$(t:The Lamp's efficiency can be altered in mod config: see 'D:keroseneLampFuelEfficiency')40 реальных минут/$."
+    },
+    {
+      "type": "text",
+      "text": "$(item)Kerosene Lamp/$ можно контролировать $(thing)красным камнем/$, как и большинство блоков $(pncr). Помимо обычных режимов вкл./выкл. есть режим $(bold)Interpolate Signal/$. Он, как следует из названия, интерполирует радиус лампы в зависимости от силы сигнала.$(p)Например, при максимальном радиусе по умолчанию 10 блоков и $(#f00)сигнале красного камня/$ силой 8 (из 15) радиус лампы будет равен 5."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Kerosene Lamp",
+      "recipe": "pneumaticcraft:kerosene_lamp"
+    }
+  ]
+}

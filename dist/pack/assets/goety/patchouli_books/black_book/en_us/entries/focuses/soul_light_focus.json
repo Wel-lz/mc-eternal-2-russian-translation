@@ -1,0 +1,25 @@
+{
+  "name": "Soul Light Focus",
+  "icon": "goety:soul_light_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты можешь создать магический источник света, выстрелив снарядом Soul Energy в Block. Поначалу свет не так силён, как у Torch, но он отпугивает Piglins, а с glowstone и netherrack твой свет становится ярче. Он также освещает существо, если попасть в него."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/soul_light_focus",
+      "recipe2": "goety:focus/glow_light_focus"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:illuminate_focus",
+      "text": "Разбрасывать свет — это хорошо, но порой хочется осветить целые пещеры и залы. С этим фокусом ты можешь призывать светящиеся огни и заменять ими soul lights вокруг, пока колдуешь."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/illuminate_focus"
+    }
+  ]
+}

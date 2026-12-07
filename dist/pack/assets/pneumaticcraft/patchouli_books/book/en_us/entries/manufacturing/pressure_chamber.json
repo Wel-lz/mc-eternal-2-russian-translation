@@ -1,0 +1,67 @@
+{
+  "name": "Pressure Chamber",
+  "icon": "pneumaticcraft:pressure_chamber_wall",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Pressure Chamber/$ — мультиблочная конструкция для сжатия одних материалов в другие. Благодаря большому объёму хранения воздуха она также может служить полезной «батареей».$(p)При постройке мультиблока действуют следующие правила:$(li)Весь мультиблок должен быть полой конструкцией 3x3x3, 4x4x4 или 5x5x5."
+    },
+    {
+      "type": "text",
+      "text": "$(li)$(thing)Рёбра/$ и $(thing)углы/$ должны быть из $(item)Pressure Chamber Walls/$ или $(item)Pressure Chamber Glass/$.$(li)$(thing)Грани/$ должны быть из $(item)Pressure Chamber Walls/$, $(item)Pressure Chamber Glass/$, $(item)Pressure Chamber Valves/$ или $(l:manufacturing/pressure_chamber#interface)Pressure Chamber Interfaces/$.$(li)Необходим хотя бы один $(item)Pressure Chamber Valve/$.$(li)Рекомендуется хотя бы два $(item)Pressure Chamber Interfaces/$ (один должен смотреть внутрь, другой наружу)."
+    },
+    {
+      "type": "multiblock",
+      "name": "Pressure Chamber",
+      "multiblock_id": "pneumaticcraft:pressure_chamber_3",
+      "text": "Возможная Pressure Chamber 3x3x3 с 1 клапаном ($(item)Pressure Chamber Valve/$) и 2 интерфейсами ($(item)Pressure Chamber Interface/$)"
+    },
+    {
+      "type": "multiblock",
+      "name": "Pressure Chamber",
+      "multiblock_id": "pneumaticcraft:pressure_chamber_4",
+      "text": "Возможная Pressure Chamber 4x4x4 с 2 клапанами ($(item)Pressure Chamber Valve/$) и 2 интерфейсами ($(item)Pressure Chamber Interface/$)"
+    },
+    {
+      "type": "multiblock",
+      "name": "Pressure Chamber",
+      "multiblock_id": "pneumaticcraft:pressure_chamber_5",
+      "text": "Возможная Pressure Chamber 5x5x5 с 4 клапанами ($(item)Pressure Chamber Valve/$) и 4 интерфейсами ($(item)Pressure Chamber Interface/$)"
+    },
+    {
+      "type": "spotlight",
+      "anchor": "interface",
+      "item": "pneumaticcraft:pressure_chamber_interface",
+      "text": "$(item)Pressure Chamber Interface/$ служит для автоматической подачи и извлечения предметов в $(thing)Pressure Chamber/$ и из неё. Предметы $(italic)должны/$ подаваться через $(item)Hoppers/$ или системы труб других модов. Нужно как минимум два интерфейса: один $(9)синей/$ стороной наружу ($(thing)входной интерфейс/$) и один $(6)оранжевой/$ стороной наружу ($(thing)выходной интерфейс/$)."
+    },
+    {
+      "type": "text",
+      "text": "Интерфейсы в режиме входа принимают только предметы, являющиеся ингредиентами рецептов Pressure Chamber.  Интерфейсы в режиме выхода (по умолчанию) экспортируют только созданные предметы, но в интерфейсе есть кнопка, позволяющая при необходимости экспортировать $(italic)все/$ предметы.$(p)$(italic)Учти, что это поведение изменилось со времён 1.12.2 и стало гораздо удобнее./$"
+    },
+    {
+      "type": "text",
+      "text": "$(item)Interfaces/$ в режиме выхода автоматически выбрасывают предметы в соседний инвентарь; это может включать или не включать трубы других модов, в зависимости от того, выглядят ли они для интерфейса как инвентарь.$(p)На передачу каждого предмета тратится 1000mL $(l:base_concepts/pressure)воздуха/$. Значит, чтобы передать целый стак, $(item)Interface/$ нужно 64000mL (4 bar для базовой камеры 3x3x3). Если Interface как будто 'застрял', он просто ждёт, пока накопится давление."
+    },
+    {
+      "type": "text",
+      "text": "$(bold)Советы/$$(li)При сжатии $(item)Iron/$ сжимай $(item)Block of Iron/$: на перемещение предметов в камеру и из неё уйдёт лишь 1/9 воздуха.$(li)Если нужно быстро накачать большую камеру, помогут дополнительные клапаны (при условии, что у тебя достаточно компрессоров для нужного количества воздуха)."
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:pressure_chamber_wall",
+      "recipe2": "pneumaticcraft:pressure_chamber_glass"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:pressure_chamber_interface",
+      "recipe2": "pneumaticcraft:pressure_chamber_valve_x1"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:pressure_chamber_valve_x4",
+      "recipe2": "pneumaticcraft:pressure_chamber_valve"
+    }
+  ]
+}

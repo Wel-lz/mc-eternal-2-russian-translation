@@ -1,0 +1,73 @@
+{
+  "name": "Copy Paste Gadget",
+  "sortnum": 3,
+  "category": "buildinggadgets2:gadgets",
+  "icon": "buildinggadgets2:gadget_copy_paste{energy:1000000}",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Copy Paste Gadget сильно упрощает копирование построек! Для начала убедись, что в меню настроек выбран режим «copy». $(br2)Кликни ПКМ по одному углу постройки, а затем Shift + ПКМ по противоположному.  Если всё сделано верно, постройка будет обведена зелёной рамкой."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Копирование",
+      "images": [
+        "buildinggadgets2:textures/book/images/copy.png"
+      ],
+      "border": true,
+      "text": "Копирование постройки"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Переключи гаджет в режим «paste», и ты увидишь призрачный предпросмотр скопированной постройки. Блок, по которому ты кликнул ПКМ при копировании, — это начальная точка постройки. $(br2)Чтобы поставить постройку в мире, просто кликни ПКМ! Все нужные для строительства предметы будут забраны из твоего инвентаря, а блоки, для которых нет предметов, будут пропущены."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Предпросмотр вставки",
+      "images": [
+        "buildinggadgets2:textures/book/images/paste.png"
+      ],
+      "border": true,
+      "text": "Предпросмотр вставки"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы увидеть список нужных предметов, открой меню настроек и выбери пункт «material list». $(br2)Это прокручиваемый список, который показывает, какие предметы у тебя есть, а каких нет; его можно сортировать разными способами. Попробуй!"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Список материалов",
+      "images": [
+        "buildinggadgets2:textures/book/images/materiallist.png"
+      ],
+      "border": true,
+      "text": "Нужные предметы"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Область копирования можно точно подстроить в окне Adjust Placement в меню настроек.$(br2)Там можно изменить положение начального и конечного блока. Нажимай кнопки плюса и минуса — зелёная рамка будет меняться в реальном времени.$(br2)Ещё можно переключиться в режим «absolute» и вводить координаты мира."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Настройка копирования",
+      "images": [
+        "buildinggadgets2:textures/book/images/copy_adjustment.png"
+      ],
+      "border": true,
+      "text": "Изменение копируемой области"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Для режима вставки есть похожая настройка. $(br2)В этом окне ты меняешь положение начального блока. Нажимай кнопки, и отображение в мире будет обновляться в реальном времени."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Настройка вставки",
+      "images": [
+        "buildinggadgets2:textures/book/images/paste_adjustment.png"
+      ],
+      "border": true,
+      "text": "Изменение места вставки"
+    }
+  ]
+}

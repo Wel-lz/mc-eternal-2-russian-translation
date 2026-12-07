@@ -1,0 +1,311 @@
+{
+	"root_health+2": {
+		"title": "Разбойник: +8% к скорости атаки",
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "alexscaves:desolate_dagger"
+			}
+		},
+		"rewards": [
+				{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.attack_speed",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"root_resistance+1%": {
+		"title": "Защитник: +15% к сопротивлению урону",
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "shieldexp:golden_shield"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:player.resistance",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"root_melee_damage+3%": {
+		"title": "Воин: +12% к урону в ближнем бою",
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "iceandfire:dragonbone_sword_fire"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:player.melee_damage",
+					"value": 0.12,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"root_ranged_damage+3%": {
+		"title": "Лучник: +7% к урону в дальнем бою",
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "rats:ratlantis_bow"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:player.ranged_damage",
+					"value": 0.07,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"health+2": {
+		"title": "+1 сердце",
+			"icon": {
+			"type": "item",
+			"data": {
+				"item": "artifacts:crystal_heart"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"resistance+1%": {
+		"title": "+1% к сопротивлению урону",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "shieldexp:iron_shield"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:player.resistance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"melee_damage+3%": {
+		"title": "+3% к урону в ближнем бою",
+			"icon": {
+			"type": "item",
+			"data": {
+				"item": "iceandfire:dragonbone_sword_fire"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:player.melee_damage",
+					"value": 0.03,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"ranged_damage+3%": {
+		"title": "+3% к урону в дальнем бою",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "alexscaves:dreadbow"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:player.ranged_damage",
+					"value": 0.03,
+					"operation": "multiply_total"
+				}
+			}
+		]
+	},
+	"attack_speed+5%": {
+		"title": "+2% к скорости атаки",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "mowziesmobs:naga_fang_dagger"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.attack_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"movement_speed+5%": {
+		"title": "+5% к скорости передвижения",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "speed"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "generic.movement_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"10%rollrecharge": {
+		"title": "+10% к скорости восстановления боевого переката",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "relics:roller_skates"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "combatroll:recharge",
+					"value": 0.10,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+		"roll+1.0": {
+		"title": "+1 заряд боевого переката",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "relics:ice_breaker"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "combatroll:count",
+					"value": 1.0,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"stamina+5%": {
+		"title": "+5% к выносливости",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "brewinandchewin:vodka"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:player.stamina",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"healing+5%": {
+		"title": "+5% к исцелению",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "regeneration"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:player.healing",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"jump+5%": {
+		"title": "+5% к высоте прыжка",
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "jump_boost"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:player.jump",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	}
+}

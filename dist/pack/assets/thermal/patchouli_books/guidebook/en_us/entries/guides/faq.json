@@ -1,0 +1,35 @@
+{
+  "name": "Знакомые вопросы с ответами",
+  "icon": "minecraft:redstone",
+  "category": "thermal:guides",
+  "sortnum": -3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В: Где itemducts?$(br)О: Прочти $(l:thermal:storage_and_transport/dynamics)это$(/l).$(br2)В: Где комплекты улучшений?$(br)О: Прочти $(l:thermal:technology/augments/integral_components)это$(/l).$(br2)В: Как увеличить скорость моих механизмов? $(br)О: Прочти $(l:thermal:technology/augments/integral_components)это$(/l) и $(l:thermal:technology/augments/machine_speed)это$(/l).$(br2)В: Суммируются ли эти улучшения?$(br)О: Прочти $(l:thermal:technology/augments/introduction)это$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В: Как сменить режим Fluxbore/Fluxsaw? $(br)О: Чтобы менять радиус добычи, нужно установить $(l:thermal:technology/augments/area_radius)улучшения радиуса$(/l).$(br2)В: Как зарядить/улучшить мои инструменты?$(br)О: Прочти $(l:thermal:technology/tinker_bench)это$(/l).$(br2)В: Почему мой динамо медленно теряет RF?$(br)О: RF-буфер в динамо нужен только для определения того, насколько его замедлять. Подробнее читай $(l:thermal:technology/dynamos/introduction)здесь$(/l)."
+    },
+    {
+      "type": "patchouli:link",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tools-complement",
+      "link_text": "Tool's Complement",
+      "text": "В: Можно ли добавить поддержку мода x (рецепты и т. д.)?$(br)О: Запросить совместимость можно на нашем $(l:thermal:links/discord)сервере Discord$(/l)$(br2)В: Где базовые инструменты/оружие/броня из Thermal, например алмазный экскаватор и электрумовый лук?$(br)О: Они перенесены в отдельный мод:"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В: Что случилось с платиной, сталью, мана-пропитанными материалами и т. д.?$(br)О: По разным причинам их сочли ненужными для включения в Thermal Foundation. Если что-то из этого вернётся, то в отдельном моде совместимости.$(br2)В: Почему нельзя поставить некоторые жидкости?$(br)О: От одних жидкостей в размещаемом виде было бы мало пользы, а другие невозможно добавить из-за ограничений API жидкостей Forge."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В: Как изменить генерацию руд? $(br)О: Появлением и редкостью руд можно управлять с помощью датапаков.$(br2)В: Как изменить конфиги?$(br)О: Теперь конфиги создаются отдельно для каждого сохранения; найди их в папке serverconfigs внутри сохранения. Также можно задать конфиги по умолчанию, скопировав файлы из папки serverconfigs в папку defaultconfigs и отредактировав их."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В: Где и как можно сообщить об ошибке? $(br)О: Можно спросить на нашем $(l:thermal:links/discord)сервере Discord$(/l). Перед этим убедись, что твои моды обновлены и Optifine не установлен.$(br2)В: Как изменить рецепты?$(br)О: Все моды Thermal управляются данными, поэтому для изменения рецептов можно использовать датапаки, как показано $(l:thermal:guides/modpack/recipes)здесь$(/l). Также моды Thermal поддерживают CraftTweaker."
+    }
+  ]
+}

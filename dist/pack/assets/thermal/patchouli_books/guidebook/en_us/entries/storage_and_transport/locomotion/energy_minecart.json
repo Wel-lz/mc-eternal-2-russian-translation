@@ -1,0 +1,27 @@
+{
+  "name": "Redstone Flux Minecart",
+  "icon": "thermal:energy_minecart",
+  "read_by_default": true,
+  "flag": "mod:thermal_locomotion",
+  "category": "thermal:locomotion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Redstone Flux Minecart можно использовать для хранения Redstone Flux (RF). Изначально RF Minecart имеет ёмкость 1,000,000RF и максимальную скорость передачи 1,000rf/t, что можно улучшить с помощью улучшений. Используй интерфейс, чтобы наполнять и опустошать предметы, хранящие RF."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:energy_cell_frame",
+      "B.recipe": "thermal:energy_minecart"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Следи за новостями: появится Transfer Rail, который откроет интересные возможности для логистики!"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Expanded RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)High-Flux RF Coil$(/l)"
+    }
+  ]
+}

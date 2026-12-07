@@ -1,0 +1,26 @@
+{
+  "name": "Coralssus",
+  "icon": "minecraft:horn_coral_block",
+  "category": "goety:cataclysm/summons",
+  "advancement": "goety:goety/read_floral_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Могучее создание из Sunken City, которому, вероятно, дали жизнь Deepling способом, который тебе удалось повторить."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:coralssus",
+      "scale": 0.5
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety_cataclysm:coralssus",
+      "text": "Нажми ПКМ с Animation Core по центральному Coral."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Создать Coralssus можно только из блоков кораллов Fire, Horn и Tube Coral, причём все блоки коралла должны быть одного вида. Их можно лечить, нажимая по ним ПКМ с кораллом их вида."
+    }
+  ]
+}

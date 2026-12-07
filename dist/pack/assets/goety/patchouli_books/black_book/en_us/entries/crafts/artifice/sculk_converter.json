@@ -1,0 +1,43 @@
+{
+  "name": "Sculk Converter",
+  "icon": "goety:sculk_converter",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/get_sculk_catalyst",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sculk Catalyst превращает мёртвых в Sculk, но, похоже, для этого он пожирает энергию души существа. С помощью Soul Absorber ты можешь заставить Catalyst поглощать Soul Energy из $(l:intro/cursed_cage)Cursed Cage$() и распространять Sculk вокруг."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:sculk_converter",
+      "text": "Sculk Converter требуется сигнал красного камня, чтобы поглощать Soul Energy и распространять Sculk."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "C"
+          ],
+          [
+            "S"
+          ],
+          [
+            "0"
+          ]
+        ],
+        "mapping": {
+          "C": "goety:cursed_cage",
+          "S": "goety:sculk_converter"
+        },
+        "symmetrical": true
+      },
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sculk Converter также можно зачаровать на Potency: тогда он будет поглощать больше Soul Energy и распространять больше Sculk. Похоже, твои эксперименты с этой странной штукой привели к тому, что она перестаёт распространять Sculk, когда рядом умирает существо."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Thunder Rage Focus",
+  "icon": "goety_cataclysm:thunder_rage_focus",
+  "category": "goety:cataclysm/focuses/storm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Воспроизводя гнев Scylla, это заклинание требует непрерывного сотворения: заклинатель порождает вокруг себя вихри и грозовые тучи, а затем обрушивает с туч над собой шквал водяных и молниевых копий туда, куда смотрит."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:focus/thunder_rage_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:thunder_rage_focus": 1
+  }
+}

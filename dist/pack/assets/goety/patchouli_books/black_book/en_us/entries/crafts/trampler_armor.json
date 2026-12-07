@@ -1,0 +1,39 @@
+{
+  "name": "Trampler Armor",
+  "icon": "goety:iron_trampler_armor",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хотя $(l:crafts/ravager_armor)бронирование$() $(l:mutations/ravaged)Ravagers$() — хороший шаг, ты понял, что их долговязым собратьям броня тоже пошла бы на пользу."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Броня для этих зверей дешевле, чем для Ravager, но из-за их формы и способа передвижения для неё нужна конская броня. Ходят слухи, что, как и в случае с Ravagers, ты не первый, кому пришла эта мысль..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:iron_trampler_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:gold_trampler_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:diamond_trampler_armor"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:netherite_trampler_armor"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:iron_trampler_armor": 2,
+    "goety:gold_trampler_armor": 3,
+    "goety:diamond_trampler_armor": 4,
+    "goety:netherite_trampler_armor": 5
+  }
+}

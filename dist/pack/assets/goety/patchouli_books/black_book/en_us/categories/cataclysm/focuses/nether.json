@@ -1,0 +1,6 @@
+{
+  "name": "Nether",
+  "description": "Больше власти над огненными безднами Nether.",
+  "icon": "goety_cataclysm:flare_bomb_focus",
+  "parent": "goety:cataclysm/focuses"
+}

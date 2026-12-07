@@ -1,0 +1,21 @@
+{
+  "compressedcreativity.ponder.air_blower.header": "Воздушный поток из сжатого воздуха",
+  "compressedcreativity.ponder.air_blower.text_1": "Air Blower использует сжатый воздух для создания воздушного потока",
+  "compressedcreativity.ponder.air_blower.text_2": "Скорость воздушного потока, также как и скорость потребления воздуха, зависит от давления",
+  "compressedcreativity.ponder.compressed_air_engine.header": "Вращение из воздушного давления",
+  "compressedcreativity.ponder.compressed_air_engine.text_1": "Compressed Air Engine использует сжатый воздух для создания вращательной силы",
+  "compressedcreativity.ponder.compressed_air_engine.text_2": "Несколько двигателей можно объединить, поставив их друг на друга или соединив с помощью Wrench",
+  "compressedcreativity.ponder.rotational_compressor.header": "Создание давления с помощью Rotational Compressor",
+  "compressedcreativity.ponder.rotational_compressor.text_1": "Rotational Compressor используется для создания давления",
+  "compressedcreativity.ponder.rotational_compressor.text_2": "Чтобы Compressor работал, нужно определённое направление вращения.",
+  "compressedcreativity.ponder.rotational_compressor.text_3": "Воздух будет утекать с отсоединённых сторон труб и некоторых машин!",
+  "compressedcreativity.ponder.rotational_compressor.text_4": "Не допускайте накопления давления в машинах.",
+  "compressedcreativity.ponder.rotational_compressor.text_5": "Если давление нарастёт выше предела...",
+  "compressedcreativity.ponder.rotational_compressor.text_6": "Механизм может взорваться!",
+  "compressedcreativity.ponder.tag.pressure.description": "Компоненты, использующие сжатый воздух",
+  "compressedcreativity.tooltip.compressed_air_engine.idle_1": "Эта машина на данный момент простаивает:",
+  "compressedcreativity.tooltip.compressed_air_engine.idle_2": "Эта машина использует воздух, хотя и не работает",
+  "compressedcreativity.tooltip.not_enough_pressure_2": "Этой машине необходимо большее давление для работы.",
+  "compressedcreativity.tooltip.rotational_compressor.wrong_direction_desc": "Эта машина не работает при вращении в этом направлении",
+  "pneumaticcraft.gui.tab.info.item.armor.head.compressedcreativity.mechanical_visorUpgrade": "§0Mechanical Visor позволит видеть механические показатели некоторых механизмов, как если бы на тебе были Engineer's Goggles."
+}

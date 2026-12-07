@@ -1,0 +1,20 @@
+{
+  "name": "Monstrous Core",
+  "icon": "goety:monstrous_core",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_terminus_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты начертал на блоке слова повиновения и сложные руны, чтобы он стал мозгом и источником энергии будущего оружия массового уничтожения. Однако для настоящего пробуждения ему нужно огромное количество магической силы."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:monstrous_core"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:monstrous_core": 1
+  }
+}

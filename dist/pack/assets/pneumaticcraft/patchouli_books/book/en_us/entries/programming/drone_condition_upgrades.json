@@ -1,0 +1,19 @@
+{
+  "name": "Виджет Drone Condition: Upgrades",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_drone_upgrades_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Виджет $(thing)Drone Condition: Upgrades/$ позволяет проверить число установленных улучшений в этом $(l:tools/drone)Drone/$. Проверяемые улучшения задаются одним или несколькими подключёнными виджетами $(l:programming/item_filter)Item Filter/$, настроенными на предметы-улучшения; без фильтра считаются все установленные улучшения всех типов."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_drone_upgrades_piece.png"
+      ],
+      "text": "$(italic)Виджет Drone Condition: Upgrades/$"
+    }
+  ]
+}

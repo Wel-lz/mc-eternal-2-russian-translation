@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:slime_chestplate",
+  "text": [
+    {
+      "text": "Slimelytra — последнее слово в технологиях полёта."
+    },
+    {
+      "text": "Эти крылья создаются, если вылить Enderslime на Elytra, и также чинятся с помощью Phantom Membrane.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "672 Durability",
+    "40% Unarmed Attack",
+    "5 Upgrade Slots",
+    "0 Defense Slots",
+    "1 Ability Slot",
+    "Wings"
+  ]
+}

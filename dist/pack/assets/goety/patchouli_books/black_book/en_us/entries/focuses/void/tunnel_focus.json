@@ -1,0 +1,22 @@
+{
+  "name": "Tunnel Focus",
+  "icon": "goety:tunnel_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Применение этого фокуса на стену или пол создаёт эфирный туннель на другую сторону. Туннели открываются лишь на короткое время и не могут открываться сквозь некоторые блоки."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/tunnel_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/void_staff)Void Staff$(), размер туннеля увеличивается с 3x3 до 5x5."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:tunnel_focus": 1
+  }
+}

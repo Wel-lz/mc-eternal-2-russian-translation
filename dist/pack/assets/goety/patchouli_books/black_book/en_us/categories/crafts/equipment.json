@@ -1,0 +1,7 @@
+{
+  "name": "Инструменты и снаряжение",
+  "description": "Тёмные и могущественные орудия для тёмного мага.",
+  "icon": "goety:eerie_pickaxe",
+  "parent": "goety:crafts",
+  "sortnum": 1
+}

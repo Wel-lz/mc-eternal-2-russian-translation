@@ -1,0 +1,17 @@
+{
+  "name": "Drill Pipe",
+  "icon": "pneumaticcraft:drill_pipe",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Drill Pipes/$ нужны $(l:machines/gas_lift)Gas Lift/$, чтобы бурить вниз до жидкостей.$(p)Их также можно использовать для обычного строительства, если захочется."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Drill Pipe",
+      "recipe": "pneumaticcraft:drill_pipe"
+    }
+  ]
+}

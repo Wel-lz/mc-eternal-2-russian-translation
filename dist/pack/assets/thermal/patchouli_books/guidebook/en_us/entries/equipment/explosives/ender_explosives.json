@@ -1,0 +1,24 @@
+{
+  "name": "Disruption Explosives",
+  "icon": "thermal:ender_tnt",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "category": "thermal:explosives",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Disruption Explosives создают на 10 с эндерный разрыв, который телепортирует большинство мобов/игроков внутри него в случайное место на расстоянии до 128 блоков. Первичный взрыв наносит урон эндерменам и эндермитам и на 15 с лишает их возможности телепортироваться. Радиус взрыва взрывных блоков — 9 блоков, гранат — 5 блоков. Как и эндермены, эта взрывчатка теряет эффективность под водой!"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:ender_tnt",
+      "B.recipe": "thermal:ender_grenade_4"
+    },
+    {
+      "flag": "&mod:thermal_innovation,mod:thermal_locomotion",
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:ender_tnt_minecart",
+      "title": "Disruption Explosive Minecart"
+    }
+  ]
+}

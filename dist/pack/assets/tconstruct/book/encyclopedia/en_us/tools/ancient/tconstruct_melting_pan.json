@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:melting_pan",
+  "text": [
+    {
+      "text": "Melting Pan — посох, добывающий плавящиеся блоки и дающий дополнительные 6 самородков с руды (против дополнительных 3 самородков у Smeltery). Модификаторы Expander работают как Vein Hammer."
+    },
+    {
+      "text": "Встречается у зомби, в подземельях, иглу и выдаётся оружейниками в награду после рейда.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "6 Mining Speed",
+    "Stone Harvest Tier",
+    "10% Knockback Resistance",
+    "Melting+",
+    "1 Defense Slot",
+    "1 Upgrade Slot",
+    "2 Ability Slots"
+  ]
+}

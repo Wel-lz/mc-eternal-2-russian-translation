@@ -1,0 +1,24 @@
+{
+  "name": "Redstone Explosives",
+  "icon": "thermal:redstone_tnt",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "category": "thermal:explosives",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Redstone Explosives при взрыве создают поле возбуждения Redstone Flux, активирующее все компоненты и устройства редстоуна в зоне действия. Поле держится 10 с. Радиус полей от взрывных блоков — 9 блоков, от гранат — 5 блоков."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:redstone_tnt",
+      "B.recipe": "thermal:redstone_grenade_4"
+    },
+    {
+      "flag": "&mod:thermal_innovation,mod:thermal_locomotion",
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:redstone_tnt_minecart",
+      "title": "Redstone Explosive Minecart"
+    }
+  ]
+}

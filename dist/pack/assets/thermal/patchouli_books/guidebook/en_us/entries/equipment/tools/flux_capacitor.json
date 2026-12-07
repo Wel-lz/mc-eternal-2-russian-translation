@@ -1,0 +1,24 @@
+{
+  "name": "Flux Capacitor",
+  "icon": "thermal:flux_capacitor",
+  "category": "thermal:tools",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хранит RF и заряжает предметы в твоём инвентаре. Имеет 3 режима: заряжать только хотбар и броню, только инвентарь или всё сразу; режим переключается клавишей смены режима. Чтобы включить или выключить зарядку предметов, нажми ПКМ с Shift, держа конденсатор в руке. Им также можно подавать энергию в механизмы. Его можно заряжать и улучшать в Tinker's Workbench."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:flux_capacitor",
+      "title": "Flux Capacitor",
+      "text": "Нажми '$(k:cofh.mode_change_increment)', чтобы сменить режим. Его можно зачаровать на $(l:thermal:world/holding)Holding$(/l), чтобы увеличить ёмкость RF."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Expanded RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)High-Flux RF Coil$(/l)"
+    }
+  ]
+}

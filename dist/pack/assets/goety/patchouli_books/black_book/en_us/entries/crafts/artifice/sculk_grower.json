@@ -1,0 +1,27 @@
+{
+  "name": "Sculk Grower",
+  "icon": "goety:sculk_grower",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/get_sculk_catalyst",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Глядя на то, как Sculk растёт, используя Soul Energy, ты задумался: нельзя ли заставить его выращивать посевы вместо себя? Встречай Sculk Grower."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:sculk_grower"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sculk Grower нужно поставить на $(l:intro/cursed_cage)Cursed Cage$(), как и Sculk Converter. В отличие от Sculk Converter, он остаётся активным при постоянном сигнале красного камня и поглощает Soul Energy сразу большими порциями, а не вытягивает её по капле. Поглотив большую порцию Soul Energy, он получает «заряды», которые используются для ускорения роста окружающих посевов."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Обычно Sculk Grower выращивает случайные посевы в области 8 x 4 x 8 блоков вокруг себя, но Grower можно зачаровать на Radius (правда, в отличие, скажем, от Sculk Devourer, Radius здесь прибавляет, а не умножает). Если красный камень не подан, Grower всё равно будет выращивать посевы, пока не кончатся заряды. Если вокруг Grower нет посевов (или отключена настройка Continuous Growth), его заряды будут распадаться внутри него."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:sculk_grower": 1
+  }
+}

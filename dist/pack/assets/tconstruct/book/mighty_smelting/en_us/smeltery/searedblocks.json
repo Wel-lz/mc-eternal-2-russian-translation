@@ -1,0 +1,12 @@
+{
+  "title": "Seared Blocks",
+  "item": {
+    "tag": "tconstruct:seared_blocks"
+  },
+  "text": [
+    {
+      "text": "Эти блоки можно использовать для любой части Smeltery, как полы или стены. Они также пригодятся для украшения базы.",
+      "paragraph": true
+    }
+  ]
+}

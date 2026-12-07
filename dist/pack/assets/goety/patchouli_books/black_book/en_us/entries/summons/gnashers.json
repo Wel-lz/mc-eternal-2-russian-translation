@@ -1,0 +1,28 @@
+{
+  "name": "Gnashers",
+  "icon": "minecraft:cod",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Акулы не так свирепы, как многие думают, и очень редко нападают на людей сами. Эти подводные демоны — другое дело: они рвут и терзают врагов острыми зубами. Также годятся в подводные скакуны без седла."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Верного Gnasher можно призвать с помощью $(l:focuses/wild/mauling_focus)Mauling Focus$() под водой, с помощью $(l:crafts/staff/abyss_staff)Abyss Staff$() либо ритуалом, который призывает его без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_gnasher_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:gnasher",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ по верному Gnasher с рыбой вылечит его. Если Gnasher призван ритуалом, он может размножаться с другим Gnasher, призванным так же: нажми по ним ПКМ с мясом, присев."
+    }
+  ]
+}

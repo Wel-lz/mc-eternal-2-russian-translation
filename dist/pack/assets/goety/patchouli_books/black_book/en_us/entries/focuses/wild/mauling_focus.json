@@ -1,0 +1,20 @@
+{
+  "name": "Mauling Focus",
+  "icon": "goety:mauling_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Медведи сильны, но дики и агрессивны. С твоими тёмными силами ты можешь призывать медведей, верных тебе до конца. Если колдовать с $(l:crafts/staff/wild_staff)Wild Staff$(), за раз призываются два медведя, а Wild Robe делает призванных сильнее: их когти даже накладывают на жертву Sapped."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/mauling_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "minecraft:story/enter_the_nether",
+      "text": "Если сотворять этот фокус в Nether, вместо медведя ты призовёшь верного Hoglin."
+    }
+  ]
+}

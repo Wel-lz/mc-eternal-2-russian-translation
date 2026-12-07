@@ -1,0 +1,31 @@
+{
+  "name": "Netherite Monstrosity",
+  "icon": "cataclysm:monstrous_helm",
+  "category": "goety:cataclysm/summons",
+  "advancement": "goety:goety/read_terminus_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хотя Redstone Monstrosity — один из самых мощных слуг, которых ты можешь выставить, возможно, с силой Infernal Forge ты сумеешь воссоздать его версию из Netherite."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:netherite_monstrosity",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety_cataclysm:netherite_monstrosity",
+      "text": "Нажми ПКМ с Infernal Forge по центральному Reinforced Redstone Block."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_cataclysm:netherite_plating"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Blackstone в форме можно заменить другими вариантами, кроме Gilded Blackstone. Что бы ни говорилось в записи о Redstone Monstrosity, мощь этой разновидности Monstrosity превосходит её аналог. Их можно чинить, нажимая по ним ПКМ с Netherite Block, Lava Bucket или Lava Power Cell, либо поставив их над Soul Fire. Эта Monstrosity имеет тот же предел призыва, что и её аналог из Redstone."
+    }
+  ]
+}

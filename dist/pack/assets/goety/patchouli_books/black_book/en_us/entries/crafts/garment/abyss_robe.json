@@ -1,0 +1,31 @@
+{
+  "name": "Abyss Robes",
+  "icon": "goety:abyss_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Abyss Robes позволяют куда эффективнее использовать силу океанов. Владелец плавает быстрее, получает меньше урона от удушья, а после получения урона даже получает немного воздуха."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:abyss_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Преданные водные существа медленно лечатся за счёт Soul Energy своего призывателя, если тот носит эту мантию."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:abyss_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Abyss Crown вдвое сокращает время сотворения заклинаний Abyss и не даёт твоим водным слугам исчезать со временем, как Vexes."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:abyss_robe": 1,
+    "goety:abyss_crown": 2
+  }
+}

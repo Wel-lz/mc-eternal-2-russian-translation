@@ -1,0 +1,24 @@
+{
+  "name": "Igneous Extruder",
+  "icon": "thermal:device_rock_gen",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "mod:thermal_expansion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Igneous Extruder — устройство, которое создаёт бесконечный камень, если вокруг него расположены подходящие блоки и жидкости. Ему нужны соседний источник лавы и соседний блок охладителя; по желанию можно поставить блок под ним. Все доступные рецепты смотри в JEI."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_rock_gen",
+      "title": "Igneous Extruder",
+      "text": "Сначала он производит 1 блок в секунду, но с помощью $(l:thermal:technology/augments/integral_components)Integral Components$(/l) это можно улучшить до 4/с. Если рецепт сменить, все блоки в выходном слоте будут уничтожены, чтобы освободить место для блоков нового рецепта."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)"
+    }
+  ]
+}

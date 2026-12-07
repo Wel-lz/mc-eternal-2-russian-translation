@@ -1,0 +1,30 @@
+{
+  "name": "Ripper",
+  "icon": "minecraft:bone",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты научился с помощью тёмной магии ускорять превращение одомашненных мобами Illager волков в Ripper."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_wolf_to_ripper"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ripper лечат и разводят мясом, так же как обычных волков. Они также взрослеют быстрее обычных волков."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:ripper",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ripper могут входить в $(l:goety:mutations/illager_servants)рейдерский отряд$(), но лидерами быть не могут."
+    }
+  ]
+}

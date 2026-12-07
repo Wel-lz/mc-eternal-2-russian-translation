@@ -1,0 +1,256 @@
+{
+  "name": "Слуги-иллагеры",
+  "icon": "goety:magic_emerald",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Узнав больше об иллагерах, о том, как они появились в ходе древней борьбы, когда их предки-Villagers взялись за оружие, чтобы защититься, ты придумал и нашёл способ внедрить насилие в сердца Villagers... вместе с покорностью."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_villager_to_neollager"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:neollager"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Хотя тебе удалось обратить миролюбивого Villager к насилию, такую ненависть нужно воспитывать. Иллагеры не умеют с ходу стрелять из арбалетов и рубить топорами. Чтобы вырастить настоящего иллагера, нужно построить для них $(l:goety:crafts/artifice/ominous_pyre)надлежащий полигон$(). Если у тебя есть $(l:goety:mutations/illager_servants#banner)зарегистрированный флаг$(), то, отдав Neollager любой флаг, не являющийся копией, и поставив рядом Loom, ты заставишь его делать копию флага. Маленькие Neollagers обучаются быстрее."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:neollager{Magic: 1b}"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Тем не менее не все иллагеры равны. Лишь те, кто рождён с талантом к магии, могут надеяться стать заклинателями; их удобно отличить по фиолетовым мантиям."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:pillager_servant{HandItems:[{Count:1,id:\"minecraft:crossbow\"},{}]}"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Хотя эти иллагеры вооружены сложным арбалетом, подход к бою у них довольно простой. К счастью, твои слуги умеют отступать, когда цель приближается. Они принимают особые стрелы: нажми по ним ПКМ со стаком стрел — и они будут расходовать их при стрельбе."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/read_front_scroll",
+      "entity": "goety:imperial_guard_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_front_scroll",
+      "text": "Хорошо обученные Pillagers, которым поручено защищать вышестоящих, осыпая врагов мощными стрелами из-за щитов. Ты придумал эту роль, поразмыслив над исследованием пустынных свитков."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/read_front_scroll",
+      "entity": "goety:piker_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_front_scroll",
+      "text": "Эти хорошо обученные и дисциплинированные иллагеры способны наносить удары на большем расстоянии от себя."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:signaler_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Хотя другие презирают их за отсутствие магии и боевых навыков, эти иллагеры очень полезны: они замечают приближающиеся угрозы издалека, особенно с высоты, и трубят в рог, после чего слуги в режиме Guarding в большом радиусе вокруг них атакуют угрозу. Такой угрозой становится враждебный игрок, враждебный моб с вдвое большим максимальным здоровьем, чем у Signaler, или орда врагов, размер которой зависит от её состава и от того, превышает ли её максимальное здоровье здоровье Signaler."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:vindicator_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Один из самых смертоносных иллагеров, теперь под твоим командованием: эти громилы могут отключать щиты своими топорами и наносить огромный урон. Наверное, не стоит называть их 'Джонни', если хочешь, чтобы они оставались послушными."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:vindicator_chef_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Специализированный Vindicator, который собирает ингредиенты, например сырое мясо, и либо готовит их в ближайшей Smoker или Furnace, либо собирает на ближайшем Crafting Table готовое блюдо. Нажми Shift + ПКМ по нему пустой рукой, чтобы получить первую еду из его инвентаря."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:mountaineer_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти скалолазы покрепче своих мстительных кузенов — и по здоровью, и по устойчивости к тому, что их сдувает ветром."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:crusher_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти иллагеры обычно куют оружие для остальных, но могут и крушить врагов своим могучим молотом. Они также могут брать руду из сундука, к которому привязаны, и плавить её в ближайшей Furnace или Blast Furnace, а ещё изготавливать оружие другим иллагерам, если те почему-то остались без него, или делать лучшее, если у них есть ресурсы, а у иллагера нет зачарованного оружия. Они умеют создавать Repair Putties и использовать их для починки ближайших повреждённых големов."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/read_front_scroll",
+      "entity": "goety:royal_guard_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_front_scroll",
+      "text": "Высокопоставленные иллагеры, которым поручено охранять вышестоящих запугиванием и мощными ударами булав. Если у них нет щита, нажми ПКМ по ним с Iron Ingot, чтобы вернуть им щит, когда они не атакуют."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:evoker_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Практик тёмных искусств, хотя и ограниченный всего двумя заклинаниями, которые, впрочем, получаются у него весьма неплохо. В бою он любит бегать, чтобы его не пронзили. Если его хозяин изучил $(l:rumors/ravaging)пути разорения$(), он способен превратить Villager в Ravaged, а Pillager — в Trampler; для этого нужно $(l:goety:focuses/command_focus)приказать$() $(l:goety:mutations/illager_servants#banner)ведущему$() Evoker подойти к одному из них или к ближайшему Villager, если на Villagers в целом $(l:goety:crafts/grimoire_of_grudges)держится обида$(), при этом рядом должны находиться два Evokers."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:enchanter_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти учёные умеют зачаровывать ближайших союзников при столкновении с врагом, повышая их характеристики и устойчивость к урону. Связь держится лишь некоторое время и разрывается, если зачарованный уходит слишком далеко от Enchanter."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:geomancer_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти оборванные заклинатели умеют управлять самой землёй: поднимают из неё каменные столбы, чтобы либо преградить путь врагу, либо взорвать его."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:iceologer_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти леденящие чародеи льда крушат головы врагов своими Ice Chunks."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:cryologer_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Вечно плачущие жрецы холода умеют выдыхать мороз, призывать ледяные стены, мешающие врагам, и вызывать над ними градовые тучи."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wind_caller_servant",
+      "advancement": "goety:goety/read_mistral_scroll",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_mistral_scroll",
+      "text": "Повелители небес, эти пышноволосые шаманы могут подбрасывать врагов в небо или сметать их ветром."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:storm_caster_servant",
+      "advancement": "goety:goety/read_mistral_scroll",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_mistral_scroll",
+      "text": "Охотятся ли они за сокровищами или охраняют их, эти иллагеры безжалостно испепеляют врагов электричеством."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:red_bed",
+      "title": "Еда, разведение и лечение",
+      "text": "Иллагерам можно давать некоторые виды еды напрямую или бросать её им: они съедят её, чтобы восстановить здоровье, когда ранены, или для размножения. Если иллагер полностью здоров, не в бою, не в режиме следования и поблизости есть доступная кровать, еда поможет им размножиться друг с другом, как Villagers, и в результате появится маленький Neollager."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если у них в инвентаре слишком много еды, они делятся ею с другими иллагерами, у которых её меньше. Брать они могут приготовленное мясо, овощи, фрукты и Rotten Flesh, хотя последнюю не едят, а используют, чтобы кормить $(l:goety:mutations/ravaged)Ravaged или раненых Ravagers$(). Им также можно давать броню и соответствующее оружие."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:black_banner",
+      "anchor": "banner",
+      "title": "Личный баннер",
+      "text": "У иллагеров есть собственное знамя Ominous Banner, но было бы и весело, и полезно иметь собственное знамя, символизирующее твою власть. Чтобы зарегистрировать личное знамя, просто поставь знамя и нажми по нему ПКМ жезлом или посохом, у которого нет заклинания, работающего с блоками (например, $(l:goety:focuses/geomancy/pulverize_focus)Pulverize$())."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Illager Captain",
+      "anchor": "captain",
+      "entity": "goety:pillager_servant{HandItems:[{Count:1,id:\"minecraft:crossbow\"},{}], ArmorItems:[{},{},{},{Count:1,id:\"minecraft:black_banner\"}]}",
+      "scale": 0.5,
+      "text": "Иллагера вроде Pillager Servants можно сделать капитаном."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если моб Illager получит твой $(l:goety:mutations/illager_servants#banner)личный баннер$(), он станет капитаном. Если с помощью $(l:goety:focuses/command_focus)Command$() / $(l:goety:focuses/order_focus)Order$() Focus приказать мобам Illager и некоторым другим рейдерам-слугам, например прирученным Ravager, следовать за ведущим Illager, они будут идти за ним, а не за тобой. Смена их стойки движения прекратит это. ПКМ по капитану пустой рукой заставит его выронить баннер."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ по капитану с Taglock Kit, на котором есть помеченное существо, заставит его и ближайших рейдеров-слуг, которые следуют за Illager или остались без капитана, выследить это существо, а убив добычу, вернуться к хозяину. Если в охотничьем отряде есть рейдеры, ни за кем прежде не следовавшие, они начнут следовать за капитаном, с которым пришли."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:waystone",
+      "anchor": "raid",
+      "title": "Набеги",
+      "text": "ПКМ по капитану Illager с Waystone, хранящим позицию в деревне внутри загруженного чанка, при Goat Horn или Raiding Horn во второй руке заставит его устроить налёт на деревню и напасть на всех Villager, кроме детей. Как и в случае с taglock, капитан заставит ближайших рейдеров без лидера присоединиться к нему."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если налёт удался, они вернутся к хозяину и сложат добычу: Illager получают Emerald и прочую добычу за убийство Villager. Налёта не будет, если хозяин внёс Villager целиком в список $(l:goety:crafts/grimoire_of_goodwill)союзников$(). Чтобы остановить налёт, либо сделай Villager своими $(l:goety:crafts/grimoire_of_goodwill)союзниками$(), либо нажми клавишу прекращения огня, $(l)удерживая баннер в основной или второй руке$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Все Illager собирают добычу со своих жертв и бросают её хозяину, когда находятся рядом с ним вне боя, если только добыча не является подходящей для них едой."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:ominous_shackles",
+      "anchor": "capture",
+      "title": "Capturing",
+      "text": "ПКМ по рейдеру с Ominous Shackles переведёт его в режим Capturing: вместо убийства Villager он будет превращать их в $(l:goety:mutations/prisoners)пленников$(), которые следуют за захватчиком и подчиняются твоим приказам. ПКМ по рейдеру в режиме Capturing с Shears выведет его из этого режима."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Как и во всём остальном, все рейдеры входят в режим Capturing, если в нём находится их капитан. Во время рейдов налёт считается успешным, если все выжившие Villager стали пленниками. Пленника можно приковать к себе ПКМ, а к капитану — ПКМ пустой рукой. Есть шанс, что некоторые Villager не будут захвачены и могут погибнуть, как обычно."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:chest",
+      "anchor": "chest",
+      "title": "Взаимодействие с сундуками",
+      "text": "ПКМ по Illager с Waystone, ведущим к незапертому сундуку, заставит его запомнить этот сундук как подходящий контейнер: когда Illager рядом, он берёт оттуда еду или кладёт туда лишнюю еду и добычу. Если Illager — лидер, его последователи запомнят тот же сундук."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:raiding_chest",
+      "text": "Illager может запомнить и второй сундук, помимо обычных. Если он привязан к такому сундуку, Illager будет стараться сложить добычу в него, а не в другой сундук, и не будет брать из него предметы."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Мобам Illager можно давать броню (если в конфиге включено true) и Totem of Undying, пока их вторая рука пуста. ПКМ по ним со Stick заставит их выронить Totem из второй руки."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:soul_healer",
+      "title": "Амулеты",
+      "text": "Некоторые предметы можно дать Illager, чтобы наделить его дополнительными способностями. Просто нажми ПКМ по Illager, чтобы надеть на него амулет, а ПКМ со Stick снимет все надетые амулеты (если во второй руке больше нет Totem)."
+    }
+  ]
+}

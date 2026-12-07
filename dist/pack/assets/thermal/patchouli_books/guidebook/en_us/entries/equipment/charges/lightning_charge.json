@@ -1,0 +1,17 @@
+{
+  "name": "Lightning Charge",
+  "icon": "thermal:lightning_charge",
+  "category": "thermal:charges",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Lightning Charge позволяет призвать одну молнию. Если выстрелить им из раздатчика, он полетит по прямой и наложит на мобов эффект $(l:thermal:world/mobs/blitz)Shocked$(/l)."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:lightning_charge_3",
+      "title": "Lightning Charge"
+    }
+  ]
+}

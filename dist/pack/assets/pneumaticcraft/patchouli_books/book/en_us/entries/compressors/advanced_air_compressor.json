@@ -1,0 +1,17 @@
+{
+  "name": "Advanced Air Compressor",
+  "icon": "pneumaticcraft:advanced_air_compressor",
+  "category": "pneumaticcraft:compressors",
+  "advancement": "pneumaticcraft:advanced_pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Advanced Air Compressor/$ — версия $(l:compressors/air_compressor)Air Compressor/$ $(l:base_concepts/pressure_tiers)уровня 2/$ с максимальным безопасным давлением 20 bar. Он вырабатывает $(ttcolor)$(t:This can be increased by installing Speed Upgrades)базовые/$ 50mL воздуха/тик и может быть улучшен с помощью $(l:base_concepts/upgrades#speed)Speed Upgrades/$.$(p)Однако этот генератор нужно $(l:base_concepts/heat)охлаждать/$, так как с ростом температуры его эффективность падает вплоть до того, что воздух перестаёт вырабатываться совсем."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание $(item)Advanced Air Compressor/$",
+      "recipe": "pneumaticcraft:advanced_air_compressor"
+    }
+  ]
+}

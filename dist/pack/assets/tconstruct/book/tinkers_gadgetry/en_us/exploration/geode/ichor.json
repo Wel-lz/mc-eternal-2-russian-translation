@@ -1,0 +1,13 @@
+{
+  "title": "Ichor Geodes",
+  "image": {
+    "file": "tconstruct:book/images/geodes/ichor.png",
+    "width": 180,
+    "height": 106
+  },
+  "text": [
+    {
+      "text": "Ichor Geode — один из лучших источников редкой оранжевой слизи. Они появляются на большой высоте в Незере (The Nether), а их кристаллы к тому же светятся."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "item.stardew_fishing.blazing_oarfish.tooltip": "Встречается в тёплых океанах",
+  "item.stardew_fishing.chromatic_arapaima.tooltip": "Водится в озёрах и реках джунглей",
+  "item.stardew_fishing.cork_bobber.tooltip": "Немного увеличивает размер твоей «полосы рыбалки», облегчая ловлю рыбы",
+  "item.stardew_fishing.crystalline_snakehead.tooltip": "Встречается в реках",
+  "item.stardew_fishing.cyclops_mahimahi.tooltip": "Встречается в тёплых океанах",
+  "item.stardew_fishing.demon_gar.tooltip": "Встречается в реках",
+  "item.stardew_fishing.fish_display.tooltip": "Нажмите ПКМ чтобы выставить трофейную рыбу на витрину",
+  "item.stardew_fishing.golden_snook.tooltip": "Водится в озёрах и реках пустынь, саванн и бесплодных земель",
+  "item.stardew_fishing.goliath_grouper.tooltip": "Встречается в обычных и холодных океанах",
+  "item.stardew_fishing.quality_bobber.quality_food_tooltip": "Также повышает качество пойманной рыбы",
+  "item.stardew_fishing.quality_bobber.tooltip": "Значительно увеличивает опыт, получаемый за рыбалку",
+  "item.stardew_fishing.sabretoothed_tigerfish.tooltip": "Водится в озёрах и реках пустынь, саванн и бесплодных земель",
+  "item.stardew_fishing.sonar_bobber.tooltip": "Показывает, какая рыба на крючке, до её поимки",
+  "item.stardew_fishing.storm_tarpon.tooltip": "Встречается в обычных и холодных океанах",
+  "item.stardew_fishing.trap_bobber.tooltip": "Рыба медленнее убегает, пока ты её не подматываешь",
+  "item.stardew_fishing.treasure_bobber.tooltip": "Рыба не убегает, пока ты собираешь сокровища\nТакже немного повышает шанс найти сокровища",
+  "item.stardew_fishing.vampire_payara.tooltip": "Водится в озёрах и реках джунглей",
+  "tooltip.stardew_fishing.no_bobber": "Нет поплавка (ПКМ, чтобы прикрепить)",
+  "tooltip.stardew_fishing.rod_modifier_shift": "Модификаторы мини-игры: нажмите SHIFT"
+}

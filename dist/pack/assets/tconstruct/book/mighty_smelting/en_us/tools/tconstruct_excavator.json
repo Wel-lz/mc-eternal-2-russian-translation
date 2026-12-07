@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:excavator",
+  "text": [
+    {
+      "text": "Excavator — широкий землекопный инструмент. Добывает землю и снег на большой площади."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Полезен, когда нужно выкопать много могил."
+    }
+  ],
+  "properties": [
+    "Advanced digging tool",
+    "3x3 AoE Digging",
+    "Effective on dirt, sand and gravel",
+    "Can create path",
+    "Starts with Knockback II"
+  ]
+}

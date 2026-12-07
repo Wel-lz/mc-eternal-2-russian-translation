@@ -1,0 +1,8 @@
+{
+  "name": "Передвижение",
+  "description": "Правильное количество «чух-чух» перед «чу-чу» — шесть.",
+  "icon": "thermal:lumium_rail",
+  "parent": "thermal:storage_and_transport",
+  "flag": "mod:thermal_locomotion",
+  "sortnum": 4
+}

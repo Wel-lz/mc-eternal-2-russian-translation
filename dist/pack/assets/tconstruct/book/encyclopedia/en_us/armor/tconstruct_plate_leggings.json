@@ -1,0 +1,14 @@
+{
+  "tool": "tconstruct:plate_leggings",
+  "text": [
+    {
+      "text": "Plate Leggings — защитные поножи с высокой защитой, малым числом слотов способностей и большим числом слотов защиты."
+    }
+  ],
+  "properties": [
+    "Material controlled stats",
+    "2 Upgrade Slot",
+    "3 Defense Slots",
+    "2 Material Traits"
+  ]
+}

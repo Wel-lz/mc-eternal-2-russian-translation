@@ -1,0 +1,25 @@
+{
+  "name": "Spawner Extractor",
+  "icon": "pneumaticcraft:spawner_extractor",
+  "category": "pneumaticcraft:spawning",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Spawner Extractor/$ — один из двух способов получить $(l:spawning/spawner_core)Spawner Core/$, который понадобится, если ты хочешь использовать $(l:spawning/pressurized_spawner)Pressurized Spawner/$.$(p)Чтобы использовать Spawner Extractor, поставь его на обычный $(item)Spawner/$, который придётся найти где-нибудь в мире."
+    },
+    {
+      "type": "text",
+      "text": "Затем подай на Spawner Extractor $(thing)-0.5 бар/$ вакуума или ниже и готовься к бою. Оказывается, спавнерам $(italic)очень/$ не нравится, когда их извлекают, и в целях самозащиты они порождают мобов в значительно большем количестве. Несколько полезных советов:$(li)Базовое время извлечения — около 60 секунд.$(li)Однако любые защищающиеся мобы поблизости замедляют извлечение, а слишком большое их число остановит его."
+    },
+    {
+      "type": "text",
+      "text": "$(li)Рядом должен быть хотя бы один игрок, иначе извлечение остановится.$(li)Если $(thing)Spawner/$ не может породить защитников (например, плохое освещение, отсутствие земли...), процесс также замедлится и в итоге остановится.$(p)Когда извлечение завершится, $(thing)Spawner Core/$ будет выброшен, а спавнер превратится в $(item)Empty Spawner/$. Этот блок можно (и нужно) подобрать, так как он используется для создания $(l:spawning/pressurized_spawner)Pressurized Spawner/$."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Spawner Extractor.",
+      "recipe": "pneumaticcraft:spawner_extractor"
+    }
+  ]
+}

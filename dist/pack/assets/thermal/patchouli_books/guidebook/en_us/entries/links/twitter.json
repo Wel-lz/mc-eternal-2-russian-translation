@@ -1,0 +1,19 @@
+{
+  "name": "Twitter King",
+  "icon": "thermal:lumium_gear",
+  "category": "thermal:links",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:link",
+      "url": "https://twitter.com/KingLemmingCoFH",
+      "link_text": "Twitter",
+      "text": "Хочешь быть в курсе дел самого King? Подписывайся на него в Twitter!"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thermal:lumium_ingot",
+      "text": "Интересный факт! Lumium получил своё название за свои светящиеся свойства!"
+    }
+  ]
+}

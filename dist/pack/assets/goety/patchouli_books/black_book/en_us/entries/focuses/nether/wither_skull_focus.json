@@ -1,0 +1,24 @@
+{
+  "name": "Wither Skull Focus",
+  "icon": "goety:wither_skull_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "goety:goety/kill_a_apostle",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Unholy Blood — кровь эмиссара Nether — позволяет улучшить твой Skull Focus так, чтобы он воспроизводил черепа Wither! Остерегайся его разрушительной мощи!"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/wither_skull_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/nether_staff)Nether Staff$(), выпускается на два черепа Wither больше."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:wither_skull_focus": 1
+  }
+}

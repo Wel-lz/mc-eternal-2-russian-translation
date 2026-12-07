@@ -1,0 +1,22 @@
+{
+  "pack": "MC Eternal 2",
+  "version": "1.3.1",
+  "minecraft": "1.20.1",
+  "forge": "47.4.2",
+  "jars": 610,
+  "quest_chapters": 43,
+  "quest_task_lists": 1523,
+  "modpack_language_entries": 5208,
+  "quest_image_path_entries": 95,
+  "skill_categories": 4,
+  "skill_definitions": 56,
+  "skill_nodes": 385,
+  "custom_title_files": 198,
+  "mod_advancement_files": {
+    "displayed": 2391,
+    "technical": 11876
+  },
+  "inventory_rows": 11422,
+  "classification": "Предварительная. review=да требует проверки контекста; категория не является разрешением на перевод. Книги, подсказки из JAR, JavaScript-литералы и ванильные тексты в построчный CSV пока не включены.",
+  "errors": []
+}

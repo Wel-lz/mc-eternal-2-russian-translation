@@ -1,0 +1,19 @@
+{
+  "material.tinkertantrum.enchanted_amethyst.encyclopedia": "Позволяет инструменту добывать жилами, как и зачарование! Высокие уровни добывают жилами не лучше, чем само зачарование.",
+  "material.tinkertantrum.enchanted_amethyst.flavor": "Теперь можно перестать спрашивать про Veinmining!",
+  "modifier.tinkertantrum.deflecting.description": "Позволяет инструменту ненадолго блокировать после нанесённого удара.",
+  "modifier.tinkertantrum.deflecting.flavor": "Пока ты добывал и создавал, я изучал клинок.",
+  "modifier.tinkertantrum.despoil.description": "Инструмент добывает особые предметы при убийстве мобов.",
+  "modifier.tinkertantrum.ferromagnetic.description": "Этот предмет Ferromagnetic, и им можно управлять с помощью Magnetic-сил.",
+  "modifier.tinkertantrum.ferromagnetic.flavor": "Шокирует? Нет, не думаю.",
+  "modifier.tinkertantrum.overcharging.description": "Наращивает Overslime на надетой броне по мере нанесения урона.",
+  "modifier.tinkertantrum.overmending.description": "При ношении собирает опыт и со временем превращает его в Overslime.",
+  "modifier.tinkertantrum.overmending.flavor": "Возможно, слишком имбовый",
+  "modifier.tinkertantrum.quarky.description": "Немного повышает урон за каждый предмет из мода от Vazkii на панели быстрого доступа, в зависимости от размера стопки относительно максимального.",
+  "modifier.tinkertantrum.quarky.flavor": "...это мод от Vazkii",
+  "modifier.tinkertantrum.vampire_slayer.description": "Инструмент наносит бонусный урон вампирическим существам!",
+  "modifier.tinkertantrum.vampire_slayer.flavor": "Баффи, Ван Хельсинг и Бельмонты.",
+  "modifier.tinkertantrum.veinmining.description": "Позволяет инструменту добывать жилы целиком. Более высокие уровни не улучшат добычу жил лучше, чем это делает зачарование.",
+  "modifier.tinkertantrum.veinmining.flavor": "Да-да, ты скучаешь по привязке клавиши, мы знаем.",
+  "modifier.tinkertantrum.wroughtslam.description": "Присядь и используй инструмент, чтобы высвободить атаку ударной волной!"
+}

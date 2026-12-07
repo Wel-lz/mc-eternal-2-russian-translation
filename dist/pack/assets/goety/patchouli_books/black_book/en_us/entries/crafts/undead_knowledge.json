@@ -1,0 +1,24 @@
+{
+  "name": "Odd Parchment",
+  "icon": "goety:forbidden_piece",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/gain_fragment",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эхо мёртвых и остаточные мысли в Nether могут хранить секреты тёмной силы. С помощью echo shards и некроургии ты способен создать фрагмент тёмной и зловещей силы."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:forbidden_piece"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:forbidden_fragment"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:forbidden_piece": 1
+  }
+}

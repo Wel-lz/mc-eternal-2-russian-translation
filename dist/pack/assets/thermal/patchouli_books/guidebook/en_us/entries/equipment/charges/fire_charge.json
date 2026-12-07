@@ -1,0 +1,17 @@
+{
+  "name": "Fire Charge",
+  "icon": "minecraft:fire_charge",
+  "category": "thermal:charges",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fire Charge существует ещё в ванильном Minecraft, но Thermal Suite добавляет для него новое применение. Его можно использовать в Crafting Table с другими ресурсами для создания некоторых сплавов и блоков."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "minecraft:fire_charge",
+      "title": "Fire Charge"
+    }
+  ]
+}

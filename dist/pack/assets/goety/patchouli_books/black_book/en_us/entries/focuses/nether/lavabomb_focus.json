@@ -1,0 +1,23 @@
+{
+  "name": "Lava Bomb Focus",
+  "icon": "goety:lavaball_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты чувствуешь, как сила Nether овладевает тобой. В отличие от Ghasts, ты не плачешь. В конце концов, это хорошая боль. Твои Lavaballs не наносят урона окружению, если колдовать сидя."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/lavaball_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/nether_staff)Nether Staff$(), будет выпущено две дополнительные лавовые бомбы."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:lavaball_focus": 1
+  }
+}

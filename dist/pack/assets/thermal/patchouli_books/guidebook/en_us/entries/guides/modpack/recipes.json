@@ -1,0 +1,38 @@
+{
+  "name": "Свои рецепты",
+  "icon": "minecraft:crafting_table",
+  "category": "thermal:modpack",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:link",
+      "url": "https://minecraft.fandom.com/wiki/Data_pack",
+      "link_text": "Minecraft Wiki",
+      "text": "Все механизмы, устройства, динамо и т. д. используют JSON для определения своих рецептов и катализаторов, поэтому рецепты можно создавать и изменять с помощью датапаков. Также в Thermal есть поддержка CraftTweaker, если тебе так удобнее. Ниже ссылка на Minecraft Wiki, с которой можно начать знакомство с датапаками."
+    },
+    {
+      "type": "patchouli:link",
+      "url": "https://github.com/CoFH/ThermalExpansion/blob/main/src/main/resources/data/thermal/recipes/machine/smelter/smelter_gold_ore.json",
+      "link_text": "Рецепт механизма",
+      "text": "Ниже ссылка на пример рецепта механизма. Первый выход — всегда основной, остальные — всегда побочные. 'count' — целое значение, на него катализаторы не влияют. 'chance' — число с плавающей запятой, на которое по умолчанию влияют катализаторы (это можно изменить, задав 'locked' равным true)."
+    },
+    {
+      "type": "patchouli:link",
+      "url": "https://github.com/CoFH/ThermalExpansion/blob/main/src/main/resources/data/thermal/recipes/machine/pulverizer/pulverizer_catalyst_basalz_powder.json",
+      "link_text": "Catalyst",
+      "text": "Ниже ссылка на пример Json для добавления катализатора механизму. Здесь определяются механизм, предмет и все 4 множителя катализатора. Подробнее о катализаторах читай $(l:thermal:world/materials/catalysts)здесь$(/l)."
+    },
+    {
+      "type": "patchouli:link",
+      "url": "https://github.com/CoFH/ThermalFoundation/blob/main/src/main/resources/data/thermal/recipes/devices/tree_extractor/tree_extractor_boost_phytogro.json",
+      "link_text": "Усиление экстрактора",
+      "text": "Ниже ссылка на пример Json для усиления выхода Arboreal Extractor с помощью Phyto-Gro. Всё довольно просто, добавить тут особо нечего."
+    },
+    {
+      "type": "patchouli:link",
+      "url": "https://github.com/CoFH/ThermalFoundation/blob/main/src/main/resources/data/thermal/recipes/fuels/compression/compression_refined_fuel.json",
+      "link_text": "Рецепт динамо",
+      "text": "Ниже ссылка на пример Json для сжигания Refined Fuel в динамо. Важное ограничение, которое нужно помнить: значение энергии должно быть не менее 10k RF!"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Abyss",
+  "description": "Больше власти над приливами и волнами.",
+  "icon": "goety_cataclysm:abyssal_beam_focus",
+  "parent": "goety:cataclysm/focuses"
+}

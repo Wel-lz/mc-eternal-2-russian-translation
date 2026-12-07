@@ -1,0 +1,44 @@
+{
+  "name": "Усиление",
+  "icon": "minecraft:glowstone_dust",
+  "category": "goety:brewing",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Есть много способов усилить твоё варево! Новичок должен знать, что добавление Redstone увеличивает длительность, а Glowstone — силу, но это ещё не всё! Как и с ёмкостью, ингредиенты нужно добавлять по порядку!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Длительность$()$(br)$(li)$(item)Redstone Dust$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Prismarine Block$()$(li2)Увеличивает стоимость — x1.5 $(li)$(item)Chorus Flower$()$(li2)Увеличивает стоимость — x2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Усиление эффектов$()$(br)$(li)$(item)Glowstone Dust$()$(li2)Увеличивает стоимость — x2 $(li)$(item)Blaze Rod$()$(li2)Увеличивает стоимость — x2.5 $(li)$(item)Mystic Core$()$(li2)Увеличивает стоимость — x3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Область действия$()$(br)$(li)$(item)Charcoal$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Firework Star$()$(li2)Увеличивает стоимость — x1.5 $(li)$(item)Tall Skull$()$(li2)Увеличивает стоимость — x2"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Остаточное облако$()$(br)$(li)$(item)Hanging Roots$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Big Dripleaf$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Spore Blossom$()$(li2)Увеличивает стоимость — x1.25"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Скорость питья$()$(br)$(li)$(item)Honey Bottle$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Glow Lichen$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Turtle Egg$()$(li2)Увеличивает стоимость — x1.25"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Скорость броска$()$(br)$(li)$(item)Snowball$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Bow$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Crossbow$()$(li2)Увеличивает стоимость — x1.25"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Дополнительно$()$(br)$(li)$(item)Gunpowder$()$(li2)Превращает варево в Splash $(li)$(item)Dragon's Breath$()$(li2)Превращает варево в Lingering $(li2)Варево должно быть сначала превращено в Splash. $(li)$(item)Wind Core$()$(li2)Превращает варево в Gaseous $(li2)Варево должно быть сначала превращено в Lingering. $(li)$(item)Eye of Ender$()$(li2)Скрывает частицы эффектов."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Дополнительно$()$(br)$(li)$(item)Tube Coral$()$(li2)Брошенные варева больше не подвержены воздействию воды. $(li)$(item)Netherite Scrap$()$(li2)Варева не подвержены воздействию лавы и огня."
+    }
+  ]
+}

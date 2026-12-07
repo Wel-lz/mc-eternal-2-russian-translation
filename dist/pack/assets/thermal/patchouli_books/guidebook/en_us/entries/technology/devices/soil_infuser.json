@@ -1,0 +1,23 @@
+{
+  "name": "Phyto-Soil Infuser",
+  "icon": "thermal:device_soil_infuser",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "mod:thermal_cultivation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Phyto-Soil Infuser — устройство, которое использует RF, чтобы ускорять рост культур на ближайшем $(l:thermal:world/plants/phytogro)Phyto-Soil$(/l). В базовом виде оно воздействует на область 3x3x3 вокруг себя, которую с помощью $(l:thermal:technology/augments/area_radius)улучшений Radial Enhancement$(/l) можно увеличить до 7x3x7. $(l:thermal:technology/augments/integral_components)Integral Components$(/l) усиливают эффект ускорения роста."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_soil_infuser",
+      "title": "Phyto-Soil Infuser"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Expanded RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)High-Flux RF Coil$(/l)$(li)$(l:thermal:technology/augments/area_radius)Radial Enhancement$(/l)"
+    }
+  ]
+}

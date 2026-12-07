@@ -1,0 +1,25 @@
+{
+  "name": "Ритуал Adept Nether",
+  "icon": "minecraft:blackstone",
+  "category": "goety:rituals",
+  "advancement": "minecraft:story/enter_the_nether",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)Находиться в измерении Nether $(li)8 Basalt (любой) $(li)16 Blackstone (любой) $(li)4 Glowstone"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/adept_nether.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nether — измерение, полное Soul Energy, о чём говорят бесконечные залежи Soul Sand, усеивающие эти земли. Однако для создания артефактов, связанных с Nether, всё равно нужна структура, которая сосредоточит это изобилие в одном месте. Blackstone и Basalt могут быть любого вида."
+    }
+  ]
+}

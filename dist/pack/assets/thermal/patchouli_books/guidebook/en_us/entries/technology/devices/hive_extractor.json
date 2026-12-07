@@ -1,0 +1,23 @@
+{
+  "name": "Hive Hopper",
+  "icon": "thermal:device_hive_extractor",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "mod:thermal_cultivation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hive Hopper — устройство, которое извлекает соты и жидкий мёд, если поставить его под улей."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_hive_extractor",
+      "title": "Hive Hopper"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/item_filter)Item Filter$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)Expanded Tank Construction$(/l)"
+    }
+  ]
+}

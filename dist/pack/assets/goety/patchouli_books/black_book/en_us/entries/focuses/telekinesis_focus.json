@@ -1,0 +1,18 @@
+{
+  "name": "Telekinesis Focus",
+  "icon": "goety:telekinesis_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заставляет выбранный предмет или существо парить к перекрестью заклинателя, но только если цель равна заклинателю по размеру или меньше, — если фокус не зачарован на Potency."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/telekinesis_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:telekinesis_focus": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Броня пчеловода",
+  "icon": "complicated_bees:apiarist_helmet",
+  "category": "complicated_bees:other",
+  "advancement": "complicated_bees:propolis",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Некоторые пчёлы очень плохо влияют на всё вокруг — с этим поможет справиться специально созданный комплект брони. Любой, кто носит полный комплект брони пчеловода, в значительной степени защищён от любых эффектов пчёл поблизости."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:woven_mesh",
+      "title": "Silk Mesh",
+      "text": "Тебе понадобится особый базовый материал: шёлк, получаемый центрифугированием $(l:complicated_bees:other/propolis)прополиса,$() здесь подойдёт идеально."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:apiarist_helmet",
+      "recipe2": "complicated_bees:apiarist_chestplate"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:apiarist_leggings",
+      "recipe2": "complicated_bees:apiarist_boots"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Seared Ladder",
+  "item": "tconstruct:seared_ladder",
+  "text": [
+    {
+      "text": "Seared Ladder позволяет легко забираться на Smeltery или выбираться из неё, полезно, если планируешь позже построить её больше!",
+      "paragraph": true
+    }
+  ]
+}

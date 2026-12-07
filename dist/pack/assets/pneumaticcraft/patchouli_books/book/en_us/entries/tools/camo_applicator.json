@@ -1,0 +1,21 @@
+{
+  "name": "Camouflage Applicator",
+  "icon": "pneumaticcraft:camo_applicator",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Camouflage Applicator/$ можно использовать для маскировки некоторых блоков $(pncr):$(li)$(l:tubes/pressure_tubes)Pressure Tubes/$$(li)$(l:machines/pneumatic_door)Pneumatic Door Base/$$(li)$(l:machines/elevators)Elevator Base & Caller/$$(li)$(l:machines/charging_station)Charging Station/$$(li)$(l:machines/heat_pipe)Heat Pipe/$$(p)Нажми $(thing)ПКМ/$ по любому цельному блоку, чтобы скопировать его внешний вид в инструмент, или $(thing)ПКМ, присев/$, чтобы очистить скопированный блок. "
+    },
+    {
+      "type": "text",
+      "text": "Затем нажми $(thing)ПКМ/$ по любому блоку, который можно замаскировать (см. выше), чтобы наложить или снять маскировку.$(p)Для маскировки в инвентаре должен быть настоящий блок; он расходуется (но возвращается, когда ты снимаешь маскировку).$(p)Замаскированный блок также можно демаскировать, сломав его киркой или другим подходящим инструментом: тогда отломится сама маскировка."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Camouflage Applicator",
+      "recipe": "pneumaticcraft:camo_applicator"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Honeyed Frame",
+  "icon": "complicated_bees:honeyed_frame",
+  "category": "complicated_bees:frames",
+  "advancement": "complicated_bees:frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эта рамка из медовых палочек сильно увеличивает производство пчёл ценой немного меньшей продолжительности жизни."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:honeyed_frame"
+    }
+  ]
+}

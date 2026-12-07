@@ -1,0 +1,19 @@
+{
+  "name": "Earth's Punch Focus",
+  "icon": "goety:earth_punch_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус создаёт кулак из земли под целью или позицией, наносящий урон неальянсным существам и подбрасывающий их в воздух."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/earth_punch_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/geo_staff)Geo Staff$(), к ближайшим врагам будет призвано несколько кулаков."
+    }
+  ]
+}

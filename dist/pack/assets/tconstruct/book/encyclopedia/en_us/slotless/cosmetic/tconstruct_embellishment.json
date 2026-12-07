@@ -1,0 +1,17 @@
+{
+  "modifier_id": "tconstruct:embellishment",
+  "text": [
+    {
+      "text": "Позволяет менять внешний вид слаймовых костюмов, посохов и щитов."
+    },
+    {
+      "text": "Для слаймовых костюмов используются Congealed Slime блоки, а для посохов и щитов — деревянные украшения.",
+      "paragraph": true
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Swappable",
+    "Slotless"
+  ]
+}

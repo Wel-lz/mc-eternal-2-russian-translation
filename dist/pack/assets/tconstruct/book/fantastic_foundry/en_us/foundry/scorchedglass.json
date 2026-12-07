@@ -1,0 +1,14 @@
+{
+  "title": "Scorched Glass",
+  "item": "tconstruct:scorched_glass",
+  "text": [
+    {
+      "text": "Любоваться своими могучими чудесами из расплавленных материалов, не нарушая свою Fantastic Foundry, можно через это стекло. Учти: в отличие от баков, оно не хранит жидкость.",
+      "paragraph": true
+    },
+    {
+      "text": "Стекло нельзя использовать для пола Foundry.",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Pendant of Hunger",
+  "icon": "goety:pendant_of_hunger",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pendant of Hunger поглощает любую Rotten Flesh в твоём инвентаре, хранит её в себе и использует, чтобы автоматически кормить тебя, когда ты слегка проголодаешься. Разумеется, после такой пищи голод становится сильнее, чем прежде."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:pendant_of_hunger"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:pendant_of_hunger": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Tinker's Workbench",
+  "icon": "thermal:tinker_bench",
+  "category": "thermal:technology",
+  "sortnum": -1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tinker's Workbench — блок, который может заряжать, наполнять и применять улучшения к инструментам и блокам. У него два режима, зарядка/пополнение и улучшение, которые переключаются кнопкой под слотом предмета в интерфейсе. Улучшения полностью устанавливаются, только когда ты переключаешь режим или вынимаешь инструмент/блок."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:tinker_bench",
+      "title": "Tinker's Workbench"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/item_filter)Item Filter$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Expanded RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)High-Flux RF Coil$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)Expanded Tank Construction$(/l)"
+    }
+  ]
+}

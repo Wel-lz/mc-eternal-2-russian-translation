@@ -1,0 +1,32 @@
+{
+  "name": "Universal Sensor",
+  "icon": "pneumaticcraft:universal_sensor",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:plastic",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Universal Sensor/$, как следует из названия, — датчик, применимый во многих случаях; он измеряет условия в мире и выдаёт $(#f00)сигнал красного камня/$ в зависимости от них.$(p)Универсальность не бесплатна: для работы датчику требуется $(l:base_concepts/pressure)воздух/$ (1 mL/тик) $(ttcolor)$(t:The Constant Redstone Emitter is free to use)почти/$ во всех случаях, а также определённые $(l:base_concepts/upgrades)улучшения/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:universal_sensor",
+      "text": "Сейчас датчик может измерять более 15 разных условий: от проверки наличия блока по определённым координатам до проверки, идёт ли стрим у Twitcher. Открой интерфейс $(thing)Universal Sensor/$, чтобы увидеть, что доступно, и прочитать описания."
+    },
+    {
+      "type": "text",
+      "title": "Улучшения",
+      "text": "Чтобы выбрать соответствующую категорию датчиков, нужно вставить $(l:base_concepts/upgrades#entity_tracker)Entity Tracker/$, $(l:base_concepts/upgrades#dispenser)Dispenser/$ или $(l:base_concepts/upgrades#block_tracker)Block Tracker/$ вместе с $(l:tools/gps_tool)GPS Tool/$. Например, для подсчёта числа сущностей в зоне действия нужно установить $(item)Entity Tracker Upgrade/$."
+    },
+    {
+      "type": "text",
+      "title": "Пример: подсчёт сущностей",
+      "text": "Допустим, у тебя есть загон с животными и ты хочешь убить нескольких, но только если их достаточно.$(p)Добавь $(l:base_concepts/upgrades#entity_tracker)Entity Tracker Upgrade/$ и достаточно $(l:base_concepts/upgrades#range)Range Upgrades/$, чтобы покрыть размер загона.$(p)Теперь в интерфейсе нажми кнопку $(thing)Entity/$, затем $(thing)Within Range/$ и наконец введи $(l:base_concepts/entity_filter)фильтр сущностей/$, соответствующий твоему виду животных (например, 'cow')."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Universal Sensor",
+      "recipe": "pneumaticcraft:universal_sensor"
+    }
+  ]
+}

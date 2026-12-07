@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:travelers_boots",
+  "text": [
+    {
+      "text": "Эти ботинки созданы для ходьбы, и именно этим они и займутся."
+    },
+    {
+      "text": "Каждому искателю приключений нужна хорошая пара стильных настраиваемых ботинок, чтобы начать путь",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Lower Armor",
+    "Lower Durability",
+    "2 Upgrade Slots",
+    "2 Defense Slots",
+    "1 Ability Slot",
+    "2 Material Traits",
+    "Insulated"
+  ]
+}

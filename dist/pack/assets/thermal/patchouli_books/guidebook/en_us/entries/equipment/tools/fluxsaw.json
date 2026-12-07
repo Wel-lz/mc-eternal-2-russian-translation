@@ -1,0 +1,23 @@
+{
+  "name": "Fluxsaw",
+  "icon": "thermal:flux_saw",
+  "category": "thermal:tools",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Использует RF для лёгкой добычи деревянных блоков. ПКМ, как обычно, обдирает кору с брёвен. Его можно заряжать и улучшать в Tinker's Workbench. После установки улучшений радиуса нажми '$(k:cofh.mode_change_increment)', чтобы переключать радиусы добычи. Его можно зачаровать на $(l:thermal:world/holding)Holding$(/l), чтобы увеличить ёмкость RF."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:saw_blade",
+      "B.recipe": "thermal:flux_saw"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Expanded RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)High-Flux RF Coil$(/l)$(li)$(l:thermal:technology/augments/area_radius)Radial Enhancement$(/l)"
+    }
+  ]
+}

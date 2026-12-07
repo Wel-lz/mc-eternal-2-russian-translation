@@ -1,0 +1,24 @@
+{
+  "name": "Ритуал End",
+  "icon": "goety:void_block",
+  "category": "goety:rituals",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)Находиться в измерении End $(li)16 Void Blocks $(li)64 блока End Stone (любые разновидности) $(li)32 Purpur Blocks (любой)"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/end_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Сконцентрированная сущность Void помогает направлять силы конца всего сущего на тайные ритуалы."
+    }
+  ]
+}

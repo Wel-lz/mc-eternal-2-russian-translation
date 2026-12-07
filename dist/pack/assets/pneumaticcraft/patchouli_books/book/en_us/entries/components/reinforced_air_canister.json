@@ -1,0 +1,21 @@
+{
+  "name": "Reinforced Air Canister",
+  "icon": "pneumaticcraft:reinforced_air_canister",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:advanced_pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Как и его младший брат $(l:components/air_canister)Air Canister/$, $(thing)Reinforced Air Canister/$ хранит воздух и может заряжаться и разряжаться в $(l:machines/charging_station)Charging Station/$. Однако его объём увеличен до 6000mL, и его можно зарядить до 20 bar (он не взорвётся)."
+    },
+    {
+      "type": "text",
+      "text": "Интересное применение $(thing)Reinforced Air Canister/$ — массовое хранилище воздуха: вместе с инвентарём вроде сундука и $(l:tubes/pressure_tubes)Pressure Tube/$ с $(l:tubes/charging_module)Charging Module/$. Ещё интереснее получится с $(l:machines/aerial_interface)Aerial Interface/$ и (ванильным) $(thing)Ender Chest/$..."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Reinforced Air Canister",
+      "recipe": "pneumaticcraft:reinforced_air_canister"
+    }
+  ]
+}

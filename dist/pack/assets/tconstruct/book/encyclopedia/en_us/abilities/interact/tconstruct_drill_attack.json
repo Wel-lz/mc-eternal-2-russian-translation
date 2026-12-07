@@ -1,0 +1,14 @@
+{
+  "modifier_id": "tconstruct:drill_attack",
+  "text": [
+    {
+      "text": "Удар по мобу в течение первой секунды способности перемещения, такой как Springing, Flinging или Grapple, заставит атаковать его оружием в основной руке."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Максимум 1 уровень",
+    "Требует 1 слот способности",
+    "Требует Springing, Flinging или Grapple"
+  ]
+}

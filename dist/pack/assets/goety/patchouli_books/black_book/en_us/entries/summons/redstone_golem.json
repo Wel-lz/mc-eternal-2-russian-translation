@@ -1,0 +1,49 @@
+{
+  "name": "Redstone Golem",
+  "icon": "minecraft:redstone_block",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_warred_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Разграбляя старые постройки, ты наткнулся на своего рода чертёж могучего голема, которого использовали на войнах в древности. Голем кажется мощным, но для создания столь ужасного зверя нужна форма из алмазов и Stone Bricks."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:redstone_golem",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:redstone_golem",
+      "text": "Нажми ПКМ с Animation Core по центральному Redstone Block."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stone Bricks можно заменить другими подобными блоками, например Deepslate Bricks. Получившийся голем значительно превосходит Iron Golem: он не только сильнее, но и ему можно приказать следовать, бродить или стоять на месте с помощью жезла/посоха. Их можно чинить, нажимая по ним ПКМ с Redstone Dust или Redstone Block."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:diamond_mold_block",
+      "text": "Алмазы и камни используются для создания мощной формы."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:redstone_golem_skull",
+      "text": "Если голем падёт в бою или по приказу, он роняет свой «череп». Череп позволяет оживить голема дешевле. Однако череп помнит своего изначального создателя и хозяина, и воскрешённый голем будет подчиняться только его приказам."
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:redstone_golem_revive",
+      "enable_visualize": false
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Redstone Golem могут входить в $(l:goety:mutations/illager_servants)рейдерский отряд$(), но лидерами быть не могут."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:redstone_golem_skull": 6
+  }
+}

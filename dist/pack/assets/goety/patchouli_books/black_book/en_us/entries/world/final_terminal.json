@@ -1,0 +1,25 @@
+{
+  "name": "Final Terminal",
+  "icon": "goety:void_spawner",
+  "category": "goety:world",
+  "advancement": "minecraft:story/enter_the_end",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В End есть строение, хранящее различные сокровища и тайны. Говорят, его охраняют подвиды Enderman — Enderling."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Пробираясь по строению, можно наткнуться на Void Key и арены с Void Frame. Если использовать эти ключи на рамах, будет призвано могучее существо, которое при гибели роняет Void Shard. В строении также есть хранилища, которые открываются этими ключами."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "На вершине терминала находится Void Shrine. В него нужно вставить четыре Void Shard, прежде чем будет призван могучий воин. Победа над воином приведёт к появлению предмета на Void Shrine, способного открыть чудовищную тайну."
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/end/final_terminal"
+    }
+  ]
+}

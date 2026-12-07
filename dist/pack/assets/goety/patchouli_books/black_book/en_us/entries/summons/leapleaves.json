@@ -1,0 +1,26 @@
+{
+  "name": "Leapleaves",
+  "icon": "minecraft:jungle_leaves",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_floral_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Могучее обезьяноподобное существо из корней и листьев, способное высоко прыгать и сокрушительно обрушиваться на врагов своего призывателя."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:leapleaf",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:leapleaf",
+      "text": "Нажми ПКМ с Animation Core по центральному Overgrown Roots."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Это существо можно лечить, нажимая по нему ПКМ с Bone Meal."
+    }
+  ]
+}

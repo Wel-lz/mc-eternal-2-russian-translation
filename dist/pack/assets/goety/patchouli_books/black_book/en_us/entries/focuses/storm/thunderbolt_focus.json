@@ -1,0 +1,19 @@
+{
+  "name": "Thunderbolt Focus",
+  "icon": "goety:thunderbolt_focus",
+  "category": "goety:focuses/storm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вместо множества электрических искр ты выпускаешь одну большую, наносящую больше урона. Если колдовать не с $(l:crafts/staff/storm_staff)Storm Staff$(), молния будет притягиваться Lightning Rods."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/thunderbolt_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/storm_staff)Storm Staff$(), также добавляется эффект цепной молнии и повышается шанс наложить эффект Spasms."
+    }
+  ]
+}

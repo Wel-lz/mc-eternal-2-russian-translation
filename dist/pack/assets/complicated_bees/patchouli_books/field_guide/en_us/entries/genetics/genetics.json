@@ -1,0 +1,30 @@
+{
+  "name": "Обзор генетики",
+  "icon": "complicated_bees:drone",
+  "category": "complicated_bees:genetics",
+  "advancement": "complicated_bees:apiary",
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "У пчёл есть гены, которые определяют в них абсолютно всё: продуктивность, предпочтения и устойчивость к среде, эффекты и так далее. Скрещивание принцессы и трутня разных видов даёт потомство-гибрид или, редко, мутацию."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "complicated_bees:textures/gui/patchouli/genetics/punnettsquare.png"
+      ],
+      "border": true,
+      "text": "Используй решётку Пеннета, чтобы наглядно представить возможные результаты скрещивания!",
+      "title": "Решётка Пеннета"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В предыдущем примере скрещивание принцессы Forest-Plains и трутня Forest-Plains даёт три возможных варианта потомства: чистый Forest, гибрид Forest-Plains и чистый Plains. Каждая клетка выпадает с равным шансом, поэтому при таком скрещивании в 50% случаев получится гибрид, в 25% — чистый Forest и в 25% — чистый Plains."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Так происходит с каждым геном пчелы — чтобы по-настоящему увидеть гены пчелы, придётся $(l:complicated_bees:genetics/analyzer)создать анализатор."
+    }
+  ]
+}

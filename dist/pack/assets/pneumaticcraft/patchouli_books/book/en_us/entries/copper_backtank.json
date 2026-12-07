@@ -1,0 +1,36 @@
+{
+  "name": "Copper Backtank",
+  "icon": "create:copper_backtank",
+  "category": "pneumaticcraft:compressed_creativity",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Copper Backtank$() получил дополнительные возможности и в виде блока, и в виде предмета!$(br)Он заряжается до 3 bar. $(br2)В виде блока он подключается к пневматическим источникам с нижней стороны и работает как дешёвый Air Compressor. Избыток воздуха будет выпускаться."
+    },
+    {
+      "type": "image",
+      "images": [
+        "compressedcreativity:textures/gui/bt_block.png"
+      ],
+      "border": true,
+      "title": "Copper Backtank",
+      "text": "Copper Backtank в роли компрессора"
+    },
+    {
+      "type": "text",
+      "text": "В виде предмета он работает подобно $(l:pneumaticcraft:components/air_canister)Air Canister$(). Это позволяет заряжать его, как любой другой пневматический предмет."
+    },
+    {
+      "type": "image",
+      "images": [
+        "compressedcreativity:textures/gui/bt_item.png"
+      ],
+      "border": false,
+      "title": "Copper Backtank",
+      "text": "Зарядка Copper Backtank в $(l:pneumaticcraft:machines/charging_station)Charging Station$()"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "create:copper_backtank": 0
+  }
+}

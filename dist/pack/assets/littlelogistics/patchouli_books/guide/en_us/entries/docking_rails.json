@@ -1,0 +1,23 @@
+{
+  "name": "Docking Rails",
+  "icon": "littlelogistics:locomotive_dock_rail",
+  "category": "littlelogistics:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Есть два вида причальных рельсов: для локомотива и для вагона (Train Car). Locomotive Docking Rail должен быть в любой схеме, а рельсы для Train Car нужно выстроить после него в прямую линию. Сами эти рельсы ничего не переносят, а сообщают локомотиву, есть ли что переносить и нужно ли ждать.  Кроме того, локомотив можно заставить ждать redstone-сигналом."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Locomotive Docking rail",
+      "recipe": "littlelogistics:locomotive_dock_rail",
+      "text": "Причал локомотива может только загружать в буксир (оранжевый режим/вывод); для загрузки поставь воронку рядом с рельсом. Должен быть направлен в ту же сторону, что и движение локомотива. Причал Train Car смотри на следующей странице >>>"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Train Car Docking Rail",
+      "recipe": "littlelogistics:car_dock_rail",
+      "text": "Причал вагона работает и на вывод (оранжевый режим), и на ввод (синий режим) из барж и в баржи; Shift + ПКМ переключает режим. Чтобы забирать ресурсы, поставь воронку под рельсом."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Insightful Crystal",
+  "icon": "thermal:xp_crystal",
+  "category": "thermal:tools",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Портативное хранилище опыта! Insightful Crystal вмещает 10K опыта, что равно примерно 63 уровням. Это можно увеличить, зачаровав его на $(l:thermal:world/holding)Holding$(/l)."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:tools/xp_crystal",
+      "title": "Insightful Crystal"
+    }
+  ]
+}

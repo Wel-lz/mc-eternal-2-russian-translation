@@ -1,0 +1,27 @@
+{
+  "name": "Виджет Coordinate Operator",
+  "icon": "pneumaticcraft:textures/progwidgets/coordinate_operation_plus_minus.png",
+  "category": "pneumaticcraft:widget_other",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Виджет $(thing)Coordinate Operator/$ служит для определения и/или изменения $(l:programming/variables)переменных/$ и открывает продвинутые возможности дронов. Ему нужен один или несколько подключённых виджетов $(l:programming/coordinate)Coordinate/$, задающих используемые значения, и он выполняет над ними заданную арифметическую операцию (выбирается в интерфейсе виджета)."
+    },
+    {
+      "type": "text",
+      "text": "Доступные операции:$(li)$(bold)Add/Subtract/$: складывает виджеты справа и вычитает виджеты слева.$(li)$(bold)Multiply/Divide/$: умножает виджеты справа и делит результат на виджеты слева.$(li)$(bold)Min/Max/$: берёт максимальные X/Y/Z из виджетов справа, затем берёт минимум из виджетов слева и ранее найденного максимума."
+    },
+    {
+      "type": "text",
+      "text": "Итоговый результат сохраняется в $(l:programming/variables)переменной/$, имя которой вводится в интерфейсе Coordinate Operator. С помощью этой $(thing)переменной/$ координату можно получить позже:$(li)В виджете $(l:programming/area)Area/$ вместо GPS-координаты можно использовать имя $(thing)переменной/$$(li)Виджет $(l:programming/condition_coordinate)Condition: Coordinate/$ позволяет выполнять проверки над $(thing)переменной/$."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/coordinate_operation_plus_minus.png"
+      ],
+      "text": "$(italic)Виджет Coordinate Operator/$"
+    }
+  ]
+}

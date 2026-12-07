@@ -1,0 +1,39 @@
+{
+  "name": "Ender Keeper",
+  "icon": "goety:void_shrine",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_an_ender_keeper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Могущественная сущность из The End, призванная охранять тайны этого измерения и пустоты."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:ender_keeper",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Это существо владеет и искусством меча, и магией пустоты: пронзает врагов огромным клинком и призывает сферы магии пустоты, летящие в цели. Его клинок и атаки накладывают Void Touched."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Лучше держаться подальше от Ender Keeper, используя заклинания мобильности, такие как $(l:goety:focuses/wind/launch_focus)Launch$() или $(l:goety:focuses/wild/grapple_focus)Grapple$(), чтобы уйти. Будь осторожен, призывая слуг против этого врага: одна из его атак притягивает находящиеся рядом существа к нему, поглощая их здоровье, а затем высвобождает взрыв пустоты."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:shrouded_blueprint",
+      "text": "Когда он убит, святилище, из которого его призвали, раскрывает своё сокровище — таинственный чертёж... который с помощью тёмной магии откроет своё содержимое."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:void_echo",
+      "text": "Keeper также роняет несколько отголосков самой пустоты, которые можно использовать для создания мощных заклинаний и предметов."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shrouded_blueprint": 4,
+    "goety:void_echo": 5
+  }
+}

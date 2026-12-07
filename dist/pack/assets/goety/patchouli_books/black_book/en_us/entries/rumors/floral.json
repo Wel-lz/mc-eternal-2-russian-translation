@@ -1,0 +1,17 @@
+{
+  "name": "Открытие в джунглях",
+  "icon": "minecraft:jungle_wood",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты слышал о странных пергаментах, найденных в $(l)поросших мхом строениях$() среди $(l)джунглей$(), — пергаментах, где говорится о неких магических обрядах."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/read_floral_scroll",
+      "text": "Говорят, эти пергаменты находят в $(l)храмах джунглей$()"
+    }
+  ]
+}

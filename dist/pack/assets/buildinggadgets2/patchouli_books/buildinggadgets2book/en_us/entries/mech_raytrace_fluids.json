@@ -1,0 +1,21 @@
+{
+  "name": "Raytrace Fluids",
+  "sortnum": 1,
+  "category": "buildinggadgets2:mechanics",
+  "icon": "buildinggadgets2:textures/book/icons/raytrace_fluid.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Raytrace Fluids позволяет гаджетам взаимодействовать с жидкостями. Когда он включён, Exchanging Gadget могут заменять жидкости, а строители — строить поверх жидкостей. $(br2)Когда он выключен, эти гаджеты игнорируют жидкости и строят на блоках за ними.$(br2)Подробнее — в главе $(l:buildinggadgets2:mech_fluid_handling)Fluid Handling$(/l)."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Raytrace Fluids",
+      "images": [
+        "buildinggadgets2:textures/book/images/raytracefluids.png"
+      ],
+      "border": true,
+      "text": "Влияние на жидкости!"
+    }
+  ]
+}

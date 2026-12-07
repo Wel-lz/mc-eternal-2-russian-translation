@@ -1,0 +1,28 @@
+{
+  "name": "Resonance Crystal",
+  "icon": "goety:resonance_crystal",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/read_mistral_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Мистический блок, заряжающийся, когда на него дует сильный ветер, например от $(l:goety:crafts/artifice/wind_blower)Wind Blowers$(). Кристалл может хранить в себе $(l:goety:summons/squall_golem)Squall Golems$(), если кликнуть по нему ЛКМ с одним из них, и активирует их, когда на него подана энергия."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:resonance_crystal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Они могут питать не только Squall Golem, но и другие Resonance Crystal. Клик ПКМ по кристаллу с $(l:goety:crafts/waystone)Waystone$(), записавшим положение другого кристалла, заставит его запомнить это положение. Waystone при этом не расходуется, а кристалл может хранить сразу несколько положений, но только если нужный кристалл находится не дальше 64 блоков от него."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если в нём сохранены какие-либо положения, клик ПКМ по кристаллу пустой рукой покажет, к чему он подключён, а Shift + ПКМ удалит все положения из кристалла. Разрушение кристалла также удалит все записанные положения. Когда он активен, он излучает сигнал красного камня."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:resonance_crystal": 1
+  }
+}

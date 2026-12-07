@@ -1,0 +1,865 @@
+{
+  "keys_total": 106256,
+  "keys_without_text": 776,
+  "table": {
+    "name/native": {
+      "keys": 24803,
+      "chars": 420600,
+      "unique": 21497
+    },
+    "name/todo": {
+      "keys": 15428,
+      "chars": 316302,
+      "unique": 14631
+    },
+    "scope/native": {
+      "keys": 144,
+      "chars": 3223,
+      "unique": 142
+    },
+    "scope/pack": {
+      "keys": 24065,
+      "chars": 1825618,
+      "unique": 22652
+    },
+    "scope/todo": {
+      "keys": 275,
+      "chars": 11307,
+      "unique": 235
+    },
+    "ui_long/native": {
+      "keys": 5297,
+      "chars": 363537,
+      "unique": 5111
+    },
+    "ui_long/todo": {
+      "keys": 2581,
+      "chars": 193593,
+      "unique": 2534
+    },
+    "ui_short/native": {
+      "keys": 17597,
+      "chars": 269137,
+      "unique": 15116
+    },
+    "ui_short/todo": {
+      "keys": 9173,
+      "chars": 136694,
+      "unique": 8104
+    },
+    "vanilla/native": {
+      "keys": 5737,
+      "chars": 119524,
+      "unique": 5481
+    },
+    "vanilla/pack": {
+      "keys": 232,
+      "chars": 6080,
+      "unique": 232
+    },
+    "vanilla/todo": {
+      "keys": 148,
+      "chars": 1905,
+      "unique": 139
+    }
+  },
+  "todo_unique_values": {
+    "name": 14631,
+    "scope": 235,
+    "ui_short": 8104,
+    "ui_long": 2534
+  },
+  "todo_top_prefixes": {
+    "name": [
+      [
+        "block",
+        10817
+      ],
+      [
+        "item",
+        1605
+      ],
+      [
+        "modifier",
+        511
+      ],
+      [
+        "entity",
+        390
+      ],
+      [
+        "material",
+        255
+      ],
+      [
+        "tag",
+        209
+      ],
+      [
+        "fluid",
+        167
+      ],
+      [
+        "ftbquests",
+        158
+      ],
+      [
+        "itemGroup",
+        115
+      ],
+      [
+        "structure",
+        101
+      ],
+      [
+        "key",
+        96
+      ],
+      [
+        "effect",
+        89
+      ],
+      [
+        "fluid_type",
+        67
+      ],
+      [
+        "subtitle",
+        58
+      ],
+      [
+        "book",
+        55
+      ],
+      [
+        "gui",
+        37
+      ],
+      [
+        "biome",
+        34
+      ],
+      [
+        "attribute",
+        32
+      ],
+      [
+        "death",
+        29
+      ],
+      [
+        "spell",
+        26
+      ],
+      [
+        "advancements",
+        25
+      ],
+      [
+        "config",
+        23
+      ],
+      [
+        "painting",
+        23
+      ],
+      [
+        "text",
+        22
+      ],
+      [
+        "container",
+        22
+      ]
+    ],
+    "ui_short": [
+      [
+        "block",
+        950
+      ],
+      [
+        "fancymenu",
+        919
+      ],
+      [
+        "gui",
+        796
+      ],
+      [
+        "aspect",
+        464
+      ],
+      [
+        "ftbquests",
+        347
+      ],
+      [
+        "operator",
+        331
+      ],
+      [
+        "item",
+        265
+      ],
+      [
+        "tag",
+        257
+      ],
+      [
+        "modifier",
+        255
+      ],
+      [
+        "text",
+        234
+      ],
+      [
+        "subtitles",
+        216
+      ],
+      [
+        "tooltip",
+        209
+      ],
+      [
+        "ldlib",
+        205
+      ],
+      [
+        "species",
+        183
+      ],
+      [
+        "domum_ornamentum",
+        153
+      ],
+      [
+        "painting",
+        142
+      ],
+      [
+        "controllable",
+        136
+      ],
+      [
+        "config",
+        131
+      ],
+      [
+        "info",
+        109
+      ],
+      [
+        "message",
+        103
+      ],
+      [
+        "ritual",
+        103
+      ],
+      [
+        "material",
+        94
+      ],
+      [
+        "title",
+        92
+      ],
+      [
+        "leaderboard",
+        85
+      ],
+      [
+        "buildinggadgets2",
+        82
+      ]
+    ],
+    "ui_long": [
+      [
+        "fancymenu",
+        495
+      ],
+      [
+        "gui",
+        339
+      ],
+      [
+        "ftbquests",
+        141
+      ],
+      [
+        "config",
+        130
+      ],
+      [
+        "text",
+        119
+      ],
+      [
+        "ritual",
+        108
+      ],
+      [
+        "item",
+        94
+      ],
+      [
+        "command",
+        66
+      ],
+      [
+        "operator",
+        56
+      ],
+      [
+        "sodium",
+        53
+      ],
+      [
+        "com",
+        48
+      ],
+      [
+        "commands",
+        46
+      ],
+      [
+        "structurize",
+        45
+      ],
+      [
+        "message",
+        43
+      ],
+      [
+        "aspect",
+        38
+      ],
+      [
+        "modonomicon",
+        38
+      ],
+      [
+        "shetiphiancore",
+        37
+      ],
+      [
+        "modernfix",
+        34
+      ],
+      [
+        "configured",
+        30
+      ],
+      [
+        "death",
+        29
+      ],
+      [
+        "dialog",
+        28
+      ],
+      [
+        "ftbteams",
+        28
+      ],
+      [
+        "framework_config",
+        25
+      ],
+      [
+        "secondchanceforge",
+        24
+      ],
+      [
+        "drippyloadingscreen",
+        22
+      ]
+    ],
+    "scope": [
+      [
+        "book",
+        109
+      ],
+      [
+        "info_book",
+        40
+      ],
+      [
+        "item",
+        39
+      ],
+      [
+        "lore",
+        31
+      ],
+      [
+        "page",
+        13
+      ],
+      [
+        "hexcasting",
+        6
+      ],
+      [
+        "message",
+        6
+      ],
+      [
+        "ars_additions",
+        5
+      ],
+      [
+        "tooltip",
+        5
+      ],
+      [
+        "create_hypertube",
+        4
+      ],
+      [
+        "advancements",
+        3
+      ],
+      [
+        "botania",
+        2
+      ],
+      [
+        "tip",
+        1
+      ],
+      [
+        "advancement",
+        1
+      ],
+      [
+        "material",
+        1
+      ],
+      [
+        "ars_nouveau",
+        1
+      ],
+      [
+        "arsdelight",
+        1
+      ],
+      [
+        "ponder",
+        1
+      ],
+      [
+        "guideme",
+        1
+      ],
+      [
+        "com",
+        1
+      ],
+      [
+        "block",
+        1
+      ],
+      [
+        "thermal",
+        1
+      ],
+      [
+        "tombstone",
+        1
+      ],
+      [
+        "kubejs",
+        1
+      ]
+    ]
+  },
+  "namespaces": {
+    "total": 425,
+    "coverage": {
+      "below 50%": 78,
+      "from 50% to 95%": 120,
+      "95% and more": 113,
+      "no Russian at all": 114
+    }
+  },
+  "namespaces_largest_todo": [
+    [
+      "chipped",
+      7258,
+      7258
+    ],
+    [
+      "mcwbyg",
+      2430,
+      2430
+    ],
+    [
+      "fancymenu",
+      1420,
+      1420
+    ],
+    [
+      "integrateddynamics",
+      896,
+      1712
+    ],
+    [
+      "occultism",
+      895,
+      1680
+    ],
+    [
+      "runelic",
+      819,
+      819
+    ],
+    [
+      "tcompat",
+      573,
+      715
+    ],
+    [
+      "modpack",
+      539,
+      5145
+    ],
+    [
+      "tinkers_advanced",
+      392,
+      686
+    ],
+    [
+      "infinitybuttons",
+      372,
+      397
+    ],
+    [
+      "specialmobs",
+      311,
+      311
+    ],
+    [
+      "xaeroworldmap",
+      309,
+      318
+    ],
+    [
+      "constructs_casting",
+      282,
+      448
+    ],
+    [
+      "rats",
+      268,
+      1026
+    ],
+    [
+      "ldlib",
+      255,
+      262
+    ],
+    [
+      "goety",
+      254,
+      3759
+    ],
+    [
+      "structurize",
+      226,
+      226
+    ],
+    [
+      "domum_ornamentum",
+      213,
+      215
+    ],
+    [
+      "complicated_bees",
+      213,
+      802
+    ],
+    [
+      "controllable",
+      211,
+      211
+    ],
+    [
+      "integratedtunnels",
+      204,
+      482
+    ],
+    [
+      "structure_gel",
+      196,
+      254
+    ],
+    [
+      "tcintegrations",
+      178,
+      241
+    ],
+    [
+      "kubejs",
+      172,
+      672
+    ],
+    [
+      "ad_astra",
+      153,
+      814
+    ],
+    [
+      "jellyfishing",
+      148,
+      182
+    ],
+    [
+      "irons_spellbooks",
+      143,
+      1315
+    ],
+    [
+      "tinker_in_caves",
+      142,
+      208
+    ],
+    [
+      "titles",
+      131,
+      162
+    ],
+    [
+      "gtbcs_geomancy_plus",
+      129,
+      163
+    ],
+    [
+      "farmersrespite",
+      124,
+      134
+    ],
+    [
+      "createbigcannons",
+      124,
+      744
+    ],
+    [
+      "integrateddynamicscompat",
+      121,
+      213
+    ],
+    [
+      "ars_additions",
+      120,
+      178
+    ],
+    [
+      "integratedterminals",
+      119,
+      175
+    ],
+    [
+      "enderio",
+      118,
+      557
+    ],
+    [
+      "tinkersjewelry",
+      118,
+      199
+    ],
+    [
+      "buildinggadgets2",
+      111,
+      111
+    ],
+    [
+      "hexcasting",
+      111,
+      1261
+    ],
+    [
+      "mcwpaintings",
+      110,
+      110
+    ]
+  ],
+  "names_in_translated_text": {
+    "keys_with_names": 6718,
+    "mentions": 9412,
+    "distinct_names": 3061,
+    "distinct_with_native_russian_name": 2637,
+    "most_frequent": [
+      [
+        "Redstone",
+        98
+      ],
+      [
+        "Nether",
+        61
+      ],
+      [
+        "Grave",
+        58
+      ],
+      [
+        "Minecraft",
+        48
+      ],
+      [
+        "Potion",
+        47
+      ],
+      [
+        "Shears",
+        47
+      ],
+      [
+        "Resistance",
+        47
+      ],
+      [
+        "Smeltery",
+        46
+      ],
+      [
+        "Essence of the Bees",
+        42
+      ],
+      [
+        "Sword",
+        40
+      ],
+      [
+        "Wrench",
+        39
+      ],
+      [
+        "The Nether",
+        39
+      ],
+      [
+        "Amethyst Dust",
+        39
+      ],
+      [
+        "Wither",
+        37
+      ],
+      [
+        "Variable Card",
+        37
+      ],
+      [
+        "Build Tool",
+        36
+      ],
+      [
+        "Slowness",
+        35
+      ],
+      [
+        "Wand of the Forest",
+        34
+      ],
+      [
+        "Weakness",
+        34
+      ],
+      [
+        "Vampire",
+        34
+      ],
+      [
+        "Ars Nouveau",
+        33
+      ],
+      [
+        "Lava",
+        32
+      ],
+      [
+        "Foliot",
+        32
+      ],
+      [
+        "String",
+        31
+      ],
+      [
+        "Beenergized",
+        31
+      ],
+      [
+        "Mining Fatigue",
+        31
+      ],
+      [
+        "Amethyst",
+        29
+      ],
+      [
+        "Blaze",
+        28
+      ],
+      [
+        "Mana Pool",
+        28
+      ],
+      [
+        "Mana Burst",
+        28
+      ],
+      [
+        "Djinni",
+        28
+      ],
+      [
+        "Spellbook",
+        27
+      ],
+      [
+        "Goety",
+        27
+      ],
+      [
+        "Binding",
+        26
+      ],
+      [
+        "Contraption",
+        26
+      ],
+      [
+        "Soul Sand",
+        25
+      ],
+      [
+        "Casting",
+        25
+      ],
+      [
+        "Nature",
+        25
+      ],
+      [
+        "Pattern",
+        24
+      ],
+      [
+        "Spell Power",
+        24
+      ]
+    ]
+  },
+  "display_names": {
+    "distinct": 34785,
+    "with_native_russian_name": 21519
+  },
+  "patchouli_books": {
+    "total": 15,
+    "with_native_ru_ru_folder": 5
+  }
+}

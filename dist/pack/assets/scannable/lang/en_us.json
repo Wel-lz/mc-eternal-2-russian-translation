@@ -1,0 +1,12 @@
+{
+  "item.scannable.block_module.desc": "Обнаруживает настроенные блоки. Используй на блоке, чтобы добавить его в настройки. Используй на воздухе, чтобы открыть настройки.",
+  "item.scannable.chest_module.desc": "Обнаруживает блоки-хранилища (например, сундуки, бочки, шалкеровы ящики).",
+  "item.scannable.common_ores_module.desc": "Обнаруживает распространённые руды (например, угольную, железную).",
+  "item.scannable.entity_module.desc": "Обнаруживает настроенных живых существ. Используй на существе, чтобы добавить его в настройки. Используй на воздухе, чтобы открыть настройки",
+  "item.scannable.fluid_module.desc": "Обнаруживает жидкости (например, Water, Lava).",
+  "item.scannable.friendly_entity_module.desc": "Определяет животных (не враждебных существ).",
+  "item.scannable.hostile_entity_module.desc": "Обнаруживает враждебных живых существ.",
+  "item.scannable.range_module.desc": "Увеличение дальности сканирования.",
+  "item.scannable.rare_ores_module.desc": "Обнаруживает редкие руды (например, алмазную, изумрудную).",
+  "item.scannable.scanner.desc": "Используйте для сканирования местности."
+}

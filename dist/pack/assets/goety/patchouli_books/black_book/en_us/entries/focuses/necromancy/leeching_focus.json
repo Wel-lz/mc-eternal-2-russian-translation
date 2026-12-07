@@ -1,0 +1,22 @@
+{
+  "name": "Leeching Focus",
+  "icon": "goety:leeching_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Отнять жизнь у врагов — одно, а вот полакомиться ею — совсем другое. Заклинание вытягивает жизнь из неальянсной цели, на которую смотрит заклинатель, раня её и исцеляя заклинателя на столько, сколько цель потеряла."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/leeching_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/necro_staff)Necro Staff$(), на цель накладывается эффект Weakness."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:leeching_focus": 1
+  }
+}

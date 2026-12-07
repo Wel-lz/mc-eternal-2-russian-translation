@@ -1,0 +1,37 @@
+{
+  "name": "Black Iron Armor",
+  "icon": "goety:black_iron_chestplate",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cursed Metal Ingots, похоже, обладают теми же свойствами, что и обычные Iron Ingots, поэтому делать из них комплект брони бессмысленно. Однако с помощью доработок слитки можно использовать, чтобы улучшить обычную Iron Armor до чего-то лучшего."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Она не только даёт прочность, но и каждая часть слегка смягчает магический, огненный и взрывной урон. Каждая часть также даёт скидку на расход Soul Energy — на заклинания, лечение слуг и ремонт некоторых предметов. К сожалению, на расход при создании предметов и в ритуалах скидка не действует. Если носить её, призванные существа будут давать Soul Energy при убийстве моба."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_iron/black_iron_helmet"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_iron/black_iron_chestplate"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_iron/black_iron_leggings"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:black_iron/black_iron_boots"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:black_iron_helmet": 2,
+    "goety:black_iron_chestplate": 3,
+    "goety:black_iron_leggings": 4,
+    "goety:black_iron_boots": 5
+  }
+}

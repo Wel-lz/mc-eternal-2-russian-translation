@@ -1,0 +1,16 @@
+{
+  "name": "Twisting Frame",
+  "icon": "complicated_bees:twisting_frame",
+  "category": "complicated_bees:frames",
+  "advancement": "complicated_bees:frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эта рамка использует мутагенные свойства Soul Sand, чтобы стимулировать мутации. Правда, постоянный вой запертых душ... плохо влияет на активных пчёл."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:twisting_frame"
+    }
+  ]
+}

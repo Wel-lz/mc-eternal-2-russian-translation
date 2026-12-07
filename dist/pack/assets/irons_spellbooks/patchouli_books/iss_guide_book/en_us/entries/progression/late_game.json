@@ -1,0 +1,78 @@
+{
+  "name": "Поздняя игра",
+  "icon": "irons_spellbooks:arcane_anvil",
+  "category": "irons_spellbooks:root",
+  "sortnum": -1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Arcane Anvil",
+      "text": "Поздняя игра наступает, когда ты добудешь незерит и огромное количество базовых ресурсов, и строится она на Arcane Anvil.$(br2)Arcane Anvil — самая мощная станция создания предметов: на ней повышают уровень свитков, улучшают броню и книги заклинаний и наделяют оружие заклинаниями."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:arcane_anvil"
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Другие книги заклинаний",
+      "text": "Здесь показаны лучшие книги заклинаний, которые можно создать. Ruined Book находится в Ancient Cities",
+      "recipe": "irons_spellbooks:netherite_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:dragonskin_spell_book",
+      "text": "Dragonskin выпадает из Ender Dragon"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:cryomancer_helmet",
+      "recipe2": "irons_spellbooks:pyromancer_helmet",
+      "title": "Броня школ"
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Напр.: Cryomancer Armor",
+      "entity": "minecraft:armor_stand{ArmorItems:[{id:'irons_spellbooks:cryomancer_boots',Count:1b},{id:'irons_spellbooks:cryomancer_leggings',Count:1b},{id:'irons_spellbooks:cryomancer_chestplate',Count:1b},{id:'irons_spellbooks:cryomancer_helmet',Count:1b}],NoBasePlate:1b}",
+      "text": "Броня школы создаётся из Arcane Cloth и руны определённой школы по этому шаблону"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:upgrade_orb",
+      "title": "Улучшение",
+      "text": "Улучшения — высшая ступень развития. По умолчанию улучшать можно любую броню, а также книги заклинаний.$(br2)Сферы улучшения нужного атрибута создаются из базовой сферы улучшения и 8 рун желаемого атрибута."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:upgrade_orb",
+      "recipe2": "irons_spellbooks:fire_upgrade_orb"
+    },
+    {
+      "type": "patchouli:multiblock",
+      "name": "Материалы для улучшений",
+      "enable_visualize": false,
+      "multiblock": {
+        "pattern": [
+          [
+            " D S ",
+            "DA0PF"
+          ]
+        ],
+        "mapping": {
+          "D": "minecraft:deepslate",
+          "A": "irons_spellbooks:deepslate_mithril_ore",
+          "P": "irons_spellbooks:armor_pile",
+          "S": "minecraft:soul_sand",
+          "F": "minecraft:soul_fire"
+        }
+      },
+      "text": "Mithril — редкая руда Overworld, которая встречается ниже y = -38 и не касается воздуха. Для добычи нужна Netherite Pickaxe."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "irons_spellbooks:citadel_keeper",
+      "text": "Cinder Essence выпадает из Ancient Knights, которых можно пробудить, разрушив груды брони в Nether."
+    }
+  ]
+}

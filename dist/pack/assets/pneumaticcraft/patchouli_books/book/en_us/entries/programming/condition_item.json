@@ -1,0 +1,27 @@
+{
+  "name": "Виджет Condition: Item Filter",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_item.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)Condition/$.$(p)Виджет $(thing)Condition: Item Filter/$ позволяет сравнивать $(l:programming/item_filter)Item Filters/$. Это в основном полезно, когда ты используешь Item Filters с $(l:programming/variables)переменными/$.$(p)Виджет проверяет предмет в одном виджете $(l:programming/item_filter)Item Filter/$, подключённом в верхнем ряду справа, и смотрит, подходит ли этот предмет под фильтр, заданный $(thing)Item Filter(s)/$ во втором ряду."
+    },
+    {
+      "type": "text",
+      "text": "Как обычно, правая сторона служит для белого списка (предмет должен соответствовать этому фильтру), а левая — для чёрного (предмет $(italic)не/$ должен соответствовать этому фильтру). Если предмет подходит, условие принимает значение $(thing)true/$. Иначе — $(thing)false/$."
+    },
+    {
+      "type": "text",
+      "text": "Можно проверять несколько предметов. Если подключить справа несколько $(l:programming/item_filter)Item Filters/$ второго ряда, условие будет $(thing)true/$ только если $(italic)все/$ предметы подходят под фильтр. $(l:programming/item_filter)Item Filters/$ слева $(italic)не/$ должны соответствовать Filter, чтобы условие было $(thing)true/$."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_item.png"
+      ],
+      "text": "$(italic)Виджет Condition: Item Filter/$"
+    }
+  ]
+}

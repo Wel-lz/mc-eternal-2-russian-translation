@@ -1,0 +1,7 @@
+{
+  "name": "Материалы",
+  "description": "Ресурсы, которые Thermal Series и использует, и создаёт.",
+  "icon": "thermal:invar_ingot",
+  "parent": "thermal:world",
+  "sortnum": 1
+}

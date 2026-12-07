@@ -1,0 +1,23 @@
+{
+  "name": "Виджет Fluid Export",
+  "icon": "pneumaticcraft:textures/progwidgets/liquid_export_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Противоположность $(l:programming/liquid_import)Fluid Import/$: $(l:tools/drone)Drone/$ полетит к ближайшему баку в указанной $(l:programming/area)Area/$, чтобы выгрузить жидкость из своего бака.$(p)Кроме того, $(item)Drone/$ может размещать жидкость в мире: для этого отметь опцию $(thing)Place fluid in world/$ в окне виджета. Осторожно: при этом $(item)Drones/$ легко могут запереть сами себя!"
+    },
+    {
+      "type": "text",
+      "text": "В окне виджета можно указать, с какой стороны (сторон) бака Drone должен выгружать жидкость; также можно указать максимальное количество экспортируемой жидкости (в mB).$(p)Чтобы ограничить то, что может экспортировать Drone, можно $(ttcolor)$(t:Connect on the right to whitelist, on the left to blacklist)подключить/$ $(l:programming/liquid_filter)Fluid Filter/$.$(p)Этот виджет завершается, когда бак $(item)Drone/$ пуст (от подходящих жидкостей) или когда в области нет бака, который примет жидкость."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/liquid_export_piece.png"
+      ],
+      "text": "$(italic)Виджет Fluid Export/$"
+    }
+  ]
+}

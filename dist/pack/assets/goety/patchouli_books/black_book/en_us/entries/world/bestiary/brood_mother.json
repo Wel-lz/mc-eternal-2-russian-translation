@@ -1,0 +1,21 @@
+{
+  "name": "Brood Mothers",
+  "icon": "goety:spider_mother_den",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_brood_mother",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Гигантские пауки, нападающие на тех, кто осмелится потревожить их логова; их клыки отравляют даже нежить."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:brood_mother",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти существа пытаются атаковать цель напрямую, но если в бой вступают их детёныши, они вместо этого кружат вокруг, давая детям полакомиться."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Fantastic Foundry от Nemea",
+  "recipe": "tconstruct:common/fantastic_foundry",
+  "grid_size": "small",
+  "description": [
+    {
+      "text": "Новейшая горячая технология в мире расплавленных металлов. Пропусти Smeltery и начни с Foundry! Узнай больше в §oFantastic Foundry§r от Nemea."
+    }
+  ]
+}

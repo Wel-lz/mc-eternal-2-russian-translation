@@ -1,0 +1,28 @@
+{
+  "name": "Snappers",
+  "icon": "minecraft:cod",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хотя пираньи на самом деле пассивные и робкие создания, эти ужасные существа оправдывают свою свирепую и агрессивную репутацию."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Верного snapper можно призвать с помощью $(l:focuses/wild/hunting_focus)Hunting Focus$() под водой, с помощью $(l:crafts/staff/abyss_staff)Abyss Staff$() либо ритуалом, который призывает его без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_snapper_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:snapper",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ по верному Snapper с мясом вылечит его."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Air Blower",
+  "icon": "compressedcreativity:air_blower",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Air Blower$() — механизм, который использует сжатый воздух для создания воздушного потока, подобно $(item)Encased Fan$()."
+    },
+    {
+      "type": "crafting",
+      "recipe": "compressedcreativity:crafting/air_blower",
+      "text": "Создание $(item)Air Blower$()"
+    }
+  ]
+}

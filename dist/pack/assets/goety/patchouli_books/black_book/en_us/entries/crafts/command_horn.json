@@ -1,0 +1,28 @@
+{
+  "name": "Commanding Horn",
+  "icon": "goety:command_horn",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Commanding Horn позволяет менять стойки передвижения твоих слуг, находящихся не дальше 4 блоков от тебя, и имеет несколько режимов, переключаемых Shift + ПКМ с рогом в руке."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:command_horn"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В режиме None рог переключает слуг между Standing By и Following. В остальных режимах все слуги поблизости переходят в режим, выбранный на роге."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Можно также кликнуть ПКМ по блоку, чтобы слуги пошли к нему, если только слуги не охраняют и рог не в режиме Guard. Однако слуги, которым уже отдан приказ или которые входят в $(l:crafts/grimoire_of_grounding)Grimoire of Grounding$(), на рог не реагируют."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:patrol_plan",
+      "text": "Если использовать Command Horn в режиме None, держа в другой руке заполненный $(l:crafts/patrol_plan)Patrol Plan$(), все выбранные слуги начнут патрулировать по записанным позициям. Если трубить, кликнув Shift + ПКМ, выбранные слуги перестанут патрулировать."
+    }
+  ]
+}

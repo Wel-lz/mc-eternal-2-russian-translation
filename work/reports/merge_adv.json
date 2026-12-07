@@ -1,0 +1,1760 @@
+{
+  "rejected": [],
+  "warned": [
+    {
+      "id": "adv00020",
+      "en": "Quantum Tunneling",
+      "ru": "Квантовый туннель",
+      "warn": [
+        "name not kept verbatim: Tunneling"
+      ]
+    },
+    {
+      "id": "adv00026",
+      "en": "That's Why I Baked Bread",
+      "ru": "Вот зачем я пёк хлеб",
+      "warn": [
+        "name not kept verbatim: Bread"
+      ]
+    },
+    {
+      "id": "adv00036",
+      "en": "Odds and Ends",
+      "ru": "Всякая всячина",
+      "warn": [
+        "name not kept verbatim: Ends"
+      ]
+    },
+    {
+      "id": "adv00041",
+      "en": "At the Mercy of a Dream",
+      "ru": "На милость мечты",
+      "warn": [
+        "name not kept verbatim: Mercy"
+      ]
+    },
+    {
+      "id": "adv00059",
+      "en": "Rotten Heresy and Chocolate",
+      "ru": "Гнилая ересь и шоколад",
+      "warn": [
+        "name not kept verbatim: Chocolate"
+      ]
+    },
+    {
+      "id": "adv00072",
+      "en": "Dancer in the Dark",
+      "ru": "Танцор во тьме",
+      "warn": [
+        "name not kept verbatim: the Dark"
+      ]
+    },
+    {
+      "id": "adv00081",
+      "en": "The Andesite Age",
+      "ru": "Андезитовый век",
+      "warn": [
+        "name not kept verbatim: Andesite"
+      ]
+    },
+    {
+      "id": "adv00089",
+      "en": "The Brass Age",
+      "ru": "Латунный век",
+      "warn": [
+        "name not kept verbatim: Brass"
+      ]
+    },
+    {
+      "id": "adv00104",
+      "en": "The Copper Age",
+      "ru": "Медный век",
+      "warn": [
+        "name not kept verbatim: Copper"
+      ]
+    },
+    {
+      "id": "adv00107",
+      "en": "Don't Cross the Streams!",
+      "ru": "Не скрещивай потоки!",
+      "warn": [
+        "name not kept verbatim: Cross"
+      ]
+    },
+    {
+      "id": "adv00112",
+      "en": "Ready for the Depths",
+      "ru": "Готов к глубинам",
+      "warn": [
+        "name not kept verbatim: Depths"
+      ]
+    },
+    {
+      "id": "adv00116",
+      "en": "Springboard Champion",
+      "ru": "Чемпион по трамплинам",
+      "warn": [
+        "name not kept verbatim: Champion"
+      ]
+    },
+    {
+      "id": "adv00130",
+      "en": "Tapping the Mantle",
+      "ru": "Добыча из мантии",
+      "warn": [
+        "name not kept verbatim: Mantle"
+      ]
+    },
+    {
+      "id": "adv00131",
+      "en": "Magma Wheel",
+      "ru": "Магмовое колесо",
+      "warn": [
+        "name not kept verbatim: Wheel"
+      ]
+    },
+    {
+      "id": "adv00145",
+      "en": "Drive-by Exchange",
+      "ru": "Обмен на ходу",
+      "warn": [
+        "name not kept verbatim: Exchange"
+      ]
+    },
+    {
+      "id": "adv00183",
+      "en": "A Piercing Gaze",
+      "ru": "Пронзительный взгляд",
+      "warn": [
+        "name not kept verbatim: Piercing"
+      ]
+    },
+    {
+      "id": "adv00268",
+      "en": "Redstone Capturing",
+      "ru": "Захват редстоуна",
+      "warn": [
+        "name not kept verbatim: Capturing"
+      ]
+    },
+    {
+      "id": "adv00282",
+      "en": "Tools for Obsidian?",
+      "ru": "Инструменты для обсидиана?",
+      "warn": [
+        "name not kept verbatim: Obsidian"
+      ]
+    },
+    {
+      "id": "adv00304",
+      "en": "The Glass of Illumination",
+      "ru": "Стекло просвещения",
+      "warn": [
+        "name not kept verbatim: Glass"
+      ]
+    },
+    {
+      "id": "adv00345",
+      "en": "The Hellish Wanderer!",
+      "ru": "Адский странник!",
+      "warn": [
+        "name not kept verbatim: Hellish"
+      ]
+    },
+    {
+      "id": "adv00353",
+      "en": "We've Forgotten the Crackers!",
+      "ru": "Мы забыли крекеры!",
+      "warn": [
+        "name not kept verbatim: Forgotten"
+      ]
+    },
+    {
+      "id": "adv00361",
+      "en": "Too Much Trash in Your Face? There's No Trash in Space!",
+      "ru": "Слишком много мусора перед носом? В космосе мусора нет!",
+      "warn": [
+        "name not kept verbatim: Space"
+      ]
+    },
+    {
+      "id": "adv00375",
+      "en": "Despite All My Rage...",
+      "ru": "Несмотря на всю мою ярость...",
+      "warn": [
+        "name not kept verbatim: Rage"
+      ]
+    },
+    {
+      "id": "adv00377",
+      "en": "A Gilded Cage",
+      "ru": "Золотая клетка",
+      "warn": [
+        "name not kept verbatim: Gilded",
+        "name not kept verbatim: Cage"
+      ]
+    },
+    {
+      "id": "adv00393",
+      "en": "Crafty Rats!",
+      "ru": "Рукодельные крысы!",
+      "warn": [
+        "name not kept verbatim: Rats"
+      ]
+    },
+    {
+      "id": "adv00404",
+      "en": "Carry Weight 64",
+      "ru": "Грузоподъёмность 64",
+      "warn": [
+        "name not kept verbatim: Weight"
+      ]
+    },
+    {
+      "id": "adv00420",
+      "en": "You are the Captain Now",
+      "ru": "Теперь капитан — ты",
+      "warn": [
+        "name not kept verbatim: Captain"
+      ]
+    },
+    {
+      "id": "adv00441",
+      "en": "The Guardian",
+      "ru": "Страж",
+      "warn": [
+        "name not kept verbatim: Guardian"
+      ]
+    },
+    {
+      "id": "adv00476",
+      "en": "Smart Blasting",
+      "ru": "Умная плавка",
+      "warn": [
+        "name not kept verbatim: Blasting"
+      ]
+    },
+    {
+      "id": "adv00481",
+      "en": "Baby's First Rocket",
+      "ru": "Первая ракета малыша",
+      "warn": [
+        "name not kept verbatim: Rocket"
+      ]
+    },
+    {
+      "id": "adv00485",
+      "en": "To Infinity and Beyond",
+      "ru": "К бесконечности и далее",
+      "warn": [
+        "name not kept verbatim: Infinity"
+      ]
+    },
+    {
+      "id": "adv00489",
+      "en": "Unconventional Flight",
+      "ru": "Нетрадиционный полёт",
+      "warn": [
+        "name not kept verbatim: Flight"
+      ]
+    },
+    {
+      "id": "adv00495",
+      "en": "Careful Restoration",
+      "ru": "Бережная реставрация",
+      "warn": [
+        "name not kept verbatim: Restoration"
+      ]
+    },
+    {
+      "id": "adv00514",
+      "en": "Is It a Balloon?",
+      "ru": "Это воздушный шар?",
+      "warn": [
+        "name not kept verbatim: Balloon"
+      ]
+    },
+    {
+      "id": "adv00524",
+      "en": "Two Birds, One Arrow",
+      "ru": "Двух зайцев одной стрелой",
+      "warn": [
+        "name not kept verbatim: Arrow"
+      ]
+    },
+    {
+      "id": "adv00529",
+      "en": "Light as a Rabbit",
+      "ru": "Лёгкий как кролик",
+      "warn": [
+        "name not kept verbatim: Rabbit"
+      ]
+    },
+    {
+      "id": "adv00537",
+      "en": "Another Kind of Slime",
+      "ru": "Слизь другого рода",
+      "warn": [
+        "name not kept verbatim: Slime"
+      ]
+    },
+    {
+      "id": "adv00542",
+      "en": "Unwrapped Candy",
+      "ru": "Конфета без обёртки",
+      "warn": [
+        "name not kept verbatim: Candy"
+      ]
+    },
+    {
+      "id": "adv00555",
+      "en": "Tastes Like Chicken",
+      "ru": "На вкус как курица",
+      "warn": [
+        "name not kept verbatim: Chicken"
+      ]
+    },
+    {
+      "id": "adv00557",
+      "en": "Powers of Poseidon",
+      "ru": "Силы Посейдона",
+      "warn": [
+        "name not kept verbatim: Poseidon"
+      ]
+    },
+    {
+      "id": "adv00570",
+      "en": "The End... of the Beginning",
+      "ru": "Конец... начала",
+      "warn": [
+        "name not kept verbatim: The End"
+      ]
+    },
+    {
+      "id": "adv00588",
+      "en": "The Cyclops",
+      "ru": "Циклоп",
+      "warn": [
+        "name not kept verbatim: Cyclops"
+      ]
+    },
+    {
+      "id": "adv00608",
+      "en": "Spear Mint",
+      "ru": "Мятное копьё",
+      "warn": [
+        "name not kept verbatim: Mint"
+      ]
+    },
+    {
+      "id": "adv00610",
+      "en": "Mind over Magnet",
+      "ru": "Разум над магнитом",
+      "warn": [
+        "name not kept verbatim: Magnet"
+      ]
+    },
+    {
+      "id": "adv00622",
+      "en": "Town of Bedrock",
+      "ru": "Городок Бедрок",
+      "warn": [
+        "name not kept verbatim: Bedrock"
+      ]
+    },
+    {
+      "id": "adv00628",
+      "en": "Bug Repellent",
+      "ru": "Средство от насекомых",
+      "warn": [
+        "name not kept verbatim: Repellent"
+      ]
+    },
+    {
+      "id": "adv00643",
+      "en": "The Secret Ingredient",
+      "ru": "Секретный ингредиент",
+      "warn": [
+        "name not kept verbatim: Secret Ingredient"
+      ]
+    },
+    {
+      "id": "adv00646",
+      "en": "No Slime No Service",
+      "ru": "Без слизи не обслужим",
+      "warn": [
+        "name not kept verbatim: Slime"
+      ]
+    },
+    {
+      "id": "adv00692",
+      "en": "Yellow Brick Road",
+      "ru": "Дорога из жёлтого кирпича",
+      "warn": [
+        "name not kept verbatim: Brick"
+      ]
+    },
+    {
+      "id": "adv00694",
+      "en": "Flowers of the Savanna",
+      "ru": "Цветы саванны",
+      "warn": [
+        "name not kept verbatim: Savanna"
+      ]
+    },
+    {
+      "id": "adv00699",
+      "en": "Perfect View in the Plains",
+      "ru": "Идеальный вид на равнины",
+      "warn": [
+        "name not kept verbatim: Plains"
+      ]
+    },
+    {
+      "id": "adv00701",
+      "en": "Aunt Anteater",
+      "ru": "Тётушка Муравьедиха",
+      "warn": [
+        "name not kept verbatim: Anteater"
+      ]
+    },
+    {
+      "id": "adv00716",
+      "en": "Race Against The Clock",
+      "ru": "Гонка со временем",
+      "warn": [
+        "name not kept verbatim: Clock"
+      ]
+    },
+    {
+      "id": "adv00731",
+      "en": "Pic-A-Nic Basket?",
+      "ru": "Корзинка для пикника?",
+      "warn": [
+        "name not kept verbatim: Basket"
+      ]
+    },
+    {
+      "id": "adv00772",
+      "en": "The Soul-ly Ghost",
+      "ru": "Душ-ный призрак",
+      "warn": [
+        "name not kept verbatim: Ghost"
+      ]
+    },
+    {
+      "id": "adv00803",
+      "en": "Eye of the Tiger",
+      "ru": "Глаз тигра",
+      "warn": [
+        "name not kept verbatim: Tiger"
+      ]
+    },
+    {
+      "id": "adv00806",
+      "en": "Nonequivalent Exchange",
+      "ru": "Неравноценный обмен",
+      "warn": [
+        "name not kept verbatim: Exchange"
+      ]
+    },
+    {
+      "id": "adv00820",
+      "en": "The Light in the Darkness",
+      "ru": "Свет во тьме",
+      "warn": [
+        "name not kept verbatim: Darkness"
+      ]
+    },
+    {
+      "id": "adv00822",
+      "en": "The Dead Sea",
+      "ru": "Мёртвое море",
+      "warn": [
+        "name not kept verbatim: Dead Sea"
+      ]
+    },
+    {
+      "id": "adv00825",
+      "en": "Ship Graveyard",
+      "ru": "Кладбище кораблей",
+      "warn": [
+        "name not kept verbatim: Graveyard"
+      ]
+    },
+    {
+      "id": "adv00830",
+      "en": "Sneaky Protection",
+      "ru": "Скрытная защита",
+      "warn": [
+        "name not kept verbatim: Protection"
+      ]
+    },
+    {
+      "id": "adv00841",
+      "en": "Malignant Growth",
+      "ru": "Злокачественный рост",
+      "warn": [
+        "name not kept verbatim: Growth"
+      ]
+    },
+    {
+      "id": "adv00843",
+      "en": "Superior Sacrifice",
+      "ru": "Высшая жертва",
+      "warn": [
+        "name not kept verbatim: Sacrifice"
+      ]
+    },
+    {
+      "id": "adv00899",
+      "en": "National Free Balloon Day",
+      "ru": "Национальный день бесплатных шаров",
+      "warn": [
+        "name not kept verbatim: Balloon"
+      ]
+    },
+    {
+      "id": "adv00918",
+      "en": "Positively Charged",
+      "ru": "Положительно заряжен",
+      "warn": [
+        "name not kept verbatim: Charged"
+      ]
+    },
+    {
+      "id": "adv00952",
+      "en": "I am Beyond Strength",
+      "ru": "Я за гранью силы",
+      "warn": [
+        "name not kept verbatim: Strength"
+      ]
+    },
+    {
+      "id": "adv00966",
+      "en": "Need More Essence!",
+      "ru": "Нужно больше эссенции!",
+      "warn": [
+        "name not kept verbatim: Essence"
+      ]
+    },
+    {
+      "id": "adv00967",
+      "en": "Not Quite Steel",
+      "ru": "Почти как сталь",
+      "warn": [
+        "name not kept verbatim: Steel"
+      ]
+    },
+    {
+      "id": "adv00970",
+      "en": "Place the Dark Altar onto a Cursed Cage with a Totem of Souls in it.",
+      "ru": "Поставь Dark Altar на Cursed Cage с Totem of Souls внутри.",
+      "warn": [
+        "name not kept verbatim: the Dark"
+      ]
+    },
+    {
+      "id": "adv00971",
+      "en": "Forged In Darkness",
+      "ru": "Выкован во тьме",
+      "warn": [
+        "name not kept verbatim: Darkness"
+      ]
+    },
+    {
+      "id": "adv00973",
+      "en": "Dark Hats reduces Casting Time, Dark Robes reduces Soul Costs.",
+      "ru": "Dark Hats сокращают время сотворения заклинаний, а Dark Robes снижают затраты душ.",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "adv00978",
+      "en": "Grim Reaper",
+      "ru": "Мрачный жнец",
+      "warn": [
+        "name not kept verbatim: Reaper"
+      ]
+    },
+    {
+      "id": "adv00985",
+      "en": "Extreme Thirst",
+      "ru": "Нестерпимая жажда",
+      "warn": [
+        "name not kept verbatim: Thirst"
+      ]
+    },
+    {
+      "id": "adv00994",
+      "en": "The Great Necromancer",
+      "ru": "Великий некромант",
+      "warn": [
+        "name not kept verbatim: Necromancer"
+      ]
+    },
+    {
+      "id": "adv00999",
+      "en": "Disco Inferno",
+      "ru": "Диско-инферно",
+      "warn": [
+        "name not kept verbatim: Inferno"
+      ]
+    },
+    {
+      "id": "adv01023",
+      "en": "Fire Burn and Cauldron Bubble",
+      "ru": "Огонь, гори, котёл, кипи",
+      "warn": [
+        "name not kept verbatim: Cauldron"
+      ]
+    },
+    {
+      "id": "adv01028",
+      "en": "Fancy Field Work",
+      "ru": "Шикарные полевые работы",
+      "warn": [
+        "name not kept verbatim: Field"
+      ]
+    },
+    {
+      "id": "adv01047",
+      "en": "Embrace the Dark!",
+      "ru": "Прими тьму!",
+      "warn": [
+        "name not kept verbatim: the Dark"
+      ]
+    },
+    {
+      "id": "adv01092",
+      "en": "The Shrimp that Fried Rice",
+      "ru": "Креветка, пожарившая рис",
+      "warn": [
+        "name not kept verbatim: Fried Rice"
+      ]
+    },
+    {
+      "id": "adv01094",
+      "en": "When the Coral is Sus",
+      "ru": "Когда коралл подозрителен (sus)",
+      "warn": [
+        "name not kept verbatim: Coral"
+      ]
+    },
+    {
+      "id": "adv01111",
+      "en": "Tide Pod Challenge",
+      "ru": "Челлендж «капсулы для стирки»",
+      "warn": [
+        "name not kept verbatim: Challenge"
+      ]
+    },
+    {
+      "id": "adv01114",
+      "en": "Tactical Fishing",
+      "ru": "Тактическая рыбалка",
+      "warn": [
+        "name not kept verbatim: Fishing"
+      ]
+    },
+    {
+      "id": "adv01126",
+      "en": "Another Brick in the Wall",
+      "ru": "Ещё один кирпич в стене",
+      "warn": [
+        "name not kept verbatim: Brick"
+      ]
+    },
+    {
+      "id": "adv01128",
+      "en": "The Heart and the Flame",
+      "ru": "Сердце и пламя",
+      "warn": [
+        "name not kept verbatim: Flame"
+      ]
+    },
+    {
+      "id": "adv01131",
+      "en": "Dragon Growth Hormone",
+      "ru": "Гормон роста драконов",
+      "warn": [
+        "name not kept verbatim: Growth"
+      ]
+    },
+    {
+      "id": "adv01136",
+      "en": "A Flaming Sword",
+      "ru": "Пылающий меч",
+      "warn": [
+        "name not kept verbatim: Flaming",
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "adv01139",
+      "en": "Forged in Flame",
+      "ru": "Выкован в пламени",
+      "warn": [
+        "name not kept verbatim: Flame"
+      ]
+    },
+    {
+      "id": "adv01152",
+      "en": "They Have a Cave Troll!",
+      "ru": "У них есть пещерный тролль!",
+      "warn": [
+        "name not kept verbatim: Troll"
+      ]
+    },
+    {
+      "id": "adv01170",
+      "en": "Flower Devour",
+      "ru": "Цветочное пожирание",
+      "warn": [
+        "name not kept verbatim: Devour"
+      ]
+    },
+    {
+      "id": "adv01203",
+      "en": "Master Enchanter",
+      "ru": "Великий зачарователь",
+      "warn": [
+        "name not kept verbatim: Enchanter"
+      ]
+    },
+    {
+      "id": "adv01206",
+      "en": "One with Nature",
+      "ru": "Единство с природой",
+      "warn": [
+        "name not kept verbatim: Nature"
+      ]
+    },
+    {
+      "id": "adv01217",
+      "en": "Quite the Walking Stick",
+      "ru": "Ну просто трость хоть куда",
+      "warn": [
+        "name not kept verbatim: Stick"
+      ]
+    },
+    {
+      "id": "adv01235",
+      "en": "Welcome To The Jungle",
+      "ru": "Добро пожаловать в джунгли",
+      "warn": [
+        "name not kept verbatim: Jungle"
+      ]
+    },
+    {
+      "id": "adv01236",
+      "en": "The Mirror Of The Soul",
+      "ru": "Зеркало души",
+      "warn": [
+        "name not kept verbatim: Mirror"
+      ]
+    },
+    {
+      "id": "adv01243",
+      "en": "What a Slimy Specimen of Beauty!",
+      "ru": "Какой слизистый образчик красоты!",
+      "warn": [
+        "name not kept verbatim: Slimy"
+      ]
+    },
+    {
+      "id": "adv01249",
+      "en": "Week of Animals - Double Growth for Animals",
+      "ru": "Неделя животных — двойной рост для зверей",
+      "warn": [
+        "name not kept verbatim: Growth"
+      ]
+    },
+    {
+      "id": "adv01252",
+      "en": "Lure-Driven Fishing",
+      "ru": "Рыбалка на блесну",
+      "warn": [
+        "name not kept verbatim: Fishing"
+      ]
+    },
+    {
+      "id": "adv01268",
+      "en": "In Place Transmitter Upgrades",
+      "ru": "Улучшение передатчиков на месте",
+      "warn": [
+        "name not kept verbatim: Transmitter"
+      ]
+    },
+    {
+      "id": "adv01285",
+      "en": "Just Like A Straw",
+      "ru": "Прямо как соломинка",
+      "warn": [
+        "name not kept verbatim: Straw"
+      ]
+    },
+    {
+      "id": "adv01290",
+      "en": "Hydrogen Powered Flight",
+      "ru": "Полёт на водороде",
+      "warn": [
+        "name not kept verbatim: Flight"
+      ]
+    },
+    {
+      "id": "adv01293",
+      "en": "Infusing Efficiency",
+      "ru": "Эффективное насыщение",
+      "warn": [
+        "name not kept verbatim: Efficiency"
+      ]
+    },
+    {
+      "id": "adv01307",
+      "en": "Lets Paint!",
+      "ru": "Давай красить!",
+      "warn": [
+        "name not kept verbatim: Paint"
+      ]
+    },
+    {
+      "id": "adv01314",
+      "en": "So Much More Than a Monitor",
+      "ru": "Гораздо больше, чем монитор",
+      "warn": [
+        "name not kept verbatim: Monitor"
+      ]
+    },
+    {
+      "id": "adv01321",
+      "en": "A New Coat of Paint",
+      "ru": "Новый слой краски",
+      "warn": [
+        "name not kept verbatim: Paint"
+      ]
+    },
+    {
+      "id": "adv01327",
+      "en": "Supercritical Phase Shifting?",
+      "ru": "Сверхкритический фазовый сдвиг?",
+      "warn": [
+        "name not kept verbatim: Phase"
+      ]
+    },
+    {
+      "id": "adv01331",
+      "en": "Speedy Thing Goes In, Speedy Thing Comes Out",
+      "ru": "Быстрая штука входит, быстрая штука выходит",
+      "warn": [
+        "name not kept verbatim: Speedy"
+      ]
+    },
+    {
+      "id": "adv01350",
+      "en": "Have a Field Day",
+      "ru": "Полевой день",
+      "warn": [
+        "name not kept verbatim: Field"
+      ]
+    },
+    {
+      "id": "adv01365",
+      "en": "A Clean Slate",
+      "ru": "Чистый лист",
+      "warn": [
+        "name not kept verbatim: Slate"
+      ]
+    },
+    {
+      "id": "adv01372",
+      "en": "Check Out the Guide",
+      "ru": "Загляни в руководство",
+      "warn": [
+        "name not kept verbatim: Guide"
+      ]
+    },
+    {
+      "id": "adv01376",
+      "en": "Fulfillment Comes Cheap",
+      "ru": "Исполнение обходится дёшево",
+      "warn": [
+        "name not kept verbatim: Cheap"
+      ]
+    },
+    {
+      "id": "adv01387",
+      "en": "A Powerful Artifact",
+      "ru": "Могущественный артефакт",
+      "warn": [
+        "name not kept verbatim: Artifact"
+      ]
+    },
+    {
+      "id": "adv01389",
+      "en": "Called Your Bluff",
+      "ru": "Раскусил блеф",
+      "warn": [
+        "name not kept verbatim: Bluff"
+      ]
+    },
+    {
+      "id": "adv01391",
+      "en": "Just a Flesh Wound",
+      "ru": "Всего лишь царапина",
+      "warn": [
+        "name not kept verbatim: Wound"
+      ]
+    },
+    {
+      "id": "adv01394",
+      "en": "Rude Awakening",
+      "ru": "Грубое пробуждение",
+      "warn": [
+        "name not kept verbatim: Awakening"
+      ]
+    },
+    {
+      "id": "adv01405",
+      "en": "Birds of a Feather",
+      "ru": "Одного поля ягоды",
+      "warn": [
+        "name not kept verbatim: Feather"
+      ]
+    },
+    {
+      "id": "adv01409",
+      "en": "Burn Zombie Burn",
+      "ru": "Гори, зомби, гори",
+      "warn": [
+        "name not kept verbatim: Zombie"
+      ]
+    },
+    {
+      "id": "adv01417",
+      "en": "Spider-Pig, Spider-Pig...",
+      "ru": "Свино-паук, свино-паук...",
+      "warn": [
+        "name not kept verbatim: Spider-Pig"
+      ]
+    },
+    {
+      "id": "adv01421",
+      "en": "Craft a Shotgun Fist with your Shotgun Core Artifact",
+      "ru": "Создай Shotgun Fist из своего артефакта Shotgun Core",
+      "warn": [
+        "name not kept verbatim: Artifact"
+      ]
+    },
+    {
+      "id": "adv01426",
+      "en": "Back with a Vengeance",
+      "ru": "Возвращение с местью",
+      "warn": [
+        "name not kept verbatim: Vengeance"
+      ]
+    },
+    {
+      "id": "adv01437",
+      "en": "Oh Shiny",
+      "ru": "О, блестяшка",
+      "warn": [
+        "name not kept verbatim: Shiny"
+      ]
+    },
+    {
+      "id": "adv01451",
+      "en": "Spooky Scary Skeleton",
+      "ru": "Жуткий страшный скелет",
+      "warn": [
+        "name not kept verbatim: Skeleton"
+      ]
+    },
+    {
+      "id": "adv01463",
+      "en": "Hidden in the Depths",
+      "ru": "Скрыто в глубинах",
+      "warn": [
+        "name not kept verbatim: Depths"
+      ]
+    },
+    {
+      "id": "adv01466",
+      "en": "Who is Cutting Onions?",
+      "ru": "Кто тут режет лук?",
+      "warn": [
+        "name not kept verbatim: Onions"
+      ]
+    },
+    {
+      "id": "adv01477",
+      "en": "Rodeo Stampede",
+      "ru": "Родео-стампид",
+      "warn": [
+        "name not kept verbatim: Stampede"
+      ]
+    },
+    {
+      "id": "adv01482",
+      "en": "Withering Heights",
+      "ru": "Иссушающие высоты",
+      "warn": [
+        "name not kept verbatim: Heights"
+      ]
+    },
+    {
+      "id": "adv01518",
+      "en": "The Ultimate Sacrifice",
+      "ru": "Высшая жертва",
+      "warn": [
+        "name not kept verbatim: Sacrifice"
+      ]
+    },
+    {
+      "id": "adv01532",
+      "en": "Eldritch Love",
+      "ru": "Потусторонняя любовь",
+      "warn": [
+        "name not kept verbatim: Love"
+      ]
+    },
+    {
+      "id": "adv01536",
+      "en": "The Black Goat of the Woods",
+      "ru": "Чёрный козёл лесов",
+      "warn": [
+        "name not kept verbatim: Goat"
+      ]
+    },
+    {
+      "id": "adv01553",
+      "en": "Mysterious Ingot",
+      "ru": "Таинственный слиток",
+      "warn": [
+        "name not kept verbatim: Ingot"
+      ]
+    },
+    {
+      "id": "adv01566",
+      "en": "Let Flaming Dogs Lie",
+      "ru": "Не буди пылающего пса",
+      "warn": [
+        "name not kept verbatim: Flaming"
+      ]
+    },
+    {
+      "id": "adv01576",
+      "en": "Mine Turtle!",
+      "ru": "Добудь черепаху!",
+      "warn": [
+        "name not kept verbatim: Turtle"
+      ]
+    },
+    {
+      "id": "adv01578",
+      "en": "Potato, Potato",
+      "ru": "Картошка, картошка",
+      "warn": [
+        "name not kept verbatim: Potato"
+      ]
+    },
+    {
+      "id": "adv01590",
+      "en": "Who Watches the Watcher?",
+      "ru": "Кто следит за наблюдателем?",
+      "warn": [
+        "name not kept verbatim: Watcher"
+      ]
+    },
+    {
+      "id": "adv01592",
+      "en": "Taste the Rainbow",
+      "ru": "Попробуй радугу на вкус",
+      "warn": [
+        "name not kept verbatim: Rainbow"
+      ]
+    },
+    {
+      "id": "adv01599",
+      "en": "On the King's Guard",
+      "ru": "В королевской гвардии",
+      "warn": [
+        "name not kept verbatim: Guard"
+      ]
+    },
+    {
+      "id": "adv01601",
+      "en": "Shattered Knowledge",
+      "ru": "Разбитые знания",
+      "warn": [
+        "name not kept verbatim: Knowledge"
+      ]
+    },
+    {
+      "id": "adv01620",
+      "en": "Engage in the Spectralibur Chamber's Challenge",
+      "ru": "Прими испытание Spectralibur Chamber",
+      "warn": [
+        "name not kept verbatim: Challenge"
+      ]
+    },
+    {
+      "id": "adv01648",
+      "en": "Feel The Rainbow",
+      "ru": "Почувствуй радугу",
+      "warn": [
+        "name not kept verbatim: Rainbow"
+      ]
+    },
+    {
+      "id": "adv01657",
+      "en": "Nether Smelting",
+      "ru": "Плавка в Nether",
+      "warn": [
+        "name not kept verbatim: Smelting"
+      ]
+    },
+    {
+      "id": "adv01667",
+      "en": "Sand Casting",
+      "ru": "Литьё в песок",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "adv01703",
+      "en": "Strange Artifacts...",
+      "ru": "Странные артефакты...",
+      "warn": [
+        "name not kept verbatim: Artifacts"
+      ]
+    },
+    {
+      "id": "adv01744",
+      "en": "Beesistent Fishing",
+      "ru": "Пчёлоустойчивая рыбалка",
+      "warn": [
+        "name not kept verbatim: Fishing"
+      ]
+    },
+    {
+      "id": "adv01746",
+      "en": "A Honey Offering Of Peace",
+      "ru": "Медовое подношение мира",
+      "warn": [
+        "name not kept verbatim: Honey"
+      ]
+    },
+    {
+      "id": "adv01750",
+      "en": "Tactical Pollen",
+      "ru": "Тактическая пыльца",
+      "warn": [
+        "name not kept verbatim: Pollen"
+      ]
+    },
+    {
+      "id": "adv01760",
+      "en": "The Honey Is Alive!",
+      "ru": "Мёд живой!",
+      "warn": [
+        "name not kept verbatim: Honey"
+      ]
+    },
+    {
+      "id": "adv01766",
+      "en": "Over the Rainbow!",
+      "ru": "Над радугой!",
+      "warn": [
+        "name not kept verbatim: Rainbow"
+      ]
+    },
+    {
+      "id": "adv01776",
+      "en": "Thinking With Honey!",
+      "ru": "Мыслить с мёдом!",
+      "warn": [
+        "name not kept verbatim: Honey"
+      ]
+    },
+    {
+      "id": "adv01783",
+      "en": "Fight a Ghast's Fireball with a ball of pollen!",
+      "ru": "Отбейся от файербола Ghast шариком пыльцы!",
+      "warn": [
+        "name not kept verbatim: Fireball"
+      ]
+    },
+    {
+      "id": "adv01798",
+      "en": "Personal Guardian",
+      "ru": "Личный страж",
+      "warn": [
+        "name not kept verbatim: Guardian"
+      ]
+    },
+    {
+      "id": "adv01801",
+      "en": "A Worthy Javelin Throw",
+      "ru": "Достойный бросок копья",
+      "warn": [
+        "name not kept verbatim: Javelin"
+      ]
+    },
+    {
+      "id": "adv01823",
+      "en": "The Power Of Sticky!",
+      "ru": "Сила липкости!",
+      "warn": [
+        "name not kept verbatim: Sticky"
+      ]
+    },
+    {
+      "id": "adv01826",
+      "en": "A Shiny Found!",
+      "ru": "Блестящая находка!",
+      "warn": [
+        "name not kept verbatim: Shiny"
+      ]
+    },
+    {
+      "id": "adv01832",
+      "en": "Incoming Cannon Event",
+      "ru": "Приближается пушечное событие",
+      "warn": [
+        "name not kept verbatim: Cannon"
+      ]
+    },
+    {
+      "id": "adv01864",
+      "en": "Feeling like a Prism",
+      "ru": "Чувствую себя призмой",
+      "warn": [
+        "name not kept verbatim: Prism"
+      ]
+    },
+    {
+      "id": "adv01903",
+      "en": "Purple Amethyst Eater",
+      "ru": "Пожиратель фиолетового аметиста",
+      "warn": [
+        "name not kept verbatim: Amethyst"
+      ]
+    },
+    {
+      "id": "adv01918",
+      "en": "Amateur Archaeologist",
+      "ru": "Археолог-любитель",
+      "warn": [
+        "name not kept verbatim: Archaeologist"
+      ]
+    },
+    {
+      "id": "adv01956",
+      "en": "Invasive Species",
+      "ru": "Инвазивный вид",
+      "warn": [
+        "name not kept verbatim: Species"
+      ]
+    },
+    {
+      "id": "adv01979",
+      "en": "The foreboding Citadel awaits...",
+      "ru": "Зловещая цитадель ждёт...",
+      "warn": [
+        "name not kept verbatim: Citadel"
+      ]
+    },
+    {
+      "id": "adv01989",
+      "en": "A Chilling Evil Lurks Within...",
+      "ru": "Леденящее зло таится внутри...",
+      "warn": [
+        "name not kept verbatim: Chilling"
+      ]
+    },
+    {
+      "id": "adv01999",
+      "en": "A Captain Always Goes Down With Their Ship...",
+      "ru": "Капитан всегда идёт ко дну вместе со своим кораблём...",
+      "warn": [
+        "name not kept verbatim: Captain"
+      ]
+    },
+    {
+      "id": "adv02044",
+      "en": "A Safe Bet",
+      "ru": "Беспроигрышная ставка",
+      "warn": [
+        "name not kept verbatim: Safe"
+      ]
+    },
+    {
+      "id": "adv02088",
+      "en": "Program your first Drone. Doesn't matter what you make it do.",
+      "ru": "Запрограммируй своего первого дрона. Неважно, что он будет делать.",
+      "warn": [
+        "name not kept verbatim: Drone"
+      ]
+    },
+    {
+      "id": "adv02090",
+      "en": "Build a Programmable Controller to run your Drone programs.",
+      "ru": "Построй Programmable Controller, чтобы запускать программы своих дронов.",
+      "warn": [
+        "name not kept verbatim: Drone"
+      ]
+    },
+    {
+      "id": "adv02099",
+      "en": "Diamond is Unbreakable",
+      "ru": "Алмаз нерушим",
+      "warn": [
+        "name not kept verbatim: Unbreakable"
+      ]
+    },
+    {
+      "id": "adv02102",
+      "en": "Double Hungry",
+      "ru": "Двойной голод",
+      "warn": [
+        "name not kept verbatim: Hungry"
+      ]
+    },
+    {
+      "id": "adv02106",
+      "en": "A Matter of Loaf and Bread",
+      "ru": "Дело о хлебе и буханке",
+      "warn": [
+        "name not kept verbatim: Bread"
+      ]
+    },
+    {
+      "id": "adv02113",
+      "en": "Bone Crusher",
+      "ru": "Костолом",
+      "warn": [
+        "name not kept verbatim: Crusher"
+      ]
+    },
+    {
+      "id": "adv02131",
+      "en": "Not of Chocolate",
+      "ru": "Не из шоколада",
+      "warn": [
+        "name not kept verbatim: Chocolate"
+      ]
+    },
+    {
+      "id": "adv02148",
+      "en": "Your First Grave",
+      "ru": "Твоя первая могила",
+      "warn": [
+        "name not kept verbatim: Grave"
+      ]
+    },
+    {
+      "id": "adv02152",
+      "en": "First Prayer",
+      "ru": "Первая молитва",
+      "warn": [
+        "name not kept verbatim: Prayer"
+      ]
+    },
+    {
+      "id": "adv02156",
+      "en": "Heart of the Grave",
+      "ru": "Сердце могилы",
+      "warn": [
+        "name not kept verbatim: Grave"
+      ]
+    },
+    {
+      "id": "adv02161",
+      "en": "Bound by Essence",
+      "ru": "Связан эссенцией",
+      "warn": [
+        "name not kept verbatim: Essence"
+      ]
+    },
+    {
+      "id": "adv02167",
+      "en": "Rainbow Sheep",
+      "ru": "Радужные овцы",
+      "warn": [
+        "name not kept verbatim: Sheep"
+      ]
+    },
+    {
+      "id": "adv02175",
+      "en": "Pray of Protection",
+      "ru": "Молитва о защите",
+      "warn": [
+        "name not kept verbatim: Protection"
+      ]
+    },
+    {
+      "id": "adv02178",
+      "en": "Not Today, Grim Reaper",
+      "ru": "Только не сегодня, Мрачный Жнец",
+      "warn": [
+        "name not kept verbatim: Reaper"
+      ]
+    },
+    {
+      "id": "adv02184",
+      "en": "Subterfuge & Discretion",
+      "ru": "Хитрость и осмотрительность",
+      "warn": [
+        "name not kept verbatim: Discretion"
+      ]
+    },
+    {
+      "id": "adv02201",
+      "en": "Spectral Guardian",
+      "ru": "Призрачный страж",
+      "warn": [
+        "name not kept verbatim: Guardian"
+      ]
+    },
+    {
+      "id": "adv02209",
+      "en": "Magic Repairing",
+      "ru": "Магический ремонт",
+      "warn": [
+        "name not kept verbatim: Repairing"
+      ]
+    },
+    {
+      "id": "adv02224",
+      "en": "Find a Tower in the Jungle",
+      "ru": "Найди башню в джунглях",
+      "warn": [
+        "name not kept verbatim: Jungle"
+      ]
+    },
+    {
+      "id": "adv02230",
+      "en": "The Best Present for Any Man",
+      "ru": "Лучший подарок для любого мужчины",
+      "warn": [
+        "name not kept verbatim: Present"
+      ]
+    },
+    {
+      "id": "advr3_00000",
+      "en": "Try Your Luck",
+      "ru": "Испытай удачу",
+      "warn": [
+        "name not kept verbatim: Luck"
+      ]
+    },
+    {
+      "id": "advr3_00001",
+      "en": "Vivid Wave",
+      "ru": "Яркая волна",
+      "warn": [
+        "name not kept verbatim: Wave"
+      ]
+    },
+    {
+      "id": "advr3_00007",
+      "en": "It's a Brilliant Surface in That Void!",
+      "ru": "Блестящая поверхность в этой пустоте!",
+      "warn": [
+        "name not kept verbatim: Void"
+      ]
+    },
+    {
+      "id": "advr3_00010",
+      "en": "This Must be a Sign!",
+      "ru": "Это точно знак!",
+      "warn": [
+        "name not kept verbatim: Sign"
+      ]
+    },
+    {
+      "id": "advr3_00015",
+      "en": "Bath Bomb",
+      "ru": "Бомбочка для ванны",
+      "warn": [
+        "name not kept verbatim: Bomb"
+      ]
+    },
+    {
+      "id": "advr3_00017",
+      "en": "Come on and Slam",
+      "ru": "Давай, жми и бей",
+      "warn": [
+        "name not kept verbatim: Slam"
+      ]
+    },
+    {
+      "id": "advr3_00018",
+      "en": "Ant Farm",
+      "ru": "Муравьиная ферма",
+      "warn": [
+        "name not kept verbatim: Farm"
+      ]
+    },
+    {
+      "id": "advr3_00019",
+      "en": "Pocket Sand!",
+      "ru": "Песок в глаза!",
+      "warn": [
+        "name not kept verbatim: Sand"
+      ]
+    },
+    {
+      "id": "advr3_00024",
+      "en": "You Need a Mint",
+      "ru": "Тебе нужна мятная конфетка",
+      "warn": [
+        "name not kept verbatim: Mint"
+      ]
+    },
+    {
+      "id": "advr3_00026",
+      "en": "The Big Bad Wolf",
+      "ru": "Большой злой волк",
+      "warn": [
+        "name not kept verbatim: Wolf"
+      ]
+    },
+    {
+      "id": "advr3_00027",
+      "en": "Slice and Dice",
+      "ru": "Нарежь и покроши",
+      "warn": [
+        "name not kept verbatim: Dice"
+      ]
+    },
+    {
+      "id": "advr3_00031",
+      "en": "Took a Mint",
+      "ru": "Съел мятную конфетку",
+      "warn": [
+        "name not kept verbatim: Mint"
+      ]
+    },
+    {
+      "id": "advr3_00032",
+      "en": "Where The Wild Things At?",
+      "ru": "Где дикие твари?",
+      "warn": [
+        "name not kept verbatim: Wild"
+      ]
+    },
+    {
+      "id": "advr3_00034",
+      "en": "When the Squad Hops into Town",
+      "ru": "Когда отряд заскакивает в город",
+      "warn": [
+        "name not kept verbatim: Hops"
+      ]
+    },
+    {
+      "id": "advr3_00041",
+      "en": "Tie me to the Mast",
+      "ru": "Привяжите меня к мачте",
+      "warn": [
+        "name not kept verbatim: Mast"
+      ]
+    },
+    {
+      "id": "advr3_00053",
+      "en": "Perfectly Shaped Rock",
+      "ru": "Идеально гладкий камень",
+      "warn": [
+        "name not kept verbatim: Rock"
+      ]
+    },
+    {
+      "id": "advr3_00054",
+      "en": "Pinch of Love",
+      "ru": "Щепотка любви",
+      "warn": [
+        "name not kept verbatim: Love"
+      ]
+    },
+    {
+      "id": "advr3_00055",
+      "en": "Tricking a Rock Into Thinking",
+      "ru": "Заставить камень думать",
+      "warn": [
+        "name not kept verbatim: Rock"
+      ]
+    },
+    {
+      "id": "advr3_00061",
+      "en": "Blind Shot",
+      "ru": "Выстрел вслепую",
+      "warn": [
+        "name not kept verbatim: Shot"
+      ]
+    },
+    {
+      "id": "advr3_00062",
+      "en": "Frightening Rush",
+      "ru": "Пугающий натиск",
+      "warn": [
+        "name not kept verbatim: Rush"
+      ]
+    },
+    {
+      "id": "advr3_00063",
+      "en": "This Boat Has Legs",
+      "ru": "У этой лодки есть ноги",
+      "warn": [
+        "name not kept verbatim: Boat"
+      ]
+    },
+    {
+      "id": "advr3_00066",
+      "en": "Tough Love",
+      "ru": "Суровая любовь",
+      "warn": [
+        "name not kept verbatim: Love"
+      ]
+    },
+    {
+      "id": "advr3_00071",
+      "en": "One Shot",
+      "ru": "Один выстрел",
+      "warn": [
+        "name not kept verbatim: Shot"
+      ]
+    },
+    {
+      "id": "advr3_00074",
+      "en": "Hope, Love, Dreams, and BEES!!!",
+      "ru": "Надежда, любовь, мечты и ПЧЁЛЫ!!!",
+      "warn": [
+        "name not kept verbatim: Love"
+      ]
+    },
+    {
+      "id": "advr3_00077",
+      "en": "Peace and Love",
+      "ru": "Мир и любовь",
+      "warn": [
+        "name not kept verbatim: Love"
+      ]
+    },
+    {
+      "id": "advr3_00081",
+      "en": "Throw Another Rock!",
+      "ru": "Брось ещё камень!",
+      "warn": [
+        "name not kept verbatim: Rock"
+      ]
+    },
+    {
+      "id": "advr3_00082",
+      "en": "Crops of the Wild",
+      "ru": "Дары дикой природы",
+      "warn": [
+        "name not kept verbatim: Wild"
+      ]
+    },
+    {
+      "id": "advr4_00035",
+      "en": "Aye-Aye Captain!",
+      "ru": "Так точно, капитан!",
+      "warn": [
+        "name not kept verbatim: Captain"
+      ]
+    },
+    {
+      "id": "advr4_00036",
+      "en": "Craft a Rat Upgrade: Biplane Mount and get your very own Rat Flying Ace",
+      "ru": "Создай Rat Upgrade: Biplane Mount и обзаведись собственным крысой-лётчиком-асом",
+      "warn": [
+        "name not kept verbatim: Flying"
+      ]
+    },
+    {
+      "id": "advr4_00041",
+      "en": "Not a USB Stick",
+      "ru": "Не флешка",
+      "warn": [
+        "name not kept verbatim: Stick"
+      ]
+    },
+    {
+      "id": "advr4_00046",
+      "en": "The Stainless Steel Rat",
+      "ru": "Крыса из нержавеющей стали",
+      "warn": [
+        "name not kept verbatim: Steel"
+      ]
+    },
+    {
+      "id": "advr4_00051",
+      "en": "The Gilded God!",
+      "ru": "Позолоченный бог!",
+      "warn": [
+        "name not kept verbatim: Gilded"
+      ]
+    },
+    {
+      "id": "advr4_00052",
+      "en": "An Empire Lost",
+      "ru": "Потерянная империя",
+      "warn": [
+        "name not kept verbatim: Lost"
+      ]
+    },
+    {
+      "id": "advr4_00063",
+      "en": "Bank Shot",
+      "ru": "Рикошет",
+      "warn": [
+        "name not kept verbatim: Shot"
+      ]
+    },
+    {
+      "id": "advr4_00095",
+      "en": "A Peanut from the Sea",
+      "ru": "Арахис из моря",
+      "warn": [
+        "name not kept verbatim: Peanut"
+      ]
+    },
+    {
+      "id": "advr4_00106",
+      "en": "Hogging the Bacon",
+      "ru": "Весь бекон — мне",
+      "warn": [
+        "name not kept verbatim: Bacon"
+      ]
+    },
+    {
+      "id": "advr4_00113",
+      "en": "Glass Cannon",
+      "ru": "Стеклянная пушка",
+      "warn": [
+        "name not kept verbatim: Cannon"
+      ]
+    },
+    {
+      "id": "advr4_00116",
+      "en": "Tons Of Pollen Can't Bee Healthy...",
+      "ru": "Столько пыльцы — вредно для здоровья, даже пчелиного...",
+      "warn": [
+        "name not kept verbatim: Pollen"
+      ]
+    },
+    {
+      "id": "advr4_00123",
+      "en": "Royal Mandate",
+      "ru": "Королевский мандат",
+      "warn": [
+        "name not kept verbatim: Mandate"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

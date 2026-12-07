@@ -1,0 +1,17 @@
+{
+  "name": "Температура и влажность",
+  "icon": "complicated_bees:meter",
+  "category": "complicated_bees:started",
+  "advancement": "complicated_bees:apiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Пчёлам нужны определённые условия для работы, и они зависят от вида: как правило, пчёлы предпочитают работать в среде, похожей на ту, откуда они родом; например, пчела Jungle предпочтёт жаркую и влажную среду. Измерить температуру и влажность вокруг можно с помощью измерителя."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:meter",
+      "text": "$(thing)Используй$() измеритель, чтобы измерить среду.$(br2)Диапазон влажности: Dry, Normal и Wet.$(br2)Диапазон температуры: Frozen, Icy, Cold, Normal, Warm, Hot и Hellish."
+    }
+  ]
+}

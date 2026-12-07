@@ -1,0 +1,16 @@
+{
+  "name": "Upgrade Matrix",
+  "icon": "pneumaticcraft:upgrade_matrix",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:tp_plant",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Upgrade Matrix/$ можно использовать вместо $(item)Lapis Lazuli/$ при создании любых $(l:base_concepts/upgrades)улучшений/$. Преимущество Upgrade Matrices — значительно меньший расход Lapis, что может выручить, если Lapis мало, а улучшений нужно создать много."
+    },
+    {
+      "type": "pneumaticcraft:thermo_plant",
+      "recipe": "pneumaticcraft:thermo_plant/upgrade_matrix"
+    }
+  ]
+}

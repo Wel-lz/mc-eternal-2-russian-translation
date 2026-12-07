@@ -1,0 +1,13 @@
+{
+  "modifier_id": "constructs_casting:spellbook_strap",
+  "text": [
+    {
+      "text": "Взаимодействие с поножами позволяет поменять твой spellbook на другой из инвентаря поножей."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Максимум 1 уровень",
+    "Требует 1 слот способности"
+  ]
+}

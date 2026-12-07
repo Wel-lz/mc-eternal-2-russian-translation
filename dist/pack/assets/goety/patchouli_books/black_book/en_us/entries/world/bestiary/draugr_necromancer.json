@@ -1,0 +1,20 @@
+{
+  "name": "Draugr Necromancer",
+  "icon": "cataclysm:black_steel_ingot",
+  "category": "goety:cataclysm/world/bestiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти колдовские нежити были мудрецами воинов, заточивших Maledictus и павших под его проклятие. Вместо того чтобы оставаться в Frosted Prison, они бродят по холодной тундре в поисках жертв, чтобы пополнить свои ряды."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:draugr_necromancer",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти некроманты умеют призывать Draugr и стрелять призрачными стрелами, которые, похоже, самонаводятся на цель. Как и другие Draugr, эти существа не замерзают и ходят по Powdered Snow."
+    }
+  ]
+}

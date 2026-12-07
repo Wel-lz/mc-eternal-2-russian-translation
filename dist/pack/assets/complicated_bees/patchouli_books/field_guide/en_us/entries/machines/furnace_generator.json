@@ -1,0 +1,18 @@
+{
+  "name": "Furnace Generator",
+  "icon": "complicated_bees:furnace_generator",
+  "category": "complicated_bees:machines",
+  "advancement": "complicated_bees:apiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эта хитроумная машина позволяет получать энергию (или RF), сжигая предметы. Обычно очень полезна для питания таких машин, как $(l:complicated_bees:machines/centrifuge)Centrifuge.$()"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:furnace_generator",
+      "title": "Furnace Generator",
+      "text": "$(o)В любой непонятной ситуации — поджигай!$(br2)$()"
+    }
+  ]
+}

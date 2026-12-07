@@ -1,0 +1,95 @@
+{
+  "name": "Skeleton Servant",
+  "icon": "minecraft:skeleton_skull",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Skeleton чуть умнее и быстрее своих гниющих родичей, но в остальном остаются простыми в действиях."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В следующих текстах описаны разновидности скелетов, которых может призвать некромант."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Этих существ можно призвать с помощью $(l:focuses/necromancy/osseous_focus)Osseous Focus$() либо ритуалом, который призывает их без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_skeleton_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:skeleton_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Skeleton Servant будут пытаться убить любого, кто навредил тебе, и любых враждебных существ поблизости. Если призвать их, когда призыватель носит Necro Cape, их стрелы проходят сквозь союзных мобов."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:stray_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Попытка призвать Skeleton Servant в холодной тундре под открытым небом или с помощью $(l:crafts/frost_staff)Frost Staff$() даст вместо него Stray Servant."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:mossy_skeleton_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В биоме Jungle есть шанс призвать вместо него Mossy Skeleton Servant, а с $(l:crafts/staff/wild_staff)Wild Staff$() — 100%%. Их стрелы накладывают Poison, но если призыватель носит $(l:crafts/garment/wild_robe)Wild Robe$(), они накладывают Acid Venom."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:sunken_skeleton_servant",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Под водой Skeleton не только плавают, но и носят арбалеты, стреляющие гарпунами, которые летят сквозь воду лучше обычных стрел."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:rattled_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Под открытой грозой есть шанс призвать вместо него Rattled Servant, а с $(l:crafts/staff/storm_staff)Storm Staff$() — 100%%. Их стрелы накладывают Spasms, и они обладают сопротивлением урону от шока или молний."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:skeleton_pillager"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если прочесть заклинание у Pillager Outpost, будет призван верный Skeleton Pillager, у которого больше здоровья, чем у обычных Skeleton, и который носит арбалет."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Skeleton Servant принимают любую броню, но только мечи/луки, то есть могут быть как дальними, так и ближними бойцами."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Любопытно, что заклинание не может призвать верного Wither Skeleton при прочтении в Nether Fortress. Обугленные скелеты, похоже, обладают слишком великой магической силой и слишком преданы своему дому, чтобы призывать их легкомысленно..."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "entity": "goety:wither_skeleton_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "text": "После долгих изысканий ты нашёл способ призвать бывшего обитателя Крепости и подчинить его своей воле. Они накладывают Wither в ближнем бою и стреляют огненными стрелами, если дать им лук."
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "recipe": "goety:thrall/summon_wither_skeleton_thrall"
+    }
+  ]
+}

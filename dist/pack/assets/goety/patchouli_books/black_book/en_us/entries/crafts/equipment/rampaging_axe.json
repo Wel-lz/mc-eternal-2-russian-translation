@@ -1,0 +1,22 @@
+{
+  "name": "Rampaging Axe",
+  "icon": "goety:rampaging_axe",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Топор, жаждущий и Blood, и дерева. Убивая существо или срубая дерево, владелец становится чуть сильнее, а его руки на 10 секунд начинают двигаться быстрее. Непрерывные убийства и рубка усиливают эффект. Если усилить эффект 5 раз, результат, по описаниям, можно назвать «взрывным»."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:rampaging_axe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Топор можно починить на наковальне с помощью $(l:intro/magical_components)Cursed Metal Ingot$()."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:rampaging_axe": 1
+  }
+}

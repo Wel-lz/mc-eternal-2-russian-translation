@@ -1,0 +1,6 @@
+{
+  "name": "Wild",
+  "description": "Власть над дикой природой.",
+  "icon": "goety:overgrowth_focus",
+  "parent": "goety:focuses"
+}

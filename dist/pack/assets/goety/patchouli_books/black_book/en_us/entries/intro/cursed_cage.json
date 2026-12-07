@@ -1,0 +1,23 @@
+{
+  "name": "Разное",
+  "icon": "goety:cursed_cage",
+  "category": "goety:intro",
+  "sortnum": 7,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Продвигаясь по тёмным искусствам, ты встретишь всевозможные магические приспособления, которым для работы нужна Soul Energy. Cursed Cage помогает отправлять Soul Energy в эти устройства, если в неё вставлен Totem или нечто, связанное с хранилищем Soul Energy."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:cursed_cage"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Soul Eater",
+      "text": "Ты также открыл новое зачарование: Soul Eater. Любое оружие или инструмент с этим зачарованием увеличивает количество получаемой Soul Energy при убийстве существа."
+    }
+  ]
+}

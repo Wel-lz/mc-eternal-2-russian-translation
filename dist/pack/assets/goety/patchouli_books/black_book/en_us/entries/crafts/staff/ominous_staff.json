@@ -1,0 +1,23 @@
+{
+  "name": "Ominous Staff",
+  "icon": "goety:ominous_staff",
+  "category": "goety:crafts/staff",
+  "advancement": "goety:goety/kill_a_minister",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Убив этих высокопоставленных $(l:world/bestiary/minister)иллагеров$(), ты сумел раздобыть их могущественную сферу и сделать по ней копию их посоха."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ominous_staff"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ominous Staff усиливает некоторые магические заклинания: точнее, Vexing, Biting, Feasting, Shredding и Teeth. Заклинания Rotting и Osseous призывают вместо этого иллагеров-нежить."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ominous_staff": 1
+  }
+}

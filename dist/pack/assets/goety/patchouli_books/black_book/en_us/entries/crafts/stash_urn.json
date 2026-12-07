@@ -1,0 +1,16 @@
+{
+  "name": "Stash Urn",
+  "icon": "goety:stash_urn",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Простая урна, хранящая внутри изумруды; её можно даже разбить выстрелом снаряда, и она раскроет своё содержимое."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:stash_urn",
+      "recipe2": "goety:stash_urn2"
+    }
+  ]
+}

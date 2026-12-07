@@ -1,0 +1,72 @@
+{
+  "name": "Minigun Ammo",
+  "icon": "pneumaticcraft:gun_ammo",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:minigun",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Gun Ammo используется $(l:tools/minigun)Minigun/$.$(p)Один картридж вмещает до 1000 патронов для Minigun, в зависимости от типа боеприпасов. Боеприпасы постепенно расходуются во время стрельбы из $(item)Minigun/$, а их уровень можно увидеть в подсказке предмета, на его полоске прочности и (когда Minigun экипирован) на HUD рядом с прицелом Minigun в центре экрана."
+    },
+    {
+      "type": "text",
+      "anchor": "magazine",
+      "text": "Чтобы использовать боеприпасы, их нужно вставить в магазин $(item)Minigun/$; из инвентаря игрока они расходоваться не будут. Нажми $(thing)ПКМ, присев/$, по $(item)Minigun/$, чтобы зарядить в него боеприпасы.$(p)Боеприпасы расходуются из пронумерованных слотов 1-4 по порядку, но можно нажать $(thing)СКМ/$ по слоту, чтобы заблокировать его, заставив $(item)Minigun/$ расходовать боеприпасы только из этого слота; это полезно, если загружено несколько типов. Нажми $(thing)СКМ/$ по заблокированному слоту, чтобы снова разблокировать его."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo",
+      "text": "Обычный $(item)Gun Ammo/$ сам по себе не обладает особыми свойствами, но имеет большой картридж на 1000 патронов.$(p)Кроме того, это единственный тип боеприпасов, который можно создать вместе с $(l:tools/minigun_ammo#potions)зельями/$, чтобы получить их эффект."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo_incendiary",
+      "text": "$(item)Incendiary Minigun Ammo/$ имеет картридж на 500 патронов и поджигает сущности, в которые попадает.$(p)Он также может поджечь блоки, так что будь осторожен!"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo_weighted",
+      "text": "$(item)Weighted Minigun Ammo/$ имеет картридж на 250 патронов и наносит очень большой урон, но из-за веса имеет всего 20% дальности обычных боеприпасов."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo_ap",
+      "text": "$(item)Armor-piercing Minigun Ammo/$ имеет картридж на 250 патронов и довольно дорог в создании, но наносит чуть больше урона, чем обычные боеприпасы, и может игнорировать броню целей."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo_explosive",
+      "text": "$(item)Explosive Minigun Ammo/$ имеет картридж на 125 патронов. При попадании с некоторым шансом создаёт небольшой, но очень эффективный взрыв; будь осторожен: этот взрыв может ранить и тебя. Взрывы $(ttcolor)$(t:See 'B:explosiveAmmoTerrainDamage' in config)по умолчанию/$ не разрушают местность."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gun_ammo_freezing",
+      "text": "$(item)Freezing Minigun Ammo/$ имеет картридж на 250 патронов. Он замедляет цели, в которые попадает, и с некоторым шансом заключает их в наносящее урон облако холода; будь осторожен: это облако может ранить и тебя.$(p)Он наносит дополнительный урон огнестойким целям, поэтому это отличный выбор для боёв в $(#800)Nether/$."
+    },
+    {
+      "type": "text",
+      "title": "Боеприпасы с зельем",
+      "anchor": "potions",
+      "text": "Стандартные боеприпасы Minigun Ammo можно создать с любым $(item)Potion/$, и тогда они перестают наносить физический урон, но с некоторым шансом накладывают на цель эффект этого зелья.$(p)Можно использовать и $(thing)взрывные/$ и $(thing)оседающие/$ зелья; они дают ожидаемый эффект по области, но боеприпасы с взрывным зельем расходуются в 3 раза быстрее, а с оседающим — в 6 раз быстрее!"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:gun_ammo",
+      "recipe2": "pneumaticcraft:gun_ammo_incendiary"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:gun_ammo_weighted",
+      "recipe2": "pneumaticcraft:gun_ammo_ap"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:gun_ammo_explosive",
+      "recipe2": "pneumaticcraft:gun_ammo_freezing"
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:gun_ammo_potion_crafting"
+    }
+  ]
+}

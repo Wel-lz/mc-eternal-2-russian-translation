@@ -1,0 +1,19 @@
+{
+  "tool": "tconstruct:plate_boots",
+  "text": [
+    {
+      "text": "Что эээээто такое?"
+    },
+    {
+      "text": "Для похода в Nether нужны прочные ботинки, чтобы защитить ноги! Никто никогда не думает, какая там на самом деле горячая земля.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Higher Durability",
+    "Higher Armor",
+    "2 Upgrade Slots",
+    "3 Defense Slots",
+    "2 Material Traits"
+  ]
+}

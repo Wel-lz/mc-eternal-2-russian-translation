@@ -1,0 +1,19 @@
+{
+  "name": "Temblor Clap Focus",
+  "icon": "goety:temblor_clap_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Это заклинание высвобождает ударную волну, отбрасывающую врагов и оглушающую их на несколько секунд. Радиус заклинания увеличивается, если заклинатель стоит на земле."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/temblor_clap_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/geo_staff)Geo Staff$(), радиус немного увеличивается."
+    }
+  ]
+}

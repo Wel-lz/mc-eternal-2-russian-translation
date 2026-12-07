@@ -1,0 +1,30 @@
+{
+  "name": "Trampler",
+  "icon": "minecraft:saddle",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Похоже, ты нашёл способ создавать свирепого скакуна, похожего на лошадь, из Illager вместо Villager."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_pillager_to_trampler"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Как и у верблюдов, удержание прыжка заряжает их рывок, позволяя вручную бросаться на врагов."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:trampler_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Trampler могут входить в $(l:goety:mutations/illager_servants)рейдерский отряд$(), но лидерами быть не могут."
+    }
+  ]
+}

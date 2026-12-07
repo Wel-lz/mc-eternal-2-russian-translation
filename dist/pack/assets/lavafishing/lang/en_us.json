@@ -1,0 +1,11 @@
+{
+  "aquaculture.neptunium_bullet.tooltip.desc": "Выслеживает любых водных обитателей",
+  "aquaculture.neptunium_slingshot.tooltip.desc": "Пули плавно летят сквозь воду",
+  "lavafishing.double_obsidian_hook.tooltip.desc": "Удваивает улов",
+  "lavafishing.obsidian_note_hook.tooltip.desc": "Проигрывает сигнал, когда рыба приближается",
+  "lavafishing.promethium_chestplate.tooltip.desc": "Медленно восстанавливает здоровье в жару",
+  "lavafishing.promethium_helmet.tooltip.desc": "Позволяет ясно видеть под Lava",
+  "lavafishing.promethium_leggings.tooltip.desc": "Увеличивает скорость передвижения в жару",
+  "lavafishing.quartz_hook.tooltip.desc": "30% шанс не расходовать прочность",
+  "lavafishing.soul_sand_hook.tooltip.desc": "Даёт больше времени, чтобы подсечь рыбу"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Grand Set",
+  "icon": "goety:grand_turban",
+  "category": "goety:crafts/garment",
+  "advancement": "goety:goety/get_ruby",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "У Vizier тоже есть щегольские мантии и неплохой тюрбан. С помощью их Ruby можно воспроизвести эти одеяния и получить часть их особых способностей!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Почему бы и нет! Ты уже перенял стиль заклинателя, так почему бы не подняться ещё выше?"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:grand_turban"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если получать урон в Turban, с шансом 50%% (или 100%%, если твоё здоровье не больше половины максимального) появится преданный Irk, который будет тебя защищать. Если применить Vexing Spell, присев, он убьёт твоих Irks, и ты исцелишься на одно сердце за каждого убитого."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:grand_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Поначалу Robe кажется очередной перекраской Dark Robes, но, сотворяя заклинание жезлом, ты обнаружил, что получаешь щит Vizier, вдвое снижающий весь входящий урон, пока ты колдуешь."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grand_turban": 2,
+    "goety:grand_robe": 4
+  }
+}

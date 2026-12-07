@@ -1,0 +1,17 @@
+{
+  "tool": "tconstruct:pickaxe",
+  "text": [
+    {
+      "text": "Pickaxe — точный добывающий инструмент, эффективный против камня, металла и руд."
+    },
+    {
+      "text": "Модификаторы Expander поочерёдно увеличивают глубину и высоту.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+0.5 Attack Damage",
+    "1.2 Attack Speed",
+    "Piercing I"
+  ]
+}

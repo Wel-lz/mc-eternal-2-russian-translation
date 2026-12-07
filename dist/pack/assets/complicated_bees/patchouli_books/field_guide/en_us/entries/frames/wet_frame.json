@@ -1,0 +1,16 @@
+{
+  "name": "Wet Frame",
+  "icon": "complicated_bees:wet_frame",
+  "category": "complicated_bees:frames",
+  "advancement": "complicated_bees:frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Испарение может повысить влажность, но вода и пчёлы обычно плохо сочетаются."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:wet_frame"
+    }
+  ]
+}

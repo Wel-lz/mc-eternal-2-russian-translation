@@ -1,0 +1,24 @@
+{
+  "name": "Ритуал зарослей",
+  "icon": "minecraft:jungle_leaves",
+  "category": "goety:rituals",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)Altar находится в биоме Jungle $(br)$(l)ИЛИ$()$() $(li)32 Leaves (любые) $(li)16 Overgrown Roots $(li)16 замшелых блоков (любых)"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/overgrown_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Дикие силы природы, роста и жизни можно направить и извратить этим ритуалом ради тёмных целей."
+    }
+  ]
+}

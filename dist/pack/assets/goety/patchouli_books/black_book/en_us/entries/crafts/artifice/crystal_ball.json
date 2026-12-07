@@ -1,0 +1,28 @@
+{
+  "name": "Crystal Balls",
+  "icon": "goety:pale_crystal_ball",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хрустальные шары издревле используют для гадания и предсказания будущего."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:pale_crystal_ball"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если использовать на нём заполненный $(l:crafts/waystone)Waystone$(), ты увидишь это место сверху, при условии что оно загружено. Если использовать на нём заполненный $(l:crafts/taglock_kit)Taglock Kit$(), ты увидишь мир глазами жертвы, при условии что жертва — то же существо, что и ты, либо находится в пределах 80 блоков от тебя или от одного из твоих сородичей."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:crystal_ball",
+      "text": "Для любого способа место или жертва должны находиться в том же измерении и в пределах 1024 блоков от шара, хотя ходят $(l:world/blighted_shacks)слухи$() о Crystal Ball, у которой такого ограничения нет..."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:pale_crystal_ball": 1,
+    "goety:crystal_ball": 3
+  }
+}

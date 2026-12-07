@@ -1,0 +1,15 @@
+{
+  "name": "Crafting Focus",
+  "icon": "goety:crafting_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Порой забываешь Crafting Table или не можешь его поставить, так что иметь его под рукой — удобнее для создания предметов!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/crafting_focus"
+    }
+  ]
+}

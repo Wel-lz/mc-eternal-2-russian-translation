@@ -1,0 +1,13 @@
+{
+  "title": "Интерфейс Melter",
+  "image": {
+    "file": "tconstruct:book/images/meltergui.png",
+    "width": 172,
+    "height": 81
+  },
+  "text": [
+    {
+      "text": "Обычный интерфейс Melter. Ни больше, ни меньше."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Soul Healer",
+  "icon": "goety:soul_healer",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти артефакты, распространённые среди иллагеров в Woodland Mansions, исцеляют владельца так же, как заклинание $(l:focuses/soul_heal_focus)Soul Heal$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:soul_healer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Soul Healer можно отдать слуге-иллагеру: он будет забирать половину Soul Energy за каждое убийство и откладывать в безделушку, а когда накопит достаточно и его здоровье упадёт ниже половины, использует её. Повторно воспользоваться ею он не сможет, пока длится перезарядка заклинания."
+    }
+  ]
+}

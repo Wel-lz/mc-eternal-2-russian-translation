@@ -1,0 +1,33 @@
+{
+  "name": "Ignited Revenant",
+  "icon": "cataclysm:burning_ashes",
+  "category": "goety:cataclysm/mutations",
+  "advancement": "goety:goety/read_bygone_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Встреча с Ignited Revenant стала неожиданностью. Кто бы мог подумать, что мёртвых можно воскрешать огнём? Зная про blazes и некромантию, ты придумал, как обзавестись собственным ревенантом."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:convert_wildfire_to_ignited_revenant"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:ignited_revenant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ревенанта можно лечить, скармливая ему кости, blaze rods или blaze powder, и он пассивно лечится, если его владелец носит Necro Cape. Если его щиты сломаны, Netherite Scrap восстановит их."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_cataclysm:ignited_helm",
+      "text": "Когда этих огненных ревенантов тушат, они роняют свои шлемы, способные вселиться в Wildfire и вернуть его из мёртвых."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:ignited_helm": 4
+  }
+}

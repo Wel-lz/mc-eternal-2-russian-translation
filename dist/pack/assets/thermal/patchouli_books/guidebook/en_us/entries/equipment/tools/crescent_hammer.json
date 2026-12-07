@@ -1,0 +1,17 @@
+{
+  "name": "Crescent Hammer",
+  "icon": "thermal:wrench",
+  "category": "thermal:tools",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Обычный гаечный ключ. ПКМ с Shift подбирает механизмы, ПКМ поворачивает их. Им даже можно вбить немного ума в надоедливых друзей, которые постоянно тебя троллят!"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:tools/wrench",
+      "title": "Crescent Hammer"
+    }
+  ]
+}

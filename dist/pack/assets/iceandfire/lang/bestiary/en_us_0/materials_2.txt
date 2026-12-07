@@ -1,0 +1,29 @@
+Череп Dragon Skull тоже выпадает
+из тела лишь один раз. Из этой
+крупной кости делают командные
+посохи, а ещё её можно поставить
+на землю или нанести на знамя в
+виде силуэта дракона.
+
+
+
+
+
+
+
+Кровь дракона, как огненного, так
+и ледяного, несомненно, обладает
+сильными магическими свойствами.
+Однако эти свойства неуловимы, и
+мне придётся исследовать их
+подробнее...
+
+Похоже, теперь Dragon Bone и чешую
+дракона можно без опаски сжимать
+в большие кубы для хранения. Думаю,
+что сосредоточение такой массы
+магической силы в одном блоке
+может иметь непредвиденное
+применение.
+<recipe><iceandfire:dragonscale_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 iceandfire:dragonscales_red 0 210 66 1>
+<recipe><iceandfire:dragon_bone_block 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 iceandfire:dragonbone 0 210 140 1>

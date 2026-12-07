@@ -1,0 +1,84 @@
+{
+  "name": "Black Wolves",
+  "icon": "minecraft:bone",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Считавшиеся сказками, эти предвестники смерти совершенно реальны и верны своему призывателю."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Верного моба Black Wolf можно призвать с помощью $(l:focuses/wild/hunting_focus)Hunting Focus$() либо ритуалом, который призывает его без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_black_wolf_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:black_wolf",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ по верному Black Wolf с мясом вылечит его."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Призыв Black Wolf некоторыми способами может дать и другие разновидности зверя или даже иные виды гончих."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:skeleton_wolf",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Версия обычных волков в виде нежити; в отличие от них, эти волки могут издавать вой, усиливающий урон их союзников-скелетов. В отличие от двух других разновидностей, эти волки не становятся невидимыми при охоте на добычу. Их призывают заклинанием $(l:focuses/wild/hunting_focus)Hunting$() с $(l:crafts/staff/necro_staff)Necro Staff$() или другим ритуалом."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_skeleton_wolf_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:winter_wolf",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти белошёрстные псы — ужас для жителей холодных краёв: ледяные клыки и стойкость к морозу. Их призывают заклинанием $(l:focuses/wild/hunting_focus)Hunting$() с $(l:crafts/staff/frost_staff)Frost Staff$() в снежных биомах или другим ритуалом."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_winter_wolf_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:stormhound",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Легенды о демонических гончих, появляющихся в раскате грома, ходят давно, и теперь их молниеносные челюсти в твоей власти. Их призывают заклинанием $(l:focuses/wild/hunting_focus)Hunting$() с $(l:crafts/staff/frost_staff)Storm Staff$() под открытым небом во время бури или другим ритуалом."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_stormhound_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:hellhound",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ты слышал сказания и мифы о гончих, волокущих проклятых в огни Nether; возможно, пора приструнить этих гончих. Их призывают заклинанием $(l:focuses/wild/hunting_focus)Hunting$() с $(l:crafts/staff/nether_staff)Nether Staff$() в биомах Nether или другим ритуалом."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_hellhound_thrall"
+    }
+  ]
+}

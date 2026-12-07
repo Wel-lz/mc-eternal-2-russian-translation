@@ -1,0 +1,22 @@
+{
+  "name": "Bouncy Bubble Focus",
+  "icon": "goety:bouncy_bubble_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Странное заклинание, призывающее пузырь, который отскакивает от поверхностей и существ и каким-то образом ранит их, словно острый или состоящий из кислоты. После нескольких отскоков пузырь лопается, раня ближайших неальянсных существ."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/bouncy_bubble_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/abyss_staff)Abyss Staff$(), будет призвано несколько Bouncy Bubbles вместо одного."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:bouncy_bubble_focus": 1
+  }
+}

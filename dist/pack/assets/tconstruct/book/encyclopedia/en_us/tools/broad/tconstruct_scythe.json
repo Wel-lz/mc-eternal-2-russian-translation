@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:scythe",
+  "text": [
+    {
+      "text": "Scythe — широкий жатвенный инструмент, эффективный против растений или монстров в области 3x3x3."
+    },
+    {
+      "text": "Модификаторы Expander поочерёдно увеличивают ширину/высоту и глубину, а Silky даёт стрижку по области.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+1 Attack Damage",
+    "0.7 Attack Speed",
+    "45% Mining Multiplier",
+    "250% Durability Multiplier",
+    "AOE Attack",
+    "Tills dirt",
+    "Harvest plants"
+  ]
+}

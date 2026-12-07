@@ -1,0 +1,17 @@
+{
+  "title": "Automation",
+  "image": {
+    "file": "tconstruct:book/images/cast_automation.png",
+    "width": 88,
+    "height": 75
+  },
+  "text": [
+    {
+      "text": "Casting Basin и Casting Table взаимодействуют с воронками, что позволяет легко подавать предметы и забирать остывшие."
+    },
+    {
+      "text": "Компараторы также заставляют Redstone переливаться странными цветами при подключении к Basin или Table, а импульсом Redstone можно поменять местами вход и выход.",
+      "paragraph": true
+    }
+  ]
+}

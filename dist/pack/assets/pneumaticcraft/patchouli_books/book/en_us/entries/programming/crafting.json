@@ -1,0 +1,29 @@
+{
+  "name": "Виджет Crafting",
+  "icon": "pneumaticcraft:textures/progwidgets/craft_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:tools/drone)Drone/$ будет создавать предметы из тех, что есть в его инвентаре. Чтобы задать рецепт крафта, поставь $(l:programming/item_filter)Item Filters/$ справа от виджета Crafting по схеме рецепта.$(p)Использовать ровно 9 $(thing)Item Filters/$ не обязательно: если ты можешь составить схему рецепта, всё будет работать."
+    },
+    {
+      "type": "text",
+      "text": "По умолчанию виджет Crafting пытается создать как можно больше предметов; это можно ограничить в интерфейсе виджета настройкой $(thing)Use Count/$.$(p)Скорее всего, тебе захочется установить в $(item)Drone/$ несколько $(l:base_concepts/upgrades#dispenser)Inventory Upgrades/$, чтобы увеличить его инвентарь."
+    },
+    {
+      "type": "text",
+      "flag": "mod:jei",
+      "title": "Интеграция с JEI",
+      "text": "Item Filters для виджета Crafting можно быстро и легко настроить через JEI; подробности смотри на $(l:programming/programmer#jei)этой странице/$."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/craft_piece.png"
+      ],
+      "text": "$(italic)Виджет Crafting/$"
+    }
+  ]
+}

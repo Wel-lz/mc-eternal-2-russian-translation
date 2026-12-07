@@ -1,0 +1,12 @@
+{
+  "name": "Tug Guide Rail",
+  "icon": "littlelogistics:guide_rail_tug",
+  "category": "littlelogistics:blocks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:guide_rail_tug",
+      "text": "Ставится под блок воды, работает как ванильный Powered Rail. Позволяет заставить буксир идти по определённому маршруту. На баржи не действует. Shift + ПКМ — повернуть."
+    }
+  ]
+}

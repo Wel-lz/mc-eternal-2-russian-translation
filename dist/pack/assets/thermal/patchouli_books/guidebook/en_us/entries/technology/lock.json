@@ -1,0 +1,17 @@
+{
+  "name": "Signalum Security Lock",
+  "icon": "thermal:lock",
+  "category": "thermal:technology",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Используется, чтобы включить панель защиты на твоих механизмах, динамо и предметах. Пусть твоё добро будет только твоим!"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:tools/lock",
+      "title": "Signalum Security Lock"
+    }
+  ]
+}

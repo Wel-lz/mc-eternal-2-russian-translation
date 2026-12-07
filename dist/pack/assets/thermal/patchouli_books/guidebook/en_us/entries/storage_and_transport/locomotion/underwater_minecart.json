@@ -1,0 +1,17 @@
+{
+  "name": "Underwater Minecart",
+  "icon": "thermal:underwater_minecart",
+  "read_by_default": true,
+  "flag": "mod:thermal_locomotion",
+  "category": "thermal:locomotion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Underwater Minecart позволяет существам, включая игроков, ездить по $(l:thermal:storage_and_transport/locomotion/prismarinerails)рельсам$(/l) под водой. У существ в подводных вагонетках есть 4 минуты до удушья. Мобы всё равно ведут себя так, будто находятся под водой: нежить не горит, Blaze и Enderman получают урон, а Zombie превращаются в Drowned. Можно зачаровать на Respiration, что снижает шанс расхода воздуха за тик."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:underwater_minecart"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Necrotic Candlesticks",
+  "icon": "goety:necrotic_gold_candlestick",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/craft_necro_brazier",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты наполнил подсвечник огромным количеством некротической энергии, и после зажжения он горит зловещим зелёным пламенем. Это пламя, похоже, защищает от солнца (но не от огня) нежить — и почему-то таких, как ты, — в пределах 8 блоков, позволяя им ходить днём без горения."
+    },
+    {
+      "type": "goety:brazier",
+      "recipe": "goety:necrotic_gold_candlestick"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если и подсвечник, и нежить в пределах 8 блоков от него не подвержены солнцу — под потолком или ночью, — они будут медленно лечиться, пока он горит."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "По предложению @kiko5836"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:necrotic_gold_candlestick": 1
+  }
+}

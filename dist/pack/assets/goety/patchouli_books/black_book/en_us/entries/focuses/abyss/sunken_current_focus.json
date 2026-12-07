@@ -1,0 +1,18 @@
+{
+  "name": "Sunken Current Focus",
+  "icon": "goety_cataclysm:sunken_current_focus",
+  "category": "goety:cataclysm/focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты улучшил фокус, и теперь он призывает Deepling Brutes — высшую и более могучую версию скромного Deepling."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:focus/sunken_current_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:sunken_current_focus": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Modifier Worktable",
+  "recipe": "tconstruct:tables/modifier_worktable",
+  "description": [
+    {
+      "text": "Чтобы начать изменять модификаторы, создай верстак из лучшего природного камня."
+    }
+  ]
+}

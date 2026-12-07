@@ -1,0 +1,5190 @@
+{
+  "gui": {
+    "strings": 1084,
+    "chars": 109149,
+    "mods": [
+      [
+        "pneumaticcraft",
+        174
+      ],
+      [
+        "xaerominimap",
+        167
+      ],
+      [
+        "xaeroworldmap",
+        112
+      ],
+      [
+        "ae2",
+        79
+      ],
+      [
+        "sophisticatedcore",
+        59
+      ],
+      [
+        "minecraft",
+        54
+      ]
+    ],
+    "sample": [
+      "gui.abuseReport.reason.alcohol_tobacco_drugs.description = Someone is encouraging others to partake in illegal drug related activities or encouraging underage drinking.",
+      "gui.abuseReport.reason.child_sexual_exploitation_or_abuse = Child sexual exploitation or abuse",
+      "gui.abuseReport.reason.child_sexual_exploitation_or_abuse.description = Someone is talking about or otherwise promoting indecent behavior involving children.",
+      "gui.abuseReport.reason.defamation_impersonation_false_information = Defamation, impersonation, or false information"
+    ]
+  },
+  "fancymenu": {
+    "strings": 489,
+    "chars": 47921,
+    "mods": [
+      [
+        "fancymenu",
+        489
+      ]
+    ],
+    "sample": [
+      "fancymenu.editor.add.image.desc = A simple image.\nSupports local and web sources.",
+      "fancymenu.editor.add.animation.desc = An animation.\nSimilar to GIFs, but higher resolution.\n\nTo learn more about animations,\nvisit docs.fancymenu.ne",
+      "fancymenu.editor.custombutton.config.actiontype.sendmessage.desc = Send a chat message or command.",
+      "fancymenu.editor.custombutton.config.actiontype.openlink.desc = Open a link in your default browser."
+    ]
+  },
+  "pneumaticcraft": {
+    "strings": 423,
+    "chars": 40956,
+    "mods": [
+      [
+        "pneumaticcraft",
+        423
+      ]
+    ],
+    "sample": [
+      "pneumaticcraft.armor.gui.misc.colors.copyTooltip = Copy selected color to other equipped armor pieces.",
+      "pneumaticcraft.armor.gui.misc.colors.resetTooltip = Reset to previous colors. Hold Shift for a full factory reset.",
+      "pneumaticcraft.armor.gui.misc.colors.scrollWheel = Use scroll wheel for fine adjustment",
+      "pneumaticcraft.armor.hacking.result.fungiInfuse = Hack to infuse with fungi genes"
+    ]
+  },
+  "com": {
+    "strings": 428,
+    "chars": 33401,
+    "mods": [
+      [
+        "minecolonies",
+        381
+      ],
+      [
+        "structurize",
+        46
+      ],
+      [
+        "multipiston",
+        1
+      ]
+    ],
+    "sample": [
+      "com.minecolonies.command.argument.colony.unknown = There is no colony here",
+      "com.minecolonies.command.argument.colony.here = The colony at this location",
+      "com.minecolonies.command.help.wiki = Check out the wiki to learn more: ",
+      "com.minecolonies.command.notcreative = Must be in Creative Mode to use this command."
+    ]
+  },
+  "text": {
+    "strings": 442,
+    "chars": 25977,
+    "mods": [
+      [
+        "vampirism",
+        117
+      ],
+      [
+        "travelerstitles",
+        56
+      ],
+      [
+        "bettermineshafts",
+        35
+      ],
+      [
+        "artifacts",
+        30
+      ],
+      [
+        "daily_rewards",
+        27
+      ],
+      [
+        "hexcasting",
+        26
+      ]
+    ],
+    "sample": [
+      "text.autoconfig.bosses_of_mass_destruction.title = All changes require mc restart",
+      "text.autoconfig.bosses_of_mass_destruction.option.gauntletConfig.spawnAncientDebrisOnDeath = Spawn Ancient Debris On Death",
+      "text.autoconfig.fastquit.option.renderSavingScreen.@Tooltip = When playing on high render distance, quitting the world can still take a bit because the client-side chunk st",
+      "text.autoconfig.fastquit.option.showToasts.@Tooltip = Determines whether a toast gets shown when a world finishes saving."
+    ]
+  },
+  "modernfix": {
+    "strings": 134,
+    "chars": 22606,
+    "mods": [
+      [
+        "modernfix",
+        134
+      ]
+    ],
+    "sample": [
+      "modernfix.jei_load = Loading JEI, this may take a while",
+      "modernfix.no_lazydfu = LazyDFU is not installed. If Minecraft needs to update game data from an older version, there may be noticeabl",
+      "modernfix.no_ferritecore = FerriteCore is not installed. Memory usage will be very high.",
+      "modernfix.connectedness_dynresoruces = Connectedness and ModernFix's dynamic resources option are not compatible. Remove Connectedness or disable dyn"
+    ]
+  },
+  "config": {
+    "strings": 270,
+    "chars": 19578,
+    "mods": [
+      [
+        "waystones",
+        52
+      ],
+      [
+        "betterf3",
+        31
+      ],
+      [
+        "jade",
+        31
+      ],
+      [
+        "immersive_weathering",
+        26
+      ],
+      [
+        "ad_astra_giselle_addon",
+        20
+      ],
+      [
+        "ding",
+        19
+      ]
+    ],
+    "sample": [
+      "config.ad_astra_giselle_addon.machines.fuel_loader_working_range.comment = Blocks from Fuel Loader to each direction",
+      "config.ad_astra_giselle_addon.machines.rocket_sensor_working_range.comment = Blocks from Rocket Sensor to each direction",
+      "config.ad_astra_giselle_addon.enchantments.tooltip_enabled = Show Tooltip in Enchanted Book",
+      "config.ad_astra_giselle_addon.enchantments.tooltip_enabled.comment = Show tooltip on this mod's enchanted book"
+    ]
+  },
+  "commands": {
+    "strings": 430,
+    "chars": 19361,
+    "mods": [
+      [
+        "minecraft",
+        276
+      ],
+      [
+        "goety",
+        33
+      ],
+      [
+        "majruszsdifficulty",
+        21
+      ],
+      [
+        "ftbquests",
+        18
+      ],
+      [
+        "sophisticatedbackpacks",
+        16
+      ],
+      [
+        "eternalcurrencies",
+        11
+      ]
+    ],
+    "sample": [
+      "commands.advancement.advancementNotFound = No advancement was found by the name '%1$s'",
+      "commands.advancement.criterionNotFound = The advancement %1$s does not contain the criterion '%2$s'",
+      "commands.advancement.grant.criterion.to.many.failure = Couldn't grant criterion '%s' of advancement %s to %s players as they already have it",
+      "commands.advancement.grant.criterion.to.many.success = Granted criterion '%s' of advancement %s to %s players"
+    ]
+  },
+  "death": {
+    "strings": 438,
+    "chars": 19294,
+    "mods": [
+      [
+        "irons_spellbooks",
+        111
+      ],
+      [
+        "cataclysm_spellbooks",
+        39
+      ],
+      [
+        "minecolonies",
+        37
+      ],
+      [
+        "minecraft",
+        35
+      ],
+      [
+        "goety",
+        29
+      ],
+      [
+        "alexscaves",
+        25
+      ]
+    ],
+    "sample": [
+      "death.attack.anvil.player = %1$s was squashed by a falling anvil whilst fighting %2$s",
+      "death.attack.cactus.player = %1$s walked into a cactus whilst trying to escape %2$s",
+      "death.attack.dragonBreath.player = %1$s was roasted in dragon's breath by %2$s",
+      "death.attack.drown.player = %1$s drowned whilst trying to escape %2$s"
+    ]
+  },
+  "ftbquests": {
+    "strings": 219,
+    "chars": 16822,
+    "mods": [
+      [
+        "modpack",
+        120
+      ],
+      [
+        "ftbquests",
+        97
+      ],
+      [
+        "questsadditions",
+        2
+      ]
+    ],
+    "sample": [
+      "ftbquests.tags.tooltip = Used for themes and KubeJS events",
+      "ftbquests.file.allow_take_quest_blocks = Allow to Take Quest Blocks",
+      "ftbquests.file.allow_take_quest_blocks.tooltip = Allow to obtain Quest Blocks from the Quests GUI.",
+      "ftbquests.file.emergency_items_cooldown.tooltip = Cooldown timer for emergency items to respawn."
+    ]
+  },
+  "item": {
+    "strings": 258,
+    "chars": 11900,
+    "mods": [
+      [
+        "occultism",
+        40
+      ],
+      [
+        "minecolonies",
+        27
+      ],
+      [
+        "alexsmobs",
+        18
+      ],
+      [
+        "the_bumblezone",
+        14
+      ],
+      [
+        "minecraft",
+        13
+      ],
+      [
+        "ars_nouveau",
+        13
+      ]
+    ],
+    "sample": [
+      "item.minecraft.lingering_potion.effect.fire_resistance = Lingering Potion of Fire Resistance",
+      "item.minecraft.lingering_potion.effect.night_vision = Lingering Potion of Night Vision",
+      "item.minecraft.lingering_potion.effect.slow_falling = Lingering Potion of Slow Falling",
+      "item.minecraft.lingering_potion.effect.turtle_master = Lingering Potion of the Turtle Master"
+    ]
+  },
+  "sodium": {
+    "strings": 92,
+    "chars": 11690,
+    "mods": [
+      [
+        "sodiumextras",
+        47
+      ],
+      [
+        "sodium",
+        38
+      ],
+      [
+        "sodiumdynamiclights",
+        7
+      ]
+    ],
+    "sample": [
+      "sodium.options.view_distance.tooltip = The render distance controls how far away terrain will be rendered. Shorter distances mean that less terrain w",
+      "sodium.options.simulation_distance.tooltip = The simulation distance controls how far away terrain and entities will be loaded and ticked. Shorter distance",
+      "sodium.options.brightness.tooltip = Controls the brightness (gamma) of the game.",
+      "sodium.options.gui_scale.tooltip = Sets the maximum scale factor to be used for the user interface. If 'auto' is used, then the largest scale fac"
+    ]
+  },
+  "minecolonies": {
+    "strings": 149,
+    "chars": 10716,
+    "mods": [
+      [
+        "minecolonies",
+        149
+      ]
+    ],
+    "sample": [
+      "minecolonies.config.gameplay.comment = All configuration items related to the core gameplay",
+      "minecolonies.config.claims.comment = All configuration related to colony claims",
+      "minecolonies.config.combat.comment = All configuration items related to the combat elements of MineColonies",
+      "minecolonies.config.compatibility.comment = All configuration related to mod compatibility"
+    ]
+  },
+  "command": {
+    "strings": 221,
+    "chars": 10642,
+    "mods": [
+      [
+        "vampirism",
+        55
+      ],
+      [
+        "tconstruct",
+        35
+      ],
+      [
+        "mantle",
+        27
+      ],
+      [
+        "puffish_skills",
+        19
+      ],
+      [
+        "the_bumblezone",
+        18
+      ],
+      [
+        "mekanism",
+        10
+      ]
+    ],
+    "sample": [
+      "command.expected.separator = Expected whitespace to end one argument, but found trailing data",
+      "command.failed = An unexpected error occurred trying to execute that command",
+      "command.unknown.command = Unknown or incomplete command, see below for error",
+      "command.mantle.tags_for.no_held_block = Held item is not a block"
+    ]
+  },
+  "tombstone": {
+    "strings": 188,
+    "chars": 9382,
+    "mods": [
+      [
+        "tombstone",
+        188
+      ]
+    ],
+    "sample": [
+      "tombstone.gui.ritual_flute.backward_to_reset = Backspace key to reset notes",
+      "tombstone.message.engraved = An inscription can be read: %s",
+      "tombstone.message.impregnate_duration = The essence of the creature will vanish in %s",
+      "tombstone.message.item_bound_to_place = Your item is now bound to this location"
+    ]
+  },
+  "create": {
+    "strings": 207,
+    "chars": 9333,
+    "mods": [
+      [
+        "create",
+        207
+      ]
+    ],
+    "sample": [
+      "create.block.cart_assembler.invalid = Place your Cart Assembler on a rail block",
+      "create.chain_conveyor.blocks_invalid = Conveyor blocks invalid, Sneak-click to reset",
+      "create.chain_conveyor.cannot_add_more_connections = Cannot add more connections to this Conveyor",
+      "create.chain_conveyor.select_second = Select a second conveyor to connect"
+    ]
+  },
+  "fc": {
+    "strings": 123,
+    "chars": 8644,
+    "mods": [
+      [
+        "fzzy_config",
+        123
+      ]
+    ],
+    "sample": [
+      "fc.validated_field.color.r.desc = Enter an integer between 0 and 255",
+      "fc.validated_field.color.g.desc = Enter an integer between 0 and 255",
+      "fc.validated_field.color.b.desc = Enter an integer between 0 and 255",
+      "fc.validated_field.color.a.desc = Enter an integer between 0 and 255"
+    ]
+  },
+  "book": {
+    "strings": 19,
+    "chars": 6444,
+    "mods": [
+      [
+        "occultism",
+        19
+      ]
+    ],
+    "sample": [
+      "book.occultism.dictionary_of_spirits.pentacles.chalk_uses.golden_chalk_uses.text = - [Eziveus' Spectral Compulsion](entry://occultism:dictionary_of_spirits/pentacles/craft_foliot)\n- [Hedyrin's ",
+      "book.occultism.dictionary_of_spirits.pentacles.chalk_uses.purple_chalk_uses.text = - [Ophyx' Calling](entry://occultism:dictionary_of_spirits/pentacles/summon_djinni)\n- [Strigeor's Higher Bindi",
+      "book.occultism.dictionary_of_spirits.pentacles.chalk_uses.red_chalk_uses.text = - [Abras' Conjure](entry://occultism:dictionary_of_spirits/pentacles/summon_afrit)\n- [Uphyxes Inverted Tower](",
+      "book.occultism.dictionary_of_spirits.pentacles.chalk_uses.white_chalk_uses.text = - [Aviar's Circle](entry://occultism:dictionary_of_spirits/pentacles/summon_foliot)\n- [Eziveus' Spectral Compu"
+    ]
+  },
+  "ftbchunks": {
+    "strings": 63,
+    "chars": 6286,
+    "mods": [
+      [
+        "ftbchunks",
+        63
+      ]
+    ],
+    "sample": [
+      "ftbchunks.zoom_warning = Max zoom-out limited due to memory constraints",
+      "ftbchunks.appearance.claimed_chunks_on_map = Show claimed chunks on map",
+      "ftbchunks.appearance.own_claimed_chunks_on_map = Show your own claimed chunks on map",
+      "ftbchunks.waypoints.death_waypoints = Create death waypoints on death"
+    ]
+  },
+  "sounds": {
+    "strings": 60,
+    "chars": 5597,
+    "mods": [
+      [
+        "sounds",
+        51
+      ],
+      [
+        "biomancy",
+        8
+      ],
+      [
+        "masquerader_mod",
+        1
+      ]
+    ],
+    "sample": [
+      "sounds.incompatability.message = It appears that both the §lQualitySounds§r and §lSounds§r mods are installed.\n\n§lPlease uninstall the QualityS",
+      "sounds.config.play.error.description = An error occurred while trying to play the \"%s\" sound. Are you sure it's sound event ID is valid?",
+      "sounds.config.preview.error.description = An error occurred while trying to preview the sound effect. Are you sure the sound event ID is valid?",
+      "sounds.config.tag.option.description = Any blocks within this tag will have the following sound settings applied to their block sound group."
+    ]
+  },
+  "ars_nouveau": {
+    "strings": 109,
+    "chars": 5468,
+    "mods": [
+      [
+        "ars_nouveau",
+        108
+      ],
+      [
+        "ars_elemental",
+        1
+      ]
+    ],
+    "sample": [
+      "ars_nouveau.connections.fail.urn = This block is not compatible with the urn.",
+      "ars_nouveau.alchemists_crown.no_flasks = No flasks or potions equipped.",
+      "ars_nouveau.alert.duplicate_method = No duplicate cast methods are allowed.",
+      "ars_nouveau.alert.turret_type = Selected form cannot be used by a turret."
+    ]
+  },
+  "ritual": {
+    "strings": 108,
+    "chars": 5059,
+    "mods": [
+      [
+        "occultism",
+        108
+      ]
+    ],
+    "sample": [
+      "ritual.occultism.book_not_bound = §lUnbound Book of Calling§r. You must craft this book with Dictionary of Spirits to bind to a spirit before st",
+      "ritual.occultism.craft_dimensional_matrix.finished = Successfully bound djinni into dimensional matrix.",
+      "ritual.occultism.craft_dimensional_matrix.started = Started binding djinni into dimensional matrix.",
+      "ritual.occultism.craft_dimensional_mineshaft.finished = Successfully bound djinni into dimensional mineshaft."
+    ]
+  },
+  "ua": {
+    "strings": 118,
+    "chars": 4140,
+    "mods": [
+      [
+        "uniqueaccessories",
+        118
+      ]
+    ],
+    "sample": [
+      "ua.config.amplifierStoneDamage = Damage at the farthest range",
+      "ua.config.blackBeltBuffAttack = Attack damage bonus after dodging",
+      "ua.config.blackBeltBuffSpeed = Movement speed bonus after dodging",
+      "ua.config.bladeShoesBreakLimit = Maximum blocks broken per tick"
+    ]
+  },
+  "message": {
+    "strings": 94,
+    "chars": 4131,
+    "mods": [
+      [
+        "supplementaries",
+        19
+      ],
+      [
+        "deathknell",
+        14
+      ],
+      [
+        "compactmachines",
+        14
+      ],
+      [
+        "iceandfire",
+        7
+      ],
+      [
+        "enderio",
+        5
+      ],
+      [
+        "storagedrawers",
+        4
+      ]
+    ],
+    "sample": [
+      "message.cucumber.filled_energy = This %s has taken your energy!",
+      "message.cucumber.filled_energy_error = This %s is unable to take your energy.",
+      "message.deathknell.death_by_cookie = %2$s forced %1$s to eat too many cookies",
+      "message.deathknell.extinguished = %1$s's life was extinguished by %2$s"
+    ]
+  },
+  "structurize": {
+    "strings": 46,
+    "chars": 3923,
+    "mods": [
+      [
+        "structurize",
+        46
+      ]
+    ],
+    "sample": [
+      "structurize.config.allowplayerschematics.comment = Should player-made schematics be allowed?",
+      "structurize.config.gameplay.comment = All configuration items related to the core gameplay",
+      "structurize.config.ignoreschematicsfromjar.comment = Should the default schematics be ignored (from the jar)?",
+      "structurize.config.iteratortype = The iteration order on structure placement"
+    ]
+  },
+  "options": {
+    "strings": 41,
+    "chars": 3911,
+    "mods": [
+      [
+        "minecraft",
+        28
+      ],
+      [
+        "iris",
+        13
+      ]
+    ],
+    "sample": [
+      "options.accessibility.high_contrast.error.tooltip = High Contrast resource pack is not available",
+      "options.accessibility.high_contrast.tooltip = Enhances the contrast of UI elements",
+      "options.allowServerListing.tooltip = Servers may list online players as part of their public status.\nWith this option off your name will not show u",
+      "options.damageTiltStrength.tooltip = The amount of camera shake caused by being hurt."
+    ]
+  },
+  "mco": {
+    "strings": 68,
+    "chars": 3816,
+    "mods": [
+      [
+        "minecraft",
+        68
+      ]
+    ],
+    "sample": [
+      "mco.account.privacy.info = Read more about Mojang and privacy laws",
+      "mco.account.privacyinfo = Mojang implements certain procedures to help protect children and their privacy including complying with the C",
+      "mco.activity.noactivity = No activity for the past %s day(s)",
+      "mco.backup.nobackups = This realm doesn't have any backups currently."
+    ]
+  },
+  "block": {
+    "strings": 98,
+    "chars": 3580,
+    "mods": [
+      [
+        "minecraft",
+        36
+      ],
+      [
+        "botania",
+        16
+      ],
+      [
+        "comforts",
+        8
+      ],
+      [
+        "endrem",
+        5
+      ],
+      [
+        "thermal",
+        5
+      ],
+      [
+        "rats",
+        4
+      ]
+    ],
+    "sample": [
+      "block.minecraft.banner.diagonal_left.light_blue = Light Blue Per Bend Sinister",
+      "block.minecraft.banner.diagonal_left.light_gray = Light Gray Per Bend Sinister",
+      "block.minecraft.banner.diagonal_up_left.light_blue = Light Blue Per Bend Inverted",
+      "block.minecraft.banner.diagonal_up_left.light_gray = Light Gray Per Bend Inverted"
+    ]
+  },
+  "chat": {
+    "strings": 69,
+    "chars": 3225,
+    "mods": [
+      [
+        "ae2",
+        26
+      ],
+      [
+        "minecraft",
+        16
+      ],
+      [
+        "waystones",
+        13
+      ],
+      [
+        "ars_additions",
+        7
+      ],
+      [
+        "cyclopscore",
+        4
+      ],
+      [
+        "titles",
+        2
+      ]
+    ],
+    "sample": [
+      "chat.copy.click = Click to Copy to Clipboard",
+      "chat.deleted_marker = This chat message has been deleted by the server.",
+      "chat.disabled.chain_broken = Chat disabled due to broken chain. Please try reconnecting.",
+      "chat.disabled.expiredProfileKey = Chat disabled due to expired profile public key. Please try reconnecting."
+    ]
+  },
+  "selectWorld": {
+    "strings": 43,
+    "chars": 3079,
+    "mods": [
+      [
+        "minecraft",
+        43
+      ]
+    ],
+    "sample": [
+      "selectWorld.backupQuestion.customized = Customized worlds are no longer supported",
+      "selectWorld.backupQuestion.downgrade = Downgrading a world is not supported",
+      "selectWorld.backupQuestion.experimental = Worlds using Experimental Settings are not supported",
+      "selectWorld.backupQuestion.snapshot = Do you really want to load this world?"
+    ]
+  },
+  "gamerule": {
+    "strings": 66,
+    "chars": 2935,
+    "mods": [
+      [
+        "artifacts",
+        62
+      ],
+      [
+        "minecraft",
+        4
+      ]
+    ],
+    "sample": [
+      "gamerule.blockExplosionDropDecay = In block interaction explosions, some blocks won't drop their loot",
+      "gamerule.mobExplosionDropDecay = In mob explosions, some blocks won't drop their loot",
+      "gamerule.spectatorsGenerateChunks = Allow spectators to generate terrain",
+      "gamerule.tntExplosionDropDecay = In TNT explosions, some blocks won't drop their loot"
+    ]
+  },
+  "botaniamisc": {
+    "strings": 45,
+    "chars": 2883,
+    "mods": [
+      [
+        "botania",
+        45
+      ]
+    ],
+    "sample": [
+      "botaniamisc.filter0 = Pickup only items in Frames",
+      "botaniamisc.filter1 = Pickup only items not in Frames",
+      "botaniamisc.retainer.retain_all = Retain original number of items requested",
+      "botaniamisc.retainer.retain_missing = Retain number of missing items"
+    ]
+  },
+  "operator": {
+    "strings": 45,
+    "chars": 2712,
+    "mods": [
+      [
+        "integrateddynamics",
+        44
+      ],
+      [
+        "integrateddynamicscompat",
+        1
+      ]
+    ],
+    "sample": [
+      "operator.integrateddynamics.error.wrong_input_length = The operator %s received an input of length %s while it needs a length of %s.",
+      "operator.integrateddynamics.error.operator_param_wrong_input_length = An operator input length of %s is required, while %s only has an input length of %s.",
+      "operator.integrateddynamics.error.null_type = The operator %s received an input with a null variable at position %s.",
+      "operator.integrateddynamics.error.wrong_type = The operator %s received an input with type %s at position %s while the type %s was expected."
+    ]
+  },
+  "enum": {
+    "strings": 36,
+    "chars": 2696,
+    "mods": [
+      [
+        "createrailwaysnavigator",
+        28
+      ],
+      [
+        "dragonlib",
+        8
+      ]
+    ],
+    "sample": [
+      "enum.createrailwaysnavigator.train_text_components.description = Text components which should be displayed on the passenger displays.",
+      "enum.createrailwaysnavigator.display_info_type.description = Determines how much information should be displayed on your display board.",
+      "enum.createrailwaysnavigator.display_info_type.info.simple = The display will only show the most important information without additional details.",
+      "enum.createrailwaysnavigator.display_info_type.info.detailed = The most important information with some details will be shown, such as train speed, stopovers, etc."
+    ]
+  },
+  "modonomicon": {
+    "strings": 38,
+    "chars": 2533,
+    "mods": [
+      [
+        "modonomicon",
+        38
+      ]
+    ],
+    "sample": [
+      "modonomicon.command.error.load_progress_client = Failed to decode unlock code. Make sure to have a valid unlock code in your clipboard! Current Clipboard conte",
+      "modonomicon.command.failure = Modonomicon tried to run a command for you (e.g. because you read an entry for the first time, or clicked a co",
+      "modonomicon.command.reload_requested = Requested reload of resource- and datapacks.",
+      "modonomicon.command.success.load_progress = Successfully loaded progress for book: %s."
+    ]
+  },
+  "secondchanceforge": {
+    "strings": 24,
+    "chars": 2256,
+    "mods": [
+      [
+        "secondchanceforge",
+        24
+      ]
+    ],
+    "sample": [
+      "secondchanceforge.config.tooltip.coyoteTimeEnabled = Determines if the 'Coyote Time' feature is enabled.\n 'Coyote Time' allows the player to jump for a second or t",
+      "secondchanceforge.config.tooltip.coyoteTimeTicks = Determines how long (in ticks) the player has to jump with 'Coyote Time' after falling off a block.",
+      "secondchanceforge.config.tooltip.secondChanceEnabled = Determines if the 'Second Chance' feature is enabled.\n 'Second Chance' leaves the player at half a heart after",
+      "secondchanceforge.config.tooltip.secondChanceSound = Determines if the 'Second Chance' sound will play when the effect is activated."
+    ]
+  },
+  "framework_config": {
+    "strings": 25,
+    "chars": 2244,
+    "mods": [
+      [
+        "controllable",
+        25
+      ]
+    ],
+    "sample": [
+      "framework_config.controllable.client.client.options.autoSelect.tooltip = If enabled, controller will be automatically selected on start up or when plugged in",
+      "framework_config.controllable.client.client.options.consoleHotbar.tooltip = If enabled, hotbar will render closer to the center of the screen like on console.",
+      "framework_config.controllable.client.client.options.controllerIcons.tooltip = The controller icons to use in game to display actions",
+      "framework_config.controllable.client.client.options.cursorThumbstick.tooltip = The thumbstick to control the cursor"
+    ]
+  },
+  "ui": {
+    "strings": 40,
+    "chars": 2009,
+    "mods": [
+      [
+        "cataclysm_spellbooks",
+        24
+      ],
+      [
+        "irons_spellbooks",
+        14
+      ],
+      [
+        "constructs_casting",
+        2
+      ]
+    ],
+    "sample": [
+      "ui.cataclysm_spellbooks.void_beam = Summon an abyssal beam similar to the Deepling warlocks",
+      "ui.cataclysm_spellbooks.void_rune = Summon an void rune at your target's location",
+      "ui.cataclysm_spellbooks.dimensional_rift_spell.lifespan = Summon a dimensional rift that lasts for %d seconds",
+      "ui.cataclysm_spellbooks.range = %d range to cast the spell"
+    ]
+  },
+  "recipe": {
+    "strings": 34,
+    "chars": 2008,
+    "mods": [
+      [
+        "tconstruct",
+        25
+      ],
+      [
+        "tcompat",
+        4
+      ],
+      [
+        "fairylights",
+        3
+      ],
+      [
+        "tcintegrations",
+        2
+      ]
+    ],
+    "sample": [
+      "recipe.tcintegrations.modifier.ars_nouveau.level_2 = Mage requires a different recipe for the first level",
+      "recipe.tcintegrations.modifier.ars_nouveau.level_3 = Mage requires a different recipe for the first two levels",
+      "recipe.tconstruct.tool_build.no_count = One of the traits prevented this tool from being crafted.",
+      "recipe.tconstruct.overslime.at_capacity = Tool has no more space for overslime"
+    ]
+  },
+  "configured": {
+    "strings": 30,
+    "chars": 1978,
+    "mods": [
+      [
+        "configured",
+        30
+      ]
+    ],
+    "sample": [
+      "configured.gui.no_permission = You do not have permissions to do this",
+      "configured.gui.not_installed = Configured is not installed on the server",
+      "configured.gui.edit_world_config = Select World To Edit %s Config",
+      "configured.gui.info = This menu was dynamically generated by Configured. Click here to open the CurseForge page for this mod!"
+    ]
+  },
+  "dialog": {
+    "strings": 28,
+    "chars": 1931,
+    "mods": [
+      [
+        "dialog",
+        25
+      ],
+      [
+        "occultism",
+        2
+      ],
+      [
+        "creativecore",
+        1
+      ]
+    ],
+    "sample": [
+      "dialog.savechanges = Do you want to save your changes?",
+      "dialog.command.show.player_only = This command can only be executed by a player",
+      "dialog.command.reload.sync_sent_all = Dialogs synchronized to all clients",
+      "dialog.ui.confirm_esc = Are you sure you want to exit the tutorial?"
+    ]
+  },
+  "entity": {
+    "strings": 34,
+    "chars": 1916,
+    "mods": [
+      [
+        "gtbcs_geomancy_plus",
+        11
+      ],
+      [
+        "rats",
+        7
+      ],
+      [
+        "alexscaves",
+        6
+      ],
+      [
+        "the_bumblezone",
+        4
+      ],
+      [
+        "mowziesmobs",
+        3
+      ],
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "entity.not_summonable = Can't summon entity of type %s",
+      "entity.cataclysm.the_leviathan.defeat_message = The abyss gazes into you",
+      "entity.rats.dutchrat.daytime = The Flying Dutchrat can only manifest at night",
+      "entity.rats.dutchrat.ratlantis = The Flying Dutchrat is unable to manifest in this world"
+    ]
+  },
+  "the_bumblezone": {
+    "strings": 54,
+    "chars": 1905,
+    "mods": [
+      [
+        "the_bumblezone",
+        54
+      ]
+    ],
+    "sample": [
+      "the_bumblezone.midnightconfig.allowWrathOfTheHiveOutsideBumblezone = Allow Wrath Of The Hive Outside Bumblezone",
+      "the_bumblezone.midnightconfig.showWrathOfTheHiveParticles = Show Wrath Of The Hive Particles",
+      "the_bumblezone.midnightconfig.howLongWrathOfTheHiveLasts = How Long Wrath Of The Hive Lasts",
+      "the_bumblezone.midnightconfig.howLongProtectionOfTheHiveLasts = How Long Protection Of The Hive Lasts"
+    ]
+  },
+  "multiplayer": {
+    "strings": 38,
+    "chars": 1817,
+    "mods": [
+      [
+        "minecraft",
+        38
+      ]
+    ],
+    "sample": [
+      "multiplayer.disconnect.authservers_down = Authentication servers are down. Please try again later, sorry!",
+      "multiplayer.disconnect.banned = You are banned from this server",
+      "multiplayer.disconnect.banned_ip.expiration = \nYour ban will be removed on %s",
+      "multiplayer.disconnect.banned_ip.reason = Your IP address is banned from this server.\nReason: %s"
+    ]
+  },
+  "quark": {
+    "strings": 41,
+    "chars": 1812,
+    "mods": [
+      [
+        "quark",
+        41
+      ]
+    ],
+    "sample": [
+      "quark.gui.config.subheader1 = Quark is possible thanks to the support of %s%s%s and others.",
+      "quark.gui.config.subheader2 = Consider supporting us on Patreon for cool ingame rewards like this!",
+      "quark.gui.config.missingaddon = You're missing the necessary addon mod for this category",
+      "quark.gui.celebration.vm = Happy Birthday to Violet Moon!"
+    ]
+  },
+  "botania": {
+    "strings": 43,
+    "chars": 1801,
+    "mods": [
+      [
+        "botania",
+        43
+      ]
+    ],
+    "sample": [
+      "botania.tater_birthday.0 = Wow, is this for me?",
+      "botania.tater_birthday.1 = It's my birthday today; I'm %d years old now!",
+      "botania.tater_birthday.2 = Thank you so much! I hope this has been a good year for you too.",
+      "botania.tater_birthday.3 = Always remember: I believe in you, and you can do the thing! ❤"
+    ]
+  },
+  "argument": {
+    "strings": 43,
+    "chars": 1766,
+    "mods": [
+      [
+        "minecraft",
+        41
+      ],
+      [
+        "bookshelf",
+        1
+      ],
+      [
+        "crackerslib",
+        1
+      ]
+    ],
+    "sample": [
+      "argument.block.property.duplicate = Property '%s' can only be set once for block %s",
+      "argument.block.property.invalid = Block %s does not accept '%s' for %s property",
+      "argument.block.property.novalue = Expected value for property '%s' on block %s",
+      "argument.block.property.unclosed = Expected closing ] for block state properties"
+    ]
+  },
+  "drippyloadingscreen": {
+    "strings": 22,
+    "chars": 1697,
+    "mods": [
+      [
+        "drippyloadingscreen",
+        22
+      ]
+    ],
+    "sample": [
+      "drippyloadingscreen.edit_loading_screen.desc = Customize Loading Screen\n\nThis button is bound to FancyMenu's menu bar.\nYou can hide it by hiding the menu bar",
+      "drippyloadingscreen.deepcustomization.overlay.logo.original_size_pos_calc.on = Vanilla Size & Position Calculation: §aOn",
+      "drippyloadingscreen.deepcustomization.overlay.logo.original_size_pos_calc.off = Vanilla Size & Position Calculation: §cOff",
+      "drippyloadingscreen.deepcustomization.overlay.logo.original_size_pos_calc.desc = If the logo's original size and position\ncalculation should be used.\n\n§cTurning this OFF will enable you to\n§c"
+    ]
+  },
+  "hexcasting": {
+    "strings": 37,
+    "chars": 1652,
+    "mods": [
+      [
+        "hexcasting",
+        37
+      ]
+    ],
+    "sample": [
+      "hexcasting.message.cant_overcast = That Hex needed more media than I had... I should double-check my math.",
+      "hexcasting.message.cant_great_spell = The spell failed, somehow... am I not skilled enough?",
+      "hexcasting.spelldata.akashic.nopos = The owning record does not know of any iota here (this is a bug)",
+      "hexcasting.mishap.invalid_pattern = That pattern isn't associated with any action"
+    ]
+  },
+  "ftbteamsconfig": {
+    "strings": 16,
+    "chars": 1579,
+    "mods": [
+      [
+        "ftbchunks",
+        16
+      ]
+    ],
+    "sample": [
+      "ftbteamsconfig.ftbchunks.allow_fake_players.tooltip = Treat ALL fake players as allies of the team.\nWARNING: Setting this to true could allow hostile players to acc",
+      "ftbteamsconfig.ftbchunks.allow_named_fake_players = Allied Fake Player Names/IDs",
+      "ftbteamsconfig.ftbchunks.allow_named_fake_players.tooltip = Treat these fake players as allies of the team.\nWARNING: Adding entries here could allow hostile players to ac",
+      "ftbteamsconfig.ftbchunks.allow_fake_players_by_id = Allow Fake Players by Player ID"
+    ]
+  },
+  "jei": {
+    "strings": 30,
+    "chars": 1539,
+    "mods": [
+      [
+        "jei",
+        27
+      ],
+      [
+        "occultism",
+        3
+      ]
+    ],
+    "sample": [
+      "jei.tooltip.show.all.recipes.hotkey = Press \"%s\" to show all recipes.",
+      "jei.tooltip.cheat.mode.how.to.disable.hover.config.button.hotkey = Press \"%s\" here to toggle it.",
+      "jei.tooltip.not.enough.space = The area on the right-hand side of this screen is too small for the JEI ingredient list overlay to display.",
+      "jei.tooltip.ingredient.list.disabled.how.to.fix = Press \"%s\" to show them again."
+    ]
+  },
+  "shetiphiancore": {
+    "strings": 37,
+    "chars": 1513,
+    "mods": [
+      [
+        "shetiphiancore",
+        37
+      ]
+    ],
+    "sample": [
+      "shetiphiancore.team.create.fail.inteam = You must leave your current team first",
+      "shetiphiancore.team.create.fail.exists = A team with that name already exists",
+      "shetiphiancore.team.rename.success = '%1$s' has been renamed to '%2$s'",
+      "shetiphiancore.team.rename.fail.same = Rename aborted; new and old names match"
+    ]
+  },
+  "controllable": {
+    "strings": 14,
+    "chars": 1464,
+    "mods": [
+      [
+        "controllable",
+        14
+      ]
+    ],
+    "sample": [
+      "controllable.gui.controller_missing = Controller not displayed or malfunctioning? %s",
+      "controllable.gui.input_cancel = Press ESC to cancel or wait %s seconds",
+      "controllable.gui.key_bind_note = Some key bindings from mods may not work as expected.",
+      "controllable.gui.layout.info = Use this visual controller to test if your buttons and thumbsticks match your physical controller. If the wron"
+    ]
+  },
+  "notenoughcrashes": {
+    "strings": 24,
+    "chars": 1400,
+    "mods": [
+      [
+        "notenoughcrashes",
+        24
+      ]
+    ],
+    "sample": [
+      "notenoughcrashes.crashscreen.paragraph1.line1 = The following mod(s) have been identified as potential causes:",
+      "notenoughcrashes.crashscreen.identificationErrored = [Error identifying, report to Not Enough Crashes]",
+      "notenoughcrashes.crashscreen.noModsErrored = No Mods. (A mod could still be indirectly causing the crash.)",
+      "notenoughcrashes.crashscreen.paragraph2.line1 = Click any mod in the list to go to their website for support. A"
+    ]
+  },
+  "telemetry": {
+    "strings": 9,
+    "chars": 1377,
+    "mods": [
+      [
+        "minecraft",
+        9
+      ]
+    ],
+    "sample": [
+      "telemetry.event.advancement_made.description = Understanding the context behind receiving an advancement can help us better understand and improve the progre",
+      "telemetry.event.game_load_times.description = This event can help us figure out where startup performance improvements are needed by measuring the execution",
+      "telemetry.event.performance_metrics.description = Knowing the overall performance profile of Minecraft helps us tune and optimize the game for a wide range of m",
+      "telemetry.event.world_load_times.description = It’s important for us to understand how long it takes to join a world, and how that changes over time. For exa"
+    ]
+  },
+  "iris": {
+    "strings": 13,
+    "chars": 1352,
+    "mods": [
+      [
+        "iris",
+        13
+      ]
+    ],
+    "sample": [
+      "iris.shaders.debug.enabled = Debugging has been enabled, debug logging will be more verbose!",
+      "iris.shaders.debug.failure = Cannot enable debugging, your computer does not support debug features.",
+      "iris.shaders.debug.restart = You do not have a debug context, please restart to enable OpenGL client debugging.",
+      "iris.load.failure.shader = The shaderpack failed to load! Please report the error to the shader developer. "
+    ]
+  },
+  "event": {
+    "strings": 12,
+    "chars": 1331,
+    "mods": [
+      [
+        "minecolonies",
+        12
+      ]
+    ],
+    "sample": [
+      "event.minecolonies.raidmessage1 = Mysterious warriors have been spotted %s of %s!",
+      "event.minecolonies.raidmessage2 = Citizens report rumors of raiders %s of %s!",
+      "event.minecolonies.raidmessage3 = Buckle up cowboy! There's some darn raiders comin' from the %s tonight for %s!",
+      "event.minecolonies.raidmessage4 = A huge horde of raiders is comin' from %s toward %s, and they're not here to play!"
+    ]
+  },
+  "lootr": {
+    "strings": 17,
+    "chars": 1303,
+    "mods": [
+      [
+        "lootr",
+        17
+      ]
+    ],
+    "sample": [
+      "lootr.message.should_sneak = Breaking the chest will delete your unique loot and all items in the chest! In order to break, you must sneak ",
+      "lootr.message.should_sneak2 = As loot is %s, only break if really needed.",
+      "lootr.message.cart_should_sneak = Breaking the cart will delete your unique loot and items! In order to break, you must sneak while attacking",
+      "lootr.message.cannot_break = Loot containers and carts cannot be broken."
+    ]
+  },
+  "ldlib": {
+    "strings": 22,
+    "chars": 1228,
+    "mods": [
+      [
+        "ldlib",
+        22
+      ]
+    ],
+    "sample": [
+      "ldlib.gui.editor.tips.align = align position refer to parent",
+      "ldlib.gui.editor.tips.isDynamicSized = size will be adjusted according to content",
+      "ldlib.gui.editor.tips.allowXEIIngredientOverMouse = if ture, the widget will be able to jump to the xei viewer",
+      "ldlib.gui.editor.tips.id = Widget id, it doesn't have to be unique，and can be empty."
+    ]
+  },
+  "ftbteams": {
+    "strings": 28,
+    "chars": 1222,
+    "mods": [
+      [
+        "ftbteams",
+        28
+      ]
+    ],
+    "sample": [
+      "ftbteams.already_in_party = You are already in a party!",
+      "ftbteams.player_already_in_party = Player '%s' is already in a party!",
+      "ftbteams.not_in_party = You haven't created or joined a party!",
+      "ftbteams.not_officer = %s is not an officer of %s!"
+    ]
+  },
+  "mynethersdelight": {
+    "strings": 15,
+    "chars": 1219,
+    "mods": [
+      [
+        "mynethersdelight",
+        15
+      ]
+    ],
+    "sample": [
+      "mynethersdelight.block.feast.use_knife = You need a Knife to cut this.",
+      "mynethersdelight.jei.forgoting.accelerators = Sped up by adjacent activators (see below)",
+      "mynethersdelight.jei.forgoting.fluid = Sped up by adjacent lava",
+      "mynethersdelight.jei.forgoting.light = Sped up by adjacent flames (see below)"
+    ]
+  },
+  "system": {
+    "strings": 25,
+    "chars": 1208,
+    "mods": [
+      [
+        "the_bumblezone",
+        25
+      ]
+    ],
+    "sample": [
+      "system.the_bumblezone.teleporting_out_of_bz = Teleporting out of the Bumblezone...",
+      "system.the_bumblezone.missing_dimension = Please restart the server. The Bumblezone dimension hasn't been made. Possibly due to this bug?: %s",
+      "system.the_bumblezone.missing_dimension_link = https://bugs.mojang.com/browse/MC-195468",
+      "system.the_bumblezone.failed_teleporting = Failed to teleport entity. Aborting teleportation. Please retry."
+    ]
+  },
+  "tile": {
+    "strings": 14,
+    "chars": 1183,
+    "mods": [
+      [
+        "minecolonies",
+        14
+      ]
+    ],
+    "sample": [
+      "tile.blockhut.messagenopermission = You don't have permission to open huts in %s.",
+      "tile.blockhut.messagenopermissionplace = You don't have permission to place huts in %s.",
+      "tile.blockhut.messagetoofarfromtownhall = You cannot place a building outside of your colony! Expand your colony by upgrading the Town Hall and/or build",
+      "tile.blockhut.messagenotownhall = You need to place a Town Hall first!"
+    ]
+  },
+  "turbine": {
+    "strings": 13,
+    "chars": 1136,
+    "mods": [
+      [
+        "mekanismgenerators",
+        13
+      ]
+    ],
+    "sample": [
+      "turbine.mekanismgenerators.invalid_bad_complex = Couldn't form, found improperly placed Rotational Complex at %1$s. Complex must be centered above Turbine Roto",
+      "turbine.mekanismgenerators.invalid_bad_rotor = Couldn't form, found invalid Turbine Rotor at %1$s. Turbine Rotors must be centered below Rotational Complex.",
+      "turbine.mekanismgenerators.invalid_bad_rotors = Couldn't form, invalid Turbine Rotor arrangement.",
+      "turbine.mekanismgenerators.invalid_condenser_below_complex = Couldn't form, found improperly placed Saturating Condenser at %1$s. Saturating Condensers must be above Press"
+    ]
+  },
+  "multiblock": {
+    "strings": 23,
+    "chars": 1082,
+    "mods": [
+      [
+        "tconstruct",
+        12
+      ],
+      [
+        "cyclopscore",
+        7
+      ],
+      [
+        "mekanism",
+        4
+      ]
+    ],
+    "sample": [
+      "multiblock.cyclopscore.error.size.cube = Dimensions %s forms no cube, dimensions are not equal.",
+      "multiblock.cyclopscore.error.size.exact = Found dimensions %s, while exactly %s was expected.",
+      "multiblock.cyclopscore.error.size.max = Found dimensions %s, while a maximum of %s was expected.",
+      "multiblock.cyclopscore.error.size.min = Found dimensions %s, while a minimum of %s was expected."
+    ]
+  },
+  "malilib": {
+    "strings": 18,
+    "chars": 1049,
+    "mods": [
+      [
+        "mafglib",
+        18
+      ]
+    ],
+    "sample": [
+      "malilib.config.comment.keybind_settings.activate_on = Does the keybind activate on press or release of the key combination",
+      "malilib.config.comment.keybind_settings.allow_empty_keybind = Is an empty keybind valid\n(will always be considered to be active)",
+      "malilib.config.comment.keybind_settings.allow_extra_keys = Are extra keys allowed to be held to still activate the keybind",
+      "malilib.config.comment.keybind_settings.cancel_further = Cancel further (vanilla) processing of the\nlast pressed key, when the keybind activates"
+    ]
+  },
+  "catnip": {
+    "strings": 16,
+    "chars": 1043,
+    "mods": [
+      [
+        "ponder",
+        16
+      ]
+    ],
+    "sample": [
+      "catnip.ui.server_config_unavailable_tooltip = Gameplay settings can only be accessed from the in-game menu after joining a World or Server",
+      "catnip.ui.server_config_locked_tooltip = You do not have enough permissions to edit the server config; you can still look at the current values here th",
+      "catnip.ui.server_config_unlocked_tooltip = You have enough permissions to edit the server config; changes you make here will be synced with the server wh",
+      "catnip.ui.value_entry.relog_required = Changing this value will require a _relog_ to take full effect"
+    ]
+  },
+  "patchouli": {
+    "strings": 11,
+    "chars": 1020,
+    "mods": [
+      [
+        "patchouli",
+        11
+      ]
+    ],
+    "sample": [
+      "patchouli.gui.lexicon.landing_info = (Placeholder landing text, define your own in your book json file!)",
+      "patchouli.gui.lexicon.progress_tooltip.info = Complete Advancements to unlock more!",
+      "patchouli.gui.lexicon.editor.info = This is an editor for Patchouli book entries. It's meant to be used for development or translation. There's no",
+      "patchouli.gui.lexicon.index.info = An index of every chapter available in this book.$(br2)You may search through the index, or any other category"
+    ]
+  },
+  "transmog": {
+    "strings": 7,
+    "chars": 1016,
+    "mods": [
+      [
+        "transmog",
+        7
+      ]
+    ],
+    "sample": [
+      "transmog.config.disable_during_pvp_duration.tooltip = Temporarily disable rendering transmogs for a set amount of time if you hit or are hit by another player. Set ",
+      "transmog.config.render.everywhere.tooltip = Render transmogs in world, inventories and the hotbar. Items will look like the item they're transmogrified as",
+      "transmog.config.render.in_world.tooltip = Render transmogs in world only. Items in inventories and the hotbar will look like the original item and only ",
+      "transmog.config.render.off.tooltip = Don't render transmogs in world or inventory, this effectively disables the mod on your client, only keeping t"
+    ]
+  },
+  "myrmex": {
+    "strings": 20,
+    "chars": 1014,
+    "mods": [
+      [
+        "iceandfire",
+        20
+      ]
+    ],
+    "sample": [
+      "myrmex.message.raised_reputation = You have raised your reputation with this Myrmex Colony by %d, to %d.",
+      "myrmex.message.lowered_reputation = §cYou have lowered your reputation with this Myrmex Colony by %d, to %d.",
+      "myrmex.message.peaceful = This Myrmex Colony is now neutral towards you.",
+      "myrmex.message.hostile = §cThis Myrmex Colony is now hostile towards you."
+    ]
+  },
+  "powergrid": {
+    "strings": 25,
+    "chars": 1002,
+    "mods": [
+      [
+        "powergrid",
+        25
+      ]
+    ],
+    "sample": [
+      "powergrid.gui.circuit_board.damage_body = This circuit board has damaged components",
+      "powergrid.gui.circuit_board.damage_creative_repair = Sneak-right-click to repair",
+      "powergrid.gui.circuit_designer.confirm_overwrite = File already exists, click again to overwrite",
+      "powergrid.gui.circuit_designer.invalid_file = Invalid or corrupted schematic file"
+    ]
+  },
+  "tag": {
+    "strings": 25,
+    "chars": 957,
+    "mods": [
+      [
+        "the_bumblezone",
+        17
+      ],
+      [
+        "brewinandchewin",
+        2
+      ],
+      [
+        "quark",
+        2
+      ],
+      [
+        "chipped",
+        2
+      ],
+      [
+        "createbigcannons",
+        2
+      ]
+    ],
+    "sample": [
+      "tag.mob_effect.brewinandchewin.low_priority.milk_bottle = Low Priority for Milk Bottle",
+      "tag.mob_effect.brewinandchewin.low_priority.hot_cocoa = Low Priority for Hot Cocoa",
+      "tag.item.quark.revertable_chests = Chests Convertable Into Vanilla Chests",
+      "tag.item.quark.revertable_trapped_chests = Chests Convertable Into Vanilla Trapped Chests"
+    ]
+  },
+  "subtitles": {
+    "strings": 27,
+    "chars": 933,
+    "mods": [
+      [
+        "species",
+        8
+      ],
+      [
+        "mowziesmobs",
+        5
+      ],
+      [
+        "netherexp",
+        4
+      ],
+      [
+        "minecraft",
+        3
+      ],
+      [
+        "piglinproliferation",
+        3
+      ],
+      [
+        "the_bumblezone",
+        3
+      ]
+    ],
+    "sample": [
+      "subtitles.entity.piglin_brute.converted_to_zombified = Piglin Brute converts to Zombified Piglin",
+      "subtitles.entity.piglin.converted_to_zombified = Piglin converts to Zombified Piglin",
+      "subtitles.item.lodestone_compass.lock = Lodestone Compass locks onto Lodestone",
+      "subtitles.block.soul_slate.solidifying = Soul Sand Solidifies to Soul Slate"
+    ]
+  },
+  "sodiumdynamiclights": {
+    "strings": 10,
+    "chars": 920,
+    "mods": [
+      [
+        "sodiumdynamiclights",
+        10
+      ]
+    ],
+    "sample": [
+      "sodiumdynamiclights.menu.canvas.1 = Disabling entities dynamic lighting is recommended with Canvas!",
+      "sodiumdynamiclights.menu.canvas.2 = Dynamic lighting with Canvas is currently performance heavy!",
+      "sodiumdynamiclights.tooltip.block_entities = Enables block entities dynamic lighting.",
+      "sodiumdynamiclights.tooltip.creeper_lighting = Sets the Creeper dynamic lighting mode.\n- %s disables Creeper dynamic lighting.\n- %s sets a constant luminance"
+    ]
+  },
+  "enhancedcelestials": {
+    "strings": 16,
+    "chars": 919,
+    "mods": [
+      [
+        "enhancedcelestials",
+        15
+      ],
+      [
+        "peacefulmoon",
+        1
+      ]
+    ],
+    "sample": [
+      "enhancedcelestials.commands.disabled = Enhanced Celestials' lunar events are disabled for this world!",
+      "enhancedcelestials.commands.lunarevent_missing = \"%s\" is not a valid lunar event!",
+      "enhancedcelestials.notification.blood_moon.rise = The \"Blood Moon\" rises... Distant sounds of the undead can be heard...",
+      "enhancedcelestials.notification.blood_moon.set = The \"Blood Moon\" sets... The undead begin to burn..."
+    ]
+  },
+  "alexscaves": {
+    "strings": 19,
+    "chars": 902,
+    "mods": [
+      [
+        "alexscaves",
+        19
+      ]
+    ],
+    "sample": [
+      "alexscaves.container.spelunkery_table.bad_tablet = Cave Tablet has invalid NBT data",
+      "alexscaves.container.spelunkery_table.slot_info_tablet_0 = Place a %s in this slot to begin research...",
+      "alexscaves.container.spelunkery_table.slot_info_tablet_1 = Tablet cannot be removed once research starts!",
+      "alexscaves.container.spelunkery_table.slot_info_paper = Place a %s in this slot to aide translation..."
+    ]
+  },
+  "aspect": {
+    "strings": 28,
+    "chars": 896,
+    "mods": [
+      [
+        "integratedtunnels",
+        21
+      ],
+      [
+        "integrateddynamics",
+        4
+      ],
+      [
+        "integrateddynamicscompat",
+        3
+      ]
+    ],
+    "sample": [
+      "aspect.integrateddynamics.error.invalid_type = This aspect expects %s, but %s was given.",
+      "aspect.integrateddynamics.error.recursion = The aspect variable for %s is referring to itself.",
+      "aspect.integrateddynamics.error.no_value_interface = No valid value interface was found.",
+      "aspect.integrateddynamics.error.no_value_interface_value = No valid value interface value was found."
+    ]
+  },
+  "exposure": {
+    "strings": 14,
+    "chars": 889,
+    "mods": [
+      [
+        "exposure",
+        14
+      ]
+    ],
+    "sample": [
+      "exposure.file_capture.error.casual.cannot_read = Source at the address is protected by an unknown force.",
+      "exposure.file_capture.error.casual.file_does_not_exist = Address doesn't point to a source.",
+      "exposure.file_capture.error.casual.no_extension = Address is not specific enough.",
+      "exposure.file_capture.error.casual.not_supported = Source at the address has unknown structure and cannot be projected."
+    ]
+  },
+  "elytratrims": {
+    "strings": 17,
+    "chars": 888,
+    "mods": [
+      [
+        "elytratrims",
+        17
+      ]
+    ],
+    "sample": [
+      "elytratrims.command.response.set_mode = %s mode has been set to %s",
+      "elytratrims.item.model1 = §7§oElytra 3D model can be configured",
+      "elytratrims.item.model2 = §7§oin the Elytra Trims config",
+      "elytratrims.config.texture.useBannerTextures.tooltip = Use banner textures for elytra patterns instead of shield's."
+    ]
+  },
+  "(no dots)": {
+    "strings": 14,
+    "chars": 853,
+    "mods": [
+      [
+        "convenientcurioscontainer",
+        3
+      ],
+      [
+        "ftblibrary",
+        2
+      ],
+      [
+        "tinkertantrum",
+        1
+      ],
+      [
+        "domum_ornamentum",
+        1
+      ],
+      [
+        "quark",
+        1
+      ],
+      [
+        "tconstruct",
+        1
+      ]
+    ],
+    "sample": [
+      "_comment1 = This is still kinda a Placeholder",
+      "__comment = Datagen-only lang entries above",
+      "_biome_map_comment = The following translation keys are only relevant to maps generated before Quark 354.",
+      "_comment_on_format_ = These format allows you to have more control over separators in material names. By default we separate with sp"
+    ]
+  },
+  "option": {
+    "strings": 18,
+    "chars": 832,
+    "mods": [
+      [
+        "immersive_aircraft",
+        14
+      ],
+      [
+        "immersive_armors",
+        4
+      ]
+    ],
+    "sample": [
+      "option.immersive_aircraft.separateCamera = Use a separate camera in aircraft.",
+      "option.immersive_aircraft.useThirdPersonByDefault = Defaults to third person camera in aircraft.",
+      "option.immersive_aircraft.burnFuelInCreative = Burn fuel in creative mode.",
+      "option.immersive_aircraft.useCustomKeybindSystem = Use multi-keybindings, may break certain mods."
+    ]
+  },
+  "hex_ars_link": {
+    "strings": 3,
+    "chars": 824,
+    "mods": [
+      [
+        "hex_ars_link",
+        3
+      ]
+    ],
+    "sample": [
+      "hex_ars_link.page.linkers.0 = These items convert player's Ars Nouveau $(thing)Mana/$ into Hex Casting $(item)media/$. When holding in hand,",
+      "hex_ars_link.page.linkers.0.hex = These items convert my $(thing)Mana/$ into $(media)media/$. When I use this item, it binds my mana to its medi",
+      "hex_ars_link.page.linkers.1.unit = $(l:hex_ars_link:linkers#%s)$(item)%s/$ converts every $(bold)%.2f/$ mana point to $(bold)%.2f/$ $(item)amethy"
+    ]
+  },
+  "minecraft-cursor": {
+    "strings": 11,
+    "chars": 819,
+    "mods": [
+      [
+        "minecraft-cursor",
+        11
+      ]
+    ],
+    "sample": [
+      "minecraft-cursor.options.refresh.info = Refresh cursors from resource packs.",
+      "minecraft-cursor.options.global.tooltip = Overrides the %1$s setting on all cursors. Does not update the cursor's %1$s setting.",
+      "minecraft-cursor.options.global.inactive.tooltip = %1$s overridden by global cursor settings.",
+      "minecraft-cursor.options.global.animation.tooltip = Simply updates the animated setting on all animated cursors."
+    ]
+  },
+  "debug": {
+    "strings": 17,
+    "chars": 801,
+    "mods": [
+      [
+        "minecraft",
+        15
+      ],
+      [
+        "betterf3",
+        2
+      ]
+    ],
+    "sample": [
+      "debug.copy_location.help = F3 + C = Copy location as /tp command, hold F3 + C to crash the game",
+      "debug.crash.message = F3 + C is held down. This will crash the game unless released.",
+      "debug.creative_spectator.error = Unable to switch game mode; no permission",
+      "debug.creative_spectator.help = F3 + N = Cycle previous game mode <-> spectator"
+    ]
+  },
+  "ae2": {
+    "strings": 16,
+    "chars": 793,
+    "mods": [
+      [
+        "ae2",
+        16
+      ]
+    ],
+    "sample": [
+      "ae2.permission_denied = You lack permission to access this.",
+      "ae2.rei_jei_integration.budding_quartz_creation_and_worldgen = Budding quartz can be found in meteorites, or be regenerated using charged quartz in water.",
+      "ae2.rei_jei_integration.budding_quartz_decays_when_broken = Budding quartz decays when broken.",
+      "ae2.rei_jei_integration.buds_drop_dust_when_not_fully_grown = A quartz bud drops dust when not fully grown."
+    ]
+  },
+  "majruszsaccessories": {
+    "strings": 15,
+    "chars": 758,
+    "mods": [
+      [
+        "majruszsaccessories",
+        15
+      ]
+    ],
+    "sample": [
+      "majruszsaccessories.items.accessory_item = Works when held in the other hand.",
+      "majruszsaccessories.bonuses.fishing_luck = Increases luck by %1$s when fishing.",
+      "majruszsaccessories.bonuses.extra_stone_loot = Gives %1$s chance for extra loot when mining.",
+      "majruszsaccessories.bonuses.spawn_twins = Gives %1$s chance of twins when breeding animals."
+    ]
+  },
+  "bonus": {
+    "strings": 11,
+    "chars": 710,
+    "mods": [
+      [
+        "tombstone",
+        11
+      ]
+    ],
+    "sample": [
+      "bonus.tombstone.pray_of_protection = Can protect villagers and golems from a future death",
+      "bonus.tombstone.pray_of_empathy = Can encourage a creature to become one of your familiars",
+      "bonus.tombstone.pray_of_harmonization = Strengthens and encourages a creature to become one of your familiars",
+      "bonus.tombstone.pray_of_dissonance = Strengthens and controls an undead to become one of your familiars"
+    ]
+  },
+  "whirlisprig": {
+    "strings": 13,
+    "chars": 707,
+    "mods": [
+      [
+        "ars_nouveau",
+        13
+      ]
+    ],
+    "sample": [
+      "whirlisprig.content = The Whirlisprig seems content, but could be better.",
+      "whirlisprig.diverse_enough = There is some diversity, but could be better.",
+      "whirlisprig.excited = The Whirlisprig would be excited to have this in their home!",
+      "whirlisprig.extremely_diverse = The home is extremely diverse, but Whirlisprig will never turn down a new addition to their home!"
+    ]
+  },
+  "untitledduckmod": {
+    "strings": 16,
+    "chars": 692,
+    "mods": [
+      [
+        "untitledduckmod",
+        16
+      ]
+    ],
+    "sample": [
+      "untitledduckmod.subtitle.duckling_hurt = Duckling chirps for its life",
+      "untitledduckmod.config.goose_min_group_size = Goose Minimum Spawn Group Size",
+      "untitledduckmod.config.goose_max_group_size = Goose Maximum Spawn Group Size",
+      "untitledduckmod.config.food_healing_value.tooltip = Food can heal the health value of duck & goose"
+    ]
+  },
+  "exception": {
+    "strings": 12,
+    "chars": 689,
+    "mods": [
+      [
+        "createbigcannons",
+        12
+      ]
+    ],
+    "sample": [
+      "exception.createbigcannons.cannon_drill.tooltip.dryBore = The cannon drill requires water to operate",
+      "exception.createbigcannons.cannon_drill.tooltip.encounteredProblem = The cannon drill has encountered a problem:",
+      "exception.createbigcannons.cannon_drill.tooltip.none = The cannon drill did not fail, this should not be displaying",
+      "exception.createbigcannons.cannon_drill.tooltip.tooWeak = The cannon drill must be operating at the same RPM or faster as the target lathe"
+    ]
+  },
+  "_quark": {
+    "strings": 9,
+    "chars": 680,
+    "mods": [
+      [
+        "quark",
+        9
+      ]
+    ],
+    "sample": [
+      "_quark.config.tl_note1 = Additional translation keys for config elements can be added here",
+      "_quark.config.tl_note2 = The format is quark.config.[(category).]+.(name).<name|desc>",
+      "_quark.config.tl_note3 = where (name) is lower case, with spaces replaced with underscores, and all non alphanumerical characters strip",
+      "_quark.config.tl_note4 = Any non localized entries will revert to the default english values in the config"
+    ]
+  },
+  "treechop": {
+    "strings": 14,
+    "chars": 648,
+    "mods": [
+      [
+        "treechop",
+        14
+      ]
+    ],
+    "sample": [
+      "treechop.gui.settings.tooltip.chop_in_creative_mode.on = Allow chopping trees in creative mode",
+      "treechop.gui.settings.tooltip.chop_in_creative_mode.off = Never chop trees in creative mode",
+      "treechop.gui.settings.tooltip.chopping.on = Chop trees instead of breaking them",
+      "treechop.gui.settings.tooltip.chopping_indicator.on = Show an on-screen indicator when you are about to chop a block"
+    ]
+  },
+  "constructionwand": {
+    "strings": 14,
+    "chars": 646,
+    "mods": [
+      [
+        "constructionwand",
+        14
+      ]
+    ],
+    "sample": [
+      "constructionwand.option.cores.constructionwand:default.desc = Extend your building on the side facing you",
+      "constructionwand.option.cores.constructionwand:core_angel.desc = Place behind blocks and in mid air",
+      "constructionwand.option.cores.constructionwand:core_destruction.desc = Destroys blocks on the side facing you",
+      "constructionwand.option.lock.horizontal.desc = Build a horizontal column in front of the original block"
+    ]
+  },
+  "modifier": {
+    "strings": 16,
+    "chars": 640,
+    "mods": [
+      [
+        "tconstruct",
+        7
+      ],
+      [
+        "tcompat",
+        7
+      ],
+      [
+        "tinkers_advanced",
+        2
+      ]
+    ],
+    "sample": [
+      "modifier.tconstruct.trick_quiver.selected = Trick Quiver: Selected %s from slot %s",
+      "modifier.tconstruct.blockade.requirements = Blockade requires blocking or parrying",
+      "modifier.tconstruct.long_fall.requirements = Long Fall requires Feather Falling II to apply",
+      "modifier.tconstruct.unbreakable.requirements = Unbreakable requires Netherite and Reinforced V to apply"
+    ]
+  },
+  "jer": {
+    "strings": 12,
+    "chars": 627,
+    "mods": [
+      [
+        "jeresources",
+        12
+      ]
+    ],
+    "sample": [
+      "jer.config.itemsPerColumn.description = Changes the amount of items per column in the JEI dungeon and mob views",
+      "jer.config.itemsPerRow.description = Changes the amount of items per row in the JEI dungeon view",
+      "jer.config.enchantsBlacklist.description = Blacklist enchants from the JEI Enchants View",
+      "jer.config.diyData.title = Use DIY data in the views"
+    ]
+  },
+  "disconnect": {
+    "strings": 9,
+    "chars": 620,
+    "mods": [
+      [
+        "minecraft",
+        6
+      ],
+      [
+        "balm",
+        3
+      ]
+    ],
+    "sample": [
+      "disconnect.exceeded_packet_rate = Kicked for exceeding packet rate limit",
+      "disconnect.kicked = Was kicked from the game",
+      "disconnect.loginFailedInfo.insufficientPrivileges = Multiplayer is disabled. Please check your Microsoft account settings.",
+      "disconnect.loginFailedInfo.invalidSession = Invalid session (Try restarting your game and the launcher)"
+    ]
+  },
+  "itemfilters": {
+    "strings": 7,
+    "chars": 606,
+    "mods": [
+      [
+        "itemfilters",
+        7
+      ]
+    ],
+    "sample": [
+      "itemfilters.help_text.variants = Tab, Scroll Wheel, Cursor Up/Down: adjust highlight\nEnter: select highlighted",
+      "itemfilters.help_text.filter = Filter (Right-Click to clear)",
+      "itemfilters.help_text.nbt = NBT String\n▶ e.g. { text:\"hello\", value: 1, active: true }",
+      "itemfilters.help_text.weak_nbt = Weak NBT String\n▶ e.g. { text:\"hello\", value: 1, active: true }\n▶ Only the NBT fields supplied will be checked"
+    ]
+  },
+  "genindustry_bees": {
+    "strings": 4,
+    "chars": 601,
+    "mods": [
+      [
+        "genindustry_bees",
+        4
+      ]
+    ],
+    "sample": [
+      "genindustry_bees.jei.info.recycle = Unwanted Gene Samples and Genetic Templates can be \"recycled\" by smelting them in a furnace to get a blank one",
+      "genindustry_bees.jei.info.add_gene_data = Put a Gene Sample with the Trait you want in the crafting grid with a Genetic Template to put that Trait on it",
+      "genindustry_bees.jei.info.genetic_imprinter.examples = The recipes for this block in JEI are just examples to show how it works. \nA Genetic Template CAN have any com",
+      "genindustry_bees.jei.info.genome_extractor.examples = The recipes for this block in JEI only show the default traits for each Bee Species. The Genes you get are ent"
+    ]
+  },
+  "majruszsdifficulty": {
+    "strings": 15,
+    "chars": 601,
+    "mods": [
+      [
+        "majruszsdifficulty",
+        15
+      ]
+    ],
+    "sample": [
+      "majruszsdifficulty.treasure_bag.item_tooltip = Right click to open the bag.",
+      "majruszsdifficulty.treasure_bag.new_items = You have found new items in %1$s!",
+      "majruszsdifficulty.undead_army.approaching = An Undead Army is approaching from the %1$s!",
+      "majruszsdifficulty.undead_army.approached = An Undead Army has arrived!"
+    ]
+  },
+  "demo": {
+    "strings": 11,
+    "chars": 573,
+    "mods": [
+      [
+        "minecraft",
+        11
+      ]
+    ],
+    "sample": [
+      "demo.day.1 = This demo will last five game days. Do your best!",
+      "demo.day.5 = This is your last day!",
+      "demo.day.6 = You have passed your fifth day. Use %s to save a screenshot of your creation.",
+      "demo.day.warning = Your time is almost up!"
+    ]
+  },
+  "ars_elemental": {
+    "strings": 8,
+    "chars": 555,
+    "mods": [
+      [
+        "ars_elemental",
+        8
+      ]
+    ],
+    "sample": [
+      "ars_elemental.perk_desc.thread_summon = Reduce Summon Sickness by 10%% for each tier and slightly increase damage dealt by summoned creatures.",
+      "ars_elemental.lens.arc = Convert the redirected projectile in an Arc Projectile.",
+      "ars_elemental.lens.homing = Convert the redirected projectile in an Homing Projectile. The targeting filters of the original projectile wo",
+      "ars_elemental.lens.rgb = Makes the redirected projectile cycle colors."
+    ]
+  },
+  "embeddium": {
+    "strings": 3,
+    "chars": 548,
+    "mods": [
+      [
+        "embeddium",
+        3
+      ]
+    ],
+    "sample": [
+      "embeddium.conflicting_mod = Embeddium detected the presence of mods that are known to cause rendering issues/crashes. It is recommended to",
+      "embeddium.options.fullscreen.resolution.tooltip = Controls the resolution of the game in fullscreen mode.",
+      "embeddium.options.use_quad_normals_for_lighting.tooltip = When enabled, Embeddium will apply shading to non-vanilla block faces based on the true direction they are fac"
+    ]
+  },
+  "zerocore:api": {
+    "strings": 10,
+    "chars": 532,
+    "mods": [
+      [
+        "zerocore",
+        10
+      ]
+    ],
+    "sample": [
+      "zerocore:api.multiblock.validation.block_not_connected = The block is not connected to a multiblock controller.",
+      "zerocore:api.multiblock.validation.machine_too_large = Machine is too large, it may be at most %1$d blocks in the %2$s dimension.",
+      "zerocore:api.multiblock.validation.machine_too_small = Machine is too small, it must be at least %1$d blocks in the %2$s dimension.",
+      "zerocore:api.multiblock.validation.invalid_part = Part is incompatible with this machine"
+    ]
+  },
+  "repurposed_structures": {
+    "strings": 3,
+    "chars": 510,
+    "mods": [
+      [
+        "repurposed_structures",
+        3
+      ]
+    ],
+    "sample": [
+      "repurposed_structures.midnightconfig.blacklistedRSLoottablesFromImportingModdedItems = RS Loottables That Disables Importing Modded Items",
+      "repurposed_structures.midnightconfig.importModdedItems.tooltip = Adds modded loot from vanilla structure's loot tables and\ninjects them into Repurposed Structure's loot tables",
+      "repurposed_structures.midnightconfig.blacklistedRSLoottablesFromImportingModdedItems.tooltip = Add the identifiers for Repurposed Structures's loot table you\nwant to turn off the automatic modded item impo"
+    ]
+  },
+  "key": {
+    "strings": 15,
+    "chars": 503,
+    "mods": [
+      [
+        "integratedterminals",
+        5
+      ],
+      [
+        "occultism",
+        2
+      ],
+      [
+        "pneumaticcraft",
+        2
+      ],
+      [
+        "shetiphiancore",
+        2
+      ],
+      [
+        "crust",
+        1
+      ],
+      [
+        "entityjs",
+        1
+      ]
+    ],
+    "sample": [
+      "key.integratedterminals.terminal.tab.next = Go to next terminal tab",
+      "key.integratedterminals.terminal.tab.previous = Go to previous terminal tab",
+      "key.integratedterminals.terminal.craftinggrid.clearplayer = Clear Crafting Grid into Inventory",
+      "key.integratedterminals.terminal.craftinggrid.clearstorage = Clear Crafting Grid into Storage"
+    ]
+  },
+  "valuetype": {
+    "strings": 10,
+    "chars": 495,
+    "mods": [
+      [
+        "integrateddynamics",
+        9
+      ],
+      [
+        "integrateddynamicscompat",
+        1
+      ]
+    ],
+    "sample": [
+      "valuetype.integrateddynamics.error.invalid_input = The input \"%s\" could not be parsed for this value type.",
+      "valuetype.integrateddynamics.error.invalid_input_item = This value type requires an input item.",
+      "valuetype.integrateddynamics.error.invalid_list_value_type = The list expects value type %s while %s was given.",
+      "valuetype.integrateddynamics.error.invalid_operator_operator = An operator value type was expected at position %s, while %s was given"
+    ]
+  },
+  "buildinggadgets2": {
+    "strings": 10,
+    "chars": 487,
+    "mods": [
+      [
+        "buildinggadgets2",
+        10
+      ]
+    ],
+    "sample": [
+      "buildinggadgets2.messages.areatoolarge = Area too large! Max size is: %d. Size was: %d",
+      "buildinggadgets2.messages.cutinprogress = Cut in progress - Please Wait!",
+      "buildinggadgets2.messages.namealreadyexists = This name is already in use, either delete it with commands or give a new name.",
+      "buildinggadgets2.messages.namerequired = Name Required for Redprints. Please try again."
+    ]
+  },
+  "global": {
+    "strings": 5,
+    "chars": 476,
+    "mods": [
+      [
+        "littlelogistics",
+        5
+      ]
+    ],
+    "sample": [
+      "global.littlelogistics.locomotive.register_success = Maximum number of registered vehicles reached: %s",
+      "global.littlelogistics.locomotive.register_fail = Successfully registered the vehicle, vehicles registered: %s/%s",
+      "global.littlelogistics.no_connected_inventory_barge = This barge requires a connected inventory behind it but none was provided. Link additional barges that provide",
+      "global.littlelogistics.no_connected_inventory_car = This train car requires a connected inventory behind it but none was provided. Link additional train car that "
+    ]
+  },
+  "irons_artifice": {
+    "strings": 11,
+    "chars": 474,
+    "mods": [
+      [
+        "irons_artifice",
+        11
+      ]
+    ],
+    "sample": [
+      "irons_artifice.modifier.chain_lightning = +%s Lightning Chains on Hit (%s%% Damage Each)",
+      "irons_artifice.component_type.soul_chance_on_hit = +%s%% Chance to Release a Soulfire Coin on Hit",
+      "irons_artifice.modifier.soulfire_coin = Soulfire Coins Empower and ricochet bullets when shot",
+      "irons_artifice.modifier.soulfire_coin_empower = Empowered grants +%s%% Damage as Soul Damage, Ignoring Armor"
+    ]
+  },
+  "pack": {
+    "strings": 9,
+    "chars": 472,
+    "mods": [
+      [
+        "minecraft",
+        7
+      ],
+      [
+        "rats",
+        1
+      ],
+      [
+        "iris",
+        1
+      ]
+    ],
+    "sample": [
+      "pack.dropConfirm = Do you want to add the following packs to Minecraft?",
+      "pack.dropInfo = Drag and drop files into this window to add packs",
+      "pack.incompatible.confirm.new = This pack was made for a newer version of Minecraft and may not work correctly.",
+      "pack.incompatible.confirm.old = This pack was made for an older version of Minecraft and may no longer work correctly."
+    ]
+  },
+  "tooltop": {
+    "strings": 11,
+    "chars": 457,
+    "mods": [
+      [
+        "mininggadgets",
+        11
+      ]
+    ],
+    "sample": [
+      "tooltop.mininggadgets.efficiency = Applies efficiency to the Mining Gadget",
+      "tooltop.mininggadgets.empty = Used to craft other upgrades",
+      "tooltop.mininggadgets.fortune = Applies fortune to the Mining Gadget",
+      "tooltop.mininggadgets.freezing = Freezes water and stops lava in it's place!"
+    ]
+  },
+  "compactmachines": {
+    "strings": 1,
+    "chars": 451,
+    "mods": [
+      [
+        "compactmachines",
+        1
+      ]
+    ],
+    "sample": [
+      "compactmachines.psd.pages.machines = Compact Machines are the core mechanic of this mod. They allow you to build large rooms in a single block spac"
+    ]
+  },
+  "fission": {
+    "strings": 7,
+    "chars": 442,
+    "mods": [
+      [
+        "mekanismgenerators",
+        7
+      ]
+    ],
+    "sample": [
+      "fission.mekanismgenerators.force_disabled = Reactor must reach safe damage and temperature levels before it can be reactivated.",
+      "fission.mekanismgenerators.invalid_bad_control_rod = Couldn't form, improper placement for Control Rod Assembly at %1$s.",
+      "fission.mekanismgenerators.invalid_bad_fuel_assembly = Couldn't form, missing fuel assembly for control rod at %1$s.",
+      "fission.mekanismgenerators.invalid_extra_control_rod = Couldn't form, found extra Control Rod Assembly at %1$s."
+    ]
+  },
+  "kiwi": {
+    "strings": 8,
+    "chars": 435,
+    "mods": [
+      [
+        "kiwi",
+        8
+      ]
+    ],
+    "sample": [
+      "kiwi.config.cosmeticScreenKeybind.desc = Opens the Kiwi Cosmetic Screen by holding K, if you have available cosmetics",
+      "kiwi.config.debug.NBTTooltip.desc = Shows item NBT in advanced tooltips (F3+H) while holding shift",
+      "kiwi.config.debug.tagsPerPage.desc = The number of tags to show per page in advanced tooltips",
+      "kiwi.config.debug.tagsTooltip.desc = Shows item tags in advanced tooltips (F3+H)"
+    ]
+  },
+  "colorwheel": {
+    "strings": 6,
+    "chars": 425,
+    "mods": [
+      [
+        "colorwheel",
+        6
+      ]
+    ],
+    "sample": [
+      "colorwheel.alert.incompatible_pack = The shader pack %1$s is not compatible",
+      "colorwheel.alert.incompatible_pack.patch_available = You should select %1$s in the Shader Packs menu instead",
+      "colorwheel.alert.incompatible_pack.ask_fallback_mode = You may request Colorwheel support to the shader pack developer. You may also enable the %1$s for fully automa",
+      "colorwheel.alert.incompatible_pack.disable = Disable incompatible shader pack alert"
+    ]
+  },
+  "constants": {
+    "strings": 3,
+    "chars": 394,
+    "mods": [
+      [
+        "mekanism",
+        2
+      ],
+      [
+        "mekanismgenerators",
+        1
+      ]
+    ],
+    "sample": [
+      "constants.mekanism.alpha_warning = Warning: Mekanism is currently in alpha, and is not recommended for widespread use in modpacks. There are like",
+      "constants.mekanism.recipe_warning = Broken tags in Mekanism recipes detected, please check server logs for details. You will be missing some recip",
+      "constants.mekanismgenerators.pack_description = Resources used for Mekanism: Generators"
+    ]
+  },
+  "lanServer": {
+    "strings": 5,
+    "chars": 390,
+    "mods": [
+      [
+        "minecraft",
+        5
+      ]
+    ],
+    "sample": [
+      "lanServer.port.invalid = Not a valid port.\nLeave the edit box empty or enter a number between 1024 and 65535.",
+      "lanServer.port.invalid.new = Not a valid port.\nLeave the edit box empty or enter a number between %s and %s.",
+      "lanServer.port.unavailable = Port not available.\nLeave the edit box empty or enter a different number between 1024 and 65535.",
+      "lanServer.port.unavailable.new = Port not available.\nLeave the edit box empty or enter a different number between %s and %s."
+    ]
+  },
+  "narration": {
+    "strings": 10,
+    "chars": 384,
+    "mods": [
+      [
+        "minecraft",
+        8
+      ],
+      [
+        "jade",
+        1
+      ],
+      [
+        "xaerominimap",
+        1
+      ]
+    ],
+    "sample": [
+      "narration.component_list.usage = Press Tab to navigate to next element",
+      "narration.cycle_button.usage.focused = Press Enter to switch to %s",
+      "narration.cycle_button.usage.hovered = Left click to switch to %s",
+      "narration.recipe.usage.more = Right click to show more recipes"
+    ]
+  },
+  "outOfMemory": {
+    "strings": 1,
+    "chars": 378,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "outOfMemory.message = Minecraft has run out of memory.\n\nThis could be caused by a bug in the game or by the Java Virtual Machine not"
+    ]
+  },
+  "vampiresdelight": {
+    "strings": 4,
+    "chars": 367,
+    "mods": [
+      [
+        "vampiresdelight",
+        4
+      ]
+    ],
+    "sample": [
+      "vampiresdelight.text.planted_on = Must be planted on Cursed Farmland",
+      "vampiresdelight.jei.info.human_eye = Disgusting looking ingredient for vampire food.\\n\\nObtained by cutting up villagers, pillagers, hunters, and s",
+      "vampiresdelight.jei.info.black_mushroom = Black mushrooms can be rarely found in vampire forests.\\n\\nBone Meal can be used to grow a huge variant.",
+      "vampiresdelight.jei.info.wild_garlic = Garlic can be commonly found as a wild plant in temperate lands, such as plains and forests."
+    ]
+  },
+  "set": {
+    "strings": 14,
+    "chars": 357,
+    "mods": [
+      [
+        "aquamirae",
+        14
+      ]
+    ],
+    "sample": [
+      "set.aquamirae.dead_sea_boots = Boots of the Dead Sea",
+      "set.aquamirae.dead_sea_chestplate = Chestplate of the Dead Sea",
+      "set.aquamirae.dead_sea_doublet = Doublet of the Dead Sea",
+      "set.aquamirae.dead_sea_hat = Hat of the Dead Sea"
+    ]
+  },
+  "modmenu": {
+    "strings": 5,
+    "chars": 347,
+    "mods": [
+      [
+        "midnightlib",
+        2
+      ],
+      [
+        "jade",
+        1
+      ],
+      [
+        "dynamic_fps",
+        1
+      ],
+      [
+        "justenoughbreeding",
+        1
+      ]
+    ],
+    "sample": [
+      "modmenu.descriptionTranslation.jade = Shows information about what you are looking at.",
+      "modmenu.descriptionTranslation.dynamic_fps = Reduce resource usage while Minecraft is in the background or idle.",
+      "modmenu.descriptionTranslation.justenoughbreeding = JEI/REI/EMI plugin that displays breeding information",
+      "modmenu.descriptionTranslation.midnightlib = Common Library for Team MidnightDust's mods.\nProvides a config api, automatic integration with other mods, com"
+    ]
+  },
+  "yacl": {
+    "strings": 7,
+    "chars": 343,
+    "mods": [
+      [
+        "yet_another_config_lib_v3",
+        7
+      ]
+    ],
+    "sample": [
+      "yacl.gui.save.tooltip = Makes the changes made permanent.",
+      "yacl.gui.cancel.tooltip = Forgets pending changes and closes the GUI.",
+      "yacl.gui.reset.tooltip = Resets all options to default. (This is reversible!)",
+      "yacl.gui.undo.tooltip = Reverts all options back to what they were before editing."
+    ]
+  },
+  "multiplayerWarning": {
+    "strings": 3,
+    "chars": 339,
+    "mods": [
+      [
+        "minecraft",
+        3
+      ]
+    ],
+    "sample": [
+      "multiplayerWarning.check = Do not show this screen again",
+      "multiplayerWarning.header = Caution: Third-Party Online Play",
+      "multiplayerWarning.message = Caution: Online play is offered by third-party servers that are not owned, operated, or supervised by Mojang S"
+    ]
+  },
+  "libx": {
+    "strings": 8,
+    "chars": 335,
+    "mods": [
+      [
+        "libx",
+        8
+      ]
+    ],
+    "sample": [
+      "libx.misc.copy = Click to copy to clipboard.",
+      "libx.command.entitydata.modified_player = Modified data of %s entities. (Warning: You modified player nbt)",
+      "libx.command.entitydata.player_modify_no_permission = Only Operators with permission level 4 can modify player NBT.",
+      "libx.command.reload.common = Reloading all LibX common configs."
+    ]
+  },
+  "error": {
+    "strings": 6,
+    "chars": 329,
+    "mods": [
+      [
+        "gateways",
+        4
+      ],
+      [
+        "integrateddynamicscompat",
+        1
+      ],
+      [
+        "shetiphiancore",
+        1
+      ]
+    ],
+    "sample": [
+      "error.gateways.no_space = There's not enough space to open this Gateway",
+      "error.gateways.wave_failed = The Gateway imploded because there was not enough space to spawn the next wave",
+      "error.gateways.too_far = The Gateway imploded because a wave entity ran too far away",
+      "error.gateways.entity_discarded = The Gateway imploded because an entity was removed without being killed"
+    ]
+  },
+  "xercapaint": {
+    "strings": 4,
+    "chars": 325,
+    "mods": [
+      [
+        "xercapaint",
+        4
+      ]
+    ],
+    "sample": [
+      "xercapaint.import.fail.1 = You must have an empty canvas on your main-hand to import a painting in survival mode",
+      "xercapaint.import.fail.2 = Your canvas must be the correct size to import this painting in survival mode (%1$s)",
+      "xercapaint.import.fail.3 = You must have a palette with all basic colors on your off-hand to import a painting in survival mode",
+      "xercapaint.import.fail.4 = Could not parse command or read the painting file (%1$s)"
+    ]
+  },
+  "structure_block": {
+    "strings": 9,
+    "chars": 323,
+    "mods": [
+      [
+        "minecraft",
+        9
+      ]
+    ],
+    "sample": [
+      "structure_block.detect_size = Detect Structure Size and Position:",
+      "structure_block.load_not_found = Structure '%s' is not available",
+      "structure_block.mode_info.corner = Corner Mode - Placement and Size Marker",
+      "structure_block.mode_info.data = Data Mode - Game Logic Marker"
+    ]
+  },
+  "blueprint": {
+    "strings": 5,
+    "chars": 323,
+    "mods": [
+      [
+        "blueprint",
+        5
+      ]
+    ],
+    "sample": [
+      "blueprint.config.slabfish_hat.enabled.tooltip = Toggles the Slabfish hat. Available to Tier 2+ patrons.",
+      "blueprint.config.slabfish_hat.sweater.tooltip = Toggles the Slabfish hat's sweater. Available to Tier 2+ patrons.",
+      "blueprint.config.slabfish_hat.backpack.tooltip = Toggles the Slabfish hat's backpack. Available to Tier 3+ patrons.",
+      "blueprint.config.slabfish_hat.type.tooltip = Toggles the Slabfish hat's type. Available to Tier 4+ patrons."
+    ]
+  },
+  "title": {
+    "strings": 4,
+    "chars": 307,
+    "mods": [
+      [
+        "minecraft",
+        4
+      ]
+    ],
+    "sample": [
+      "title.32bit.deprecation.realms = Minecraft will soon require a 64-bit system, which will prevent you from playing or using Realms on this devic",
+      "title.32bit.deprecation.realms.check = Do not show this screen again",
+      "title.multiplayer.disabled.banned.permanent = Your account is permanently suspended from online play",
+      "title.multiplayer.disabled.banned.temporary = Your account is temporarily suspended from online play"
+    ]
+  },
+  "optimizeWorld": {
+    "strings": 1,
+    "chars": 301,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "optimizeWorld.confirm.description = This will attempt to optimize your world by making sure all data is stored in the most recent game format. Thi"
+    ]
+  },
+  "gateways": {
+    "strings": 8,
+    "chars": 295,
+    "mods": [
+      [
+        "gateways",
+        8
+      ]
+    ],
+    "sample": [
+      "gateways.basic/blaze = Blaze Gateway [Expert Mode Only]",
+      "gateways.basic/slime = Slime Gateway [Expert Mode Only]",
+      "gateways.basic/enderman = Enderman Gateway [Expert Mode Only]",
+      "gateways.emerald_grove = Gateway of the Emerald Grove"
+    ]
+  },
+  "datapackFailure": {
+    "strings": 3,
+    "chars": 287,
+    "mods": [
+      [
+        "minecraft",
+        3
+      ]
+    ],
+    "sample": [
+      "datapackFailure.safeMode.failed.description = This world contains invalid or corrupted save data.",
+      "datapackFailure.safeMode.failed.title = Failed to load world in Safe Mode.",
+      "datapackFailure.title = Errors in currently selected data packs prevented the world from loading.\nYou can either try to load it with o"
+    ]
+  },
+  "step": {
+    "strings": 6,
+    "chars": 282,
+    "mods": [
+      [
+        "bhmenu",
+        6
+      ]
+    ],
+    "sample": [
+      "step.base.create_your_server = Let's create your Minecraft Server.",
+      "step.player_count.question = How many players do you expect to be on the server at once?",
+      "step.recommended_jar.detected = We detected you are running:",
+      "step.recommended_jar.choice = Press 'Select' to use this pack, or press 'Change' to select a different pack."
+    ]
+  },
+  "forge": {
+    "strings": 6,
+    "chars": 281,
+    "mods": [
+      [
+        "attributeslib",
+        6
+      ]
+    ],
+    "sample": [
+      "forge.entity_reach.desc = How far you can interact with entities, in blocks.",
+      "forge.entity_gravity.desc = Acceleration towrds the ground, in blocks/s²",
+      "forge.name_tag_distance.desc = How far away another player must be to see your name.",
+      "forge.block_reach.desc = How far you can interact with blocks, in blocks."
+    ]
+  },
+  "advMode": {
+    "strings": 8,
+    "chars": 279,
+    "mods": [
+      [
+        "minecraft",
+        8
+      ]
+    ],
+    "sample": [
+      "advMode.allEntities = Use \"@e\" to target all entities",
+      "advMode.allPlayers = Use \"@a\" to target all players",
+      "advMode.nearestPlayer = Use \"@p\" to target nearest player",
+      "advMode.notAllowed = Must be an opped player in creative mode"
+    ]
+  },
+  "essence": {
+    "strings": 7,
+    "chars": 277,
+    "mods": [
+      [
+        "the_bumblezone",
+        7
+      ]
+    ],
+    "sample": [
+      "essence.the_bumblezone.missing_essence_effect = You need to consume Essence of the Bees first...",
+      "essence.the_bumblezone.red_essence_event = §cEssence of Raging§f - §cFail§f in %s",
+      "essence.the_bumblezone.purple_essence_event = §dEssence of Knowing§f - §6Win§f in %s",
+      "essence.the_bumblezone.blue_essence_event = §bEssence of Calming§f - §cFail§f in %s"
+    ]
+  },
+  "boiler": {
+    "strings": 5,
+    "chars": 276,
+    "mods": [
+      [
+        "mekanism",
+        5
+      ]
+    ],
+    "sample": [
+      "boiler.mekanism.invalid_air_pockets = Couldn't form, found disconnected interior air pockets.",
+      "boiler.mekanism.invalid_extra_disperser = Couldn't form, found invalid Pressure Dispersers.",
+      "boiler.mekanism.invalid_missing_disperser = Couldn't form, expected but didn't find Pressure Disperser at %1$s.",
+      "boiler.mekanism.invalid_no_disperser = Couldn't form, no Pressure Disperser layer found."
+    ]
+  },
+  "fastquit": {
+    "strings": 4,
+    "chars": 266,
+    "mods": [
+      [
+        "fastquit",
+        4
+      ]
+    ],
+    "sample": [
+      "fastquit.screen.waiting = Waiting for \"%s\" to finish saving...",
+      "fastquit.config.compat.allowMultipleServers.disabledForCompat = §cThis option is disabled to avoid issues with the following mods:\n%s",
+      "fastquit.modmenu.summaryTranslation.fastquit = Return to the Title Screen while the world is still saving!",
+      "fastquit.modmenu.descriptionTranslation.fastquit = This mod lets you return to the Title Screen early while your world is still saving in the background."
+    ]
+  },
+  "statedMaterial": {
+    "strings": 4,
+    "chars": 261,
+    "mods": [
+      [
+        "moremekanismprocessing",
+        4
+      ]
+    ],
+    "sample": [
+      "statedMaterial.moremekanismprocessing._comment3 = %s is material type (e.g. Cobalt, Silver)",
+      "statedMaterial.moremekanismprocessing._comment6 = Items can override this rule thought by declare that item's translation",
+      "statedMaterial.moremekanismprocessing._comment7 =     e.g.) 'item.moremekanismprocessing.cobalt_ingot' : 'Blue Metal'",
+      "statedMaterial.moremekanismprocessing._comment9 =     e.g.) 'slurry.moremekanismprocessing.clean_cobalt' : 'Clean Blue Metal Slurry'"
+    ]
+  },
+  "placement": {
+    "strings": 7,
+    "chars": 260,
+    "mods": [
+      [
+        "create_hypertube",
+        7
+      ]
+    ],
+    "sample": [
+      "placement.create_hypertube.conn_cleared_invalid_block = Connection cleared, the block is invalid!",
+      "placement.create_hypertube.angle_too_high = The angle between points is too high",
+      "placement.create_hypertube.distance_too_high = The distance between points is too high",
+      "placement.create_hypertube.no_valid_points = Both positions must be set"
+    ]
+  },
+  "createrailwaysnavigator": {
+    "strings": 5,
+    "chars": 256,
+    "mods": [
+      [
+        "createrailwaysnavigator",
+        5
+      ]
+    ],
+    "sample": [
+      "createrailwaysnavigator.schedule.instruction.travel_section.include_previous_station =  - Include start of next section: ",
+      "createrailwaysnavigator.schedule.instruction.prioritized_destination_instruction.settings.drag_and_drop = Drag this entry to change the order",
+      "createrailwaysnavigator.schedule.instruction.prioritized_destination_instruction.settings.priorities = Elements higher up have a higher priority and are selected first.",
+      "createrailwaysnavigator.schedule.instruction.prioritized_destination_instruction.settings.avoid_signals_description = Select the station with the fewest signals turned red by Redstone."
+    ]
+  },
+  "jeiwg": {
+    "strings": 1,
+    "chars": 247,
+    "mods": [
+      [
+        "jeiworldgen",
+        1
+      ]
+    ],
+    "sample": [
+      "jeiwg.no_data = JEI WorldGen was unable to load world gen data. If you are playing on a server, this is likely because the ser"
+    ]
+  },
+  "createWorld": {
+    "strings": 6,
+    "chars": 245,
+    "mods": [
+      [
+        "minecraft",
+        6
+      ]
+    ],
+    "sample": [
+      "createWorld.customize.custom.confirm1 = This will overwrite your current",
+      "createWorld.customize.custom.confirm2 = settings and cannot be undone.",
+      "createWorld.customize.custom.page2 = Advanced Settings (Expert Users Only!)",
+      "createWorld.customize.custom.page3 = Extra Advanced Settings (Expert Users Only!)"
+    ]
+  },
+  "container": {
+    "strings": 6,
+    "chars": 241,
+    "mods": [
+      [
+        "vampirism",
+        3
+      ],
+      [
+        "minecraft",
+        1
+      ],
+      [
+        "rats",
+        1
+      ],
+      [
+        "ntgl",
+        1
+      ]
+    ],
+    "sample": [
+      "container.spectatorCantOpen = Unable to open. Loot not generated yet.",
+      "container.rats.rat_crafting_table.requires_rat = Requires a rat with a crafting upgrade above the table to function",
+      "container.vampirism.hunter_table.structure_level_wrong = Table structure incomplete for your level",
+      "container.vampirism.hunter_table.level_wrong = You cannot use the table at this level"
+    ]
+  },
+  "faewulf_lib": {
+    "strings": 5,
+    "chars": 241,
+    "mods": [
+      [
+        "faewulf_lib",
+        5
+      ]
+    ],
+    "sample": [
+      "faewulf_lib.config.default.tooltip = Reset this field to it's default value.",
+      "faewulf_lib.config.undo.tooltip = Revert all options to their pre-edit state.",
+      "faewulf_lib.config.cancel.tooltip = Exit Config Screen without saving any changes.",
+      "faewulf_lib.config.reset.tooltip = Reset all options to their default, can be undo."
+    ]
+  },
+  "packmode": {
+    "strings": 5,
+    "chars": 237,
+    "mods": [
+      [
+        "packmode",
+        5
+      ]
+    ],
+    "sample": [
+      "packmode.midnightconfig.currentPackMode = Only change this if you know what you are doing.",
+      "packmode.midnightconfig.possiblePackModes = Click on the number and insert or remove text to add / remove packmodes.",
+      "packmode.command.invalid = Not a valid Pack Mode Selection",
+      "packmode.command.changed = New Pack Mode is now %s, Server will now be Reloaded"
+    ]
+  },
+  "mininggadgets": {
+    "strings": 2,
+    "chars": 235,
+    "mods": [
+      [
+        "mininggadgets",
+        2
+      ]
+    ],
+    "sample": [
+      "mininggadgets.text.empty_table_helper = Shift click to insert from your slots\nor drop upgrade onto this screen.\n\nClick upgrade to remove.",
+      "mininggadgets.tooltip.screen.delay_explain = Controls how often a freeze particle is spawned\nby default it is one particle every tick, to reduce\nthe amount"
+    ]
+  },
+  "ftblibrary": {
+    "strings": 5,
+    "chars": 231,
+    "mods": [
+      [
+        "ftblibrary",
+        5
+      ]
+    ],
+    "sample": [
+      "ftblibrary.select_item.nbt = Edit NBT\n§7Left-click: quick string editor\n§7Right-click: interactive NBT editor",
+      "ftblibrary.select_image.scanning = Scanning for images: this could take a few seconds...",
+      "ftblibrary.client_settings.tooltips.item_modname = Show Mod Name in Item Select GUI",
+      "ftblibrary.client_settings.tooltips.fluid_modname = Show Mod Name in Fluid Select GUI"
+    ]
+  },
+  "create_simple_generator": {
+    "strings": 7,
+    "chars": 222,
+    "mods": [
+      [
+        "create_simple_generator",
+        7
+      ]
+    ],
+    "sample": [
+      "create_simple_generator.configuration.generator_generates_energy_multiplier.tooltip = §eNeed to re-enter the world",
+      "create_simple_generator.configuration.generator_consumption_stress_multiplier.tooltip = §eNeed to re-enter the world",
+      "create_simple_generator.configuration.can_charge_item_in_block = Can charge items in the block inventory",
+      "create_simple_generator.configuration.can_charge_item_in_block.tooltip = §eNeed to re-enter the world"
+    ]
+  },
+  "immersive_aircraft": {
+    "strings": 7,
+    "chars": 218,
+    "mods": [
+      [
+        "immersive_aircraft",
+        6
+      ],
+      [
+        "immersive_machinery",
+        1
+      ]
+    ],
+    "sample": [
+      "immersive_aircraft.gyrodyne_target_reached = Minimum rotor speed reached, ready for takeoff!",
+      "immersive_aircraft.invalid_dimension = This aircraft does not work in this dimension.",
+      "immersive_aircraft.tried_dismount = Press again to jump out!",
+      "immersive_aircraft.fuel.out = You ran out of fuel!"
+    ]
+  },
+  "category": {
+    "strings": 4,
+    "chars": 208,
+    "mods": [
+      [
+        "vampirism",
+        4
+      ]
+    ],
+    "sample": [
+      "category.vampirism.balance.tooltip = Change almost any balance relevant property",
+      "category.vampirism.balance_mob_prop.tooltip = Change properties of the mobs added by Vampirism",
+      "category.vampirism.balance_village.tooltip = Change the way hunters in villages act and adjust other village related stuff",
+      "category.vampirism.disable.tooltip = Disable parts of the mod (Not recommend)"
+    ]
+  },
+  "monobank": {
+    "strings": 5,
+    "chars": 207,
+    "mods": [
+      [
+        "monobank",
+        5
+      ]
+    ],
+    "sample": [
+      "monobank.gui.monobank.tooltip.break_in_attempted = Someone unsuccessfully attempted to open this Monobank",
+      "monobank.gui.monobank.tooltip.break_in_succeeded = Monobank was opened by someone",
+      "monobank.message.replacement_lock.cannot_replace_not_owner = Cannot replace lock in this Monobank.",
+      "monobank.message.replacement_lock.cannot_replace_when_locked = Cannot replace lock: Monobank must be unlocked first."
+    ]
+  },
+  "compressedcreativity": {
+    "strings": 6,
+    "chars": 204,
+    "mods": [
+      [
+        "compressedcreativity",
+        6
+      ]
+    ],
+    "sample": [
+      "compressedcreativity.recipe.blasting.industrial_air_blower = Industrial Air Blower behind Lava",
+      "compressedcreativity.recipe.haunting.air_blower = Air Blower behind Soul Fire",
+      "compressedcreativity.recipe.haunting.industrial_air_blower = Industrial Air Blower behind Soul Fire",
+      "compressedcreativity.recipe.smoking.industrial_air_blower = Industrial Air Blower behind Fire"
+    ]
+  },
+  "armorEffect": {
+    "strings": 5,
+    "chars": 199,
+    "mods": [
+      [
+        "immersive_armors",
+        5
+      ]
+    ],
+    "sample": [
+      "armorEffect.berserk = Up to %d%% Damage when injured",
+      "armorEffect.steamTech.head = A primitive radar shows you the position of close entities",
+      "armorEffect.steamTech.chest = Never loose track of time again!",
+      "armorEffect.steamTech.legs = Discharges the steam tank for a double jump"
+    ]
+  },
+  "tooltip": {
+    "strings": 5,
+    "chars": 196,
+    "mods": [
+      [
+        "titanium",
+        2
+      ],
+      [
+        "ad_astra",
+        1
+      ],
+      [
+        "ars_additions",
+        1
+      ],
+      [
+        "kubejs",
+        1
+      ]
+    ],
+    "sample": [
+      "tooltip.ad_astra.clear_fluid_tank = Shift-right-click to clear",
+      "tooltip.ars_additions.warp_index.keybind = Press the %s key to open",
+      "tooltip.titanium.tank.action_fill = <Left-Click to fill from item>",
+      "tooltip.titanium.tank.action_drain = <Right-Click to drain from item>"
+    ]
+  },
+  "catloaf": {
+    "strings": 3,
+    "chars": 194,
+    "mods": [
+      [
+        "catloaf",
+        3
+      ]
+    ],
+    "sample": [
+      "catloaf.config.loafChance.description = Defines the chance of the cat becoming a loaf instead of sitting.",
+      "catloaf.config.overrideChanceWithBread.description = If holding bread, the chance of the cat becoming a loaf is 100%",
+      "catloaf.config.hideTailWhenLoafing.description = The cat's tail is hidden when loafing, making it a more real loaf."
+    ]
+  },
+  "name": {
+    "strings": 5,
+    "chars": 191,
+    "mods": [
+      [
+        "kubejs",
+        5
+      ]
+    ],
+    "sample": [
+      "name.mce2.bosses.1 = Nothing can stop me now..",
+      "name.mce2.mailbox.2 = Expired Coupon for Build-A-Barry Workshop",
+      "name.mce2.food_slot.1 = §eAdam's World Famous Blazing Chilli Extravaganza",
+      "name.mce2.hand_me_down.1 = §8Slightly Scorched Hand-Me-Down"
+    ]
+  },
+  "mm_lib": {
+    "strings": 2,
+    "chars": 189,
+    "mods": [
+      [
+        "mmlib",
+        2
+      ]
+    ],
+    "sample": [
+      "mm_lib.info.welcome = %s, welcome to Mysterious Mountain Lib, a library for Syameimaru Zheng's most of mods.",
+      "mm_lib.info.welcome_foolish = %s, welcome to Zaia Enterprise Lib, a library for Zaia Enterprise's most of produce. Persented by Zaia."
+    ]
+  },
+  "proxy": {
+    "strings": 3,
+    "chars": 188,
+    "mods": [
+      [
+        "integrateddynamics",
+        3
+      ]
+    ],
+    "sample": [
+      "proxy.integrateddynamics.error.proxy_not_in_network = Proxy with id %s could not be found within the current network.",
+      "proxy.integrateddynamics.error.proxy_invalid = Proxy with id %s is not exposing a variable.",
+      "proxy.integrateddynamics.error.proxy_invalid_type = Proxy with id %s is expected to expose a variable with type %s while %s is found."
+    ]
+  },
+  "delay": {
+    "strings": 3,
+    "chars": 188,
+    "mods": [
+      [
+        "integrateddynamics",
+        3
+      ]
+    ],
+    "sample": [
+      "delay.integrateddynamics.error.delay_not_in_network = Delay with id %s could not be found within the current network.",
+      "delay.integrateddynamics.error.delay_invalid = Delay with id %s is not exposing a variable.",
+      "delay.integrateddynamics.error.delay_invalid_type = Delay with id %s is expected to expose a variable with type %s while %s is found."
+    ]
+  },
+  "telemetry_info": {
+    "strings": 1,
+    "chars": 187,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "telemetry_info.screen.description = Collecting this data helps us improve Minecraft by guiding us in directions that are relevant to our players.\n"
+    ]
+  },
+  "effect": {
+    "strings": 3,
+    "chars": 182,
+    "mods": [
+      [
+        "mowziesmobs",
+        3
+      ]
+    ],
+    "sample": [
+      "effect.mowziesmobs.frozen.description = §kPrevents all actions for a short duration. Fire damage will remove the effect early.§r",
+      "effect.mowziesmobs.poison_resist.description = §kPrevents the Poison status effect.§r",
+      "effect.mowziesmobs.sunblock.description = §kA small boost to regeneration and damage resistance.§r"
+    ]
+  },
+  "symlink_warning": {
+    "strings": 2,
+    "chars": 174,
+    "mods": [
+      [
+        "minecraft",
+        2
+      ]
+    ],
+    "sample": [
+      "symlink_warning.title = World folder contains symbolic links",
+      "symlink_warning.message = Loading worlds from folders with symbolic links can be unsafe if you don't know exactly what you are doing. Pl"
+    ]
+  },
+  "msg": {
+    "strings": 5,
+    "chars": 173,
+    "mods": [
+      [
+        "biomancy",
+        4
+      ],
+      [
+        "kiwi",
+        1
+      ]
+    ],
+    "sample": [
+      "msg.kiwi.no_dependencies = {1}: Module §e{2}§r requires the following modules to be enabled: §e{3}",
+      "msg.biomancy.mob_too_old = The Mob is too old",
+      "msg.biomancy.failed_to_store_mob = Failed to store the mob",
+      "msg.biomancy.failed_to_spawn_mob = Failed to spawn the stored mob"
+    ]
+  },
+  "holiday": {
+    "strings": 5,
+    "chars": 173,
+    "mods": [
+      [
+        "mekanism",
+        5
+      ]
+    ],
+    "sample": [
+      "holiday.mekanism.christmas.2 = May you have plenty of Christmas cheer",
+      "holiday.mekanism.christmas.3 = and have a relaxing holiday with your",
+      "holiday.mekanism.may_4.1 = May the 4th be with you, %1$s!",
+      "holiday.mekanism.new_year.2 = Best wishes to you as we enter this"
+    ]
+  },
+  "simplebackups": {
+    "strings": 3,
+    "chars": 172,
+    "mods": [
+      [
+        "simplebackups",
+        3
+      ]
+    ],
+    "sample": [
+      "simplebackups.commands.only_modified = Not only modified files are being backed up, please check your configuration file",
+      "simplebackups.commands.is_merging = A merge operation is already in progress",
+      "simplebackups.not_enough_space = Not enough space on disk to create backup. Aborted!"
+    ]
+  },
+  "variable": {
+    "strings": 3,
+    "chars": 161,
+    "mods": [
+      [
+        "integrateddynamics",
+        3
+      ]
+    ],
+    "sample": [
+      "variable.integrateddynamics.error.invalid_item = The current variable can not be used in this aspect.",
+      "variable.integrateddynamics.error.part_not_in_network = Part with id %s could not be found within the current network.",
+      "variable.integrateddynamics.error.recursion = The variable with id %s is referring to itself."
+    ]
+  },
+  "screen": {
+    "strings": 3,
+    "chars": 156,
+    "mods": [
+      [
+        "littlelogistics",
+        2
+      ],
+      [
+        "bhmenu",
+        1
+      ]
+    ],
+    "sample": [
+      "screen.config.mod = BisectHosting Server Integration Menu",
+      "screen.littlelogistics.locomotive.register_info = Registered vehicles can travel without chunkloaders",
+      "screen.littlelogistics.locomotive.frozen = As per server config, this vehicle is frozen as the owner is offline"
+    ]
+  },
+  "matcher": {
+    "strings": 4,
+    "chars": 153,
+    "mods": [
+      [
+        "inline",
+        3
+      ],
+      [
+        "hexcasting",
+        1
+      ]
+    ],
+    "sample": [
+      "matcher.hexcasting.pattern.example = <ne,qaq><e,aa><ne,qaq><e,wa><e,wqaawdd><e,aawaawaa>",
+      "matcher.inline.item.description = Displays an item based on its id",
+      "matcher.inline.item.example = [item:diamond_sword][item:book]",
+      "matcher.inline.entity.description = Displays an entity based on its type id"
+    ]
+  },
+  "difficulty": {
+    "strings": 1,
+    "chars": 152,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "difficulty.lock.question = Are you sure you want to lock the difficulty of this world? This will set this world to always be %1$s, and yo"
+    ]
+  },
+  "guideme": {
+    "strings": 2,
+    "chars": 149,
+    "mods": [
+      [
+        "guideme",
+        2
+      ]
+    ],
+    "sample": [
+      "guideme.configuration.debug.tooltip = Advanced Debugging Settings for Guide development",
+      "guideme.configuration.ignoreTranslatedGuides.tooltip = Always load the original version of GuideME guides, regardless of the currently selected UI language"
+    ]
+  },
+  "advancements": {
+    "strings": 4,
+    "chars": 145,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ],
+      [
+        "netherexp",
+        1
+      ],
+      [
+        "betterarcheology",
+        1
+      ],
+      [
+        "the_bumblezone",
+        1
+      ]
+    ],
+    "sample": [
+      "advancements.empty = There doesn't seem to be anything here...",
+      "advancements.nether.black_ice_black_everything_black.title = Black Ice, Black Everything Black",
+      "advancements.growth_totem = Where you least expect it",
+      "advancements.the_bumblezone.wiki.description = www.github.com/TelepathicGrunt/Bumblezone/wiki"
+    ]
+  },
+  "parsing": {
+    "strings": 3,
+    "chars": 136,
+    "mods": [
+      [
+        "minecraft",
+        3
+      ]
+    ],
+    "sample": [
+      "parsing.bool.invalid = Invalid boolean, expected 'true' or 'false' but found '%s'",
+      "parsing.quote.escape = Invalid escape sequence '\\%s' in quoted string",
+      "parsing.quote.expected.start = Expected quote to start a string"
+    ]
+  },
+  "immersive_melodies": {
+    "strings": 4,
+    "chars": 136,
+    "mods": [
+      [
+        "immersive_melodies",
+        4
+      ]
+    ],
+    "sample": [
+      "immersive_melodies.error.unknown_file_type = Needs to be a .abc or .midi file.",
+      "immersive_melodies.error.upload.no_permission = You don't have permission to upload files!",
+      "immersive_melodies.free_playing = Use your keyboard to play notes!",
+      "immersive_melodies.read = Click to learn how to upload!"
+    ]
+  },
+  "extraquests": {
+    "strings": 2,
+    "chars": 134,
+    "mods": [
+      [
+        "extraquests",
+        2
+      ]
+    ],
+    "sample": [
+      "extraquests.timer.time.tooltip = Number of second until the quest resets. If the task is team-based, then make the reward team-based.",
+      "extraquests.reward.command.console.tooltip = Execute a command from the console"
+    ]
+  },
+  "compliance": {
+    "strings": 3,
+    "chars": 132,
+    "mods": [
+      [
+        "minecraft",
+        3
+      ]
+    ],
+    "sample": [
+      "compliance.playtime.greaterThan24Hours = You've been playing for greater than 24 hours",
+      "compliance.playtime.hours = You've been playing for %s hour(s)",
+      "compliance.playtime.message = Excessive gaming may interfere with normal daily life"
+    ]
+  },
+  "zerocore:debugTool": {
+    "strings": 3,
+    "chars": 132,
+    "mods": [
+      [
+        "zerocore",
+        3
+      ]
+    ],
+    "sample": [
+      "zerocore:debugTool.block.tooltip1 = Right-click a block to show debug info",
+      "zerocore:debugTool.block.tooltip2 = %1$sQueries are performed on the server side by default",
+      "zerocore:debugTool.block.tooltip3 = %1$sSneak: %2$squery on the client side"
+    ]
+  },
+  "accessibility": {
+    "strings": 2,
+    "chars": 131,
+    "mods": [
+      [
+        "minecraft",
+        2
+      ]
+    ],
+    "sample": [
+      "accessibility.onboarding.screen.narrator = Press enter to enable the narrator",
+      "accessibility.onboarding.screen.title = Welcome to Minecraft!\n\nWould you like to enable the Narrator or visit the Accessibility Settings?"
+    ]
+  },
+  "messages": {
+    "strings": 2,
+    "chars": 131,
+    "mods": [
+      [
+        "occultism",
+        1
+      ],
+      [
+        "species",
+        1
+      ]
+    ],
+    "sample": [
+      "messages.occultism.container_already_open = This container is already opened by another player, wait until they close it.",
+      "messages.species.birtday = A little Birtie told me that %s is %s years old today!"
+    ]
+  },
+  "inventory": {
+    "strings": 4,
+    "chars": 129,
+    "mods": [
+      [
+        "crust",
+        3
+      ],
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "inventory.hotbarSaved = Item hotbar saved (restore with %1$s+%2$s)",
+      "inventory.buttons.toggleday.tooltip = Toggle time to day or night",
+      "inventory.buttons.togglerain.tooltip = Toggle weather to clear or rain",
+      "inventory.buttons.nopickupmode.tooltip = Toggle destroy-on-pickup mode"
+    ]
+  },
+  "network": {
+    "strings": 2,
+    "chars": 129,
+    "mods": [
+      [
+        "mekanism",
+        2
+      ]
+    ],
+    "sample": [
+      "network.mekanism.heat_flow = %1$s transferred to acceptors, %2$s lost to environment.",
+      "network.mekanism.heat_flow.efficiency = %1$s transferred to acceptors, %2$s lost to environment, %3$s efficiency."
+    ]
+  },
+  "blockui": {
+    "strings": 2,
+    "chars": 129,
+    "mods": [
+      [
+        "blockui",
+        2
+      ]
+    ],
+    "sample": [
+      "blockui.container_gui.client_side_only = Container content is visible only when playing on integrated server (singleplayer, no lan).",
+      "blockui.tooltip.item_additional_info = Hold %s to show additional information"
+    ]
+  },
+  "dragon": {
+    "strings": 3,
+    "chars": 128,
+    "mods": [
+      [
+        "iceandfire",
+        3
+      ]
+    ],
+    "sample": [
+      "dragon.command.escort = This dragon is escorting you.",
+      "dragon.command.new_home = This dragon's home position has been set to %d, %d, %d, %s.",
+      "dragon.command.remove_home = This dragon's home position was removed."
+    ]
+  },
+  "fluid_effect": {
+    "strings": 4,
+    "chars": 125,
+    "mods": [
+      [
+        "constructs_casting",
+        2
+      ],
+      [
+        "tconstruct",
+        1
+      ],
+      [
+        "etstlib",
+        1
+      ]
+    ],
+    "sample": [
+      "fluid_effect.tconstruct.break_block.enchanted.hardness = Mines up to hardness %s with %s",
+      "fluid_effect.constructs_casting.add_mana = Adds 50 mana to the target",
+      "fluid_effect.constructs_casting.deplete_mana = Subtracts 50 mana from the target",
+      "fluid_effect.etstlib.clear_radiation = Clear Radiation Sources In %s Chunk"
+    ]
+  },
+  "description": {
+    "strings": 1,
+    "chars": 123,
+    "mods": [
+      [
+        "mekanism",
+        1
+      ]
+    ],
+    "sample": [
+      "description.mekanism.fluid_tank = A handy, sturdy, portable tank that lets you carry multiple buckets of fluid wherever you please. Also doubles"
+    ]
+  },
+  "arguments": {
+    "strings": 3,
+    "chars": 121,
+    "mods": [
+      [
+        "minecraft",
+        3
+      ]
+    ],
+    "sample": [
+      "arguments.item.overstacked = %s can only stack up to %s",
+      "arguments.objective.readonly = Scoreboard objective '%s' is read-only",
+      "arguments.swizzle.invalid = Invalid swizzle, expected combination of 'x', 'y' and 'z'"
+    ]
+  },
+  "create_radar": {
+    "strings": 3,
+    "chars": 119,
+    "mods": [
+      [
+        "create_radar",
+        3
+      ]
+    ],
+    "sample": [
+      "create_radar.data_link.fail = Data Link has no valid target, try placing it again",
+      "create_radar.data_link.link_to_monitor = Link to Monitor Or Cannon Mount",
+      "create_radar.network_filter.success = Successfully Added Filter to Network!"
+    ]
+  },
+  "cos": {
+    "strings": 2,
+    "chars": 119,
+    "mods": [
+      [
+        "cosmeticarmorreworked",
+        2
+      ]
+    ],
+    "sample": [
+      "cos.command.clearcosarmor.success.single = Removed %s items in cosmetic armor inventory from player %s",
+      "cos.command.clearcosarmor.success.multiple = Removed %s items in cosmetic armor inventory from %s players"
+    ]
+  },
+  "quickplay": {
+    "strings": 3,
+    "chars": 118,
+    "mods": [
+      [
+        "minecraft",
+        3
+      ]
+    ],
+    "sample": [
+      "quickplay.error.invalid_identifier = Could not find world with the provided identifier",
+      "quickplay.error.realm_connect = Could not connect to Realm",
+      "quickplay.error.realm_permission = Lacking permission to connect to this Realm"
+    ]
+  },
+  "farmersdelight": {
+    "strings": 3,
+    "chars": 117,
+    "mods": [
+      [
+        "farmersdelight",
+        3
+      ]
+    ],
+    "sample": [
+      "farmersdelight.block.feast.use_container = You need a %s to eat this.",
+      "farmersdelight.block.rice.invalid_placement = This crop won't survive well outside shallow water.",
+      "farmersdelight.item.skillet.how_to_cook = Use your other hand to hold ingredients!"
+    ]
+  },
+  "sidebar_button": {
+    "strings": 3,
+    "chars": 114,
+    "mods": [
+      [
+        "ftblibrary",
+        2
+      ],
+      [
+        "ftbquests",
+        1
+      ]
+    ],
+    "sample": [
+      "sidebar_button.ftblibrary.toggle.gamemode.tooltip = Toggles between survival and creative mode",
+      "sidebar_button.ftblibrary.toggle.rain.tooltip = Toggles weather between clear and raining",
+      "sidebar_button.ftbquests.quests.no_team = Join a team to complete quests!"
+    ]
+  },
+  "toast": {
+    "strings": 3,
+    "chars": 112,
+    "mods": [
+      [
+        "puffish_skills",
+        2
+      ],
+      [
+        "jade",
+        1
+      ]
+    ],
+    "sample": [
+      "toast.jade.tts_hint.1 = Jade's narrator is now open",
+      "toast.puffish_skills.invalid_config.description = Invalid configuration, check game logs.",
+      "toast.puffish_skills.missing_config.description = No skill trees provided, make sure to add one."
+    ]
+  },
+  "narrator": {
+    "strings": 3,
+    "chars": 111,
+    "mods": [
+      [
+        "minecraft",
+        3
+      ]
+    ],
+    "sample": [
+      "narrator.position.list = Selected list row %s out of %s",
+      "narrator.position.object_list = Selected row element %s out of %s",
+      "narrator.screen.usage = Use mouse cursor or Tab button to select element"
+    ]
+  },
+  "spectatorMenu": {
+    "strings": 3,
+    "chars": 111,
+    "mods": [
+      [
+        "minecraft",
+        3
+      ]
+    ],
+    "sample": [
+      "spectatorMenu.root.prompt = Press a key to select a command, and again to use it.",
+      "spectatorMenu.team_teleport.prompt = Select a team to teleport to",
+      "spectatorMenu.teleport.prompt = Select a player to teleport to"
+    ]
+  },
+  "configuration": {
+    "strings": 2,
+    "chars": 111,
+    "mods": [
+      [
+        "mekanism",
+        2
+      ]
+    ],
+    "sample": [
+      "configuration.mekanism.no_eject.tooltip = Auto-eject is not supported, manual extraction may still be possible.",
+      "configuration.mekanism.side.clear = Clear Side Config (sets all sides to none)"
+    ]
+  },
+  "wyb": {
+    "strings": 3,
+    "chars": 111,
+    "mods": [
+      [
+        "whats_your_build",
+        3
+      ]
+    ],
+    "sample": [
+      "wyb.ask.reject = You aren't allowed to see this player's build.",
+      "wyb.chat.receive_build = %1$s shares their build to you: %2$s",
+      "wyb.chat.click_to_show_build = Click here to show the build."
+    ]
+  },
+  "zerocore:gui": {
+    "strings": 2,
+    "chars": 110,
+    "mods": [
+      [
+        "zerocore",
+        2
+      ]
+    ],
+    "sample": [
+      "zerocore:gui.patchouli.missing = The mod Patchouli need to be installed to use this feature",
+      "zerocore:gui.jei.missing = The mod JEI need to be installed to use this feature"
+    ]
+  },
+  "compat": {
+    "strings": 2,
+    "chars": 109,
+    "mods": [
+      [
+        "dragonlib",
+        2
+      ]
+    ],
+    "sample": [
+      "compat.dragonlib.click_to_open_modpage = Click to open mod page",
+      "compat.dragonlib.sodium_warn = You are using %s. To avoid visual glitches with colored blocks, please also install %s."
+    ]
+  },
+  "cockatrice": {
+    "strings": 2,
+    "chars": 107,
+    "mods": [
+      [
+        "iceandfire",
+        2
+      ]
+    ],
+    "sample": [
+      "cockatrice.command.remove_home = This cockatrice's home position was removed.",
+      "cockatrice.command.new_home = This cockatrice's home position has been set to %d, %d, %d, %s."
+    ]
+  },
+  "realms": {
+    "strings": 2,
+    "chars": 106,
+    "mods": [
+      [
+        "minecraft",
+        2
+      ]
+    ],
+    "sample": [
+      "realms.missing.module.error.text = Realms could not be opened right now, please try again later",
+      "realms.missing.snapshot.error.text = Realms is currently not supported in snapshots"
+    ]
+  },
+  "bcc": {
+    "strings": 1,
+    "chars": 106,
+    "mods": [
+      [
+        "bcc",
+        1
+      ]
+    ],
+    "sample": [
+      "bcc.gui.tooltip.incompatible_server = §6You are not running the same version of the modpack as the server :(\n \n§4Server: {0}\n§4Client (You): {1}"
+    ]
+  },
+  "hippogryph": {
+    "strings": 2,
+    "chars": 103,
+    "mods": [
+      [
+        "iceandfire",
+        2
+      ]
+    ],
+    "sample": [
+      "hippogryph.command.new_home = This hippogryph's home position has been set to %d, %d, %d.",
+      "hippogryph.command.remove_home = This hippogryph's home position was removed."
+    ]
+  },
+  "createbigcannons": {
+    "strings": 3,
+    "chars": 100,
+    "mods": [
+      [
+        "createbigcannons",
+        3
+      ]
+    ],
+    "sample": [
+      "createbigcannons.cannon_welder.click_to_discard = Sneak-click to discard selection",
+      "createbigcannons.cannon_welder.too_far = Cannot weld more than two blocks at a time",
+      "createbigcannons.subtitle.machine_gun_round_flyby = Machine gun round flies by"
+    ]
+  },
+  "qio": {
+    "strings": 3,
+    "chars": 99,
+    "mods": [
+      [
+        "mekanism",
+        3
+      ]
+    ],
+    "sample": [
+      "qio.mekanism.compensate_tooltip = What are you trying to compensate for?",
+      "qio.mekanism.sort_ascending_desc = Sort items in ascending order.",
+      "qio.mekanism.sort_descending_desc = Sort items in descending order."
+    ]
+  },
+  "modules": {
+    "strings": 3,
+    "chars": 97,
+    "mods": [
+      [
+        "bhmenu",
+        3
+      ]
+    ],
+    "sample": [
+      "modules.public_server_list.loading.failed = Failed to load public servers",
+      "modules.public_server_list.no_servers = There are no public servers listed.",
+      "modules.public_server_list.first_server = Be the first one to add a server!"
+    ]
+  },
+  "ae2ct": {
+    "strings": 2,
+    "chars": 97,
+    "mods": [
+      [
+        "ae2ct",
+        2
+      ]
+    ],
+    "sample": [
+      "ae2ct.screenshot.noready = screenshot Not ready yet, please try again later",
+      "ae2ct.openscreen.plannull = Waiting for craft confirm calculation to complete"
+    ]
+  },
+  "lore": {
+    "strings": 2,
+    "chars": 93,
+    "mods": [
+      [
+        "kubejs",
+        2
+      ]
+    ],
+    "sample": [
+      "lore.mce2.introduction.9 = §4§kfvidjdgidux8vu8ugiudxi8yuvi8diegty8xdgiyudxigy8dx",
+      "lore.mce2.introduction.20 = §5Family Heirloom §7(Vampire Guide Book)"
+    ]
+  },
+  "permissions": {
+    "strings": 2,
+    "chars": 91,
+    "mods": [
+      [
+        "minecraft",
+        2
+      ]
+    ],
+    "sample": [
+      "permissions.requires.entity = An entity is required to run this command here",
+      "permissions.requires.player = A player is required to run this command here"
+    ]
+  },
+  "textanimator": {
+    "strings": 1,
+    "chars": 90,
+    "mods": [
+      [
+        "textanimator",
+        1
+      ]
+    ],
+    "sample": [
+      "textanimator.test = <typewriter><wiggle>TextAnimator</wiggle> is a mod by <wave><rainb>Snownee</rainb></wave>."
+    ]
+  },
+  "itemConfig": {
+    "strings": 2,
+    "chars": 88,
+    "mods": [
+      [
+        "storagedrawers",
+        2
+      ]
+    ],
+    "sample": [
+      "itemConfig.storagedrawers.disabled_upgrade = Has no effect with current mod configuration",
+      "itemConfig.storagedrawers.disabled_tool = Has no effect with current mod configuration"
+    ]
+  },
+  "minion_task": {
+    "strings": 2,
+    "chars": 87,
+    "mods": [
+      [
+        "vampirism",
+        2
+      ]
+    ],
+    "sample": [
+      "minion_task.vampirism.collect_hunter_items.start = I will head out and search for resources",
+      "minion_task.vampirism.collect_blood.start = I will head out and gather blood for you, Sire."
+    ]
+  },
+  "selectServer": {
+    "strings": 2,
+    "chars": 85,
+    "mods": [
+      [
+        "minecraft",
+        2
+      ]
+    ],
+    "sample": [
+      "selectServer.deleteQuestion = Are you sure you want to remove this server?",
+      "selectServer.deleteWarning = '%s' will be lost forever! (A long time!)"
+    ]
+  },
+  "appmode": {
+    "strings": 2,
+    "chars": 75,
+    "mods": [
+      [
+        "gateways",
+        2
+      ]
+    ],
+    "sample": [
+      "appmode.gateways.after_every_n_waves = Applies every %s waves. Max %s applications.",
+      "appmode.gateways.only_on_every_n_waves = Applied only on every %s waves."
+    ]
+  },
+  "filter": {
+    "strings": 1,
+    "chars": 75,
+    "mods": [
+      [
+        "mekanism",
+        1
+      ]
+    ],
+    "sample": [
+      "filter.mekanism.sorter.size_mode.conflict = Size Mode - has no effect currently, because single item mode is turned on."
+    ]
+  },
+  "trading_post": {
+    "strings": 2,
+    "chars": 75,
+    "mods": [
+      [
+        "tradingpost",
+        2
+      ]
+    ],
+    "sample": [
+      "trading_post.no_trader_found = Couldn't find any available trader nearby",
+      "trading_post.trader_gone = The trader is no longer available."
+    ]
+  },
+  "dataPack": {
+    "strings": 2,
+    "chars": 73,
+    "mods": [
+      [
+        "minecraft",
+        2
+      ]
+    ],
+    "sample": [
+      "dataPack.update_1_20.description = New features and content for Minecraft 1.20",
+      "dataPack.vanilla.description = The default data for Minecraft"
+    ]
+  },
+  "seismic_reader": {
+    "strings": 2,
+    "chars": 73,
+    "mods": [
+      [
+        "mekanism",
+        2
+      ]
+    ],
+    "sample": [
+      "seismic_reader.mekanism.needs_energy = Not enough energy to interpret vibration",
+      "seismic_reader.mekanism.no_vibrations = Unable to discover any vibrations"
+    ]
+  },
+  "guideapi": {
+    "strings": 2,
+    "chars": 72,
+    "mods": [
+      [
+        "guideapi_vp",
+        2
+      ]
+    ],
+    "sample": [
+      "guideapi.test.entry = Test Entry which is very very very long",
+      "guideapi.test.items.ingots.text = There are many ingots in the game"
+    ]
+  },
+  "frequency": {
+    "strings": 1,
+    "chars": 69,
+    "mods": [
+      [
+        "mekanism",
+        1
+      ]
+    ],
+    "sample": [
+      "frequency.mekanism.delete_confirm = Are you sure you want to delete this frequency? This can't be undone."
+    ]
+  },
+  "waila": {
+    "strings": 2,
+    "chars": 69,
+    "mods": [
+      [
+        "ae2",
+        2
+      ]
+    ],
+    "sample": [
+      "waila.ae2.CraftingLockedByLackOfRedstoneSignal = Locked by lack of redstone signal",
+      "waila.ae2.CraftingLockedUntilPulse = Waiting for redstone pulse to unlock"
+    ]
+  },
+  "transform": {
+    "strings": 3,
+    "chars": 69,
+    "mods": [
+      [
+        "ldlib",
+        3
+      ]
+    ],
+    "sample": [
+      "transform.position.tips = It is the local position",
+      "transform.rotation.tips = It is the local rotation",
+      "transform.scale.tips = It is the local scale"
+    ]
+  },
+  "travelerstitles": {
+    "strings": 2,
+    "chars": 67,
+    "mods": [
+      [
+        "travelerstitles",
+        2
+      ]
+    ],
+    "sample": [
+      "travelerstitles.commands.biometitle.invalid = \"%s\" does not seem to be a valid biome",
+      "travelerstitles.commands.biometitle.notfound = No title found for biome \"%s\""
+    ]
+  },
+  "jukebox_song": {
+    "strings": 2,
+    "chars": 66,
+    "mods": [
+      [
+        "irons_spellbooks",
+        2
+      ]
+    ],
+    "sample": [
+      "jukebox_song.irons_spellbooks.flame_still_burns = Caner Crebes - The Flame Still Burns",
+      "jukebox_song.irons_spellbooks.whispers_of_ice = Caner Crebes - Whispers of Ice"
+    ]
+  },
+  "clear": {
+    "strings": 2,
+    "chars": 65,
+    "mods": [
+      [
+        "minecraft",
+        2
+      ]
+    ],
+    "sample": [
+      "clear.failed.multiple = No items were found on %s players",
+      "clear.failed.single = No items were found on player %s"
+    ]
+  },
+  "tc": {
+    "strings": 1,
+    "chars": 65,
+    "mods": [
+      [
+        "iceandfire",
+        1
+      ]
+    ],
+    "sample": [
+      "tc.aspect.mythus = Mythological Creature, Legendary Being, Cryptid, Fearsome Critter"
+    ]
+  },
+  "sps": {
+    "strings": 1,
+    "chars": 64,
+    "mods": [
+      [
+        "mekanism",
+        1
+      ]
+    ],
+    "sample": [
+      "sps.mekanism.invalid_disconnected_coil = Couldn't form, found a coil without a connection to an SPS Port."
+    ]
+  },
+  "canvas": {
+    "strings": 1,
+    "chars": 64,
+    "mods": [
+      [
+        "xercapaint",
+        1
+      ]
+    ],
+    "sample": [
+      "canvas.finalizeWarning = Note! When you sign the painting, it will no longer be editable."
+    ]
+  },
+  "translation": {
+    "strings": 1,
+    "chars": 63,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "translation.test.complex = Prefix, %s%2$s again %s and %1$s lastly %s and also %1$s again!"
+    ]
+  },
+  "jadeaddons": {
+    "strings": 1,
+    "chars": 63,
+    "mods": [
+      [
+        "jadeaddons",
+        1
+      ]
+    ],
+    "sample": [
+      "jadeaddons.mcjtylib.ownedBy.warning = Warning! Ownership not correctly set! Please place block again!"
+    ]
+  },
+  "alekiships": {
+    "strings": 2,
+    "chars": 62,
+    "mods": [
+      [
+        "alekiships",
+        2
+      ]
+    ],
+    "sample": [
+      "alekiships.config.server.windAffectsBoatsWithNoAnchor = Wind Affects Boats With No Anchor",
+      "alekiships.failed_multiblock_detection = No Valid Hull Structure Found"
+    ]
+  },
+  "pattern": {
+    "strings": 1,
+    "chars": 61,
+    "mods": [
+      [
+        "irons_spellbooks",
+        1
+      ]
+    ],
+    "sample": [
+      "pattern.irons_spellbooks.rune_inscribed_ring.guide = This pattern can be found or traded for throughout the world."
+    ]
+  },
+  "sliceanddice": {
+    "strings": 1,
+    "chars": 61,
+    "mods": [
+      [
+        "sliceanddice",
+        1
+      ]
+    ],
+    "sample": [
+      "sliceanddice.gui.contraptions.wrong_direction = It appears that this %s is rotating in the _wrong direction_."
+    ]
+  },
+  "menu": {
+    "strings": 2,
+    "chars": 60,
+    "mods": [
+      [
+        "minecraft",
+        2
+      ]
+    ],
+    "sample": [
+      "menu.loadingForcedChunks = Loading forced chunks for dimension %s",
+      "menu.returnToMenu = Save and Quit to Title"
+    ]
+  },
+  "tipsmod": {
+    "strings": 1,
+    "chars": 59,
+    "mods": [
+      [
+        "tipsmod",
+        1
+      ]
+    ],
+    "sample": [
+      "tipsmod.tip.no_tips = No tips have been loaded. Please review the configurations."
+    ]
+  },
+  "amphithere": {
+    "strings": 1,
+    "chars": 59,
+    "mods": [
+      [
+        "iceandfire",
+        1
+      ]
+    ],
+    "sample": [
+      "amphithere.command.new_home = This amphithere's home position has been set to %d, %d, %d."
+    ]
+  },
+  "confettichance": {
+    "strings": 1,
+    "chars": 58,
+    "mods": [
+      [
+        "creeperconfetti",
+        1
+      ]
+    ],
+    "sample": [
+      "confettichance.creeperconfetti.config.tooltip = The percent chance for a Creeper to explode into confetti."
+    ]
+  },
+  "damageplayers": {
+    "strings": 1,
+    "chars": 57,
+    "mods": [
+      [
+        "creeperconfetti",
+        1
+      ]
+    ],
+    "sample": [
+      "damageplayers.creeperconfetti.config.tooltip = Set to true if you still want Creepers to damage players."
+    ]
+  },
+  "itemGroup": {
+    "strings": 1,
+    "chars": 56,
+    "mods": [
+      [
+        "structure_gel",
+        1
+      ]
+    ],
+    "sample": [
+      "itemGroup.structure_gel.structure_items.no_access = You need access to commands to access items in this tab."
+    ]
+  },
+  "aquaculture": {
+    "strings": 2,
+    "chars": 54,
+    "mods": [
+      [
+        "aquaculture",
+        2
+      ]
+    ],
+    "sample": [
+      "aquaculture.subtitles.fish_mount_removed = Fish removed from Fish Mount",
+      "aquaculture.subtitles.fish_mount_add_item = Fish mounted on Mish Mount"
+    ]
+  },
+  "material": {
+    "strings": 2,
+    "chars": 53,
+    "mods": [
+      [
+        "tcintegrations",
+        1
+      ],
+      [
+        "tcompat",
+        1
+      ]
+    ],
+    "sample": [
+      "material.tcintegrations.pendorite_alloy.flavor = Oh The Biomes You've Gone!",
+      "material.tcompat.sea_serpent_scale.deep_blue = Deep Blue Sea Serpent Scale"
+    ]
+  },
+  "entity_model_features": {
+    "strings": 1,
+    "chars": 52,
+    "mods": [
+      [
+        "mobplayeranimator",
+        1
+      ]
+    ],
+    "sample": [
+      "entity_model_features.config.variable_explanation.mobplayeranimator.is_playeranimator_animation_active = If the entity has a Player Animator animation active"
+    ]
+  },
+  "placebo": {
+    "strings": 1,
+    "chars": 50,
+    "mods": [
+      [
+        "placebo",
+        1
+      ]
+    ],
+    "sample": [
+      "placebo.cmd.serialize_failure = An error occured during the serialization process."
+    ]
+  },
+  "easel": {
+    "strings": 1,
+    "chars": 50,
+    "mods": [
+      [
+        "xercapaint",
+        1
+      ]
+    ],
+    "sample": [
+      "easel.deny = Someone else is working on this painting right now"
+    ]
+  },
+  "alert": {
+    "strings": 1,
+    "chars": 49,
+    "mods": [
+      [
+        "ars_nouveau",
+        1
+      ]
+    ],
+    "sample": [
+      "alert.core = An Arcane Core must be placed beneath this block."
+    ]
+  },
+  "generator": {
+    "strings": 1,
+    "chars": 48,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "generator.minecraft.amplified.info = Notice: Just for fun! Requires a beefy computer."
+    ]
+  },
+  "boss": {
+    "strings": 1,
+    "chars": 48,
+    "mods": [
+      [
+        "brutalbosses",
+        1
+      ]
+    ],
+    "sample": [
+      "boss.chest.lock = %s is protecting this treasure, defeat it first!"
+    ]
+  },
+  "capability": {
+    "strings": 1,
+    "chars": 47,
+    "mods": [
+      [
+        "comforts",
+        1
+      ]
+    ],
+    "sample": [
+      "capability.comforts.not_sleepy = You may not rest now; you don't feel sleepy yet"
+    ]
+  },
+  "cheerchance": {
+    "strings": 1,
+    "chars": 47,
+    "mods": [
+      [
+        "creeperconfetti",
+        1
+      ]
+    ],
+    "sample": [
+      "cheerchance.creeperconfetti.config.tooltip = The percent chance for the cheer sound to play."
+    ]
+  },
+  "myrmextools": {
+    "strings": 1,
+    "chars": 47,
+    "mods": [
+      [
+        "iceandfire",
+        1
+      ]
+    ],
+    "sample": [
+      "myrmextools.hurt = +4 damage against non-arthropods and deathworms"
+    ]
+  },
+  "enchantment": {
+    "strings": 1,
+    "chars": 46,
+    "mods": [
+      [
+        "enderio",
+        1
+      ]
+    ],
+    "sample": [
+      "enchantment.enderio.withering.type = Applies to bladed weapons, bows and crossbows."
+    ]
+  },
+  "dragon_sword_lightning": {
+    "strings": 1,
+    "chars": 46,
+    "mods": [
+      [
+        "iceandfire",
+        1
+      ]
+    ],
+    "sample": [
+      "dragon_sword_lightning.hurt1 = +4 damage against Fire Dragons and Ice Dragons"
+    ]
+  },
+  "matrix": {
+    "strings": 1,
+    "chars": 45,
+    "mods": [
+      [
+        "mekanism",
+        1
+      ]
+    ],
+    "sample": [
+      "matrix.mekanism.induction_port.configurator_mode = Toggled Induction Port transfer mode to %1$s."
+    ]
+  },
+  "merchant": {
+    "strings": 1,
+    "chars": 42,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "merchant.deprecated = Villagers restock up to two times per day."
+    ]
+  },
+  "ccl": {
+    "strings": 1,
+    "chars": 42,
+    "mods": [
+      [
+        "codechickenlib",
+        1
+      ]
+    ],
+    "sample": [
+      "ccl.commands.killall.fail.player = You cannot kill players with this command."
+    ]
+  },
+  "cristellib": {
+    "strings": 1,
+    "chars": 42,
+    "mods": [
+      [
+        "cristellib",
+        1
+      ]
+    ],
+    "sample": [
+      "cristellib.builtinPack = Built-in Datapack, supplied by Cristel Lib"
+    ]
+  },
+  "monstrosityshoot": {
+    "strings": 1,
+    "chars": 41,
+    "mods": [
+      [
+        "cataclysm",
+        1
+      ]
+    ],
+    "sample": [
+      "monstrosityshoot.sub = Netherite Monstrosity launches lava bombs"
+    ]
+  },
+  "reactor": {
+    "strings": 1,
+    "chars": 41,
+    "mods": [
+      [
+        "mekanismgenerators",
+        1
+      ]
+    ],
+    "sample": [
+      "reactor.mekanismgenerators.configurator.port_eject = Toggled Reactor Port eject mode to: %1$s."
+    ]
+  },
+  "titanium": {
+    "strings": 1,
+    "chars": 41,
+    "mods": [
+      [
+        "titanium",
+        1
+      ]
+    ],
+    "sample": [
+      "titanium.rewards.granted_success = Granted reward to the server successfully"
+    ]
+  },
+  "configuration_card": {
+    "strings": 1,
+    "chars": 40,
+    "mods": [
+      [
+        "mekanism",
+        1
+      ]
+    ],
+    "sample": [
+      "configuration_card.mekanism.set = Injected configuration data of type %1$s"
+    ]
+  },
+  "header": {
+    "strings": 1,
+    "chars": 40,
+    "mods": [
+      [
+        "azurelib",
+        1
+      ]
+    ],
+    "sample": [
+      "header.azurelib.optifine = Warning: Optifine present on game client"
+    ]
+  },
+  "framework": {
+    "strings": 1,
+    "chars": 40,
+    "mods": [
+      [
+        "framework",
+        1
+      ]
+    ],
+    "sample": [
+      "framework.gui.process_config_fail = Failed to process config from server: %s"
+    ]
+  },
+  "resourcePack": {
+    "strings": 1,
+    "chars": 38,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "resourcePack.vanilla.description = The default look and feel of Minecraft"
+    ]
+  },
+  "mcwwindows": {
+    "strings": 1,
+    "chars": 38,
+    "mods": [
+      [
+        "mcwwindows",
+        1
+      ]
+    ],
+    "sample": [
+      "mcwwindows.key.desc = Right click on a window, to lock them."
+    ]
+  },
+  "chat_screen": {
+    "strings": 1,
+    "chars": 37,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "chat_screen.usage = Input message and press Enter to send"
+    ]
+  },
+  "gameMode": {
+    "strings": 1,
+    "chars": 37,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "gameMode.changed = Your game mode has been updated to %s"
+    ]
+  },
+  "sleep": {
+    "strings": 1,
+    "chars": 37,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "sleep.not_possible = No amount of rest can pass this night"
+    ]
+  },
+  "remnant_tail_slam": {
+    "strings": 1,
+    "chars": 37,
+    "mods": [
+      [
+        "cataclysm",
+        1
+      ]
+    ],
+    "sample": [
+      "remnant_tail_slam.sub = Ancient Remnant performs Tail Strikes"
+    ]
+  },
+  "farmingforblockheads": {
+    "strings": 1,
+    "chars": 37,
+    "mods": [
+      [
+        "farmingforblockheads",
+        1
+      ]
+    ],
+    "sample": [
+      "farmingforblockheads.subtitle.falling = Something falling from a great height"
+    ]
+  },
+  "questsadditions": {
+    "strings": 1,
+    "chars": 37,
+    "mods": [
+      [
+        "questsadditions",
+        1
+      ]
+    ],
+    "sample": [
+      "questsadditions.task.interaction.item.title = Interact with %sx %s while holding %s"
+    ]
+  },
+  "abyss_blast_only_charge": {
+    "strings": 1,
+    "chars": 36,
+    "mods": [
+      [
+        "cataclysm",
+        1
+      ]
+    ],
+    "sample": [
+      "abyss_blast_only_charge.sub = Leviathan prepares multi abyss blast"
+    ]
+  },
+  "crab_bite": {
+    "strings": 1,
+    "chars": 36,
+    "mods": [
+      [
+        "cataclysm",
+        1
+      ]
+    ],
+    "sample": [
+      "crab_bite.sub = Amethyst Crab attacks with chelipeds"
+    ]
+  },
+  "midnightlib": {
+    "strings": 1,
+    "chars": 36,
+    "mods": [
+      [
+        "midnightlib",
+        1
+      ]
+    ],
+    "sample": [
+      "midnightlib.midnightconfig.background_texture = Texture of config screen backgrounds"
+    ]
+  },
+  "some_assembly_required": {
+    "strings": 1,
+    "chars": 36,
+    "mods": [
+      [
+        "some_assembly_required",
+        1
+      ]
+    ],
+    "sample": [
+      "some_assembly_required.message.full_sandwich = The resulting sandwich is too large!"
+    ]
+  },
+  "springling": {
+    "strings": 1,
+    "chars": 36,
+    "mods": [
+      [
+        "species",
+        1
+      ]
+    ],
+    "sample": [
+      "springling.keybinds = Press %s to Extend and %s to Retract"
+    ]
+  },
+  "postAction": {
+    "strings": 1,
+    "chars": 35,
+    "mods": [
+      [
+        "lychee",
+        1
+      ]
+    ],
+    "sample": [
+      "postAction.lychee.explode.destroy_with_decay = Explode (destroy blocks with decay)"
+    ]
+  },
+  "goggles": {
+    "strings": 1,
+    "chars": 35,
+    "mods": [
+      [
+        "createrailwaysnavigator",
+        1
+      ]
+    ],
+    "sample": [
+      "goggles.createrailwaysnavigator.train_listener.departures.press_shift_for_in_game_time = Press SHIFT to show as In-Game time"
+    ]
+  },
+  "ntgl": {
+    "strings": 1,
+    "chars": 35,
+    "mods": [
+      [
+        "ntgl",
+        1
+      ]
+    ],
+    "sample": [
+      "ntgl.chat.install_configured = Install %s to access config options"
+    ]
+  },
+  "jade": {
+    "strings": 1,
+    "chars": 34,
+    "mods": [
+      [
+        "jade",
+        1
+      ]
+    ],
+    "sample": [
+      "jade.error = <Error occurred, plz report to %s>"
+    ]
+  },
+  "flightBarBreath": {
+    "strings": 1,
+    "chars": 33,
+    "mods": [
+      [
+        "botania",
+        1
+      ]
+    ],
+    "sample": [
+      "flightBarBreath.height = Flight Bar Height with Breath Bar"
+    ]
+  },
+  "free_runner": {
+    "strings": 1,
+    "chars": 33,
+    "mods": [
+      [
+        "mekanism",
+        1
+      ]
+    ],
+    "sample": [
+      "free_runner.mekanism.mode_change = Free runner mode changed to: %1$s"
+    ]
+  },
+  "stat_type": {
+    "strings": 1,
+    "chars": 32,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "stat_type.minecraft.killed_by.none = You have never been killed by %s"
+    ]
+  },
+  "parttype": {
+    "strings": 1,
+    "chars": 32,
+    "mods": [
+      [
+        "integrateddynamics",
+        1
+      ]
+    ],
+    "sample": [
+      "parttype.integrateddynamics.data_driven_panel.error.invalid_type = This panel does not accept a %s."
+    ]
+  },
+  "advancementframes": {
+    "strings": 1,
+    "chars": 32,
+    "mods": [
+      [
+        "advancementframes",
+        1
+      ]
+    ],
+    "sample": [
+      "advancementframes.gui.advancements = Select an Advancement to display"
+    ]
+  },
+  "hypertube": {
+    "strings": 1,
+    "chars": 32,
+    "mods": [
+      [
+        "create_hypertube",
+        1
+      ]
+    ],
+    "sample": [
+      "hypertube.travel.too_short = Your tube is too short to travel"
+    ]
+  },
+  "lectern": {
+    "strings": 1,
+    "chars": 32,
+    "mods": [
+      [
+        "iceandfire",
+        1
+      ]
+    ],
+    "sample": [
+      "lectern.nopages = No new information can be added."
+    ]
+  },
+  "mcwbyg": {
+    "strings": 1,
+    "chars": 32,
+    "mods": [
+      [
+        "mcwbyg",
+        1
+      ]
+    ],
+    "sample": [
+      "mcwbyg.tab = Macaw's Oh The Biomes We've Gone"
+    ]
+  },
+  "minecolonies:glassblower": {
+    "strings": 1,
+    "chars": 32,
+    "mods": [
+      [
+        "minecolonies",
+        1
+      ]
+    ],
+    "sample": [
+      "minecolonies:glassblower.job.desc = Provides most glass-based items."
+    ]
+  },
+  "build": {
+    "strings": 1,
+    "chars": 31,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "build.tooHigh = Height limit for building is %s"
+    ]
+  },
+  "connect": {
+    "strings": 1,
+    "chars": 31,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "connect.failed = Failed to connect to the server"
+    ]
+  },
+  "ringOfOdin": {
+    "strings": 1,
+    "chars": 31,
+    "mods": [
+      [
+        "botania",
+        1
+      ]
+    ],
+    "sample": [
+      "ringOfOdin.fireResist = Enable Ring of Odin Fire Resist"
+    ]
+  },
+  "prowler_death": {
+    "strings": 1,
+    "chars": 31,
+    "mods": [
+      [
+        "cataclysm",
+        1
+      ]
+    ],
+    "sample": [
+      "prowler_death.sub = Prowler not working as intended"
+    ]
+  },
+  "dictionary": {
+    "strings": 1,
+    "chars": 31,
+    "mods": [
+      [
+        "mekanism",
+        1
+      ]
+    ],
+    "sample": [
+      "dictionary.mekanism.tags_found.block_entity_type = Block Entity Type Tag(s) found:"
+    ]
+  },
+  "alexsmobs": {
+    "strings": 1,
+    "chars": 31,
+    "mods": [
+      [
+        "alexsmobs",
+        1
+      ]
+    ],
+    "sample": [
+      "alexsmobs.sound.subtitle.mosquito_hurt = Crimson Mosquito buzzes in pain"
+    ]
+  },
+  "baguslib": {
+    "strings": 1,
+    "chars": 31,
+    "mods": [
+      [
+        "bagus_lib",
+        1
+      ]
+    ],
+    "sample": [
+      "baguslib.config.shakeCameraForVanilla = Enable Shake Camera For Vanilla"
+    ]
+  },
+  "crashutils": {
+    "strings": 1,
+    "chars": 31,
+    "mods": [
+      [
+        "crashutilities",
+        1
+      ]
+    ],
+    "sample": [
+      "crashutils.openscreen = Open the Crash Utilities Screen"
+    ]
+  },
+  "dragon_sword_fire": {
+    "strings": 1,
+    "chars": 31,
+    "mods": [
+      [
+        "iceandfire",
+        1
+      ]
+    ],
+    "sample": [
+      "dragon_sword_fire.hurt2 = Ignites and knocks back targets"
+    ]
+  },
+  "majruszlibrary": {
+    "strings": 1,
+    "chars": 31,
+    "mods": [
+      [
+        "majruszlibrary",
+        1
+      ]
+    ],
+    "sample": [
+      "majruszlibrary.update_available = New mod versions are available:"
+    ]
+  },
+  "deathScreen": {
+    "strings": 1,
+    "chars": 30,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "deathScreen.quit.confirm = Are you sure you want to quit?"
+    ]
+  },
+  "fancySkybox": {
+    "strings": 1,
+    "chars": 30,
+    "mods": [
+      [
+        "botania",
+        1
+      ]
+    ],
+    "sample": [
+      "fancySkybox.normalWorlds = Fancy Skybox in non-GoG Worlds"
+    ]
+  },
+  "flightBar": {
+    "strings": 1,
+    "chars": 30,
+    "mods": [
+      [
+        "botania",
+        1
+      ]
+    ],
+    "sample": [
+      "flightBar.height = Flügel Tiara Flight Bar Height"
+    ]
+  },
+  "controls": {
+    "strings": 1,
+    "chars": 29,
+    "mods": [
+      [
+        "minecraft",
+        1
+      ]
+    ],
+    "sample": [
+      "controls.keybinds.duplicateKeybinds = This key is also used for:\n%s"
+    ]
+  },
+  "brewinandchewin": {
+    "strings": 1,
+    "chars": 29,
+    "mods": [
+      [
+        "brewinandchewin",
+        1
+      ]
+    ],
+    "sample": [
+      "brewinandchewin.block.feast.use_knife = You need a Knife to cut this."
+    ]
+  },
+  "asynclocator": {
+    "strings": 1,
+    "chars": 29,
+    "mods": [
+      [
+        "modernfix",
+        1
+      ]
+    ],
+    "sample": [
+      "asynclocator.map.none = Map (No nearby feature found)"
+    ]
+  },
+  "dankstorage": {
+    "strings": 1,
+    "chars": 28,
+    "mods": [
+      [
+        "dankstorage",
+        1
+      ]
+    ],
+    "sample": [
+      "dankstorage.command.set_tier.invalid_id = The frequency does not exist"
+    ]
+  },
+  "subtitle": {
+    "strings": 1,
+    "chars": 28,
+    "mods": [
+      [
+        "exposure",
+        1
+      ]
+    ],
+    "sample": [
+      "subtitle.exposure.camera.film_advance = Film rolls to the next frame"
+    ]
+  },
+  "cursors_extended": {
+    "strings": 1,
+    "chars": 28,
+    "mods": [
+      [
+        "minecraft-cursor",
+        1
+      ]
+    ],
+    "sample": [
+      "cursors_extended.options.global.deferred_loading.fail = Failed to load cursor '%1$s'"
+    ]
+  },
+  "slot": {
+    "strings": 1,
+    "chars": 27,
+    "mods": [
+      [
+        "ntgl",
+        1
+      ]
+    ],
+    "sample": [
+      "slot.ntgl.attachment.incompatible = This doesn't seem to fit..."
+    ]
+  },
+  "attributeslib": {
+    "strings": 1,
+    "chars": 25,
+    "mods": [
+      [
+        "attributeslib",
+        1
+      ]
+    ],
+    "sample": [
+      "attributeslib.gui.press_shift = Hold Shift for more info."
+    ]
+  },
+  "rule": {
+    "strings": 1,
+    "chars": 25,
+    "mods": [
+      [
+        "gateways",
+        1
+      ]
+    ],
+    "sample": [
+      "rule.gateways.fail_on_out_of_bounds = Fail on Out of Bounds: %s"
+    ]
+  },
+  "hunters_return": {
+    "strings": 1,
+    "chars": 24,
+    "mods": [
+      [
+        "hunters_return",
+        1
+      ]
+    ],
+    "sample": [
+      "hunters_return.config.rudeHogSpawnInBastion = RudeHog Spawn In Bastion"
+    ]
+  },
+  "readable_scroll": {
+    "strings": 1,
+    "chars": 24,
+    "mods": [
+      [
+        "tombstone",
+        1
+      ]
+    ],
+    "sample": [
+      "readable_scroll.coral_chant.author = The Watcher of the Dunes"
+    ]
+  },
+  "infinitybuttons": {
+    "strings": 1,
+    "chars": 23,
+    "mods": [
+      [
+        "infinitybuttons",
+        1
+      ]
+    ],
+    "sample": [
+      "infinitybuttons.actionbar.closed_safety_button = Sneak to open and close"
+    ]
+  },
+  "owner": {
+    "strings": 1,
+    "chars": 22,
+    "mods": [
+      [
+        "mekanism",
+        1
+      ]
+    ],
+    "sample": [
+      "owner.mekanism.now_own = You now own this item."
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Flame Construct",
+  "icon": "minecraft:magma_block",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_warred_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В древних текстах записан способ создания странного голема из пламени и глубинного сланца. Существо оказывается смертоносным благодаря огненному дыханию и взрывным прыжкам."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:flame_construct",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:flame_construct",
+      "text": "Нажми ПКМ с Animation Core по центральному Magma Block."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Brazier можно заменить другими декоративными жаровнями, а Deepslate — другими полными блоками со словом Deepslate в названии. Их можно чинить, нажимая по ним ПКМ с Magma Block или топливом для Furnace. Когда он затаился, ПКМ развернёт его к тебе, а Shift + ПКМ передвинет его в центр блока, на котором он стоит."
+    }
+  ]
+}

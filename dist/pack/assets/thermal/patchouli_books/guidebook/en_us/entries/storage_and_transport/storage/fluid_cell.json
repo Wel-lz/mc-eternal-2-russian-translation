@@ -1,0 +1,31 @@
+{
+  "name": "Fluid Cell",
+  "icon": "thermal:fluid_cell",
+  "read_by_default": true,
+  "flag": "mod:thermal_expansion",
+  "category": "thermal:storage",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fluid Cell используется для хранения и распределения жидкостей. Изначально Fluid Cell имеет ёмкость 32,000mb и максимальную скорость входа/выхода 8,000mb/t, что можно улучшить с помощью улучшений. Она может хранить только одну жидкость за раз. Каждую сторону можно настроить на вход/выход, а саму ячейку — на автоматический вход/выход. Выдаёт сигнал компаратора, пропорциональный заполненности."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:fluid_cell_frame",
+      "B.recipe": "thermal:fluid_cell"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Скорость передачи Fluid Cell можно точно настроить. В интерфейсе по обе стороны от индикатора жидкости находятся скорости входа и выхода. Их можно задавать вручную кнопками '+' и '-', чтобы точно управлять скоростью передачи жидкости. ЛКМ/ПКМ меняет скорость на 50/10 mb за тик. Ctrl + клик меняет скорость на 5/1. Shift + клик меняет её на 1000/100. Ctrl + Shift + клик меняет её на 10k/1k."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ с вёдрами по Fluid Cell наполняет или опустошает её по одному ведру за раз. Остерегайся: в Forge сейчас есть баг: если попытаться набрать ведром жидкость, которую нельзя набрать, ведро исчезнет!"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)Expanded Tank Construction$(/l)"
+    }
+  ]
+}

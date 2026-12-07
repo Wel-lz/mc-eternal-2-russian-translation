@@ -1,0 +1,24 @@
+{
+  "name": "Phyto Explosives",
+  "icon": "thermal:phyto_tnt",
+  "read_by_default": true,
+  "flag": "mod:thermal_cultivation",
+  "category": "thermal:explosives",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Phyto Explosives мгновенно применяют эффект костной муки ко всем культурам и траве в области. Радиус взрывных блоков — 9 блоков, гранат — 5 блоков."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:phyto_tnt",
+      "B.recipe": "thermal:phyto_grenade_4"
+    },
+    {
+      "flag": "&mod:thermal_cultivation,mod:thermal_locomotion",
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:phyto_tnt_minecart",
+      "title": "PNT Explosive Minecart"
+    }
+  ]
+}

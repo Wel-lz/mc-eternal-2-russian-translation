@@ -1,0 +1,55 @@
+{
+  "name": "Draugr Servants",
+  "icon": "cataclysm:draugr_head",
+  "category": "goety:cataclysm/summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Проклятые тюремщики Maledictus, столь преданные охране своей темницы, но не делающие ничего, даже не мстящие, когда её единственный узник сбегает и сеет хаос."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти Draugr — либо трупы воинов, оживлённые и проклятые схожим образом, либо существа, призванные и очарованные из самой темницы Maledictus; их головы служат сосудом, чтобы призвать и привязать их сородичей к твоей службе."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:draugr_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_draugr_servant_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:elite_draugr_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_elite_draugr_servant_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:royal_draugr_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_royal_draugr_servant_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:aptrgangr",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_aptrgangr_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Всех типов Draugr можно лечить, надев Necro Cape или скормив им кости или Rotten Flesh."
+    }
+  ]
+}

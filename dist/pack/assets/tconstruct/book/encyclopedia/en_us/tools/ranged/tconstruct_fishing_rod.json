@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:fishing_rod",
+  "text": [
+    {
+      "text": "Fishing Rod — дальнобойное оружие малой дальности, которому не нужны боеприпасы. Оно наносит урон подтянутым монстрам и полезно для рыбалки."
+    },
+    {
+      "text": "При использовании модификаторов взаимодействия Fishing Rod по умолчанию срабатывает по ЛКМ, но это можно изменить на Modifier Worktable.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "2.0 Attack Speed",
+    "1.0 Draw Speed",
+    "1.00 Bobber Velocity",
+    "0.75 Accuracy",
+    "150% Durability Multiplier",
+    "Catches fish"
+  ]
+}

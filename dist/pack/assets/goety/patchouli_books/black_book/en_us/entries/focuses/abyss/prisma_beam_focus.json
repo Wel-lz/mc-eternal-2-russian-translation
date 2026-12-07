@@ -1,0 +1,19 @@
+{
+  "name": "Prisma Beam Focus",
+  "icon": "goety:prisma_beam_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание воспроизводит силу Guardians из Ocean Monument: оно проецирует лазер на любое неальянсное существо, на которое ты смотришь напрямую, и спустя какое-то время наносит ему урон. К сожалению, как и у Guardians, луч прекращается, когда прямая видимость нарушена."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/prisma_beam_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/abyss_staff)Abyss Staff$(), базовый урон заклинания увеличивается на одно сердце."
+    }
+  ]
+}

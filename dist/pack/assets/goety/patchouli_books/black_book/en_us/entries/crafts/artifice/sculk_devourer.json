@@ -1,0 +1,20 @@
+{
+  "name": "Sculk Devourer",
+  "icon": "goety:sculk_devourer",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/get_sculk_catalyst",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sculk Catalyst — удивительная вещь. Он превращает опыт в Sculk, который расползается по миру, но с помощью доработок ты сумел превратить Catalyst в собиратель Soul Energy, превращающий опыт сразу в Soul Energy."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:sculk_devourer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Количество получаемой Soul Energy равно количеству выпавшего опыта. Devourer можно зачаровать на Soul Eater и Radius. Radius умножает область поглощения опыта: Radius I удваивает область, Radius II утраивает. Soul Eater умножает количество Soul Energy, получаемое из опыта."
+    }
+  ]
+}

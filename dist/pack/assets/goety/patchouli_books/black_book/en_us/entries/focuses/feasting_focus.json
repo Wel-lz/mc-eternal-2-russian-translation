@@ -1,0 +1,18 @@
+{
+  "name": "Feasting Focus",
+  "icon": "goety:feast_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью Ender Pearls и Hunger Core ты можешь вызвать Fangs под ногами любого существа вокруг. Точнее, чем обычный Biting Focus, но только если это существо не двигается."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/feast_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:feast_focus": 1
+  }
+}

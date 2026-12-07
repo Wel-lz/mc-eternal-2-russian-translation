@@ -1,0 +1,17 @@
+{
+  "name": "Display Shelf",
+  "icon": "pneumaticcraft:display_shelf",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Display Shelf/$ работает точно так же, как её старший брат $(l:machines/display_table)Display Table/$, но вдвое ниже. Кроме того, у неё не отображаются ножки, если у блока под ней нет сплошной верхней грани."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Display Shelf",
+      "recipe": "pneumaticcraft:display_shelf"
+    }
+  ]
+}

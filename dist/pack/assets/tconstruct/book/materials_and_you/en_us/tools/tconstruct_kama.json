@@ -1,0 +1,15 @@
+{
+  "tool": "tconstruct:kama",
+  "text": [
+    {
+      "text": "Kama — точный жатвенный инструмент, великолепно косит растения и стрижёт животных."
+    }
+  ],
+  "properties": [
+    "Tills dirt",
+    "Interact with crops to harvest them",
+    "Shears blocks and animals",
+    "Effective on plants",
+    "AoE attack capabilities"
+  ]
+}

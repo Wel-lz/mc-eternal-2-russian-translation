@@ -1,0 +1,6 @@
+{
+  "name": "Wind",
+  "description": "Власть над ветрами и штормами.",
+  "icon": "goety:whirlwind_focus",
+  "parent": "goety:focuses"
+}

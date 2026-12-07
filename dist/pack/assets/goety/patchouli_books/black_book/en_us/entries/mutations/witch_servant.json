@@ -1,0 +1,24 @@
+{
+  "name": "Witch Servant",
+  "icon": "goety:witch_hat",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Превращать Villager в Witch — науке хорошо известная, но тебе стало интересно, как сделать Witch, которая служит тебе. К счастью, немного Soul Energy, множество Emerald и Mystic Core позволяют создать верную Witch."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_villager_to_witch"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:witch_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ты также можешь торговать со своим Witch Servant, отдав ему Emerald, и для этого не нужно надевать особую одежду. Можно торговать и с чужими Witch Servant, если ты в союзе с их хозяином (при его наличии) и носишь подходящий наряд."
+    }
+  ]
+}

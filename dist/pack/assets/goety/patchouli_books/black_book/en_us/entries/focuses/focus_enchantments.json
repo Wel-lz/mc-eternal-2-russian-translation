@@ -1,0 +1,61 @@
+{
+  "name": "Зачарования фокусов",
+  "icon": "minecraft:enchanting_table",
+  "category": "goety:focuses",
+  "sortnum": 0,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "У фокусов есть собственные специализированные зачарования, но не все фокусы можно зачаровать и не каждое зачарование они принимают. Многие зачарования применимы лишь к определённым фокусам. Зачарованные фокусы вдвое увеличивают количество Soul Energy, необходимое для сотворения."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Potency",
+      "text": "Potency увеличивает урон твоих заклинаний."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Duration",
+      "text": "Твои заклинания и призванные существа действуют дольше."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Radius",
+      "text": "Увеличивает радиус твоих заклинаний: как правило, это значит, что у любых взрывных заклинаний больше радиус взрыва. У некоторых заклинаний радиус позволяет точнее находить ближайшего врага для удара."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Burning",
+      "text": "Твои заклинания поджигают цели или увеличивают время их горения."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Range",
+      "text": "Твои заклинания бьют дальше на 2 блока за каждый уровень. Самое распространённое из зачарований."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Life Absorb",
+      "text": "Твои заклинания поглощают здоровье у целей при попадании. Очень редкое и несовместимо с Potency."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Magnetize",
+      "text": "Твои заклинания сразу отправляют блоки, разрушенные ими, в твой инвентарь. Очень редкое."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Velocity",
+      "text": "Снаряды твоих заклинаний летят быстрее."
+    }
+  ]
+}

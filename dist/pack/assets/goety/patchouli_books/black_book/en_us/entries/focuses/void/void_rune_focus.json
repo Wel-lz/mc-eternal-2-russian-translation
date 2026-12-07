@@ -1,0 +1,15 @@
+{
+  "name": "Void Rune Focus",
+  "icon": "goety_cataclysm:void_rune_focus",
+  "category": "goety:cataclysm/focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Можно просто использовать Void Rune, но ты решил, что гораздо лучше превратить её в заклинание."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_cataclysm:focus/void_rune_focus"
+    }
+  ]
+}

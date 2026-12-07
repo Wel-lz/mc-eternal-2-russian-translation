@@ -1,0 +1,19 @@
+{
+  "name": "Industrial Lamps",
+  "icon": "ad_astra:lime_industrial_lamp",
+  "sortnum": 2,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Industrial Lamps",
+      "item": "ad_astra:small_blue_industrial_lamp",
+      "text": "Industrial Lamps бывают всех 16 цветов, маленькие и большие. По умолчанию все они испускают обычный белый свет, однако если у тебя установлен $(l:https://modrinth.com/mod/shimmer!)Shimmer$(/l), каждая лампа будет светить своим цветом."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:magenta_industrial_lamp",
+      "recipe2": "ad_astra:small_red_industrial_lamp"
+    }
+  ]
+}

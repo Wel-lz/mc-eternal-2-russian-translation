@@ -1,0 +1,13 @@
+{
+  "title": "Earthslime Geodes",
+  "image": {
+    "file": "tconstruct:book/images/geodes/earthslime.png",
+    "width": 180,
+    "height": 90
+  },
+  "text": [
+    {
+      "text": "Earthslime Geode находятся глубоко под землёй и бывают одними из самых больших, что я видел. Их часто можно опознать по глине рядом."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Radio",
+  "icon": "ad_astra:radio",
+  "sortnum": 7,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Radio",
+      "item": "ad_astra:radio",
+      "text": "Перед запуском почему бы не послушать музыку? Radio — блок, который проигрывает настоящие радиостанции из интернета! Есть несколько станций разных жанров. Кроме того, все поблизости услышат ту же станцию. Позже ты сможешь использовать Radio для создания Rover — в него встроено радио, чтобы кататься и слушать музыку."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:radio"
+    }
+  ]
+}

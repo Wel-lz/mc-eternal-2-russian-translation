@@ -1,0 +1,40 @@
+{
+  "name": "Странные пауки",
+  "icon": "minecraft:cobweb",
+  "category": "goety:world/bestiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты заметил, что в последнее время появляются странные пауки: то в определённых местах, то просто в темноте, как другие монстры."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:web_spider",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Пауки, плетущие больше паутины, чем другие разновидности: эти трусливые паукообразные стреляют паутиной в цель и нападают, только когда она попалась. Если цель подходит близко, паук пытается убежать. Из-за постоянного плетения они роняют целые Cobweb."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:icy_spider",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Пауки, появляющиеся в холодных биомах; их укусы накладывают Slowness, как стрела Stray. Они могут ходить по Powder Snow и невосприимчивы к ней."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/kill_a_bone_spider",
+      "entity": "goety:bone_spider",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/kill_a_bone_spider",
+      "text": "Появляющиеся в Crypt, эти покрытые костями паукообразные стреляют Bone Shard издалека и атакуют укусами, если цель рядом."
+    }
+  ]
+}

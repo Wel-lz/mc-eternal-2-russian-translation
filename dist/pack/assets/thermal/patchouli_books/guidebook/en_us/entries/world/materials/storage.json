@@ -1,0 +1,72 @@
+{
+  "name": "Хранение материалов",
+  "icon": "thermal:invar_block",
+  "read_by_default": true,
+  "category": "thermal:materials",
+  "pages": [
+    {
+      "flag": "!mod:thermal_expansion",
+      "type": "patchouli:text",
+      "text": "Thermal добавляет блоки-хранилища для всех своих $(l:thermal:world/ores)руд$(/l) и $(l:thermal:materials/alloys)сплавов$(/l), а также для пороха, шлака, Rich Slag и древесного угля. С блоками-хранилищами из других модов Thermal следует соглашению: предмет в центре рецепта крафта определяет, блок-хранилище какого мода создаётся. Например, если окружить предмет Lead Ingot из Thermal 8 предметами Lead Ingot из Immersive Engineering, получится блок Lead Block из Thermal."
+    },
+    {
+      "flag": "mod:thermal_expansion",
+      "type": "patchouli:text",
+      "text": "Thermal добавляет блоки-хранилища для всех своих $(l:thermal:world/ores)руд$(/l) и $(l:thermal:materials/alloys)сплавов$(/l), а также для пороха, шлака, Rich Slag и древесного угля. Их можно автоматически упаковывать/распаковывать в $(l:thermal:technology/machines/press)Multiservo Press$(/l)."
+    },
+    {
+      "flag": "mod:thermal_expansion",
+      "type": "patchouli:text",
+      "text": "С блоками-хранилищами из других модов Thermal следует соглашению: предмет в центре рецепта крафта определяет, блок-хранилище какого мода создаётся. Например, если окружить предмет Lead Ingot из Thermal 8 предметами Lead Ingot из Immersive Engineering, получится блок Lead Block из Thermal."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:storage/charcoal_block",
+      "B.recipe": "thermal:storage/gunpowder_block"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:storage/slag_block",
+      "B.recipe": "thermal:storage/rich_slag_block"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:storage/apatite_block",
+      "B.recipe": "thermal:storage/cinnabar_block"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:storage/niter_block",
+      "B.recipe": "thermal:storage/sulfur_block"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:storage/tin_block",
+      "B.recipe": "thermal:storage/nickel_block"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:storage/lead_block",
+      "B.recipe": "thermal:storage/silver_block"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:storage/bronze_block",
+      "B.recipe": "thermal:storage/invar_block"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:storage/electrum_block",
+      "B.recipe": "thermal:storage/constantan_block"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:storage/signalum_block",
+      "B.recipe": "thermal:storage/lumium_block"
+    },
+    {
+      "type": "thermal:crafting_page",
+      "recipe": "thermal:storage/enderium_block"
+    }
+  ]
+}

@@ -1,0 +1,1417 @@
+{
+  "rejected": [
+    {
+      "id": "bookr3_00042",
+      "chunk": "book_r3_000.json",
+      "en": "",
+      "ru": "",
+      "error": [
+        "empty translation"
+      ],
+      "keep": [],
+      "ctx": "ars_nouveau.page2.amethyst_golem_charm"
+    }
+  ],
+  "warned": [
+    {
+      "id": "book00010",
+      "en": "To create a Wixie Enchanting Apparatus, use a Wixie Charm on an Enchanting Apparatus while Sneaking. The Wixie Enchanting Apparatus works in the exact same way as the Item Crafting mentioned previously.",
+      "ru": "Чтобы создать Wixie Enchanting Apparatus, присядь и используй Wixie Charm на Enchanting Apparatus. Wixie Enchanting Apparatus работает точно так же, как создание предметов, описанное ранее.",
+      "warn": [
+        "name not kept verbatim: The Wixie"
+      ]
+    },
+    {
+      "id": "book00015",
+      "en": "The Ender Source Jar allows you to store source in an ender-connected Source Jar. Each jar you place will link to the same pool of source, allowing you to use the Source Jar from anywhere.",
+      "ru": "Ender Source Jar позволяет хранить источник в Source Jar, связанной через Эндер. Все установленные банки подключаются к одному общему запасу источника, так что пользоваться Source Jar можно откуда угодно.",
+      "warn": [
+        "name not kept verbatim: The Ender"
+      ]
+    },
+    {
+      "id": "book00264",
+      "en": "The Wixie will select the recipe for crafting based on the inventories nearby, you need not specify the exact materials for the recipe. For example, if you want to craft Sticks, the Wixie will mix and match planks from nearby chests in order to fulfill the recipe. Each craft requires a small amount of source and will be drained from nearby Source Jars. A redstone signal on the cauldron will stop crafting.",
+      "ru": "Wixie выбирает рецепт для создания по содержимому ближайших инвентарей, поэтому точные материалы указывать не нужно. Например, если хочешь создать Stick, Wixie сама подберёт доски из ближайших сундуков, чтобы выполнить рецепт. Каждое создание требует небольшого количества источника, который берётся из ближайших Source Jars. Сигнал редстоуна на котле останавливает создание предметов.",
+      "warn": [
+        "name not kept verbatim: The Wixie"
+      ]
+    },
+    {
+      "id": "book00269",
+      "en": "$(bold)Throw Ice:$() Conjure Water -> Freeze -> Launch -> Delay -> Knockback. $(bold)Damage and ignite hit targets:$() Conjure Mageblock -> Launch -> Ignite -> Delay -> Knockback. $(bold)Ignite TNT:$() Place Block (TNT) -> Ignite. $(bold)Throw Exploding Terrain:$() Launch -> Delay -> Knockback -> Delay -> Explosion. $(bold)Throw many blocks:$() Launch -> AOE x2 -> Delay -> Knockback. $(bold)Pull blocks:$() Pull -> AOE x2 -> Delay -> Duration Down -> Launch -> Delay -> Knockback. $(bold)Harvest Sand:$() Crush (on stone) -> Aoe -> Break",
+      "ru": "$(bold)Бросить Ice:$() Conjure Water -> Freeze -> Launch -> Delay -> Knockback. $(bold)Нанести урон и поджечь поражённые цели:$() Conjure Mageblock -> Launch -> Ignite -> Delay -> Knockback. $(bold)Поджечь TNT:$() Place Block (TNT) -> Ignite. $(bold)Бросить взрывающийся рельеф:$() Launch -> Delay -> Knockback -> Delay -> Explosion. $(bold)Бросить много блоков:$() Launch -> AOE x2 -> Delay -> Knockback. $(bold)Притянуть блоки:$() Pull -> AOE x2 -> Delay -> Duration Down -> Launch -> Delay -> Knockback. $(bold)Добыть Sand:$() Crush (по камню) -> AOE -> Break",
+      "warn": [
+        "name not kept verbatim: Harvest"
+      ]
+    },
+    {
+      "id": "book00298",
+      "en": "Better Casting",
+      "ru": "Лучшее колдовство",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "book00333",
+      "en": "Spell Casting",
+      "ru": "Колдовство",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "book00406",
+      "en": "Entry #12\n\nLast afternoon, Captain Cornelia went to the seabed in search of any additional resources. There are rumors among the crew that the real subject of her expedition is something else.",
+      "ru": "Запись #12\n\nВчера днём капитан Корнелия отправилась на морское дно на поиски дополнительных ресурсов. Среди команды ходят слухи, что настоящая цель её экспедиции совсем другая.",
+      "warn": [
+        "name not kept verbatim: Captain"
+      ]
+    },
+    {
+      "id": "book00422",
+      "en": "Conditional Pages",
+      "ru": "Условные страницы",
+      "warn": [
+        "name not kept verbatim: Pages"
+      ]
+    },
+    {
+      "id": "book00509",
+      "en": "Entry Root",
+      "ru": "Корневая запись",
+      "warn": [
+        "name not kept verbatim: Root"
+      ]
+    },
+    {
+      "id": "book00513",
+      "en": "The [#](ad03fc)Afrit[#]() miner harvests ores, like djinni miners, and additionally mines deepslate ores. This miner is faster and more efficient than the djinnis, thus damaging the magic lamp even more slowly.\n",
+      "ru": "[#](ad03fc)Ифрит[#]()-шахтёр добывает руды, как и джинны-шахтёры, а вдобавок добывает руды из глубинного сланца (deepslate). Он быстрее и эффективнее джиннов, поэтому ещё медленнее повреждает магическую лампу.\n",
+      "warn": [
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00515",
+      "en": "The dimensional matrix is the entry point to a small dimension used for storing items. A [#](ad03fc)Djinni[#]() bound to the matrix keeps the dimension stable, often supported by additional spirits in storage stabilizers, to increase the dimension size.\n",
+      "ru": "Dimensional Matrix — это вход в небольшое измерение для хранения предметов. Привязанный к матрице [#](ad03fc)джинн[#]() поддерживает стабильность измерения; часто ему помогают дополнительные духи в Storage Stabilizer, увеличивая размер измерения.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00518",
+      "en": "The dimensional mineshaft houses a [#](ad03fc)Djinni[#]() which opens up a stable connection into an uninhabited dimension, perfectly suited for mining. While the portal is too small to transfer humans, other spirits can use it to enter the mining dimension and bring back resources.\n",
+      "ru": "В Dimensional Mineshaft обитает [#](ad03fc)джинн[#](), открывающий стабильный проход в необитаемое измерение, идеально подходящее для добычи. Портал слишком мал для людей, но другие духи могут пройти через него в шахтёрское измерение и принести ресурсы.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00520",
+      "en": "The [#](ad03fc)Djinni[#]() miner harvests ores specifically. By discarding other blocks it is able to mine faster and more efficiently. The greater power of the djinni it damages the magic lamp relatively quickly.\n",
+      "ru": "[#](ad03fc)Джинн[#]()-шахтёр добывает именно руды. Отбрасывая остальные блоки, он работает быстрее и эффективнее. Из-за большей силы джинна магическая лампа портится относительно быстро.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00521",
+      "en": "Familiar Rings consist of a [](item://occultism:soul_gem), that contains a [#](ad03fc)Djinni[#](), mounted on a ring. The [#](ad03fc)Djinni[#]() in the ring allows the familiar captured in the soul gem to apply effects to the wearer.\"\n",
+      "ru": "Familiar Ring состоит из [](item://occultism:soul_gem) с [#](ad03fc)джинном[#](), вставленного в кольцо. [#](ad03fc)Джинн[#]() в кольце позволяет фамильяру, пойманному в камень души, накладывать эффекты на владельца.\"\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00527",
+      "en": "The [#](ad03fc)Foliot[#]() miner harvests block without much aim and returns anything it finds. The mining process is quite slow, due to this the Foliot expends only minor amounts of energy, damaging the lamp it is housed in slowly over time.\n",
+      "ru": "[#](ad03fc)Фолиот[#]()-шахтёр добывает блоки почти без разбора и возвращает всё, что найдёт. Добыча идёт довольно медленно, поэтому фолиот тратит лишь небольшое количество энергии, и лампа, в которой он обитает, повреждается медленно.\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00528",
+      "en": "Otherworld ores usually can only be mined with Otherworld metal tools. The [](item://occultism:infused_pickaxe) is a makeshift solution to this Chicken-and-Egg problem. Brittle spirit attuned gems house a [#](ad03fc)Djinni[#]() that allows harvesting the ores, but the durability is extremely low. A more durable version is the [Iesnium Pickaxe](entry://getting_started/iesnium_pickaxe).\n",
+      "ru": "Руды Otherworld обычно можно добывать только инструментами из металлов Otherworld. [](item://occultism:infused_pickaxe) — это временное решение проблемы курицы и яйца. В хрупких камнях, настроенных на духов, обитает [#](ad03fc)джинн[#](), который позволяет добывать руды, но прочность у такой кирки крайне низкая. Более прочный вариант — [Iesnium Pickaxe](entry://getting_started/iesnium_pickaxe).\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00530",
+      "en": "The [#](ad03fc)Marid[#]() miner is the most powerful miner spirit, it has the fasted mining speed and best magic lamp preservation. Unlike other miner spirits they also can mine the rarest ores, such as [](item://minecraft:ancient_debris) and [](item://occultism:iesnium_ore).\n",
+      "ru": "[#](ad03fc)Марид[#]()-шахтёр — самый мощный дух-шахтёр: у него самая высокая скорость добычи и лучшая сохранность магической лампы. В отличие от других духов-шахтёров, он может добывать и самые редкие руды, например [](item://minecraft:ancient_debris) и [](item://occultism:iesnium_ore).\n",
+      "warn": [
+        "name not kept verbatim: Marid"
+      ]
+    },
+    {
+      "id": "book00535",
+      "en": "Otherworld Goggles make use of a [#](ad03fc)Foliot[#]() bound into the lenses. The Foliot shares it's ability to view higher planes with the wearer, thus allowing them to see Otherworld materials.\n",
+      "ru": "В Otherworld Goggles в линзы привязан [#](ad03fc)фолиот[#](). Фолиот делится с владельцем своей способностью видеть высшие планы, благодаря чему тот может видеть материалы Otherworld.\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00537",
+      "en": "A [#](ad03fc)Foliot[#]() is bound to the satchel, tasked with **slightly** warping reality. This allows to store more items in the satchel than it's size would indicate, making it a practical traveller's companion.\n",
+      "ru": "К сумке привязан [#](ad03fc)фолиот[#](), которому поручено **слегка** искажать реальность. Благодаря этому в сумку помещается больше предметов, чем можно судить по её размеру, и она становится практичным спутником путешественника.\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00538",
+      "en": "Soul gems are diamonds set in precious metals, which are then infused with a [#](ad03fc)Djinni[#](). The spirit creates a small dimension that allows the temporary entrapment of living beings. Beings of great power or size cannot be stored, however.\n",
+      "ru": "Камни души — это алмазы в оправе из драгоценных металлов, в которые вселяют [#](ad03fc)джинна[#](). Дух создаёт небольшое измерение, позволяющее временно заточить в нём живых существ. Однако существ огромной силы или размера в нём сохранить нельзя.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00541",
+      "en": "This simple storage stabilizer is inhabited by a [#](ad03fc)Foliot[#]() that supports the dimensional matrix in keeping the storage dimension stable, thus allowing to store more items.\n\\\n\\\nBy default each Tier 1 Stabilizer adds **256** slots.\n",
+      "ru": "В этом простом стабилизаторе хранилища обитает [#](ad03fc)фолиот[#](), который помогает Dimensional Matrix удерживать измерение хранилища стабильным, позволяя хранить больше предметов.\n\\\n\\\nПо умолчанию каждый Tier 1 Stabilizer добавляет **256** слотов.\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00543",
+      "en": "This improved stabilizer is inhabited by a [#](ad03fc)Djinni[#]() that supports the dimensional matrix in keeping the storage dimension stable, thus allowing to store even more items.\n\\\n\\\nBy default each Tier 2 Stabilizer adds **512** slots.\n",
+      "ru": "В этом улучшенном стабилизаторе обитает [#](ad03fc)джинн[#](), который помогает Dimensional Matrix удерживать измерение хранилища стабильным, позволяя хранить ещё больше предметов.\n\\\n\\\nПо умолчанию каждый Tier 2 Stabilizer добавляет **512** слотов.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00545",
+      "en": "This advanced stabilizer is inhabited by an [#](ad03fc)Afrit[#]() that supports the dimensional matrix in keeping the storage dimension stable, thus allowing to store even more items.\n\\\n\\\nBy default each Tier 3 Stabilizer adds **1024** slots.\n",
+      "ru": "В этом продвинутом стабилизаторе обитает [#](ad03fc)ифрит[#](), который помогает Dimensional Matrix удерживать измерение хранилища стабильным, позволяя хранить ещё больше предметов.\n\\\n\\\nПо умолчанию каждый Tier 3 Stabilizer добавляет **1024** слота.\n",
+      "warn": [
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00547",
+      "en": "This highly advanced stabilizer is inhabited by a [#](ad03fc)Marid[#]() that supports the dimensional matrix in keeping the storage dimension stable, thus allowing to store even more items.\n\\\n\\\nBy default each Tier 4 Stabilizer adds **2048** slots.\n",
+      "ru": "В этом высокотехнологичном стабилизаторе обитает [#](ad03fc)марид[#](), который помогает Dimensional Matrix удерживать измерение хранилища стабильным, позволяя хранить ещё больше предметов.\n\\\n\\\nПо умолчанию каждый Tier 4 Stabilizer добавляет **2048** слотов.\n",
+      "warn": [
+        "name not kept verbatim: Marid"
+      ]
+    },
+    {
+      "id": "book00549",
+      "en": "The storage actuator base imprisons a [#](ad03fc)Foliot[#]() responsible for interacting with items in a dimensional storage matrix.\n",
+      "ru": "В основании Storage Actuator заточён [#](ad03fc)фолиот[#](), отвечающий за взаимодействие с предметами в Dimensional Matrix.\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00551",
+      "en": "The [](item://occultism:storage_remote) can be linked to a [](item://occultism:storage_controller) by shift-clicking. The [#](ad03fc)Djinni[#]() bound to the accessor will then be able to access items from the actuator even from across dimensions.\n",
+      "ru": "[](item://occultism:storage_remote) можно привязать к [](item://occultism:storage_controller) через Shift + ПКМ. Тогда [#](ad03fc)джинн[#](), привязанный к accessor, сможет получать предметы из actuator даже из другого измерения.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00570",
+      "en": "The Beholder familiar highlights nearby entities with a glow effect, and shoots laser rays at enemies. It **eats** (poor) **Shub Niggurath babies** to gain temporary damage and speed.\n\\\n\\\n**Upgrade Behaviour**\\\nWhen upgraded by a blacksmith familiar, it give it's master immunity to blindness.\n",
+      "ru": "Фамильяр-бехолдер подсвечивает ближайших существ эффектом свечения и стреляет по врагам лазерными лучами. Он **поедает** (бедных) **детёнышей Shub Niggurath**, чтобы временно получить прибавку к урону и скорости.\n\\\n\\\n**Поведение при улучшении**\\\nЕсли его улучшил фамильяр-кузнец, он даёт хозяину иммунитет к слепоте.\n",
+      "warn": [
+        "name not kept verbatim: Beholder"
+      ]
+    },
+    {
+      "id": "book00589",
+      "en": "The greedy familiar is a Foliot that will pick up nearby items for it's master. When captured in a familiar ring it increased the pick-up range of the wearer.\n\\\n\\\n**Upgrade Behaviour**\\\nWhen upgraded by a blacksmith familiar, it can find blocks for its master. [#](ad03fc)Right-click[#]() it with a block to tell it what to look for.\n",
+      "ru": "Жадный фамильяр — это фолиот, который подбирает ближайшие предметы для хозяина. Если поместить его в Familiar Ring, радиус подбора предметов у владельца увеличится.\n\\\n\\\n**Поведение при улучшении**\\\nЕсли его улучшил фамильяр-кузнец, он может искать блоки для хозяина. Нажми на него [#](ad03fc)ПКМ[#]() блоком, чтобы сказать, что искать.\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00601",
+      "en": "[#](ad03fc)Drikwings$[#]() are a subclass of [#](ad03fc)Djinni[#]() that are known to be amicable towards humans. They usually take the shape of a dark blue and purple parrot. Drikwings will provide their owner with limited flight abilities when nearby.\n\\\n\\\n**Upgrade Behaviour**\\\nCannot be upgraded by the blacksmith familiar.\n",
+      "ru": "[#](ad03fc)Drikwings$[#]() — подвид [#](ad03fc)джиннов[#](), известный дружелюбием к людям. Обычно они принимают облик тёмно-синего с фиолетовым попугая. Находясь рядом, Drikwing даёт хозяину ограниченную способность летать.\n\\\n\\\n**Поведение при улучшении**\\\nФамильяр-кузнец не может его улучшить.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00605",
+      "en": "In this ritual a [#](ad03fc)Foliot[#]() is summoned **as a familiar**, the slaughter of a [#](ad03fc)Chicken[#]() and the offering of dyes are intended to entice the [#](ad03fc)Foliot[#]() to take the shape of a parrot.\\\nAs [#](ad03fc)Foliot[#]() are not among the smartest spirits, they sometimes misunderstand the instructions ...\n",
+      "ru": "В этом ритуале [#](ad03fc)фолиот[#]() призывается **как фамильяр**; убийство [#](ad03fc)Chicken[#]() и подношение красителей должны побудить [#](ad03fc)фолиота[#]() принять облик попугая.\\\nПоскольку [#](ad03fc)фолиоты[#]() не самые умные духи, они порой неправильно понимают указания...\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00801",
+      "en": "Purple chalk is generally used to call on higher beings such as [#](ad03fc)Djinn[#]() or [#](ad03fc)Afrit[#](), but also slows essence decay of summoned spirits.\n",
+      "ru": "Фиолетовым мелом обычно призывают высших существ, таких как [#](ad03fc)джинны[#]() или [#](ad03fc)ифриты[#](), но он также замедляет распад сущности призванных духов.\n",
+      "warn": [
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00804",
+      "en": "Red chalk is used to call on the most powerful and dangerous beings, such as [#](ad03fc)Marid[#]().\n\\\n\\\n[Afrit Essence](entry://occultism:dictionary_of_spirits/summoning_rituals/afrit_essence) is required to craft red chalk.\n",
+      "ru": "Красным мелом призывают самых могущественных и опасных существ, таких как [#](ad03fc)мариды[#]().\n\\\n\\\nДля создания красного мела нужна [Afrit Essence](entry://occultism:dictionary_of_spirits/summoning_rituals/afrit_essence).\n",
+      "warn": [
+        "name not kept verbatim: Marid"
+      ]
+    },
+    {
+      "id": "book00811",
+      "en": "**Purpose:** Bind Afrit\n\\\n\\\nFirst discovered by Grandmistress Sevira of Emberwoods, **Sevira's Permanent Confinement** is used for binding [#](ad03fc)Afrit[#]() into objects. Due to the power of the spirits involved, this should be performed only by advanced summoners.\n",
+      "ru": "**Назначение:** привязывание ифрита\n\\\n\\\n**Sevira's Permanent Confinement**, впервые открытый великой наставницей Севирой из Эмбервудса, используется для привязывания [#](ad03fc)ифритов[#]() к предметам. Из-за мощи задействованных духов его должны проводить только опытные призыватели.\n",
+      "warn": [
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00814",
+      "en": "**Purpose:** Bind Djinni\n\\\n\\\n**Strigeor's Higher Binding** is a pentacle for binding [#](ad03fc)Djinn[#]() into objects, should not be attempted by the novice summoner. Supported by spirit attuned crystals and stabilized by candles it is highly suitable for permanent infusions of objects with spirits.\n",
+      "ru": "**Назначение:** привязывание джинна\n\\\n\\\n**Strigeor's Higher Binding** — пентакль для привязывания [#](ad03fc)джиннов[#]() к предметам; начинающим призывателям браться за него не стоит. Благодаря поддержке настроенных на духов кристаллов и стабилизации свечами он отлично подходит для постоянного вселения духов в предметы.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00817",
+      "en": "**Purpose:** Bind Foliot\n\\\n\\\nAs a simple binding pentacle, **Eziveus' Spectral Compulsion** is a common starting point for object infusion with lower spirits. The enchantment is made permanent by stabilizing candles and spirit attuned crystals.\n",
+      "ru": "**Назначение:** привязывание фолиота\n\\\n\\\n**Eziveus' Spectral Compulsion**, будучи простым пентаклем привязывания, — обычная отправная точка для вселения низших духов в предметы. Чары делают постоянными стабилизирующие свечи и настроенные на духов кристаллы.\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00820",
+      "en": "**Purpose:** Bind Marid\n\\\n\\\n**Uphyxes Inverted Tower** is one of the few pentacles capable of binding [#](ad03fc)Marid[#]() into objects. Any rituals involving [#](ad03fc)Marid[#]() should be performed only by the most experienced summoners.\n",
+      "ru": "**Назначение:** привязывание марида\n\\\n\\\n**Uphyxes Inverted Tower** — один из немногих пентаклей, способных привязать [#](ad03fc)марида[#]() к предметам. Любые ритуалы с участием [#](ad03fc)маридов[#]() должны проводить только самые опытные призыватели.\n",
+      "warn": [
+        "name not kept verbatim: Marid"
+      ]
+    },
+    {
+      "id": "book00832",
+      "en": "The name [#](ad03fc)Pentacle[#]() in this context refers to ritual drawings of any shape, not just five-pointed stars. \\\n\\\nPentacles are used to summon and bind spirits from [#](ad03fc)The Other Place[#]().\n",
+      "ru": "Название [#](ad03fc)пентакль[#]() здесь относится к ритуальным рисункам любой формы, а не только к пятиконечным звёздам. \\\n\\\nПентакли используются для призыва и привязывания духов из [#](ad03fc)The Other Place[#]().\n",
+      "warn": [
+        "name not kept verbatim: Pentacle"
+      ]
+    },
+    {
+      "id": "book00841",
+      "en": "**Purpose:** Afrit Possession\n\\\n\\\n**Abras' Commanding Conjure** is a modified version of [#](ad03fc)Abras' Conjure[#]() that allows possessing entities, and thus summoning familiars.\n",
+      "ru": "**Назначение:** одержимость ифритом\n\\\n\\\n**Abras' Commanding Conjure** — модифицированная версия [#](ad03fc)Abras' Conjure[#](), позволяющая овладевать существами и тем самым призывать фамильяров.\n",
+      "warn": [
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00844",
+      "en": "**Purpose:** Djinni Possession\n\\\n\\\n**Ihagan's Enthrallment** forces [#](ad03fc)Djinn[#]() to possess a nearby creature. This pentacle does not lead to permanent imprisonment, the spirit and possessed creature will perish within a short period of time.\n",
+      "ru": "**Назначение:** одержимость джинном\n\\\n\\\n**Ihagan's Enthrallment** заставляет [#](ad03fc)джиннов[#]() вселиться в ближайшее существо. Этот пентакль не ведёт к постоянному заточению: дух и одержимое существо погибнут через короткое время.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00848",
+      "en": "**Purpose:** Foliot Possession\n\\\n\\\n**Hedyrin's Lure** attracts [#](ad03fc)Foliot[#]() and forces them to possess a nearby creature. This pentacle does not lead to permanent imprisonment, the spirit and possessed creature will perish within a short period of time.\n",
+      "ru": "**Назначение:** одержимость фолиотом\n\\\n\\\n**Hedyrin's Lure** привлекает [#](ad03fc)фолиотов[#]() и заставляет их вселиться в ближайшее существо. Этот пентакль не ведёт к постоянному заточению: дух и одержимое существо погибнут через короткое время.\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00851",
+      "en": "**Purpose:** Summon an [#](ad03fc)Afrit[#]()\n\\\n\\\n**Abras' Conjure** is one of the few pentacles capable of (mostly) safely summoning an [#](ad03fc)Afrit[#](). While the requirement of a wither skeleton skull makes it comparatively expensive, the additional calling potential is required to reach these high-power spirits.\n",
+      "ru": "**Назначение:** призыв [#](ad03fc)ифрита[#]()\n\\\n\\\n**Abras' Conjure** — один из немногих пентаклей, способных (в основном) безопасно призвать [#](ad03fc)ифрита[#](). Нужный для него череп визер-скелета делает его сравнительно дорогим, но дополнительный призывной потенциал необходим, чтобы дотянуться до этих могущественных духов.\n",
+      "warn": [
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00854",
+      "en": "**Purpose:** Summon a [#](ad03fc)Djinni[#]()\n\\\n\\\nDeveloped by [#](ad03fc)Ophyx[#]() during the Third Era, the [#](ad03fc)Calling[#]() is the go-to pentacle for [#](ad03fc)Djinni[#]() summonings ever since. Skeleton skulls ([Obtain here](entry://possession_rituals/possess_skeleton)) and [#](ad03fc)Purple Chalk[#]() provide the calling power required to force Djinni into appearance and candles stabilize the ritual.\n",
+      "ru": "**Назначение:** призыв [#](ad03fc)джинна[#]()\n\\\n\\\nРазработанный [#](ad03fc)Ophyx[#]() в Третью эру, [#](ad03fc)Calling[#]() с тех пор остаётся основным пентаклем для призыва [#](ad03fc)джиннов[#](). Черепа скелетов ([где получить](entry://possession_rituals/possess_skeleton)) и [#](ad03fc)Purple Chalk[#]() дают призывную силу, необходимую, чтобы принудить джинна явиться, а свечи стабилизируют ритуал.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00857",
+      "en": "**Purpose:** Summon a [#](ad03fc)Foliot[#]()\n\\\n\\\nConsidered by most to be the simplest pentacle, [#](ad03fc)Aviar's Circle[#]() is easy to set up, but provides only a minimum of binding power and protection for the summoner.\n\\\n\\\nOnly the weakest [#](ad03fc)Foliot[#]() can be summoned in rituals using this pentacle.\n",
+      "ru": "**Назначение:** призыв [#](ad03fc)фолиота[#]()\n\\\n\\\nБольшинство считает [#](ad03fc)Aviar's Circle[#]() простейшим пентаклем: его легко построить, но он даёт лишь минимум силы привязывания и защиты для призывателя.\n\\\n\\\nВ ритуалах с этим пентаклем можно призвать только самых слабых [#](ad03fc)фолиотов[#]().\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00860",
+      "en": "**Purpose:** Summon a [#](ad03fc)Marid[#]()\n\\\n\\\n**Fatma's Incentivized Attraction** is a powerful pentacle, allowing to summon [#](ad03fc)Marid[#]() and bind them to the summoner's will.\n",
+      "ru": "**Назначение:** призыв [#](ad03fc)марида[#]()\n\\\n\\\n**Fatma's Incentivized Attraction** — мощный пентакль, позволяющий призывать [#](ad03fc)маридов[#]() и подчинять их воле призывателя.\n",
+      "warn": [
+        "name not kept verbatim: Marid"
+      ]
+    },
+    {
+      "id": "book00863",
+      "en": "**Purpose:** Summon an unbound [#](ad03fc)Afrit[#]()\n\\\n\\\n**Abras' Open Conjure** is a simplified version of [#](ad03fc)Abras' Conjure[#](), allowing to summon [#](ad03fc)Afrit[#]() without red chalk. Due to the much reduced power of the pentacle, it cannot be used to control [#](ad03fc)Afrit[#](), and it thus can only be used to fight and kill [#](ad03fc)Afrit[#]().\n",
+      "ru": "**Назначение:** призыв непривязанного [#](ad03fc)ифрита[#]()\n\\\n\\\n**Abras' Open Conjure** — упрощённая версия [#](ad03fc)Abras' Conjure[#](), позволяющая призывать [#](ad03fc)ифритов[#]() без красного мела. Из-за сильно сниженной мощи пентакля он не позволяет подчинить [#](ad03fc)ифрита[#](), и потому его можно использовать только для того, чтобы сражаться с [#](ad03fc)ифритом[#]() и убивать его.\n",
+      "warn": [
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00870",
+      "en": "In this ritual a [#](ad03fc)Elder Guardian[#]() is spawned using the life energy of a [#](ad03fc)Fish[#]() and immediately possessed by the summoned [#](ad03fc)Afrit[#](). The [#](ad03fc)Possessed Elder Guardian[#]() will always drop at least one [](item://minecraft:nautilus_shell), having a chance to drop [](item://minecraft:heart_of_the_sea) and a lot of things that normal Elder Guardian drops.\n",
+      "ru": "В этом ритуале моб [#](ad03fc)Elder Guardian[#]() появляется за счёт жизненной энергии моба [#](ad03fc)Fish[#]() и сразу же одержим призванным [#](ad03fc)ифритом[#](). Моб [#](ad03fc)Possessed Elder Guardian[#]() всегда роняет как минимум один [](item://minecraft:nautilus_shell), а также с некоторым шансом [](item://minecraft:heart_of_the_sea) и множество предметов, которые выпадают из обычного Elder Guardian.\n",
+      "warn": [
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00872",
+      "en": "In this ritual an [#](ad03fc)Enderman[#]() is spawned using the life energy of a [#](ad03fc)Pig[#]() and immediately possessed by the summoned [#](ad03fc)Djinni[#](). The [#](ad03fc)Possessed Enderman[#]() will always drop at least one [](item://minecraft:ender_pearl) when killed.\n",
+      "ru": "В этом ритуале моб [#](ad03fc)Enderman[#]() появляется за счёт жизненной энергии моба [#](ad03fc)Pig[#]() и сразу же одержим призванным [#](ad03fc)джинном[#](). Моб [#](ad03fc)Possessed Enderman[#]() при убийстве всегда роняет как минимум одну [](item://minecraft:ender_pearl).\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00874",
+      "en": "In this ritual an [#](ad03fc)Endermite[#]() is tricked into spawning. The stone and dirt represent the surroundings, then an egg is thrown to simulate the use of an ender pearl. When the mite spawns, the summoned [#](ad03fc)Foliot[#]() immediately possesses it, visits [#](ad03fc)The End[#](), and returns. The [#](ad03fc)Possessed Endermite[#]() will always drop at least one [](item://minecraft:end_stone) when killed.\n",
+      "ru": "В этом ритуале моба [#](ad03fc)Endermite[#]() обманом заставляют появиться. Камень и земля изображают окружение, затем бросают яйцо, имитируя использование эндер-жемчуга. Когда клещ появляется, призванный [#](ad03fc)фолиот[#]() сразу вселяется в него, посещает [#](ad03fc)The End[#]() и возвращается. Моб [#](ad03fc)Possessed Endermite[#]() при убийстве всегда роняет как минимум один [](item://minecraft:end_stone).\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00876",
+      "en": "In this ritual a [#](ad03fc)Ghast[#]() is spawned using the life energy of a [#](ad03fc)Cow[#]() and immediately possessed by the summoned [#](ad03fc)Djinni[#](). The [#](ad03fc)Possessed Ghast[#]() will always drop at least one [](item://minecraft:ghast_tear) when killed.\n",
+      "ru": "В этом ритуале моб [#](ad03fc)Ghast[#]() появляется за счёт жизненной энергии моба [#](ad03fc)Cow[#]() и сразу же одержим призванным [#](ad03fc)джинном[#](). Моб [#](ad03fc)Possessed Ghast[#]() при убийстве всегда роняет как минимум одну [](item://minecraft:ghast_tear).\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00878",
+      "en": "In this ritual a [#](ad03fc)Hoglin[#]() is spawned using the life energy of a [#](ad03fc)Pig[#]() and immediately possessed by the summoned [#](ad03fc)Afrit[#](). The [#](ad03fc)Possessed Hoglin[#]() can drop a [](item://minecraft:netherite_upgrade_smithing_template), [](item://minecraft:snout_armor_trim_smithing_template), return back [](item://minecraft:netherite_scrap) or nothing when killed. You need to kill this mob before the transformation to a Zoglin if you don't want to perform the ritual in the nether.\n",
+      "ru": "В этом ритуале моб [#](ad03fc)Hoglin[#]() появляется за счёт жизненной энергии моба [#](ad03fc)Pig[#]() и сразу же одержим призванным [#](ad03fc)ифритом[#](). Моб [#](ad03fc)Possessed Hoglin[#]() при убийстве может уронить [](item://minecraft:netherite_upgrade_smithing_template), [](item://minecraft:snout_armor_trim_smithing_template), вернуть [](item://minecraft:netherite_scrap) или не уронить ничего. Если ты не хочешь проводить ритуал в Незере, этого моба нужно убить до превращения в Zoglin.\n",
+      "warn": [
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00880",
+      "en": "In this ritual a [#](ad03fc)Phantom[#]() is spawned using the life energy of a [#](ad03fc)Flying Passive Mob[#]() and immediately possessed by the summoned [#](ad03fc)Foliot[#](). The [#](ad03fc)Possessed Phantom[#]() will always drop at least one [](item://minecraft:phantom_membrane) when killed. Using this ritual is easy to trap the phantom and you can has comfy sleep.\n",
+      "ru": "В этом ритуале моб [#](ad03fc)Phantom[#]() появляется за счёт жизненной энергии [#](ad03fc)летающего мирного моба[#]() и сразу же одержим призванным [#](ad03fc)фолиотом[#](). Моб [#](ad03fc)Possessed Phantom[#]() при убийстве всегда роняет как минимум одну [](item://minecraft:phantom_membrane). С помощью этого ритуала фантома легко поймать в ловушку, и ты сможешь спокойно выспаться.\n",
+      "warn": [
+        "name not kept verbatim: Flying",
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00882",
+      "en": "In this ritual a [#](ad03fc)Shulker[#]() is spawned using the life energy of a [#](ad03fc)Cube Mob[#]() and immediately possessed by the summoned [#](ad03fc)Afrit[#](). The [#](ad03fc)Possessed Shulker[#]() will always drop at least one [](item://minecraft:shulker_shell) when killed. You can use vanilla shulker multiplication to get normal shulkers but their have less chance to drop shells.\n",
+      "ru": "В этом ритуале моб [#](ad03fc)Shulker[#]() появляется за счёт жизненной энергии [#](ad03fc)кубического моба[#]() и сразу же одержим призванным [#](ad03fc)ифритом[#](). Моб [#](ad03fc)Possessed Shulker[#]() при убийстве всегда роняет как минимум один [](item://minecraft:shulker_shell). Можно использовать ванильное размножение шалкеров, чтобы получить обычных шалкеров, но шанс выпадения панцирей у них ниже.\n",
+      "warn": [
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00884",
+      "en": "In this ritual an [#](ad03fc)Skeleton[#]() is spawned using the life energy of a [#](ad03fc)Chicken[#]() and possessed by a [#](ad03fc)Foliot[#](). The [#](ad03fc)Possessed Skeleton[#]() will be immune to daylight and always drop at least one [](item://minecraft:skeleton_skull) when killed.\n",
+      "ru": "В этом ритуале моб [#](ad03fc)Skeleton[#]() появляется за счёт жизненной энергии моба [#](ad03fc)Chicken[#]() и одержим [#](ad03fc)фолиотом[#](). Моб [#](ad03fc)Possessed Skeleton[#]() невосприимчив к дневному свету и при убийстве всегда роняет как минимум один [](item://minecraft:skeleton_skull).\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book00886",
+      "en": "In this ritual a [#](ad03fc)Warden[#]() is spawned using the life energy of a [#](ad03fc)Axolotl[#]() and immediately possessed by the summoned [#](ad03fc)Djinni[#](). The [#](ad03fc)Possessed Warden[#]() will always drop at least one [](item://minecraft:echo_shard) when killed and as a chance to drop [](item://minecraft:disc_fragment_5), [](item://minecraft:music_disc_otherside), [](item://minecraft:silence_armor_trim_smithing_template), [](item://minecraft:ward_armor_trim_smithing_template). If you try to escape, this possessed Warden will go to the floor like a normal warden.\n",
+      "ru": "В этом ритуале моб [#](ad03fc)Warden[#]() появляется за счёт жизненной энергии моба [#](ad03fc)Axolotl[#]() и сразу же одержим призванным [#](ad03fc)джинном[#](). Моб [#](ad03fc)Possessed Warden[#]() при убийстве всегда роняет как минимум один [](item://minecraft:echo_shard) и с некоторым шансом [](item://minecraft:disc_fragment_5), [](item://minecraft:music_disc_otherside), [](item://minecraft:silence_armor_trim_smithing_template), [](item://minecraft:ward_armor_trim_smithing_template). Если попытаешься убежать, этот одержимый Warden уйдёт в землю, как обычный warden.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00888",
+      "en": "In this ritual a [#](ad03fc)Shulker[#]() is spawned using the life energy of a [#](ad03fc)Cube Mob[#]() and immediately possessed by the summoned [#](ad03fc)Djinni[#](). The [#](ad03fc)Possessed Weak Shulker[#]() will always drop at least one [](item://minecraft:chorus_fruit) when killed and as a chance to drop [](item://minecraft:shulker_shell). You can use vanilla shulker multiplication to get normal shulkers with more chance to drop their shells.\n",
+      "ru": "В этом ритуале моб [#](ad03fc)Shulker[#]() появляется за счёт жизненной энергии [#](ad03fc)кубического моба[#]() и сразу же одержим призванным [#](ad03fc)джинном[#](). Моб [#](ad03fc)Possessed Weak Shulker[#]() при убийстве всегда роняет как минимум один [](item://minecraft:chorus_fruit) и с некоторым шансом [](item://minecraft:shulker_shell). Можно использовать ванильное размножение шалкеров, чтобы получить обычных шалкеров с более высоким шансом выпадения панцирей.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00895",
+      "en": "Rituals allow to summon spirits into our plane of existence, or bind them into objects or living beings. Every ritual consists of a [#](ad03fc)Pentacle[#](), [#](ad03fc)Ritual Ingredients[#]() provided via sacrificial bowls, a [#](ad03fc)Starting Item[#]() and optionally the [#](ad03fc)Sacrifice[#]() of living beings. A purple particle effect will show that the ritual is successful and in progress.\n",
+      "ru": "Ритуалы позволяют призывать духов в наш план бытия или привязывать их к предметам или живым существам. Каждый ритуал состоит из [#](ad03fc)пентакля[#](), [#](ad03fc)ингредиентов ритуала[#](), подаваемых через жертвенные чаши, [#](ad03fc)стартового предмета[#]() и, по желанию, [#](ad03fc)жертвоприношения[#]() живых существ. Фиолетовые частицы показывают, что ритуал успешен и идёт.\n",
+      "warn": [
+        "name not kept verbatim: Pentacle",
+        "name not kept verbatim: Sacrifice"
+      ]
+    },
+    {
+      "id": "book00908",
+      "en": "Even more powerful than Djinni, Afrit are used for the creation of major artifacts and the possession of powerful beings.\n",
+      "ru": "Ещё могущественнее джиннов, ифриты используются для создания крупных артефактов и для одержимости могущественных существ.\n",
+      "warn": [
+        "name not kept verbatim: Djinni",
+        "name not kept verbatim: Afrit"
+      ]
+    },
+    {
+      "id": "book00910",
+      "en": "The most commonly summoned class. There is a great variety of Djinni, differing both in intelligence and power. Djinni can be used for a variety of task, ranging from higher artifacts over possession of living beings to carrying out tasks in their Chosen Form.\n",
+      "ru": "Наиболее часто призываемый класс. Существует огромное разнообразие джиннов, различающихся и по уму, и по силе. Джиннов используют для самых разных задач: от высших артефактов и одержимости живых существ до выполнения заданий в их Избранной форме.\n",
+      "warn": [
+        "name not kept verbatim: Djinni"
+      ]
+    },
+    {
+      "id": "book00931",
+      "en": "Spirit Essence",
+      "ru": "Эссенция духа",
+      "warn": [
+        "name not kept verbatim: Essence"
+      ]
+    },
+    {
+      "id": "book00947",
+      "en": "The [](item://occultism:storage_controller) consists of a [Dimensional Matrix](entry://crafting_rituals/craft_dimensional_matrix) inhabited by a [#](ad03fc)Djinni[#]() that creates and manages a storage dimension, and a [Base](entry://crafting_rituals/craft_storage_controller_base) infused with a [#](ad03fc)Foliot[#]() that moves items in and out of the storage dimension.\n",
+      "ru": "[](item://occultism:storage_controller) состоит из [Dimensional Matrix](entry://crafting_rituals/craft_dimensional_matrix), в которой обитает [#](ad03fc)джинн[#](), создающий измерение хранения и управляющий им, и [Base](entry://crafting_rituals/craft_storage_controller_base), в которую вселён [#](ad03fc)фолиот[#](), перемещающий предметы в измерение хранения и из него.\n",
+      "warn": [
+        "name not kept verbatim: Djinni",
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book01022",
+      "en": "In this ritual a [#](ad03fc)Foliot[#]() is summoned **as an untamed spirit**.\n\\\n\\\nThe slaughter of a [#](ad03fc)Chicken[#]() and the offering of dyes are intended to entice the Foliot to take the shape of a parrot. As [#](ad03fc)Foliot[#]() are not among the smartest spirits, they sometimes misunderstand the instructions ...\n",
+      "ru": "В этом ритуале [#](ad03fc)фолиот[#]() призывается **как неприрученный дух**.\n\\\n\\\nУбийство [#](ad03fc)Chicken[#]() и подношение красителей должны побудить фолиота принять облик попугая. Поскольку [#](ad03fc)фолиоты[#]() не самые умные духи, они порой неправильно понимают указания...\n",
+      "warn": [
+        "name not kept verbatim: Foliot"
+      ]
+    },
+    {
+      "id": "book01047",
+      "en": "Ender Artifacts",
+      "ru": "Артефакты Ender",
+      "warn": [
+        "name not kept verbatim: Artifacts"
+      ]
+    },
+    {
+      "id": "book01069",
+      "en": "Sugar Cane Farm",
+      "ru": "Ферма Sugar Cane",
+      "warn": [
+        "name not kept verbatim: Farm"
+      ]
+    },
+    {
+      "id": "book01071",
+      "en": "Rune Crafter",
+      "ru": "Автоматическое создание рун",
+      "warn": [
+        "name not kept verbatim: Crafter"
+      ]
+    },
+    {
+      "id": "book01146",
+      "en": "Given the versatility of $(thing)Mana$(0), its practicality in $(thing)Potion$(0)-making should come as a surprise to nobody. $(thing)Brews$(0) are, simply put, variants on $(thing)Potions$(0). They're created using $(thing)Mana$(0) as a base, but brewed with other ingredients.$(p)Unlike $(thing)Potions$(0), $(thing)Brews$(0) have fixed multi-reagent recipes, and each vial brewed will contain multiple doses of product.",
+      "ru": "Учитывая универсальность $(thing)маны$(0), никого не должно удивлять, насколько она практична при создании $(thing)зелий$(0). $(thing)Отвары$(0), проще говоря, — разновидность $(thing)зелий$(0). Их готовят на основе $(thing)маны$(0), но с другими ингредиентами.$(p)В отличие от $(thing)зелий$(0), у $(thing)отваров$(0) фиксированные рецепты из нескольких реагентов, а каждый сваренный флакон содержит несколько доз готового продукта.",
+      "warn": [
+        "name not kept verbatim: Potion"
+      ]
+    },
+    {
+      "id": "book01188",
+      "en": "The $(item)Cirrus Amulet$(0) is a $(thing)Trinket$(0) that can be worn in the $(thing)Amulet$(0) slot.$(p)Its wearer is granted the ability to $(thing)double-jump$(0)-- the second jump negating all vertical momentum (and thus damage) from falling.",
+      "ru": "$(item)Cirrus Amulet$(0) — $(thing)безделушка$(0), которую носят в слоте $(thing)Amulet$(0).$(p)Владелец получает способность к $(thing)двойному прыжку$(0): второй прыжок гасит всю вертикальную инерцию падения (а значит, и урон).",
+      "warn": [
+        "name not kept verbatim: Trinket"
+      ]
+    },
+    {
+      "id": "book01234",
+      "en": "When next to a $(item)Corporea Index$(0) and viewing an inventory (or a recipe), pressing [$(k:botania_corporea_request)] while hovering over an item will request a copy of that item.$(p)Holding SHIFT while doing so will request a full stack of the item, holding CTRL will request half a stack, and holding both will request a quarter-stack.",
+      "ru": "Находясь рядом с $(item)Corporea Index$(0) и просматривая инвентарь (или рецепт), нажми [$(k:botania_corporea_request)], наведя курсор на предмет, — и запросится копия этого предмета.$(p)Если при этом зажать SHIFT, запросится целый стак предмета, если зажать CTRL — половина стака, а если зажать обе клавиши — четверть стака.",
+      "warn": [
+        "name not kept verbatim: Holding"
+      ]
+    },
+    {
+      "id": "book01312",
+      "en": "The Dirty Stick",
+      "ru": "Грязная палка",
+      "warn": [
+        "name not kept verbatim: Stick"
+      ]
+    },
+    {
+      "id": "book01322",
+      "en": "The $(item)Ring of Dexterous Motion$(0) is a terrific $(thing)Trinket$(0) to dodge damage during duels. Its wearer can double-tap a movement key to hurl themselves in that direction and dodge incoming attacks/mobs.$(p)Dodging has a short cooldown, and burns some of its user's hunger.",
+      "ru": "$(item)Ring of Dexterous Motion$(0) — великолепная $(thing)безделушка$(0), чтобы уходить от урона в дуэлях. Владелец может дважды нажать клавишу движения, чтобы рвануть в эту сторону и уклониться от летящих атак и мобов.$(p)У уклонения короткая перезарядка, и оно сжигает часть сытости владельца.",
+      "warn": [
+        "name not kept verbatim: Trinket"
+      ]
+    },
+    {
+      "id": "book01416",
+      "en": "Adding Wings (they can be changed at any time)",
+      "ru": "Добавление крыльев (их можно менять в любой момент)",
+      "warn": [
+        "name not kept verbatim: Wings"
+      ]
+    },
+    {
+      "id": "book01419",
+      "en": "Gliding allows for a gentle descent to the ground that covers a decent horizontal distance as well, preventing fall damage in the process. To glide, simply sneak while falling.$(p)Gliding can be done even on an empty flight bar, but will slow its regeneration.",
+      "ru": "Планирование позволяет плавно спуститься на землю, покрыв при этом приличное горизонтальное расстояние, и предотвращает урон от падения. Чтобы планировать, просто присядь во время падения.$(p)Планировать можно даже при пустой шкале полёта, но это замедлит её восстановление.",
+      "warn": [
+        "name not kept verbatim: Gliding"
+      ]
+    },
+    {
+      "id": "book01468",
+      "en": "The $(item)Benevolent Goddess' Charm$(0) is a defensive $(thing)Trinket$(0) that's worn (as its name implies) in the $(thing)Charm$(0) slot.$(p)When worn, it uses $(thing)Mana$(0) to prevent explosions in its wearer's vicinity from damaging any blocks in the world.",
+      "ru": "$(item)Benevolent Goddess' Charm$(0) — защитная $(thing)безделушка$(0), которую носят (как и следует из названия) в слоте $(thing)Charm$(0).$(p)Когда она надета, она использует $(thing)ману$(0), чтобы взрывы рядом с владельцем не разрушали блоки в мире.",
+      "warn": [
+        "name not kept verbatim: Trinket"
+      ]
+    },
+    {
+      "id": "book01492",
+      "en": "$(o)Hungry hungry flowers$().",
+      "ru": "$(o)Голодные-голодные цветочки$().",
+      "warn": [
+        "name not kept verbatim: Hungry"
+      ]
+    },
+    {
+      "id": "book01497",
+      "en": "Right-clicking an hourglass with a $(l:basics/wand)$(item)Wand of the Forest$(0)$(/l) locks (or unlocks) it. When locked, sand can't be added or removed from an hourglass (just in case someone right-clicks the hourglass on accident).$(p)If a $(thing)Mana Burst$(0) collides with an hourglass, it'll stem the flow of sand and pause the timer; another burst will continue the timer.",
+      "ru": "ПКМ по часам с $(l:basics/wand)$(item)Wand of the Forest$(0)$(/l) блокирует их (или разблокирует). В заблокированные часы нельзя добавить песок и нельзя его забрать (на случай, если кто-нибудь по ошибке кликнет по ним ПКМ).$(p)Если в часы попадает $(thing)сгусток маны$(0), поток песка замирает и таймер встаёт на паузу; следующий сгусток запустит таймер снова.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01499",
+      "en": "$(l:mana/pool)$(item)Mana Powder$(0)$(/l) can be used in lieu of sand; doing this turns an hourglass from a $(thing)timer$(0) into a $(thing)counter$(0).$(p)Instead of sand flowing over time, the hourglass will drop one unit of powder every time a $(thing)Mana Burst$(0) collides with it. For example, ten pieces of powder in an hourglass will require 10 $(thing)Mana Bursts$(0) for a redstone pulse.",
+      "ru": "Вместо песка можно использовать $(l:mana/pool)$(item)Mana Powder$(0)$(/l); тогда часы превращаются из $(thing)таймера$(0) в $(thing)счётчик$(0).$(p)Порошок не сыплется со временем: часы роняют одну единицу порошка каждый раз, когда в них попадает $(thing)сгусток маны$(0). Например, десять единиц порошка в часах потребуют 10 $(thing)сгустков маны$(0) для одного импульса редстоуна.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01501",
+      "en": "$(o)Steel is immune$().",
+      "ru": "$(o)Сталь неуязвима$().",
+      "warn": [
+        "name not kept verbatim: Steel"
+      ]
+    },
+    {
+      "id": "book01504",
+      "en": "The $(item)Snowflake Pendant$(0) is a $(thing)Trinket$(0) that's saturated with freezing energies. Any nearby still $(item)Water$(0) blocks near its wearer's feet will be temporarily frozen into $(item)Ice$(0); said $(item)Ice$(0) will melt shortly after the wearer leaves the area (as if the wearer had $(thing)Frost Walker$(0) boots). A trail of $(item)Snow Layers$(0) is also left in its wearer's path.",
+      "ru": "$(item)Snowflake Pendant$(0) — $(thing)аксессуар$(0), пропитанный морозной энергией. Все блоки стоячей $(item)Water$(0) возле ног владельца временно замерзают в $(item)Ice$(0); этот $(item)Ice$(0) вскоре тает, как только владелец покидает место (как будто на нём ботинки с $(thing)Frost Walker$(0)). Кроме того, за владельцем остаётся дорожка из $(item)Snow Layers$(0).",
+      "warn": [
+        "name not kept verbatim: Trinket"
+      ]
+    },
+    {
+      "id": "book01512",
+      "en": "For incense lovers who're also automation junkies, the $(item)Incense Plate$(0) can receive items through $(item)Hoppers$(0) or other inputs. It'll output a $(item)Comparator$(0) signal of 1 when it has a stick and 2 when it's burning it, and if a $(thing)Mana Burst$(0) with a $(l:mana/lens)$(item)Kindle Lens$(0)$(/l) hits a plate with an unlit stick, it'll light it.",
+      "ru": "Для любителей благовоний, которые к тому же фанатеют от автоматизации: $(item)Incense Plate$(0) принимает предметы через $(item)Hoppers$(0) и другие входы. Она выдаёт сигнал $(item)Comparator$(0) 1, когда на ней лежит палочка, и 2, когда палочка горит, а если $(thing)сгусток маны$(0) с $(l:mana/lens)$(item)Kindle Lens$(0)$(/l) попадёт в подставку с негорящей палочкой, он её подожжёт.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01524",
+      "en": "A Holy Mantle",
+      "ru": "Священная мантия",
+      "warn": [
+        "name not kept verbatim: Holy",
+        "name not kept verbatim: Mantle"
+      ]
+    },
+    {
+      "id": "book01525",
+      "en": "Taste Vengeance!",
+      "ru": "Вкуси возмездие!",
+      "warn": [
+        "name not kept verbatim: Vengeance"
+      ]
+    },
+    {
+      "id": "book01532",
+      "en": "By harnessing the (relative) stability of tectonic forces, the $(item)Tectonic Girdle$(0) negates any $(thing)Knockback$(0) applied to its wearer from outside attacks and all recoil from the $(l:tools/mana_blaster)$(item)Mana Blaster$(0)$(/l).",
+      "ru": "Используя (относительную) стабильность тектонических сил, $(item)Tectonic Girdle$(0) отменяет любое $(thing)отбрасывание$(0), которое владелец получает от внешних атак, и всю отдачу от $(l:tools/mana_blaster)$(item)Mana Blaster$(0)$(/l).",
+      "warn": [
+        "name not kept verbatim: Knockback"
+      ]
+    },
+    {
+      "id": "book01539",
+      "en": "The $(item)Pyroclast Pendant$(0) is a $(thing)Trinket$(0) that can handle weak fires. If its wearer is on fire but not exposed to anything flame-inducing, said wearer will be extinguished. Unfortunately, the Pendant can't help if its wearer's still stuck in $(item)Fire$(0), $(item)Lava$(0), or anything else that's hot.",
+      "ru": "$(item)Pyroclast Pendant$(0) — $(thing)аксессуар$(0), справляющийся со слабым огнём. Если владелец горит, но не находится рядом с чем-либо, что поджигает, огонь на нём погаснет. К сожалению, кулон бессилен, если владелец всё ещё стоит в $(item)Fire$(0), $(item)Lava$(0) или чём-то ещё горячем.",
+      "warn": [
+        "name not kept verbatim: Trinket"
+      ]
+    },
+    {
+      "id": "book01545",
+      "en": "The $(item)Velocity Lens$(0) will dramatically increase the speed at which a $(thing)Mana Burst$(0) travels, but at the expense of initial capacity and faster $(thing)Mana Loss$(0).",
+      "ru": "$(item)Velocity Lens$(0) резко увеличивает скорость полёта $(thing)сгустка маны$(0), но ценой уменьшения начальной ёмкости и более быстрой $(thing)потери маны$(0).",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01546",
+      "en": "The $(item)Potency Lens$(0) will double the amount of $(thing)Mana$(0) a $(thing)Mana Burst$(0) can carry; however, the beam travels slower, and after it starts to lose mana, does so at a much faster rate.",
+      "ru": "$(item)Potency Lens$(0) удваивает количество $(thing)маны$(0), которое может нести $(thing)сгусток маны$(0); однако луч летит медленнее, а когда он начинает терять ману, то теряет её гораздо быстрее.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01547",
+      "en": "The $(item)Resistance Lens$(0) will significantly increase the amount of time a $(thing)Mana Burst$(0) can go without starting to lose $(thing)Mana$(0), but slows it as well.",
+      "ru": "$(item)Resistance Lens$(0) значительно увеличивает время, которое $(thing)сгусток маны$(0) может лететь, не теряя $(thing)ману$(0), но при этом замедляет его.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01548",
+      "en": "The $(item)Efficiency Lens$(0) will slightly increase the amount of time it takes for a $(thing)Mana Burst$(0) to start losing its $(thing)Mana$(0), and will also significantly decrease its rate of loss.",
+      "ru": "$(item)Efficiency Lens$(0) слегка увеличивает время, через которое $(thing)сгусток маны$(0) начинает терять свою $(thing)ману$(0), и заметно снижает скорость этой потери.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01549",
+      "en": "The $(item)Bounce Lens$(0) will allow a $(thing)Mana Burst$(0) to bounce off walls, rather than dissipating on collision.",
+      "ru": "$(item)Bounce Lens$(0) позволяет $(thing)сгустку маны$(0) отскакивать от стен, а не рассеиваться при столкновении.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01550",
+      "en": "The $(item)Gravity Lens$(0) makes gravity affect a $(thing)Mana Burst$(0), making the burst move in an arc. As compensation, it also slightly increases the time before $(thing)Mana Loss$(0) sets in.",
+      "ru": "$(item)Gravity Lens$(0) подчиняет $(thing)сгусток маны$(0) гравитации, из-за чего он летит по дуге. В качестве компенсации она также слегка увеличивает время до начала $(thing)потери маны$(0).",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01551",
+      "en": "The $(item)Bore Lens$(0) charges a $(thing)Mana Burst$(0) with the ability to use its own $(thing)Mana$(0) to break any blocks it hits.",
+      "ru": "$(item)Bore Lens$(0) наделяет $(thing)сгусток маны$(0) способностью тратить собственную $(thing)ману$(0) на разрушение любых блоков, в которые он попадает.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01552",
+      "en": "The $(item)Damaging Lens$(0) allows a $(thing)Mana Burst$(0) to use its own mana to damage any living beings it hits.",
+      "ru": "$(item)Damaging Lens$(0) позволяет $(thing)сгустку маны$(0) тратить собственную ману, чтобы наносить урон любым живым существам, в которые он попадает.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01553",
+      "en": "The $(item)Phantom Lens$(0) is an interesting one. By leveraging the $(l:devices/platform)$(item)Abstruse Platform$(0)$(/l)'s properties, the lens allows a $(thing)Mana Burst$(0) to pass through blocks. In doing so, the time it can survive without losing mana is decreased.",
+      "ru": "$(item)Phantom Lens$(0) — интересная штука. Используя свойства $(l:devices/platform)$(item)Abstruse Platform$(0)$(/l), эта линза позволяет $(thing)сгустку маны$(0) проходить сквозь блоки. Но из-за этого сокращается время, которое он может прожить, не теряя ману.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01554",
+      "en": "The $(item)Magnetizing Lens$(0) (as its name states) allows a $(thing)Mana Burst$(0) to home in (or \"magnetize\") on any nearby blocks that can receive $(thing)Mana$(0). Doing so slightly decreases the speed of the burst.",
+      "ru": "$(item)Magnetizing Lens$(0) (как и следует из названия) позволяет $(thing)сгустку маны$(0) наводиться (или «намагничиваться») на любые ближайшие блоки, способные принимать $(thing)ману$(0). При этом скорость сгустка слегка снижается.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01555",
+      "en": "The $(item)Entropic Lens$(0) imbues a $(thing)Mana Burst$(0) with entropic forces, causing it to release its energy in the form of an explosion when it collides against something that can't receive $(thing)Mana$(0).",
+      "ru": "$(item)Entropic Lens$(0) наделяет $(thing)сгусток маны$(0) силами энтропии, и при столкновении с чем-либо, что не может принимать $(thing)ману$(0), он высвобождает свою энергию в виде взрыва.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01556",
+      "en": "The $(item)Influence Lens$(0) allows a $(thing)Mana Burst$(0) to have influence over any nearby $(thing)dropped items$(0), $(thing)experience orbs$(0) and even $(thing)falling blocks$(0), having them move in the exact same vector of motion as the burst itself.",
+      "ru": "$(item)Influence Lens$(0) позволяет $(thing)сгустку маны$(0) влиять на любые ближайшие $(thing)выброшенные предметы$(0), $(thing)сферы опыта$(0) и даже $(thing)падающие блоки$(0), заставляя их двигаться точно по тому же вектору, что и сам сгусток.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01557",
+      "en": "The $(item)Weight Lens$(0) places a strong downward force within a $(thing)Mana Burst$(0), making any block hit by it (as long as it has space below) fall like $(item)Sand$(0) and $(item)Gravel$(0) do.",
+      "ru": "$(item)Weight Lens$(0) вкладывает в $(thing)сгусток маны$(0) сильную направленную вниз силу: любой блок, в который он попадёт (если под ним есть свободное место), упадёт так же, как падают $(item)Sand$(0) и $(item)Gravel$(0).",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01558",
+      "en": "The $(item)Kindle Lens$(0) is infused with a burning spark. When a $(thing)Mana Burst$(0) fired through it hits a block, the block will catch fire. It doesn't seem to ignite living beings, though.$(p)It has the ability to both ignite and close $(item)Nether Portals$(0), but to close them it needs to be aimed at the frame, lest the burst it carries end up going through the portal.",
+      "ru": "$(item)Kindle Lens$(0) наполнена обжигающей искрой. Когда $(thing)сгусток маны$(0), выпущенный сквозь неё, попадает в блок, тот загорается. Живых существ он, судя по всему, не поджигает.$(p)Эта линза умеет как зажигать, так и закрывать $(item)Nether Portals$(0), но чтобы закрыть портал, нужно целиться в раму, иначе сгусток просто пролетит сквозь портал.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01559",
+      "en": "The $(item)Force Lens$(0) acts as a $(item)Piston$(0). When a $(thing)Mana Burst$(0) fired through it hits a block that a piston can move, it'll do just that.",
+      "ru": "$(item)Force Lens$(0) работает как $(item)Piston$(0). Когда $(thing)сгусток маны$(0), выпущенный сквозь неё, попадает в блок, который поршень может сдвинуть, он его и сдвигает.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01561",
+      "en": "The $(item)Messenger Lens$(0) greatly decreases the amount of $(thing)Mana$(0) a $(thing)Mana Burst$(0) carries and dramatically increases the burst's speed and maximum distance.$(p)This can be very useful for interactions with blocks such as the $(l:mana/mana_detector)$(item)Mana Detector$(0)$(/l), $(l:devices/forest_drum)$(item)Drum of the Wild$(0)$(/l), or $(l:devices/animated_torch)$(item)Animated Torch$(0)$(/l).",
+      "ru": "$(item)Messenger Lens$(0) сильно уменьшает количество $(thing)маны$(0), которое несёт $(thing)сгусток маны$(0), и резко увеличивает его скорость и максимальную дальность.$(p)Это может быть очень полезно для взаимодействия с такими блоками, как $(l:mana/mana_detector)$(item)Mana Detector$(0)$(/l), $(l:devices/forest_drum)$(item)Drum of the Wild$(0)$(/l) или $(l:devices/animated_torch)$(item)Animated Torch$(0)$(/l).",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01623",
+      "en": "Infusing a $(l:alfhomancy/gaia_ritual)$(item)Gaia Spirit$(0)$(/l) with some $(item)TNT$(0) creates a $(item)Manastorm Charge$(0), a type of explosive. In a sense. Once ignited with a $(thing)Mana Burst$(0), the charge will create an unstable $(thing)Manastorm Epicenter$(0). This will, over time, spawn supercharged explosive $(thing)Mana Bursts$(0).$(p)Needless to say, only a maniac would unleash such a destructive force near anything valuable or important.",
+      "ru": "Если напитать $(l:alfhomancy/gaia_ritual)$(item)Gaia Spirit$(0)$(/l) немного $(item)TNT$(0), получится $(item)Manastorm Charge$(0) — своего рода взрывчатка. В некотором смысле. Когда заряд подожжён $(thing)сгустком маны$(0), он создаёт нестабильный $(thing)Manastorm Epicenter$(0). Со временем он порождает сверхзаряженные взрывные $(thing)сгустки маны$(0).$(p)Излишне говорить, что только безумец выпустит такую разрушительную силу рядом с чем-то ценным или важным.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01635",
+      "en": "The $(item)Mana Detector$(0) detects when a $(thing)Mana Burst$(0) flows through it (bursts pass through this block like air) and provides a redstone signal for the occasion.",
+      "ru": "$(item)Mana Detector$(0) определяет, когда через него проходит $(thing)сгусток маны$(0) (сгустки пролетают сквозь этот блок как сквозь воздух), и подаёт по этому поводу сигнал редстоуна.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01642",
+      "en": "When the Enchanter has received enough $(thing)Mana$(0), the enchanting process will wrap itself up, and the enchantments will be applied to the item.$(p)The amount of $(thing)Mana$(0) required depends on the number of enchantments to be applied, and on their respective rarities and levels.",
+      "ru": "Когда чарователь получит достаточно $(thing)маны$(0), процесс зачарования завершится, и чары будут наложены на предмет.$(p)Необходимое количество $(thing)маны$(0) зависит от числа накладываемых чар, а также от их редкости и уровней.",
+      "warn": [
+        "name not kept verbatim: Enchanter"
+      ]
+    },
+    {
+      "id": "book01658",
+      "en": "Putting a $(l:mana/mana_tablet)$(item)Mana Tablet$(0)$(/l) on a $(item)Manasteel$(0) ring makes the Tablet wearable. The $(item)Band of Mana$(0) functions exactly as its component Tablet does, but can be worn as a $(thing)Trinket$(0) as well.$(p)Upgrading the ring by plating it with an ingot of $(l:basics/terrasteel)$(item)Terrasteel$(0)$(/l) allows it to store about four times as much $(thing)Mana$(0).",
+      "ru": "Если надеть $(l:mana/mana_tablet)$(item)Mana Tablet$(0)$(/l) на кольцо из $(item)Manasteel$(0), планшет можно будет носить. $(item)Band of Mana$(0) работает в точности как составляющий его планшет, но его можно носить и как $(thing)аксессуар$(0).$(p)Если улучшить кольцо, обложив его слитком $(l:basics/terrasteel)$(item)Terrasteel$(0)$(/l), оно сможет хранить примерно в четыре раза больше $(thing)маны$(0).",
+      "warn": [
+        "name not kept verbatim: Trinket"
+      ]
+    },
+    {
+      "id": "book01671",
+      "en": "Creating the Boots",
+      "ru": "Создание ботинок",
+      "warn": [
+        "name not kept verbatim: Boots"
+      ]
+    },
+    {
+      "id": "book01685",
+      "en": "As a bonus, viewing redstone components with the $(item)Manaseer Monocle$(0) will display information about them, expediting the construction of redstone contraptions.$(p)The monocle can be used as a $(thing)Cosmetic Override$(0) to any other $(thing)Trinket$(0); when so applied, it keeps all its functionality, allowing it to be used without taking up a slot.",
+      "ru": "В качестве бонуса, если смотреть через $(item)Manaseer Monocle$(0) на компоненты редстоуна, будет показываться информация о них, что ускоряет постройку редстоун-механизмов.$(p)Монокль можно использовать как $(thing)косметическую замену$(0) любому другому $(thing)аксессуару$(0); в этом случае он сохраняет все свои функции, и ему не нужен отдельный слот.",
+      "warn": [
+        "name not kept verbatim: Trinket"
+      ]
+    },
+    {
+      "id": "book01691",
+      "en": "$(o)Stick around, would ye$()?",
+      "ru": "$(o)Не отлипай, а$()?",
+      "warn": [
+        "name not kept verbatim: Stick"
+      ]
+    },
+    {
+      "id": "book01694",
+      "en": "On rare occasions it might not be desirable to have a flower pull mana from a nearby pool or output its mana to any spreader.$(p)Holding a $(item)Floral Obedience Stick$(0) while placing a flower will prevent it from automatically binding to a nearby spreader or pool. If the flower is already placed it can be unbound by using a $(item)Floral Obedience Stick$(0) on it, either manually or via a $(item)Dispenser$(0).",
+      "ru": "В редких случаях бывает нежелательно, чтобы цветок тянул ману из ближайшего бассейна или отдавал её в любой распространитель.$(p)Если держать $(item)Floral Obedience Stick$(0) в руке при установке цветка, он не станет автоматически привязываться к ближайшему распространителю или бассейну. Если цветок уже стоит, его можно отвязать, применив на него $(item)Floral Obedience Stick$(0) — вручную или через $(item)Dispenser$(0).",
+      "warn": [
+        "name not kept verbatim: Holding"
+      ]
+    },
+    {
+      "id": "book01741",
+      "en": "Right-clicking a prism with any variety of $(item)Mana Lens$(0) places the lens in the prism. Whenever a $(thing)Mana Burst$(0) passes through the prism, its color and effect will be set to that of the lens in the prism (if the lens is not dyed, the burst will turn white).$(p)Using any of the four basic lenses in the prism will also increase the time before the burst starts losing $(thing)Mana$(0), allowing it to go further.",
+      "ru": "ПКМ по призме с любой $(item)Mana Lens$(0) помещает линзу в призму. Всякий раз, когда $(thing)сгусток маны$(0) проходит сквозь призму, его цвет и эффект становятся такими же, как у линзы в призме (если линза не окрашена, сгусток станет белым).$(p)Любая из четырёх базовых линз в призме также увеличивает время до начала потери $(thing)маны$(0) сгустком, позволяя ему улететь дальше.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01779",
+      "en": "It appears as if the oft-speculated-about Relics are, in fact, real. These items are materialized from rolls of the $(item)Dice of Fate$(0), and possess incredible powers. (The Dice of Fate being six-sided seems to imply the existence of six Relics.)$(p)Relics seem to know who earned them; thus, giving someone a Relic they didn't earn is a bad idea.",
+      "ru": "Похоже, что Реликвии, о которых так много гадали, и вправду существуют. Эти предметы материализуются из бросков $(item)Dice of Fate$(0) и обладают невероятными силами. (То, что у Dice of Fate шесть граней, вероятно, намекает на существование шести Реликвий.)$(p)Реликвии, судя по всему, знают, кто их заслужил; поэтому дарить кому-то Реликвию, которую он не заслужил, — плохая идея.",
+      "warn": [
+        "name not kept verbatim: Relics"
+      ]
+    },
+    {
+      "id": "book01812",
+      "en": "Pretty Pretty Shiny Shiny",
+      "ru": "Красивое-красивое блестящее-блестящее",
+      "warn": [
+        "name not kept verbatim: Shiny"
+      ]
+    },
+    {
+      "id": "book01817",
+      "en": "Dirty Stick Mark II",
+      "ru": "Грязная палка, модель II",
+      "warn": [
+        "name not kept verbatim: Stick"
+      ]
+    },
+    {
+      "id": "book01848",
+      "en": "$(o)Taste the Rainbow$().",
+      "ru": "$(o)Попробуй радугу$().",
+      "warn": [
+        "name not kept verbatim: Rainbow"
+      ]
+    },
+    {
+      "id": "book01857",
+      "en": "The spreader will only fire another burst when the last one hits its target.$(p)Furthermore, a $(thing)Mana Burst$(0) will start suffering $(thing)Mana Loss$(0) after a small amount of time: this can be seen in the burst's appearance, as it thins at that point.",
+      "ru": "Распространитель выпустит следующий сгусток только после того, как предыдущий попадёт в цель.$(p)Кроме того, спустя небольшое время $(thing)сгусток маны$(0) начинает терять $(thing)ману$(0): это видно по его виду — в этот момент он истончается.",
+      "warn": [
+        "name not kept verbatim: Mana Burst"
+      ]
+    },
+    {
+      "id": "book01875",
+      "en": "$(o)Tangled, brave and frozen$().",
+      "ru": "$(o)Запутался, смел и заморожен$().",
+      "warn": [
+        "name not kept verbatim: Tangled"
+      ]
+    },
+    {
+      "id": "book01919",
+      "en": "The $(item)Tiny Planet$(0) is a $(thing)Trinket$(0) with gravitational properties. When equipped, it pulls nearby $(thing)Mana Bursts$(0) into orbits around its wearer.$(p)By increasing its mass with some $(item)Stone$(0), it can also be placed as a block for the same effect.",
+      "ru": "$(item)Tiny Planet$(0) — $(thing)аксессуар$(0) с гравитационными свойствами. Когда он надет, он притягивает ближайшие $(thing)сгустки маны$(0) на орбиты вокруг владельца.$(p)Если увеличить его массу с помощью $(item)Stone$(0), его можно поставить блоком с тем же эффектом.",
+      "warn": [
+        "name not kept verbatim: Trinket"
+      ]
+    },
+    {
+      "id": "book01928",
+      "en": "Traversing lots of terrain sometimes proves to be a hassle. The $(item)Sojourner's Sash$(0) is a $(thing)Belt$(0) that, when worn, uses a trickle of $(thing)Mana$(0) to buff its wearer's movement speed, jump height, and fall-damage resistance. It also allows a non-sneaking wearer to step up one-block-high gaps as if they were stairs.",
+      "ru": "Преодоление большого количества местности порой оказывается хлопотным. $(item)Sojourner's Sash$(0) — $(thing)пояс$(0), который, когда его носят, тратит тонкую струйку $(thing)маны$(0), чтобы усилить скорость передвижения владельца, высоту прыжка и устойчивость к урону от падения. Он также позволяет владельцу, если тот не крадётся, подниматься на препятствия высотой в один блок, как по ступеням.",
+      "warn": [
+        "name not kept verbatim: Belt"
+      ]
+    },
+    {
+      "id": "book02034",
+      "en": "Vampirism Guide",
+      "ru": "Руководство по Vampirism",
+      "warn": [
+        "name not kept verbatim: Guide"
+      ]
+    },
+    {
+      "id": "book02053",
+      "en": "§lBalancing§r\n- Vampire and hunter level modifier and weapons were adjusted\n- Vampire swords can be enchanted with most enchantments now\n- Enhanced Hunter Coat now buffs hunter disguise and give bonus looting\n- Reduce minion upgrade diamond price\n- Remove vampire bite attack\n- Don't prevent disguised hunters from interacting/attacking but instead break their disguise",
+      "ru": "§lБаланс§r\n- Скорректированы модификаторы уровня вампиров и охотников и их оружие\n- Мечи вампиров теперь можно зачаровывать большинством зачарований\n- Enhanced Hunter Coat теперь усиливает маскировку охотника и даёт бонус к добыче\n- Снижена цена алмазов за улучшение миньонов\n- Убрана атака укусом вампира\n- Замаскированным охотникам больше не запрещено взаимодействовать и атаковать, но при этом их маскировка спадает",
+      "warn": [
+        "name not kept verbatim: Vampire"
+      ]
+    },
+    {
+      "id": "book02054",
+      "en": "§lMisc§r\n- add garlic beacon finder item\n- Skeletons no longer attack vampires and creeper always flee\n- Vampire minions should try to avoid the sun if there current task permits it\n- Minions should consume food/blood items in their offhand to heal\n- Garlic beacon has an activation delay\n- Blood projectile fine-tuning\n- Allow curing converted villagers and creatures with an Infested Apple similar to curing zombie villagers\n- Add training dummy to determine damage and DPS\n- Preview appearance when hovering over a skin/eye type\n- Use correct appropriate model (steve/alex) for vampire and minions texture\n- Allow binding higher level vampires as minions\n- Fix village capture AI requiring line of sight and make sure advanced entities participate in a capture event\n- New minion related and other advancements\n- Reset skills by consuming Potion of Oblivion instead of loosing a level\n- Allow resetting minion stats by giving them a Potion of Oblivion\n- Change totem beam visibility (only during capture)\n- Totem of Undying now gives fire protection and sunscreen\n- Update item tooltips\n- Add third action keybinding option\n- Bat mode does not change the players health anymore, instead it removes any armor effect and doubles incoming damage\n- new decorative blocks",
+      "ru": "§lПрочее§r\n- Добавлен предмет для поиска маяка с чесноком\n- Скелеты больше не атакуют вампиров, а криперы всегда убегают\n- Миньоны-вампиры будут стараться избегать солнца, если им позволяет текущая задача\n- Миньоны едят еду и предметы с кровью из второй руки, чтобы лечиться\n- У маяка с чесноком появилась задержка активации\n- Тонкая настройка кровавого снаряда\n- Превращённых жителей и существ можно вылечить с помощью Infested Apple, как зомби-жителей\n- Добавлен тренировочный манекен для измерения урона и DPS\n- При наведении на тип кожи или глаз показывается предпросмотр внешности\n- Для текстуры вампира и миньонов используется правильная модель (Стив/Алекс)\n- Вампиров более высокого уровня можно привязывать как миньонов\n- Исправлен ИИ захвата деревни, требовавший прямой видимости; продвинутые сущности теперь участвуют в захвате\n- Новые достижения, связанные с миньонами, и другие\n- Навыки сбрасываются с помощью Potion of Oblivion вместо потери уровня\n- Характеристики миньона можно сбросить, дав ему Potion of Oblivion\n- Изменена видимость луча тотема (только во время захвата)\n- Totem of Undying теперь даёт защиту от огня и от солнца\n- Обновлены подсказки предметов\n- Добавлена третья клавиша действия\n- Режим летучей мыши больше не меняет здоровье игрока: вместо этого он убирает эффект брони и удваивает входящий урон\n- новые декоративные блоки",
+      "warn": [
+        "name not kept verbatim: Vampire",
+        "name not kept verbatim: Garlic"
+      ]
+    },
+    {
+      "id": "book02055",
+      "en": "§lOverview§r\n-Vampirism Menu\n-Skill changes\n-Task changes\n-Balancing\n-Misc\n-Vampire accessories\n-Vampire natural armor\n-Vampire immortality\n-Faction raids",
+      "ru": "§lОбзор§r\n-Меню вампиризма\n-Изменения навыков\n-Изменения заданий\n-Баланс\n-Прочее\n-Аксессуары вампиров\n-Естественная броня вампиров\n-Бессмертие вампиров\n-Рейды фракций",
+      "warn": [
+        "name not kept verbatim: Vampirism",
+        "name not kept verbatim: Vampire"
+      ]
+    },
+    {
+      "id": "book02066",
+      "en": "§lItem Blessing§r\nHunter players can now bless certain items by right-click holding the altar of cleansing with them. Thereby, they can for example convert pure salt water to holy water.",
+      "ru": "§lБлагословение предметов§r\nИгроки-охотники теперь могут благословлять некоторые предметы: для этого нужно кликнуть ПКМ по алтарю очищения, держа предмет в руке. Так, например, чистую солёную воду можно превратить в святую воду.",
+      "warn": [
+        "name not kept verbatim: Blessing"
+      ]
+    },
+    {
+      "id": "book02071",
+      "en": "§Infection§r\nVampire players are now able to actively choose whom to turn.\nSimply feeding of a victim no longer infects them. Instead you simply use a new action that is unlocked with the skill \"No longer a fledgeling\". Look at your target and activate the action. The targeted creature will be infected with sanguinare vampiris and eventually turn into a vmapiric creature",
+      "ru": "§Заражение§r\nИгроки-вампиры теперь могут сами выбирать, кого обращать.\nПросто напиться крови жертвы уже не заражает её. Вместо этого используй новое действие, которое открывается навыком «Больше не птенец». Посмотри на цель и активируй действие. Существо заразится sanguinare vampiris и со временем превратится в вампирское существо",
+      "warn": [
+        "name not kept verbatim: Vampire"
+      ]
+    },
+    {
+      "id": "book02073",
+      "en": "§lOverview§r\n- General\n- Hunter Oils\n- Lord Skills\n- Item Blessing\n- Crucifix\n- Infection\n- Crossbows\n- Curing Creatures",
+      "ru": "§lОбзор§r\n- Общее\n- Масла охотников\n- Навыки лорда\n- Благословение предметов\n- Распятие\n- Заражение\n- Арбалеты\n- Лечение существ",
+      "warn": [
+        "name not kept verbatim: Blessing"
+      ]
+    },
+    {
+      "id": "book02129",
+      "en": "First of all you have to decide if you want to become a vampire or a hunter. Checkout the other chapters to see what they can do. Then continue to the respective Getting Started Guide",
+      "ru": "Прежде всего нужно решить, хочешь ты стать вампиром или охотником. Загляни в другие главы, чтобы увидеть, на что они способны. Затем переходи к соответствующему руководству для начинающих",
+      "warn": [
+        "name not kept verbatim: Guide"
+      ]
+    },
+    {
+      "id": "book02141",
+      "en": "Getting Started as Vampire",
+      "ru": "Начало игры за вампира",
+      "warn": [
+        "name not kept verbatim: Vampire"
+      ]
+    },
+    {
+      "id": "book02144",
+      "en": "As a Vampire, you need to watch how much blood you have. Suck blood from villagers and some animals to get more blood by holding down \"%s\". Extra blood will be stored in glass bottles/Blood Bottles on your hotbar. You might even be able to suck blood from other players, as long as you are coming from behind so they can’t defend themselves. If you bite a mob, that does not have blood, you will deal some damage to them.\nBe careful, some mobs have garlic injected into their blood which is indicated by green fangs. Biting these mobs will poison you.",
+      "ru": "Вампиру нужно следить за количеством крови. Высасывай кровь из жителей и некоторых животных, удерживая «%s», чтобы получить больше крови. Лишняя кровь будет складываться в стеклянные бутылки/Blood Bottles на панели быстрого доступа. Возможно, тебе удастся даже пить кровь других игроков, если подкрасться сзади, чтобы они не могли защититься. Если укусить моба, у которого нет крови, ты нанесёшь ему немного урона.\nБудь осторожен: в кровь некоторых мобов введён чеснок, о чём говорят зелёные клыки. Укус таких мобов отравит тебя.",
+      "warn": [
+        "name not kept verbatim: Vampire"
+      ]
+    },
+    {
+      "id": "book02162",
+      "en": "As a vampire you can unlock skills. With each levelup you receive one skill point you can use.\\nYou can access the skill menu via the Vampirism Menu\\nBe careful, you won’t be able to unlock all, so decide which are worth it.",
+      "ru": "Вампир может открывать навыки. С каждым новым уровнем ты получаешь одно очко навыка.\\nМеню навыков открывается через меню вампиризма\\nБудь осторожен: открыть все навыки не получится, так что решай, какие из них того стоят.",
+      "warn": [
+        "name not kept verbatim: Vampirism"
+      ]
+    },
+    {
+      "id": "book02166",
+      "en": "With Vampirism villages become a little bit more interesting. They appear more frequently and they can be controlled by a faction.\\n Controlling a village has multiple benefits. The inhabitants are somewhat protected against the other faction. Some villagers offer exclusive deals to you, new villagers join occasionally and more.\\n To get control of a village you need to capture it. Build a village totem, if there isn’t one yet, and interact with it to start a capture. But beware, the other faction might try to defend their village.",
+      "ru": "С Vampirism деревни становятся чуточку интереснее. Они встречаются чаще, и их может контролировать фракция.\\n Контроль над деревней даёт много преимуществ. Жители в какой-то мере защищены от другой фракции. Некоторые жители предлагают тебе эксклюзивные сделки, время от времени появляются новые жители и многое другое.\\n Чтобы получить контроль над деревней, её нужно захватить. Построй тотем деревни, если его ещё нет, и взаимодействуй с ним, чтобы начать захват. Но берегись: другая фракция может попытаться защитить свою деревню.",
+      "warn": [
+        "name not kept verbatim: Controlling"
+      ]
+    },
+    {
+      "id": "book02195",
+      "en": "Crafting Casting Items",
+      "ru": "Создание предметов для колдовства",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "book02319",
+      "en": "$(italic)Poison apples, poison worms./$",
+      "ru": "$(italic)Ядовитые яблоки, ядовитые черви./$",
+      "warn": [
+        "name not kept verbatim: Poison"
+      ]
+    },
+    {
+      "id": "book02398",
+      "en": "$(italic)I only managed to find these five entries from this log./$$(br2)Detonation #26$(li)Location: Carpenter's North$(li)Population: 174$(li)Nodes Formed: 3$(li)Node Distance from Epicenter: 55-80m vertical, 85-156m horizontal$(li)Media Generation: 1320 uθ/min",
+      "ru": "$(italic)Мне удалось найти только эти пять записей из этого журнала./$$(br2)Detonation #26$(li)Место: Carpenter's North$(li)Население: 174$(li)Образовалось узлов: 3$(li)Расстояние от узла до эпицентра: 55-80 м по вертикали, 85-156 м по горизонтали$(li)Выработка медиа: 1320 uθ/мин",
+      "warn": [
+        "name not kept verbatim: Distance"
+      ]
+    },
+    {
+      "id": "book02399",
+      "en": "Detonation #27$(li)Location: Brackenfalls$(li)Population: 79$(li)Nodes Formed: 1$(li)Node Distance from Epicenter: 95m vertical, 67m horizontal$(li)Media Generation: 412 uθ/min",
+      "ru": "Detonation #27$(li)Место: Brackenfalls$(li)Население: 79$(li)Образовалось узлов: 1$(li)Расстояние от узла до эпицентра: 95 м по вертикали, 67 м по горизонтали$(li)Выработка медиа: 412 uθ/мин",
+      "warn": [
+        "name not kept verbatim: Distance"
+      ]
+    },
+    {
+      "id": "book02400",
+      "en": "Detonation #28$(li)Location: Greyston$(li)Population: approx. 1000$(li)Nodes Formed: 18$(li)Node Distance from Epicenter: 47-110m vertical, 59-289m horizontal$(li)Media Generation: 8478 uθ/min",
+      "ru": "Detonation #28$(li)Место: Greyston$(li)Население: ок. 1000$(li)Образовалось узлов: 18$(li)Расстояние от узла до эпицентра: 47-110 м по вертикали, 59-289 м по горизонтали$(li)Выработка медиа: 8478 uθ/мин",
+      "warn": [
+        "name not kept verbatim: Distance"
+      ]
+    },
+    {
+      "id": "book02401",
+      "en": "Detonation #29$(li)Location: Unnamed; village two days west of Greyston$(li)Population: 35$(li)Nodes Formed: 0$(li)Node Distance from Epicenter: N/A$(li)Media Generation: N/A$(br2)Note: inhabitants still affected in the normal way",
+      "ru": "Detonation #29$(li)Место: без названия; деревня в двух днях пути к западу от Greyston$(li)Население: 35$(li)Образовалось узлов: 0$(li)Расстояние от узла до эпицентра: н/д$(li)Выработка медиа: н/д$(br2)Примечание: жители пострадали обычным образом",
+      "warn": [
+        "name not kept verbatim: Distance"
+      ]
+    },
+    {
+      "id": "book02402",
+      "en": "Detonation #30$(li)Location: Boiling Brook$(li)Population: 231$(li)Nodes Formed: 4$(li)Node Distance from Epicenter: 61-89m vertical, 78-191m horizontal$(li)Media Generation: 1862 uθ/min",
+      "ru": "Detonation #30$(li)Место: Boiling Brook$(li)Население: 231$(li)Образовалось узлов: 4$(li)Расстояние от узла до эпицентра: 61-89 м по вертикали, 78-191 м по горизонтали$(li)Выработка медиа: 1862 uθ/мин",
+      "warn": [
+        "name not kept verbatim: Distance"
+      ]
+    },
+    {
+      "id": "book02522",
+      "en": "Assuming that I draw a Bookkeeper's Gambit pattern left-to-right, the number of iotas the action will require is determined by the horizontal distance covered by the pattern. From deepest in the stack to shallowest, a flat line will keep the iota, whereas a triangle dipping down will remove it.$(br2)If my stack contains $(italic)0, 1, 2/$ from deepest to shallowest, drawing the first pattern opposite will give me $(italic)1/$, the second will give me $(italic)0/$, and the third will give me $(italic)0, 2/$ (the 0 at the bottom is left untouched).",
+      "ru": "Допустим, я рисую паттерн Bookkeeper's Gambit слева направо; число йот, которое потребуется действию, определяется горизонтальной протяжённостью паттерна. От самой глубокой в стеке до самой верхней: ровная линия сохраняет йоту, а треугольник, ныряющий вниз, удаляет её.$(br2)Если мой стек содержит $(italic)0, 1, 2/$ от самой глубокой к самой верхней, то первый паттерн напротив даст мне $(italic)1/$, второй даст $(italic)0/$, а третий даст $(italic)0, 2/$ (нуль внизу остаётся нетронутым).",
+      "warn": [
+        "numbers differ: ['0', '0', '0', '0', '1', '1'] vs ['0', '0', '0', '1', '1', '2']"
+      ]
+    },
+    {
+      "id": "book02559",
+      "en": "Invalid Pattern",
+      "ru": "Недопустимый паттерн",
+      "warn": [
+        "name not kept verbatim: Pattern"
+      ]
+    },
+    {
+      "id": "book02895",
+      "en": "Click with Sword",
+      "ru": "Клик мечом",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book02967",
+      "en": "Current Extension: %sM",
+      "ru": "Текущая длина: %sM",
+      "warn": [
+        "name not kept verbatim: Extension"
+      ]
+    },
+    {
+      "id": "book02968",
+      "en": "Max Extension: %sM",
+      "ru": "Макс. длина: %sM",
+      "warn": [
+        "name not kept verbatim: Extension"
+      ]
+    },
+    {
+      "id": "book02969",
+      "en": "Slot Interaction",
+      "ru": "Взаимодействие со слотами",
+      "warn": [
+        "name not kept verbatim: Interaction"
+      ]
+    },
+    {
+      "id": "book03038",
+      "en": "§eAlt + Left-Click\n§f• Empty slot: mark slot (and all following slots) closed\n• Empty closed or filtered slot: remove filter\n• Item in slot or on cursor: filter on that item\n• Also hold Shift to set item limit to max\n\n§eAlt + Mouse Wheel\n§f• Filtered slot: adjust item limit\n• Also hold Shift for fast adjust\n\n§eAlt + Cursor Up/Down\n§f• Adjust item limit, like Alt + Mouse Wheel",
+      "ru": "§eAlt + ЛКМ\n§f• Пустой слот: пометить слот (и все последующие) закрытым\n• Пустой закрытый или фильтруемый слот: убрать фильтр\n• Предмет в слоте или на курсоре: фильтровать по этому предмету\n• Также удерживай Shift, чтобы выставить лимит предметов на максимум\n\n§eAlt + колесо мыши\n§f• Фильтруемый слот: изменить лимит предметов\n• Также удерживай Shift для быстрого изменения\n\n§eAlt + курсор вверх/вниз\n§f• Изменить лимит предметов, как Alt + колесо мыши",
+      "warn": [
+        "name not kept verbatim: Wheel"
+      ]
+    },
+    {
+      "id": "book03044",
+      "en": " Old carved wax that has significantly hardened over centuries. It has become imbued with strange unknown power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's pattern. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Старый резной воск, значительно затвердевший за века. Он пропитался странной неведомой силой и очень устойчив к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить узор этого блока. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03045",
+      "en": " Old carved wax that has significantly hardened over centuries. It has become imbued with strange unknown power and is highly resistant to explosions. Right click with Sword or Shears to change this block's pattern. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Старый резной воск, значительно затвердевший за века. Он пропитался странной неведомой силой и очень устойчив к взрывам. Нажми ПКМ мечом или Shears, чтобы изменить узор этого блока. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03092",
+      "en": " An empty channel that holds some fleeting strange power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Пустой канал с остатками мимолётной странной силы, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03093",
+      "en": " A channel that directs blue otherworldly power down its path and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Канал, направляющий по своему пути синюю потустороннюю силу, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03094",
+      "en": " A channel that directs green otherworldly power down its path and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Канал, направляющий по своему пути зелёную потустороннюю силу, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03095",
+      "en": " A channel that directs purple otherworldly power down its path and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Канал, направляющий по своему пути фиолетовую потустороннюю силу, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03096",
+      "en": " A channel that directs red otherworldly power down its path and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Канал, направляющий по своему пути красную потустороннюю силу, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03097",
+      "en": " A channel that directs white otherworldly power down its path and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Канал, направляющий по своему пути белую потустороннюю силу, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03098",
+      "en": " A channel that directs yellow otherworldly power down its path and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Канал, направляющий по своему пути жёлтую потустороннюю силу, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03099",
+      "en": " An empty corner channel with still some residual strange power embedded inside and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Пустой угловой канал с остатками странной силы внутри, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03100",
+      "en": " A corner channel overflowing with blue otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Угловой канал, переполненный синей потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03101",
+      "en": " A corner channel overflowing with green otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Угловой канал, переполненный зелёной потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03102",
+      "en": " A corner channel overflowing with purple otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Угловой канал, переполненный фиолетовой потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03103",
+      "en": " A corner channel overflowing with red otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Угловой канал, переполненный красной потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03104",
+      "en": " A corner channel overflowing with white otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Угловой канал, переполненный белой потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03105",
+      "en": " A corner channel overflowing with yellow otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Угловой канал, переполненный жёлтой потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03106",
+      "en": " An empty node with still some residual strange power embedded inside and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Пустой узел с остатками странной силы внутри, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03107",
+      "en": " A node overflowing with blue otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Узел, переполненный синей потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03108",
+      "en": " A node overflowing with green otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Узел, переполненный зелёной потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03109",
+      "en": " A node overflowing with purple otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Узел, переполненный фиолетовой потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03110",
+      "en": " A node overflowing with red otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Узел, переполненный красной потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03111",
+      "en": " A node overflowing with white otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Узел, переполненный белой потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03112",
+      "en": " A node overflowing with yellow otherworldly power and is highly resistant to explosions. \n\nRight click with Sword or Shears to change this block's direction. Player that have consumed Essence of the Bees in the past will get Speed, Resistance, and Beenergized effect when standing on this block. \n\nThose that have not consumed Essence of the Bees in past will get Slowness, Mining Fatigue, and Weakness instead when standing on this block...",
+      "ru": " Узел, переполненный жёлтой потусторонней силой, очень устойчивый к взрывам. \n\nНажми ПКМ мечом или Shears, чтобы изменить направление этого блока. Игрок, который раньше употреблял Essence of the Bees, получит эффекты Speed, Resistance и Beenergized, стоя на этом блоке. \n\nТе, кто раньше не употреблял Essence of the Bees, вместо этого получат Slowness, Mining Fatigue и Weakness, стоя на этом блоке...",
+      "warn": [
+        "name not kept verbatim: Sword"
+      ]
+    },
+    {
+      "id": "book03141",
+      "en": " A decorative block created when Sugar Water meets Lava tagged fluids. You can burn the sugar out of this block with a Furnace for some EXP. Or used it in certain recipes! Will also convert water touching this block into Sugar Water.",
+      "ru": " Декоративный блок, образующийся, когда Sugar Water встречается с жидкостями с тегом лавы. Сахар из этого блока можно выжечь в Furnace и получить немного опыта. Или использовать в некоторых рецептах! Также превращает воду, касающуюся этого блока, в Sugar Water.",
+      "warn": [
+        "name not kept verbatim: Lava"
+      ]
+    },
+    {
+      "id": "book03142",
+      "en": " A decorative block created when Lava tagged fluids touches still Sugar Water. You can burn the sugar out of this block with a Furnace for some EXP. Or used it in certain recipes! Will also convert water touching this block into Sugar Water.",
+      "ru": " Декоративный блок, образующийся, когда жидкости с тегом лавы касаются неподвижной Sugar Water. Сахар из этого блока можно выжечь в Furnace и получить немного опыта. Или использовать в некоторых рецептах! Также превращает воду, касающуюся этого блока, в Sugar Water.",
+      "warn": [
+        "name not kept verbatim: Lava"
+      ]
+    },
+    {
+      "id": "bookr3_00029",
+      "en": "Familiars can provide passive buffs and assistance in combat. For more information, see the section on Summoning a Familiar.",
+      "ru": "Фамильяры могут давать пассивные бонусы и помогать в бою. Подробнее — в разделе о призыве фамильяра.",
+      "warn": [
+        "name not kept verbatim: Summoning"
+      ]
+    },
+    {
+      "id": "bookr3_00070",
+      "en": "Animal Farm",
+      "ru": "Ферма животных",
+      "warn": [
+        "name not kept verbatim: Farm"
+      ]
+    },
+    {
+      "id": "bookr3_00072",
+      "en": "Bone Meal-type Farm",
+      "ru": "Ферма на костной муке",
+      "warn": [
+        "name not kept verbatim: Farm"
+      ]
+    },
+    {
+      "id": "bookr3_00073",
+      "en": "Flower Farm",
+      "ru": "Цветочная ферма",
+      "warn": [
+        "name not kept verbatim: Farm"
+      ]
+    },
+    {
+      "id": "bookr3_00074",
+      "en": "Full Crop Farm",
+      "ru": "Полная ферма культур",
+      "warn": [
+        "name not kept verbatim: Farm"
+      ]
+    },
+    {
+      "id": "bookr3_00075",
+      "en": "Record Farm",
+      "ru": "Ферма пластинок",
+      "warn": [
+        "name not kept verbatim: Farm"
+      ]
+    },
+    {
+      "id": "bookr3_00076",
+      "en": "Tree Farm",
+      "ru": "Ферма деревьев",
+      "warn": [
+        "name not kept verbatim: Farm"
+      ]
+    },
+    {
+      "id": "bookr3_00121",
+      "en": "Passive Mana Generator in a Ring",
+      "ru": "Пассивный генератор маны в виде кольца",
+      "warn": [
+        "name not kept verbatim: Ring"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

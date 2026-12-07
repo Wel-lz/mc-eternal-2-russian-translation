@@ -1,0 +1,27 @@
+{
+  "name": "Etching Tank",
+  "icon": "pneumaticcraft:etching_tank",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:etchacid_bucket",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Etching Tank/$ сначала нужно заполнить $(l:manufacturing/etching_acid)Etching Acid/$. Затем вставь до 25 $(thing)Empty PCB's/$, которые уже были частично или полностью засвечены в $(l:manufacturing/uv_light_box)UV Light Box/$.$(p)Можно просто вылить Etching Acid в мир и бросить PCB в лужу, но использование Etching Tank — гораздо более безопасный и быстрый способ."
+    },
+    {
+      "type": "text",
+      "title": "Автоматизация",
+      "text": "$(thing)Empty PCB's/$ можно подавать по трубам с любой стороны. Успешно протравленные $(thing)Unassembled PCB's/$ перемещаются в верхний правый выходной слот, а $(thing)Failed PCB's/$ попадают в нижний правый слот. Для автоматического извлечения забирай Unassembled PCB's сбоку механизма, а Failed PCB's — сверху или снизу. Это можно автоматизировать, направив Failed PCB's по трубам в $(thing)Blast Furnace/$, чтобы вернуть незасвеченные Empty PCB's и запустить процесс заново."
+    },
+    {
+      "type": "text",
+      "title": "Нагрев",
+      "text": "Без $(l:base_concepts/heat)тепла/$ Etching Tank полностью травит PCB за 150 секунд (хотя, конечно, может травить до 25 одновременно). Если нагреть бак, время обработки можно дополнительно сократить, вплоть до минимума в 30 секунд; чем горячее бак, тем быстрее обработка. Но учти: при нагреве во время травления PCB понемногу расходуется Etching Acid."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Etching Tank",
+      "recipe": "pneumaticcraft:etching_tank"
+    }
+  ]
+}

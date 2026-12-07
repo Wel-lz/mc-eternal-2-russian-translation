@@ -1,0 +1,23 @@
+{
+  "name": "Arboreal Extractor",
+  "icon": "thermal:device_tree_extractor",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "|mod:thermal_expansion,mod:thermal_cultivation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Arboreal Extractor — устройство, которое извлекает жидкость из соседнего дерева. По желанию можно подавать удобрение, чтобы повысить скорость производства. Костная мука повышает выход в 1.5x на 8 циклов, а $(l:thermal:world/plants/phytogro)Phyto-Gro$(/l) — в 2.0x на 16 циклов. Разные деревья дают разные жидкости; доступные рецепты смотри в JEI."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_tree_extractor",
+      "title": "Arboreal Extractor"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)Expanded Tank Construction$(/l)"
+    }
+  ]
+}

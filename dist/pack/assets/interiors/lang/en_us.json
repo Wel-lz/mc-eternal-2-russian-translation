@@ -1,0 +1,9 @@
+{
+  "block.interiors.chair.tooltip.behaviour1": "Сажает игрока на _кресло_. Нажмите _кнопку_ _присесть_, чтобы слезть (Shift по умолчанию).",
+  "block.interiors.chair.tooltip.behaviour2": "Выберите конфигурацию подлокотников кресла.",
+  "block.interiors.chair.tooltip.behaviour3": "Переключает размер спинки _Chair_.",
+  "block.interiors.chair.tooltip.condition2": "При ПКМ с Wrench",
+  "block.interiors.chair.tooltip.condition3": "При ПКМ с Wrench, присев",
+  "block.interiors.chair.tooltip.summary": "Присаживайся и наслаждайся поездкой! Фиксирует игрока на _Contraption_. Привлекательный вариант и для _мебели_!",
+  "block.interiors.cushion.tooltip.summary": "Мягкая и удобная _Cushion_. Пружинит!"
+}

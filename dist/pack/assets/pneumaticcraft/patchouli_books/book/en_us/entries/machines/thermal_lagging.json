@@ -1,0 +1,22 @@
+{
+  "name": "Thermal Lagging",
+  "icon": "pneumaticcraft:thermal_lagging",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Как ты, вероятно, знаешь, механизмы $(pncr), использующие $(l:base_concepts/heat)тепло/$, теряют его в воздух, если оставить их открытыми. Хотя эти механизмы можно закрыть почти любым блоком, не являющимся воздухом и не проводящим тепло, для изоляции механизмов особенно подходит $(thing)Thermal Lagging/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:thermal_lagging",
+      "text": "У $(thing)Thermal Lagging/$ есть полезное свойство: через него можно $(italic)кликать сквозь/$ на блок позади, как будто изоляции вовсе нет.$(p)Это действует, пока ты не держишь $(item)Pickaxe/$ любого типа или $(item)Wrench/$ и не $(thing)присел/$: так можно выбрать саму изоляцию, чтобы убрать её или взаимодействовать с ней."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Thermal Lagging",
+      "recipe": "pneumaticcraft:thermal_lagging"
+    }
+  ]
+}

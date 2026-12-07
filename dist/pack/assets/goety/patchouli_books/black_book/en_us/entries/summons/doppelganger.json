@@ -1,0 +1,15 @@
+{
+  "name": "Doppelganger",
+  "icon": "minecraft:player_head",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хотя они похожи на клонов, создаваемых Illusioner, эти Doppelganger вместо этого отвлекают на себя внимание враждебных существ и исчезают, когда их ударили или ударили их призывателя."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Их стрелы не наносят врагам урона, а сами они исчезают спустя определённое время."
+    }
+  ]
+}

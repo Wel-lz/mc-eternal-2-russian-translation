@@ -1,0 +1,24 @@
+{
+  "name": "Ритуал бури",
+  "icon": "minecraft:lightning_rod",
+  "category": "goety:rituals",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)То же, что для Sky Ritual $(li)Altar должен находиться под открытым небом во время бури $(li)4 Lightning Rod $(li)20 Chain $(li)12 Copper Block (любой)."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/storm_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Сила бури усилит твои магические навыки, как ничто другое! Copper Block могут быть любого вида."
+    }
+  ]
+}

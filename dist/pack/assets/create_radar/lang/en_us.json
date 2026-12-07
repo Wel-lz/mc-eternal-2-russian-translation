@@ -1,0 +1,21 @@
+{
+  "create_radar.ponder.controller_linking.header": "Привязка Controller к Monitor",
+  "create_radar.ponder.controller_linking.text_1": "Поставь Yaw Controller под основание башни",
+  "create_radar.ponder.controller_linking.text_2": "Привяжите его с помощью передатчика радиолокационных данных",
+  "create_radar.ponder.controller_linking.text_3": "Повторите с контроллером вертикального прицеливания",
+  "create_radar.ponder.controller_linking.text_4": "Выбери на мониторе Target, по которой башня будет целиться и стрелять",
+  "create_radar.ponder.radar_contraption.header": "Сборкой антенны радара",
+  "create_radar.ponder.radar_contraption.text_1": "Поставь Radar Bearing",
+  "create_radar.ponder.radar_contraption.text_2": "На него установите приёмник антенны",
+  "create_radar.ponder.radar_contraption.text_3": "Прикрепите рефлекторы антенны",
+  "create_radar.ponder.radar_contraption.text_4": "Обычная и сетчатая версии взаимозаменяемы",
+  "create_radar.ponder.radar_contraption.text_5": "Дополнительные рефлекторы увеличивают дальность охвата",
+  "create_radar.ponder.radar_contraption.text_6": "Подай вращение на Radar Bearing",
+  "create_radar.ponder.radar_linking.header": "Привязка Radar к Monitor",
+  "create_radar.ponder.radar_linking.text_1": "Поставь Monitor",
+  "create_radar.ponder.radar_linking.text_2": "Собери Radar Contraption",
+  "create_radar.ponder.radar_linking.text_3": "Привяжи с помощью Data Link",
+  "create_radar.ponder.radar_linking.text_4": "Кликните по нему, чтобы настроить отображение целей",
+  "create_radar.ponder.tag.radar_components": "Радар",
+  "create_radar.ponder.tag.radar_components.description": "Компоненты, используемые при строительстве радиолокационных станций"
+}

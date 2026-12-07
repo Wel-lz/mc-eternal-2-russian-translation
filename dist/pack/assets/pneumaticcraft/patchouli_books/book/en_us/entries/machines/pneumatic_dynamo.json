@@ -1,0 +1,22 @@
+{
+  "name": "Pneumatic Dynamo",
+  "icon": "pneumaticcraft:pneumatic_dynamo",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:advanced_pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Pneumatic Dynamo/$ преобразует $(l:base_concepts/pressure)сжатый воздух/$ в $(thing)Forge Energy/$, совместимую с $(thing)Redstone Flux/$ и энергосистемами других модов. По умолчанию она вырабатывает 40 FE/тик, но её можно улучшить с помощью $(l:base_concepts/upgrades#speed)Speed Upgrades/$. Скорость выдачи FE у $(item)Flux Compressor/$ вдвое больше текущей выработки FE: по умолчанию 80 FE/тик, но её можно увеличить через Speed Upgrades."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:pneumatic_dynamo",
+      "text": "Важный фактор, влияющий на эффективность, — $(l:base_concepts/heat)температура/$ Dynamo. Dynamo нужно $(thing)охлаждать/$, иначе её эффективность будет падать с ростом температуры вплоть до того, что воздух перестанет вырабатываться вообще."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Pneumatic Dynamo",
+      "recipe": "pneumaticcraft:pneumatic_dynamo"
+    }
+  ]
+}

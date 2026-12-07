@@ -1,0 +1,22 @@
+{
+  "name": "Recall Focus",
+  "icon": "goety:recall_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Recall Focus позволяет заклинателю телепортироваться обратно в место, сохранённое Focus. Чтобы использовать Focus, в нём нужно сохранить место: нажми ПКМ с ним по $(l:crafts/artifice/arca)Arca$(), принадлежащей заклинателю, по кровати или по Respawn Anchor. Shift + ПКМ с Focus стирает любое сохранённое место."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/recall_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание также позволяет заклинателю телепортировать слугу в сохранённое место, где он будет ожидать, если сможет, — для этого нажми по нему ПКМ."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:recall_focus": 1
+  }
+}

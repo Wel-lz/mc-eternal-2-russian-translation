@@ -1,0 +1,21 @@
+{
+  "brewinandchewin.advancement.brew_drink": "Приобретённый вкус",
+  "brewinandchewin.advancement.brew_drink.desc": "Ферментируйте любой напиток в бочонке",
+  "brewinandchewin.advancement.chef_of_the_ages": "Шеф-повар на века",
+  "brewinandchewin.advancement.chef_of_the_ages.desc": "Съешь по одному блюду из каждого доступного приёма пищи в Brewin' and Chewin'!",
+  "brewinandchewin.advancement.cook_fiery_fondue": "Огнедышащий",
+  "brewinandchewin.advancement.cook_fiery_fondue.desc": "Получи Fiery Fondue, приготовив её в Cooking Pot с помощью Cauldron",
+  "brewinandchewin.advancement.crafting_problem": "Проблема с рукоделием",
+  "brewinandchewin.advancement.crafting_problem.desc": "Отведайте все ферментированные напитки, приготовленные из бочонков. Будем надеяться, что вы всё еще в сознании",
+  "brewinandchewin.advancement.ferment_cheese": "Вкус времени",
+  "brewinandchewin.advancement.ferment_cheese.desc": "Выдержи сыр в Keg",
+  "brewinandchewin.advancement.place_keg": "Здесь и начинается процесс",
+  "brewinandchewin.advancement.place_keg.desc": "Разместите бочонок",
+  "brewinandchewin.advancement.place_temperature_block_near_keg": "Песня о бочке и ящике",
+  "brewinandchewin.advancement.place_temperature_block_near_keg.desc": "Поставь нагревающий или охлаждающий блок рядом с Keg, чтобы повысить (или понизить) температуру",
+  "brewinandchewin.advancement.root.desc": "Давай, зажги по полной!",
+  "effect.brewinandchewin.intoxication.description": "Не даёт игроку получать Saturation от еды.",
+  "effect.brewinandchewin.raging.description": "Даёт бонус 5% к скорости атаки при нанесении урона существам в ближнем бою. Складывается до 4 раз.",
+  "effect.brewinandchewin.sweet_heart.description": "Позволяет дополнительно лечиться за счёт насыщения при любом уровне голода сверх обычного лечения от насыщения.",
+  "effect.brewinandchewin.tipsy.description": "Добавляет экрану эффект покачивания. На уровне III и выше мышь будет «тормозить». На уровне IV и выше сообщения, отправленные тобой, чужие сообщения в твоём чате и таблички будут искажены. Может откладывать урон, что отмечается оранжевыми сердцами Tipsy."
+}

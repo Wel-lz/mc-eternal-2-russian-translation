@@ -1,0 +1,1256 @@
+{
+  "rejected": [],
+  "warned": [
+    {
+      "id": "fixa_00002",
+      "en": "Read the name (id) of a book inside a Lectern block by applying an NBT Path expression on the NBT tag read from a Block Reader.",
+      "ru": "Прочитай название (id) книги внутри блока Lectern, применив выражение NBT Path к NBT-тегу, считанному с помощью Block Reader.",
+      "warn": [
+        "name not kept verbatim: Read the name!"
+      ]
+    },
+    {
+      "id": "fixa_00003",
+      "en": "Encounter the Black Death, a possessed Plague Doctor summoned by a lightning strike",
+      "ru": "Встреть Black Death — одержимого Plague Doctor, призванного ударом молнии",
+      "warn": [
+        "name not kept verbatim: Lightning Strike"
+      ]
+    },
+    {
+      "id": "fixa_00016",
+      "en": "The Secret Ingredient",
+      "ru": "Секретный ингредиент",
+      "warn": [
+        "name not kept verbatim: Secret Ingredient"
+      ]
+    },
+    {
+      "id": "fixa_00017",
+      "en": "Create a Hood and Cloak of Darkness, which when combined allow you to occasionally become darkness incarnate",
+      "ru": "Создай Hood and Cloak of Darkness: вместе они позволяют время от времени становиться воплощением тьмы",
+      "warn": [
+        "name not kept verbatim: Darkness Incarnate"
+      ]
+    },
+    {
+      "id": "fixa_00028",
+      "en": "The Dead Sea",
+      "ru": "Мёртвое море",
+      "warn": [
+        "name not kept verbatim: Dead Sea"
+      ]
+    },
+    {
+      "id": "fixa_00046",
+      "en": "The Shrimp that Fried Rice",
+      "ru": "Креветка, пожарившая рис",
+      "warn": [
+        "name not kept verbatim: Fried Rice"
+      ]
+    },
+    {
+      "id": "fixa_00064",
+      "en": "Craft some Scuba Gear to refill your oxygen supply under water and filter out contaminants",
+      "ru": "Создай Scuba Gear, чтобы пополнять запас кислорода под водой и фильтровать загрязнения",
+      "warn": [
+        "name not kept verbatim: AND Filter"
+      ]
+    },
+    {
+      "id": "fixa_00070",
+      "en": "Praise the Sun",
+      "ru": "Славься, Солнце",
+      "warn": [
+        "name not kept verbatim: PRAISE THE SUN!!!"
+      ]
+    },
+    {
+      "id": "fixa_00106",
+      "en": "Reflect a spell projectile using a spell reflection shield",
+      "ru": "Отрази снаряд заклинания щитом, отражающим заклинания",
+      "warn": [
+        "name not kept verbatim: Spell Projectile",
+        "name not kept verbatim: Spell Reflection"
+      ]
+    },
+    {
+      "id": "fixa_00108",
+      "en": "Catch a lightning bolt in a containment jar.",
+      "ru": "Поймай молнию в Containment Jar.",
+      "warn": [
+        "name not kept verbatim: Lightning Bolt"
+      ]
+    },
+    {
+      "id": "fixa_00116",
+      "en": "Traveling lightning rod",
+      "ru": "Передвижной громоотвод",
+      "warn": [
+        "name not kept verbatim: Lightning Rod"
+      ]
+    },
+    {
+      "id": "fixa_00124",
+      "en": "Creates a protective coating that consumes mana to reduce incoming damage. The shield might also prevent debuff to affect the entity and will dissipate if the mana exhausts while defending. The bubble will also shield from magic fire.",
+      "ru": "Создаёт защитное покрытие, которое расходует ману и снижает входящий урон. Щит также может не давать наложить на сущность дебафф и рассеивается, если мана иссякает во время защиты. Пузырь защищает и от магического огня.",
+      "warn": [
+        "name not kept verbatim: Magic Fire"
+      ]
+    },
+    {
+      "id": "fixa_00125",
+      "en": "This bangle will boost the damage of your Anima spells. You can feel a cycle of life and death in your arms, randomly healing or withering the enemies hit and giving you a small health boost.",
+      "ru": "Этот браслет увеличивает урон твоих заклинаний Anima. Ты чувствуешь в руках круговорот жизни и смерти: поражённые враги случайным образом исцеляются или увядают, а ты получаешь небольшой прилив здоровья.",
+      "warn": [
+        "name not kept verbatim: Health Boost"
+      ]
+    },
+    {
+      "id": "fixa_00126",
+      "en": "A Prism Lens can be applied to this advanced prisms to customize how the prism redirects projectiles. Arc and Homing lenses change the projectile to be an arc or homing projectile. Rainbow lens randomize the color of the projectile, while Acceleration and Deceleration lenses allow to adjust the speed.",
+      "ru": "К этим улучшенным призмам можно применить Prism Lens, чтобы настроить, как призма перенаправляет снаряды. Линзы Arc и Homing превращают снаряд в дуговой или самонаводящийся. Rainbow Lens случайно меняет цвет снаряда, а Acceleration Lens и Deceleration Lens позволяют регулировать скорость.",
+      "warn": [
+        "name not kept verbatim: Homing Projectile"
+      ]
+    },
+    {
+      "id": "fixa_00128",
+      "en": "Attuned to the School of Fire, each piece of this armor will amplify fire glyphs, make them cheaper, and reduce damage related to fire, like lava, dragon breath and magma.$(br)When all the pieces are equipped, the damage reduced is converted into mana and fire is immediately put out.",
+      "ru": "Каждая часть этой брони, настроенной на School of Fire, усиливает глифы огня, делает их дешевле и снижает связанный с огнём урон: от лавы, дыхания дракона и магмы.$(br)Когда надеты все части, поглощённый урон превращается в ману, а огонь тут же гаснет.",
+      "warn": [
+        "name not kept verbatim: Dragon Breath"
+      ]
+    },
+    {
+      "id": "fixa_00130",
+      "en": "Mirror similar to a Spell Prism that can be placed on walls, floor and ceiling. If a spell projectile hits the mirror, it will be reflected by with a mirrored angle.",
+      "ru": "Зеркало, похожее на Spell Prism, которое можно ставить на стены, пол и потолок. Если в зеркало попадёт снаряд заклинания, он отразится под зеркальным углом.",
+      "warn": [
+        "name not kept verbatim: Spell Projectile"
+      ]
+    },
+    {
+      "id": "fixa_00137",
+      "en": "Summons a lightning bolt at the location. Entities struck will be given the Shocked effect. Shocked causes all additional lightning damage to deal bonus damage, and increases the level of Shocked up to III. Lightning also deals bonus damage to entities that are wet or wearing RF powered items. Can be augmented with Amplify, Dampen, and Extend Time.",
+      "ru": "Призывает молнию в указанной точке. Поражённые сущности получают эффект Shocked. Shocked заставляет любой дополнительный урон от молнии наносить бонусный урон и повышает уровень Shocked до III. Молния также наносит бонусный урон мокрым сущностям и сущностям в предметах, работающих на RF. Можно усилить с помощью Amplify, Dampen и Extend Time.",
+      "warn": [
+        "name not kept verbatim: Lightning Bolt"
+      ]
+    },
+    {
+      "id": "fixa_00139",
+      "en": "Your mana pool may be expanded with special mage armors, enchantments, learning new glyphs, or by drinking potions. Once you have acquired a Magebloom Seed, you may craft Novice Robes which will expand your casting abilities significantly. These robes will self-repair using your mana pool, have a high enchantability, and provide decent armor.",
+      "ru": "Запас маны можно увеличить с помощью особой магической брони, зачарований, изучения новых глифов или зелий. Когда у тебя будет Magebloom Seed, ты сможешь создать Novice Robes, которые заметно расширят твои возможности в колдовстве. Эти одеяния самостоятельно чинятся за счёт твоего запаса маны, хорошо зачаровываются и дают приличную защиту.",
+      "warn": [
+        "name not kept verbatim: Mana Pool"
+      ]
+    },
+    {
+      "id": "fixa_00155",
+      "en": "Familiar Rings consist of a [](item://occultism:soul_gem), that contains a [#](ad03fc)Djinni[#](), mounted on a ring. The [#](ad03fc)Djinni[#]() in the ring allows the familiar captured in the soul gem to apply effects to the wearer.\"\n",
+      "ru": "Familiar Ring состоит из [](item://occultism:soul_gem) с [#](ad03fc)джинном[#](), вставленного в кольцо. [#](ad03fc)Джинн[#]() в кольце позволяет фамильяру, пойманному в камень души, накладывать эффекты на владельца.\"\n",
+      "warn": [
+        "name not kept verbatim: Soul Gem"
+      ]
+    },
+    {
+      "id": "fixa_00161",
+      "en": "The Beholder familiar highlights nearby entities with a glow effect, and shoots laser rays at enemies. It **eats** (poor) **Shub Niggurath babies** to gain temporary damage and speed.\n\\\n\\\n**Upgrade Behaviour**\\\nWhen upgraded by a blacksmith familiar, it give it's master immunity to blindness.\n",
+      "ru": "Beholder Familiar подсвечивает ближайших существ эффектом свечения и стреляет по врагам лазерными лучами. Он **поедает** (бедных) **детёнышей Shub Niggurath**, чтобы временно получить прибавку к урону и скорости.\n\\\n\\\n**Поведение при улучшении**\\\nЕсли его улучшил Blacksmith Familiar, он даёт хозяину иммунитет к слепоте.\n",
+      "warn": [
+        "name not kept verbatim: Speed Upgrade"
+      ]
+    },
+    {
+      "id": "fixa_00176",
+      "en": "*This means, if a [#](ad03fc)Chicken[#]() is spawned, that's not a bug, just bad luck!*\n\\\n\\\n**Upgrade Behaviour**\\\nCannot be upgraded by the blacksmith familiar.\n",
+      "ru": "*Это значит, что если появился [#](ad03fc)Chicken[#](), это не баг, а просто не повезло!*\n\\\n\\\n**Поведение при улучшении**\\\nBlacksmith Familiar не может его улучшить.\n",
+      "warn": [
+        "name not kept verbatim: Bad Luck"
+      ]
+    },
+    {
+      "id": "fixa_00205",
+      "en": "*This means, if a [#](ad03fc)Chicken[#]() is spawned, that's not a bug, just bad luck!*\n",
+      "ru": "*Это значит, что если появился [#](ad03fc)Chicken[#](), это не баг, а просто не повезло!*\n",
+      "warn": [
+        "name not kept verbatim: Bad Luck"
+      ]
+    },
+    {
+      "id": "fixa_00210",
+      "en": "A seer usually looks through a crystal ball to see the future. Well, a Corporea handler can look through a crystal $(o)cube$() to see the $(o)present$(). The $(item)Corporea Crystal Cube$(0) is a visual medium for interacting with a $(thing)Corporea Network$(0).",
+      "ru": "Провидец обычно смотрит в хрустальный шар, чтобы увидеть будущее. А вот оператор Corporea может смотреть в хрустальный $(o)куб$(), чтобы увидеть $(o)настоящее$(). $(item)Corporea Crystal Cube$(0) — визуальный посредник для работы с $(thing)сетью Corporea$(0).",
+      "warn": [
+        "name not kept verbatim: Crystal Ball"
+      ]
+    },
+    {
+      "id": "fixa_00238",
+      "en": "A $(l:mana/lens)$(item)Magnetizing Lens$(0)$(/l) on a ring of $(item)Manasteel$(0) yields a $(item)Ring of Magnetization$(0), which attracts nearby items, making them float towards the wearer. The ring is disabled when its user is sneaking, or when in range of a $(l:functional_flowers/solegnolia)$(item)Solegnolia$(0)$(/l). Note that a tossed item won't be drawn by its wearer's ring for several seconds (so as to not to interfere with the purpose of said toss).",
+      "ru": "$(l:mana/lens)$(item)Magnetizing Lens$(0)$(/l) на кольце из $(item)Manasteel$(0) даёт $(item)Ring of Magnetization$(0), которое притягивает ближайшие предметы, заставляя их лететь к владельцу. Кольцо отключается, когда владелец крадётся или находится в зоне действия $(l:functional_flowers/solegnolia)$(item)Solegnolia$(0)$(/l). Учти, что брошенный предмет кольцо владельца не притянет в течение нескольких секунд (чтобы не мешать цели броска).",
+      "warn": [
+        "name not kept verbatim: Tossed Item"
+      ]
+    },
+    {
+      "id": "fixa_00247",
+      "en": "The $(item)Starcaller$(0) is a blade with the power to call upon the wrath of the stars. When swung, the blade summons a falling star from the heavens to the point the wielder is looking at, dealing damage to whatever stands there. This sword is nontrivial to acquire, with $(l:ender/ender_air)$(item)Ender Air$(0)$(/l) and a $(l:tools/terra_sword)$(item)Terra Blade$(0)$(/l) both being components in its crafting. Do note that any enchantments on the latter will be lost.",
+      "ru": "$(item)Starcaller$(0) — клинок, способный навлекать гнев звёзд. При взмахе клинок призывает с небес падающую звезду в ту точку, на которую смотрит владелец, и наносит урон всему, что там стоит. Заполучить этот меч непросто: в его создании используются $(l:ender/ender_air)$(item)Ender Air$(0)$(/l) и $(l:tools/terra_sword)$(item)Terra Blade$(0)$(/l). Учти, что все чары на последнем будут потеряны.",
+      "warn": [
+        "name not kept verbatim: Falling Star"
+      ]
+    },
+    {
+      "id": "fixa_00251",
+      "en": "Lets you double jump",
+      "ru": "Позволяет совершать двойной прыжок",
+      "warn": [
+        "name not kept verbatim: Double Jump"
+      ]
+    },
+    {
+      "id": "fixa_00253",
+      "en": "Raise parts of your world as floating islands",
+      "ru": "Поднимает участки мира в воздух парящими островами",
+      "warn": [
+        "name not kept verbatim: Floating Islands"
+      ]
+    },
+    {
+      "id": "fixa_00261",
+      "en": "§lBalancing§r\n- Vampire and hunter level modifier and weapons were adjusted\n- Vampire swords can be enchanted with most enchantments now\n- Enhanced Hunter Coat now buffs hunter disguise and give bonus looting\n- Reduce minion upgrade diamond price\n- Remove vampire bite attack\n- Don't prevent disguised hunters from interacting/attacking but instead break their disguise",
+      "ru": "§lБаланс§r\n- Скорректированы модификаторы уровня вампиров и охотников и их оружие\n- Мечи вампиров теперь можно зачаровывать большинством зачарований\n- Enhanced Hunter Coat теперь усиливает маскировку охотника и даёт бонус к добыче\n- Снижена цена алмазов за улучшение миньонов\n- Убрана атака укусом вампира\n- Замаскированным охотникам больше не запрещено взаимодействовать и атаковать, но при этом их маскировка спадает",
+      "warn": [
+        "name not kept verbatim: Vampire Bite"
+      ]
+    },
+    {
+      "id": "fixa_00267",
+      "en": "Vampirism adds several new creatures to the game. Some are vampires, others hunt them. A few are hostile to everybody.\\nSome of these creatures (e.g. normal vampires, normal hunters and more) spawn in different levels. Higher level ones are usually stronger and sometimes have special abilities. When a new creature spawns, the vampire/hunter level of nearby players is checked to decide which level the creatures should have.",
+      "ru": "Vampirism добавляет в игру несколько новых существ. Одни из них вампиры, другие охотятся на них. Некоторые враждебны ко всем.\\nЧасть этих существ (например, обычные вампиры, обычные охотники и другие) появляется с разными уровнями. Существа более высокого уровня обычно сильнее, а иногда обладают особыми способностями. Когда появляется новое существо, проверяется уровень вампира/охотника у ближайших игроков, чтобы определить, какого уровня оно будет.",
+      "warn": [
+        "name not kept verbatim: Vampire Hunter"
+      ]
+    },
+    {
+      "id": "fixa_00294",
+      "en": "What will hopefully become a comprehensive test book for all of Patchouli, instead of the mishmash of random spaghetti we have right now.",
+      "ru": "То, что, будем надеяться, станет исчерпывающей тестовой книгой для всего Patchouli вместо той свалки случайной лапши из кода, что у нас есть сейчас.",
+      "warn": [
+        "name not kept verbatim: Test Book 1"
+      ]
+    },
+    {
+      "id": "fixa_00295",
+      "en": "Upon falling further than 3 blocks, this charm will activate to grant you the blessing of feather fall.",
+      "ru": "При падении дальше чем на 3 блока этот амулет активируется и дарует благословение лёгкого падения.",
+      "warn": [
+        "name not kept verbatim: Feather Fall"
+      ]
+    },
+    {
+      "id": "fixa_00300",
+      "en": "§0Each Volume Upgrade installed increases this armor piece's air storage capacity by 2 * √U (e.g x2 for 1 upgrade, x4 for 4 upgrades...), allowing it to operate longer between recharges.",
+      "ru": "§0Каждый установленный Volume Upgrade увеличивает ёмкость хранилища воздуха этой части брони на 2 * √U (например, x2 для 1 улучшения, x4 для 4 улучшений...), позволяя ей дольше работать между подзарядками.",
+      "warn": [
+        "name not kept verbatim: Upgrade: 7x7"
+      ]
+    },
+    {
+      "id": "fixa_00305",
+      "en": "§0For each Volume Upgrade inserted, the Drone's air storage capacity is increased by 2 * √U (e.g x2 for 1 upgrade, x4 for 4 upgrades...), allowing the Drone to run longer between recharges.",
+      "ru": "§0За каждый вставленный Volume Upgrade ёмкость хранилища воздуха Drone увеличивается на 2 * √U (например, x2 для 1 улучшения, x4 для 4 улучшений...), позволяя Drone дольше работать между подзарядками.",
+      "warn": [
+        "name not kept verbatim: Upgrade: 7x7"
+      ]
+    },
+    {
+      "id": "fixa_00306",
+      "en": "§0Each Dispenser Upgrade added increases the chance of ammo effects (potions, explosive, freezing etc.) being activated. This can significantly increase air usage, depending on the ammo type in use.",
+      "ru": "§0Каждый добавленный Dispenser Upgrade повышает шанс срабатывания эффектов боеприпасов (зелья, взрыв, заморозка и т. д.). Это может значительно увеличить расход воздуха в зависимости от типа используемых боеприпасов.",
+      "warn": [
+        "name not kept verbatim: Ammo Type"
+      ]
+    },
+    {
+      "id": "fixa_00309",
+      "en": " A honey infused compass that when right clicked on beehives/bee nests, it will keep track of the block's position! When you right click the air in Bumblezone dimension, it seems to point to some sort of structure...",
+      "ru": " Компас, пропитанный мёдом: если нажать им ПКМ по ульям/пчелиным гнёздам, он запомнит позицию блока! Если нажать ПКМ по воздуху в измерении Bumblezone, он, похоже, указывает на какую-то структуру...",
+      "warn": [
+        "name not kept verbatim: Right click the air in Bumblezone"
+      ]
+    },
+    {
+      "id": "fixa_00326",
+      "en": " A massive decorative bulky candle that gives off a ton of light!\n\n Can be lit and waterlogged the same way as regular Minecraft Candles. Also can be lit by flaming projectile hits as well. When lit, any mob in the flame will be set on fire while taking low damage.\n\n Super Candles can be stacked and if Soul Sand/Soul Soil or other soul full blocks is placed under, it gets a soul flame that scares away Piglins!\n\n If a Comparator is facing the Super Candle Base, it gets a power of 5 when lit. If Comparator is facing the Super Candle Wick, it will get a power of 3 when it is a soul flame and 5 when it is a normal flame. Dispensers can light the Candle too.",
+      "ru": " Огромная декоративная громоздкая свеча, дающая море света!\n\n Её можно зажигать и заливать водой так же, как обычные свечи (Candles) из Minecraft. Также её можно зажечь попаданием горящего снаряда. Когда она горит, любой моб в пламени загорается, получая небольшой урон.\n\n Super Candles можно ставить друг на друга, а если под ними лежит Soul Sand/Soul Soil или другие блоки, полные душ, у свечи появляется пламя душ, отпугивающее Piglins!\n\n Если Comparator направлен на Super Candle Base, он получает сигнал силой 5, пока свеча горит. Если Comparator направлен на Super Candle Wick, он получает сигнал силой 3 при пламени душ и 5 при обычном пламени. Dispensers тоже могут зажигать свечу.",
+      "warn": [
+        "name not kept verbatim: Soul Flame"
+      ]
+    },
+    {
+      "id": "fixa_00327",
+      "en": " A colored massive decorative bulky candle that gives off a ton of light!\n\n Can be lit and waterlogged the same way as regular Minecraft Candles. Also can be lit by flaming projectile hits as well. When lit, any mob in the flame will be set on fire while taking low damage.\n\n Super Candles can be stacked and if Soul Sand/Soul Soil or other soul full blocks is placed under, it gets a soul flame that scares away Piglins!\n\n If a Comparator is facing the Super Candle Base, it gets a power of 5 when lit. If Comparator is facing the Super Candle Wick, it will get a power of 3 when it is a soul flame and 5 when it is a normal flame. Dispensers can light the Candle too.",
+      "ru": " Цветная огромная декоративная громоздкая свеча, дающая море света!\n\n Её можно зажигать и заливать водой так же, как обычные свечи (Candles) из Minecraft. Также её можно зажечь попаданием горящего снаряда. Когда она горит, любой моб в пламени загорается, получая небольшой урон.\n\n Super Candles можно ставить друг на друга, а если под ними лежит Soul Sand/Soul Soil или другие блоки, полные душ, у свечи появляется пламя душ, отпугивающее Piglins!\n\n Если Comparator направлен на Super Candle Base, он получает сигнал силой 5, пока свеча горит. Если Comparator направлен на Super Candle Wick, он получает сигнал силой 3 при пламени душ и 5 при обычном пламени. Dispensers тоже могут зажигать свечу.",
+      "warn": [
+        "name not kept verbatim: Soul Flame"
+      ]
+    },
+    {
+      "id": "fixa_00329",
+      "en": "Can only be applied on the Enchanter's Shield. Gives a chance of reflecting spell projectile while blocking with the shield. 25% per level.",
+      "ru": "Можно наложить только на Enchanter's Shield. С шансом отражает снаряд заклинания при блокировании щитом. 25% за уровень.",
+      "warn": [
+        "name not kept verbatim: Spell Projectile"
+      ]
+    },
+    {
+      "id": "fixa_00331",
+      "en": "§7§oAn unholy talisman said to protect its owner from bad luck. The Masquerader coveted this item for its immense magical power... and to make sure his parties were a great success!",
+      "ru": "§7§oНечестивый талисман, который, как говорят, защищает владельца от неудачи. Masquerader жаждал заполучить его ради огромной магической силы... и чтобы вечеринки всегда удавались на славу!",
+      "warn": [
+        "name not kept verbatim: Bad Luck"
+      ]
+    },
+    {
+      "id": "fixa_00332",
+      "en": "§7§oOne time use, I should use this on an unlit campfire!",
+      "ru": "§7§oОдноразовое. Надо бы использовать на Campfire, который ещё не зажжён!",
+      "warn": [
+        "name not kept verbatim: Unlit Campfire"
+      ]
+    },
+    {
+      "id": "fixa_00339",
+      "en": "Can be used to build a portal frame to The Dwarven Depths",
+      "ru": "Можно использовать для постройки рамки портала в The Dwarven Depths",
+      "warn": [
+        "name not kept verbatim: Portal Frame"
+      ]
+    },
+    {
+      "id": "fixa_00342",
+      "en": "Outputs should be sent back to a linked inventory to close the loop",
+      "ru": "Результаты стоит отправлять обратно в связанный инвентарь, чтобы замкнуть цикл",
+      "warn": [
+        "name not kept verbatim: Linked Inventory"
+      ]
+    },
+    {
+      "id": "fixa_00366",
+      "en": "&6Tip:&r &eStabilized Warp Scrolls&r skip the manual portal frame placement.",
+      "ru": "&6Совет:&r &eStabilized Warp Scrolls&r избавляют от ручной установки рамы портала.",
+      "warn": [
+        "name not kept verbatim: Portal Frame"
+      ]
+    },
+    {
+      "id": "fixa_00373",
+      "en": "The Vampire Forest biome can only be found in a unique vampire pocket dimension, this dimension can be accessed from a portal.",
+      "ru": "Биом Vampire Forest можно найти только в особом карманном измерении вампиров, попасть в которое можно через портал.",
+      "warn": [
+        "name not kept verbatim: Pocket Dimension"
+      ]
+    },
+    {
+      "id": "fixa_00382",
+      "en": "   &2- &nQuestmaster's Shopping List!&r&2 -",
+      "ru": "   &2- &nСписок покупок Questmaster!&r&2 -",
+      "warn": [
+        "name not kept verbatim: Shopping List"
+      ]
+    },
+    {
+      "id": "fixa_00383",
+      "en": "&7\"I'm the Trash Man! I come out, I throw trash all over the- all over the ring! And then I start eatin' garbage! And then I pick up the trash can, and I bash the guy on the head.\"",
+      "ru": "&7«Я Мусорщик! Я выхожу, разбрасываю мусор по всему- по всему рингу! А потом начинаю жрать помои! А потом беру мусорный бак и бью парня по голове.»",
+      "warn": [
+        "name not kept verbatim: Trash Can"
+      ]
+    },
+    {
+      "id": "fixa_00384",
+      "en": "Interacting with a &6Blaze&r or &6Blaze Spawner&r with an empty &eBlaze Burner&r will capture the &6Blaze&r allowing advanced mixing.",
+      "ru": "Если взаимодействовать с &6Blaze&r или &6Blaze Spawner&r, держа пустой &eBlaze Burner&r, &6Blaze&r будет захвачен, что откроет расширенное смешивание.",
+      "warn": [
+        "name not kept verbatim: Empty Blaze Burner"
+      ]
+    },
+    {
+      "id": "fixa_00386",
+      "en": "Think of it as your base’s first real power grid.  ",
+      "ru": "Считай его первой настоящей энергосетью своей базы.  ",
+      "warn": [
+        "name not kept verbatim: Power Grid"
+      ]
+    },
+    {
+      "id": "fixa_00387",
+      "en": "Its output may be modest, but every great power grid starts small.  ",
+      "ru": "Отдача у него скромная, но любая великая энергосеть начинается с малого.  ",
+      "warn": [
+        "name not kept verbatim: Power Grid"
+      ]
+    },
+    {
+      "id": "fixa_00390",
+      "en": "&6Delayed by a Lightning Strike!",
+      "ru": "&6Задержан ударом молнии!",
+      "warn": [
+        "name not kept verbatim: Lightning Strike"
+      ]
+    },
+    {
+      "id": "fixa_00391",
+      "en": "To light a Campfire, &6Right-Click&r the unlit Campfire with a &eFlint and Steel&r",
+      "ru": "Чтобы зажечь Campfire, нажми &6ПКМ&r по незажжённому Campfire, держа &eFlint and Steel&r",
+      "warn": [
+        "name not kept verbatim: Unlit Campfire"
+      ]
+    },
+    {
+      "id": "fixa_00395",
+      "en": "&6Hint:&r Use the Flint and Steel on the portal frame!",
+      "ru": "&6Подсказка:&r используй Flint and Steel на раме портала!",
+      "warn": [
+        "name not kept verbatim: Portal Frame"
+      ]
+    },
+    {
+      "id": "fixa_00396",
+      "en": "It seems we need a mysterious object called the &6Obsidian Palantir!&r",
+      "ru": "Кажется, нам нужен таинственный предмет под названием &6Obsidian Palantir!&r",
+      "warn": [
+        "name not kept verbatim: Mysterious Object"
+      ]
+    },
+    {
+      "id": "fixa_00397",
+      "en": "No blood sacrifices neccesary",
+      "ru": "Кровавые жертвы не требуются",
+      "warn": [
+        "name not kept verbatim: No Blood"
+      ]
+    },
+    {
+      "id": "fixa_00408",
+      "en": "&o&7Be well prepared before you face them!",
+      "ru": "&o&7Как следует подготовься, прежде чем встречаться с ними!",
+      "warn": [
+        "name not kept verbatim: Well Prepared"
+      ]
+    },
+    {
+      "id": "fixa_00409",
+      "en": "&eTip:&f 1 Combined upgrade per rat (upgrade. combined. rat gems for fuel)",
+      "ru": "&eСовет:&f 1 комбинированное улучшение на крысу (улучшение. комбинированное. крысиные самоцветы как топливо)",
+      "warn": [
+        "name not kept verbatim: Rat Upgrade: Combined"
+      ]
+    },
+    {
+      "id": "fixa_00417",
+      "en": "Give your rat a little health boost.",
+      "ru": "Немного повысь здоровье своей крысы.",
+      "warn": [
+        "name not kept verbatim: Health Boost"
+      ]
+    },
+    {
+      "id": "fixa_00423",
+      "en": "&7\"If I could save time in a bottle. The first thing that I'd like to do. Is to save every day till eternity passes away. Just to spend them with you.\"",
+      "ru": "&7«Если б я мог время в бутылке хранить. Первым делом, что я хотел бы сделать — запасать каждый день, пока вечность не пройдёт. Лишь чтобы провести их с тобой.»",
+      "warn": [
+        "name not kept verbatim: Time In A Bottle"
+      ]
+    },
+    {
+      "id": "fixa_00424",
+      "en": "It would appear we need a Netherite Pickaxe to harvest it though! &oI have a feeling&r it has the potencial to make some very strong armor and magical weapons!",
+      "ru": "Похоже, чтобы добыть его, нужна Netherite Pickaxe! &oУ меня предчувствие&r, что из него можно сделать очень прочную броню и магическое оружие!",
+      "warn": [
+        "name not kept verbatim: Strong Armor"
+      ]
+    },
+    {
+      "id": "fixa_00425",
+      "en": "The blocks needed to create the portal frame can be created by &dRight-Clicking&r on a &eRaw Gold Block&r with the &eJeweler's Hammer",
+      "ru": "Блоки для рамки портала можно создать, нажав &dПКМ&r по &eRaw Gold Block&r с &eJeweler's Hammer",
+      "warn": [
+        "name not kept verbatim: Portal Frame"
+      ]
+    },
+    {
+      "id": "fixa_00426",
+      "en": "You can discover large ore deposits, mithril and dragons! Come prepared!",
+      "ru": "Здесь можно найти большие залежи руды, mithril и драконов! Приходи подготовленным!",
+      "warn": [
+        "name not kept verbatim: Large Ore Deposits"
+      ]
+    },
+    {
+      "id": "fixa_00460",
+      "en": "Using a relic on the horse will move the animal to the internal storage. Reuse will release the creature. If the distance between the wearer and the summoned horse exceeds 16 blocks, it will automatically fit back into the flute.",
+      "ru": "Использование реликвии на лошади переместит животное во внутреннее хранилище. Повторное использование выпустит существо. Если расстояние между владельцем и призванной лошадью превысит 16 блоков, она автоматически вернётся во флейту.",
+      "warn": [
+        "name not kept verbatim: Summoned Horse"
+      ]
+    },
+    {
+      "id": "fixa_00496",
+      "en": "A highly conductive energy capacitor capable of storing massive amounts of energy in a single block. Housed in an Energized Induction Matrix to expand the multiblock's energy storage.",
+      "ru": "Высокопроводящий накопитель энергии, способный хранить огромное количество энергии в одном блоке. Размещается в Energized Induction Matrix, увеличивая запас энергии мультиблока.",
+      "warn": [
+        "name not kept verbatim: Capacitor Capable"
+      ]
+    },
+    {
+      "id": "fixa_00505",
+      "en": "Grants true invisibility. Removed when interacting with blocks, entities or items. Multiplies attack damage while under the effect.",
+      "ru": "Даёт истинную невидимость. Пропадает при взаимодействии с блоками, существами или предметами. Пока эффект действует, урон от атак умножается.",
+      "warn": [
+        "name not kept verbatim: True Invisibility"
+      ]
+    },
+    {
+      "id": "fixa_00507",
+      "en": "While under the effects of the spell, small bolts of lightning strike nearby creatures every 2 seconds.",
+      "ru": "Пока действует заклинание, каждые 2 секунды небольшие молнии бьют по ближайшим существам.",
+      "warn": [
+        "name not kept verbatim: Lightning Strike"
+      ]
+    },
+    {
+      "id": "fixa_00512",
+      "en": "Summons a lightning bolt that chains from and damages mobs each time a pet attacks, level increases how many mobs can be hit by lightning",
+      "ru": "Вызывает молнию, которая перескакивает между мобами и наносит им урон при каждой атаке питомца; чем выше уровень, тем больше мобов может поразить молния",
+      "warn": [
+        "name not kept verbatim: Lightning Bolt"
+      ]
+    },
+    {
+      "id": "fixa_00531",
+      "en": "Captures assorted aquatic life. Use bait to boost production and adjust what is caught.",
+      "ru": "Ловит разнообразных водных обитателей. Используй наживку, чтобы повысить добычу и изменить улов.",
+      "warn": [
+        "name not kept verbatim: Aquatic Life"
+      ]
+    },
+    {
+      "id": "fixa_00534",
+      "en": "Calls down a lightning bolt on impact.",
+      "ru": "При попадании обрушивает удар молнии.",
+      "warn": [
+        "name not kept verbatim: Lightning Bolt"
+      ]
+    },
+    {
+      "id": "fixa_00559",
+      "en": "Grants poison immunity",
+      "ru": "Даёт иммунитет к яду",
+      "warn": [
+        "name not kept verbatim: Poison Immunity"
+      ]
+    },
+    {
+      "id": "fixa_00567",
+      "en": "The stable wormhole allows access to a dimensional matrix from a remote destination.",
+      "ru": "Стабильная червоточина даёт доступ к пространственной матрице с удалённого места.",
+      "warn": [
+        "name not kept verbatim: Stable Wormhole"
+      ]
+    },
+    {
+      "id": "fixa_00589",
+      "en": "_Shoots_ a lightning bolt",
+      "ru": "_Выпускает_ молнию",
+      "warn": [
+        "name not kept verbatim: Lightning Bolt"
+      ]
+    },
+    {
+      "id": "fixa_00590",
+      "en": "Fires a lightning bolt that bounces off of nearby enemies, splitting the damage between them. Can be powered with _Forge Energy_ from a _Portable Battery_",
+      "ru": "Выпускает молнию, которая отскакивает от ближайших врагов, распределяя урон между ними. Может питаться _Forge Energy_ от _Portable Battery_",
+      "warn": [
+        "name not kept verbatim: Lightning Bolt"
+      ]
+    },
+    {
+      "id": "fixa_00614",
+      "en": "The traditional arrow fletching",
+      "ru": "Традиционное оперение для стрел",
+      "warn": [
+        "name not kept verbatim: Arrow Fletching"
+      ]
+    },
+    {
+      "id": "fixa_00616",
+      "en": "Increase damage on full charge attack.Decrease damage otherwise.",
+      "ru": "Увеличивает урон атаки с полным зарядом. В остальных случаях урон снижается.",
+      "warn": [
+        "name not kept verbatim: Charge Attack"
+      ]
+    },
+    {
+      "id": "fixa_00617",
+      "en": "100% Critical on full charge attack.",
+      "ru": "100% критический удар при атаке с полным зарядом.",
+      "warn": [
+        "name not kept verbatim: Charge Attack"
+      ]
+    },
+    {
+      "id": "fixa_00618",
+      "en": "Deals extra magic damage on full charge attack.",
+      "ru": "Наносит дополнительный магический урон при атаке с полным зарядом.",
+      "warn": [
+        "name not kept verbatim: Charge Attack"
+      ]
+    },
+    {
+      "id": "fixa_00619",
+      "en": "Transfer your damage into magic damage on full charge attack.",
+      "ru": "Превращает твой урон в магический при атаке с полным зарядом.",
+      "warn": [
+        "name not kept verbatim: Charge Attack"
+      ]
+    },
+    {
+      "id": "fixa_00620",
+      "en": "Inflicts 100mSv radiation on full charge attack.",
+      "ru": "Наносит 100mSv радиации при атаке с полным зарядом.",
+      "warn": [
+        "name not kept verbatim: Charge Attack"
+      ]
+    },
+    {
+      "id": "fixa_00621",
+      "en": "Deals critical attack to targets with >25 health.",
+      "ru": "Наносит критический удар целям, у которых больше 25 здоровья.",
+      "warn": [
+        "name not kept verbatim: Critical Attack"
+      ]
+    },
+    {
+      "id": "fixa_00623",
+      "en": "Increases mana repair rate. When using interact, will act as an item magnet. Hold shift to use normal interaction.",
+      "ru": "Повышает скорость восстановления маны. При использовании взаимодействия работает как магнит для предметов. Удерживай Shift для обычного взаимодействия.",
+      "warn": [
+        "name not kept verbatim: Mana Repair"
+      ]
+    },
+    {
+      "id": "fixa_00626",
+      "en": "Increased protection from dragon breath attacks.",
+      "ru": "Повышенная защита от атак дыханием дракона.",
+      "warn": [
+        "name not kept verbatim: Increased protection from dragon breath attacks"
+      ]
+    },
+    {
+      "id": "fixa_00629",
+      "en": "Let any fish who meets my gaze learn the true meaning of fear; for I am the harbinger of death. The bane of creatures sub-aqueous, my rod is true and unwavering as I cast into the aquatic abyss. A man, scorned by this uncaring Earth, finds solace in the sea. My only friend, the worm upon my hook. Wriggling, writhing, struggling to surmount the mortal pointlessness that permeates this barren world. I am alone. I am empty. And yet, I fish.",
+      "ru": "Пусть любая рыба, встретившая мой взгляд, узнает истинный смысл страха, ведь я — вестник смерти. Погибель подводных тварей, моя удочка верна и непоколебима, когда я забрасываю её в морскую бездну. Человек, отвергнутый этой равнодушной Землёй, находит утешение в море. Мой единственный друг — червь на моём крючке. Извивается, корчится, пытается преодолеть смертную бессмысленность, пронизывающую этот бесплодный мир. Я одинок. Я пуст. И всё же я ловлю рыбу.",
+      "warn": [
+        "name not kept verbatim: The Harbinger"
+      ]
+    },
+    {
+      "id": "fixa_00633",
+      "en": "Can attack from the offhand, provided the main hand can also dual wield. Tools with dual wielding have reduced stats",
+      "ru": "Позволяет атаковать из второй руки, если основная рука тоже может использовать парное оружие. У инструментов с парным оружием сниженные характеристики",
+      "warn": [
+        "name not kept verbatim: Dual Wielding"
+      ]
+    },
+    {
+      "id": "fixa_00634",
+      "en": "Discount on the ender",
+      "ru": "Скидка на эндер",
+      "warn": [
+        "name not kept verbatim: The Ender"
+      ]
+    },
+    {
+      "id": "fixa_00637",
+      "en": "Harness the power of ancient metal, making the tool stronger and immune to external damage such as fire",
+      "ru": "Используй силу древнего металла: инструмент становится сильнее и невосприимчив к внешнему урону, например от огня",
+      "warn": [
+        "name not kept verbatim: Ancient Metal"
+      ]
+    },
+    {
+      "id": "fixa_00644",
+      "en": "Summon multiple mint candies around the player.",
+      "ru": "Призывает вокруг игрока несколько мятных леденцов.",
+      "warn": [
+        "name not kept verbatim: Multiple Mint"
+      ]
+    },
+    {
+      "id": "fixa_00647",
+      "en": "Cooling on it's own.What is the first law of thermal dynamics doing?",
+      "ru": "Остывает сам по себе. А что там с первым законом термодинамики?",
+      "warn": [
+        "name not kept verbatim: Thermal Dynamics"
+      ]
+    },
+    {
+      "id": "fixa_00652",
+      "en": "Almost collapsed into black hole.",
+      "ru": "Почти схлопнулся в чёрную дыру.",
+      "warn": [
+        "name not kept verbatim: Black Hole"
+      ]
+    },
+    {
+      "id": "fixa_00653",
+      "en": "Attaches an energy holder to the network and filter it",
+      "ru": "Подключает накопитель энергии к сети и фильтрует его",
+      "warn": [
+        "name not kept verbatim: AND Filter"
+      ]
+    },
+    {
+      "id": "fixa_00654",
+      "en": "Attaches a fluid tank to the network and filter it",
+      "ru": "Подключает Fluid Tank к сети и фильтрует его",
+      "warn": [
+        "name not kept verbatim: AND Filter"
+      ]
+    },
+    {
+      "id": "fixa_00655",
+      "en": "Attaches an item inventory to the network and filter it",
+      "ru": "Подключает инвентарь с предметами к сети и фильтрует его",
+      "warn": [
+        "name not kept verbatim: AND Filter"
+      ]
+    },
+    {
+      "id": "fixa_00660",
+      "en": "Launch an aerial assault of Wither Missiles around you",
+      "ru": "Запускает воздушный обстрел Wither Missiles вокруг тебя",
+      "warn": [
+        "name not kept verbatim: Aerial Assault"
+      ]
+    },
+    {
+      "id": "fixa_00676",
+      "en": "Cast to strike lightning at your feet and ascend quickly into the air, and gain reduced gravity for a short duration. The lightning bolt deals damage and knocks back creatures struck.",
+      "ru": "Бьёт молнией себе под ноги и быстро возносит тебя в воздух, ненадолго уменьшая гравитацию. Молния наносит урон и отбрасывает поражённых существ.",
+      "warn": [
+        "name not kept verbatim: Lightning Bolt"
+      ]
+    },
+    {
+      "id": "fixa_00678",
+      "en": "Instantaneously teleport to where you are looking, or directly behind any targeted creature. Gain a short duration of true invisibility upon reaching your destination.",
+      "ru": "Мгновенно телепортирует туда, куда ты смотришь, или прямо за спину выбранного существа. По прибытии даёт короткую настоящую невидимость.",
+      "warn": [
+        "name not kept verbatim: True Invisibility"
+      ]
+    },
+    {
+      "id": "fixa_00679",
+      "en": "Hold to cast out a cone of cold energy, freezing creatures in its path.",
+      "ru": "Удерживай, чтобы выпустить конус холодной энергии, замораживающий существ на пути.",
+      "warn": [
+        "name not kept verbatim: Cone of Cold"
+      ]
+    },
+    {
+      "id": "fixa_00684",
+      "en": "Split from the air a miniature Black Hole that moves forward in a line, pulling nearby creatures into its gravity well, but dealing no damage.",
+      "ru": "Отщепляет от воздуха миниатюрную Black Hole, которая движется вперёд по прямой, втягивая ближайших существ в свою гравитационную воронку, но не нанося урона.",
+      "warn": [
+        "name not kept verbatim: Gravity Well"
+      ]
+    },
+    {
+      "id": "fixa_00685",
+      "en": "Cast to briefly grant yourself true invisibility, which hides armor and held items, but immediately wears off upon dealing damage. Mobs also lose aggro.",
+      "ru": "Ненадолго даёт тебе настоящую невидимость, скрывающую броню и предметы в руках, но она сразу спадает при нанесении урона. Мобы также теряют агрессию.",
+      "warn": [
+        "name not kept verbatim: True Invisibility"
+      ]
+    },
+    {
+      "id": "fixa_00700",
+      "en": "A pair of _heavy_ _boots_, allowing for better traversal of the Ocean floor, including Oceans made of Lava.",
+      "ru": "Пара _тяжёлых_ _ботинок_, позволяющих лучше передвигаться по дну океана, в том числе океанов из Lava.",
+      "warn": [
+        "name not kept verbatim: Heavy Boots"
+      ]
+    },
+    {
+      "id": "fixb_00007",
+      "en": "Oxygen can then be extracted by collecting it in a bucket, spacesuit, or a gas tank. After you have enough oxygen, you are moments away from launching your first rocket!",
+      "ru": "Затем кислород можно собрать в ведро, скафандр или газовый баллон Gas Tank. Когда кислорода хватит, ты окажешься в шаге от запуска своей первой ракеты!",
+      "warn": [
+        "name not kept verbatim: Oxygen Can"
+      ]
+    },
+    {
+      "id": "fixb_00008",
+      "en": "To return back to earth, open your lander (shift + right-click) and collect the rocket, fuel and the launch pad. To remove the lander, punch it. Set up the launch pad, place the rocket down and fill it up with fuel. Press $(k:jump) and fly back to earth.",
+      "ru": "Чтобы вернуться на Землю, открой свой посадочный модуль (Shift + ПКМ) и забери ракету, топливо и Launch Pad. Чтобы убрать модуль, ударь по нему. Установи Launch Pad, поставь ракету и заправь её. Нажми $(k:jump) и лети обратно на Землю.",
+      "warn": [
+        "name not kept verbatim: Rocket Fuel"
+      ]
+    },
+    {
+      "id": "fixb_00023",
+      "en": "Not only does it provide toughness, but each piece somewhat mitigates magic, fire and explosive damage. Each pieces also provides a discount on using Soul Energy, whether it's used to cast spells, heal servants and repairing certain items. It doesn't discount usage in crafting or rituals unfortunately. Wearing allows summons to grant Soul Energy when they kill a mob.",
+      "ru": "Она не только даёт прочность, но и каждая часть слегка смягчает магический, огненный и взрывной урон. Каждая часть также даёт скидку на расход Soul Energy — на заклинания, лечение слуг и ремонт некоторых предметов. К сожалению, на расход при создании предметов и в ритуалах скидка не действует. Если носить её, призванные существа будут давать Soul Energy при убийстве моба.",
+      "warn": [
+        "name not kept verbatim: Magic Fire"
+      ]
+    },
+    {
+      "id": "fixb_00025",
+      "en": "Much like the Black Iron Armor set, the armor also provides discount on Soul Energy, but also slightly mitigates magic, fire and explosive damage.",
+      "ru": "Как и комплект Black Iron Armor, эта броня тоже даёт скидку на Soul Energy, а также слегка смягчает магический, огненный и взрывной урон.",
+      "warn": [
+        "name not kept verbatim: Magic Fire"
+      ]
+    },
+    {
+      "id": "fixb_00038",
+      "en": "The power of the storms and lightning rest within this staff. With it, storm spells are no longer affected by Lightning Rods and can chain lightning multiple non-allied mobs.",
+      "ru": "В этом посохе покоится сила гроз и молний. С ним заклинания Storm больше не притягиваются Lightning Rods и могут пускать цепную молнию по нескольким мобам, не являющимся союзниками.",
+      "warn": [
+        "name not kept verbatim: Chain Lightning"
+      ]
+    },
+    {
+      "id": "fixb_00049",
+      "en": "Casting with $(l:crafts/staff/storm_staff)Storm Staff$() increases AoE, chance of inflicting Spasms and deal chain lightning effect.",
+      "ru": "Если колдовать с $(l:crafts/staff/storm_staff)Storm Staff$(), увеличивается область действия, шанс наложить Spasms и добавляется эффект цепной молнии.",
+      "warn": [
+        "name not kept verbatim: Chain Lightning"
+      ]
+    },
+    {
+      "id": "fixb_00050",
+      "en": "The caster replicates the Prowler's laser beam through magical means, blasting all targets in front of them.",
+      "ru": "Заклинатель магическим путём воспроизводит лазерный луч Prowler, поражая все цели перед собой.",
+      "warn": [
+        "name not kept verbatim: Laser Beam"
+      ]
+    },
+    {
+      "id": "fixb_00051",
+      "en": "Casting with $(l:crafts/staff/storm_staff)Storm Staff$() increases chance of inflicting Spasms and deal chain lightning effect.",
+      "ru": "Если колдовать с $(l:crafts/staff/storm_staff)Storm Staff$(), повышается шанс наложить эффект Spasms и добавляется эффект цепной молнии.",
+      "warn": [
+        "name not kept verbatim: Chain Lightning"
+      ]
+    },
+    {
+      "id": "fixb_00052",
+      "en": "Casting with $(l:crafts/staff/storm_staff)Storm Staff$() increases the size of the clouds and cause its thunderbolts to deal chain lightning.",
+      "ru": "Если колдовать с $(l:crafts/staff/storm_staff)Storm Staff$(), размер туч увеличивается, а их молнии вызывают цепную молнию.",
+      "warn": [
+        "name not kept verbatim: Chain Lightning"
+      ]
+    },
+    {
+      "id": "fixb_00053",
+      "en": "Casting with $(l:crafts/staff/storm_staff)Storm Staff$() will also deal a chain lightning effect and have an increased chance of inflicting Spasms effect.",
+      "ru": "Если колдовать с $(l:crafts/staff/storm_staff)Storm Staff$(), также добавляется эффект цепной молнии и повышается шанс наложить эффект Spasms.",
+      "warn": [
+        "name not kept verbatim: Chain Lightning"
+      ]
+    },
+    {
+      "id": "fixb_00054",
+      "en": "Casting with $(l:crafts/staff/storm_staff)Storm Staff$() will cause your bolts to have a higher chance of inflicting Spasms and have minor chain lightning effect.",
+      "ru": "Если колдовать с $(l:crafts/staff/storm_staff)Storm Staff$(), твои снаряды получают повышенный шанс наложить Spasms и слабый эффект цепной молнии.",
+      "warn": [
+        "name not kept verbatim: Chain Lightning"
+      ]
+    },
+    {
+      "id": "fixb_00056",
+      "en": "The focus taps into the energies of the End, granting you true invisibility that hides even your armor for a small duration. However, interacting with any creature or block will not only break the invisibility, but also teleports you back to where you cast the spell.",
+      "ru": "Фокус обращается к энергиям Энда, даря тебе подлинную невидимость, скрывающую даже броню, на короткое время. Однако взаимодействие с любым существом или блоком не только прервёт невидимость, но и телепортирует тебя обратно туда, где ты сотворил заклинание.",
+      "warn": [
+        "name not kept verbatim: True Invisibility"
+      ]
+    },
+    {
+      "id": "fixb_00063",
+      "en": "You've pondered on the Ravagers and how the Illagers obtain them. Rumor has it that they're a result of the abhorrent dark magic. Perhaps the $(l)Woodland Mansions$() holds the answer to this question.",
+      "ru": "Ты размышлял о Ravager и о том, как Illager их заполучают. Ходят слухи, что они — плод отвратительной тёмной магии. Возможно, ответ на этот вопрос хранят $(l)Woodland Mansion$().",
+      "warn": [
+        "name not kept verbatim: the Abhorrent"
+      ]
+    },
+    {
+      "id": "fixb_00066",
+      "en": "Some flies, when feeding upon the rotten flesh of the dead, can become enchanted with necrotic energies into becoming larger and ferocious.",
+      "ru": "Некоторые мухи, питаясь гниющей плотью мёртвых, могут пропитаться некротической энергией и стать крупнее и свирепее.",
+      "warn": [
+        "name not kept verbatim: Rotten Flesh"
+      ]
+    },
+    {
+      "id": "fixb_00071",
+      "en": "These shambling undead shoot arrows that causes the victim to go into Spasms. They seem to appear only in thunderstorms, exposed to the skies, or when a, non-Wither, Skeleton is struck by a lightning bolt. They take half the amount of damage from shock or lightning attacks.",
+      "ru": "Эти бредущие нежити стреляют стрелами, вызывающими у жертвы Spasms. Они, похоже, появляются только во время гроз под открытым небом или когда молния ударяет в Skeleton (не Wither). Они получают вдвое меньше урона от шока или молний.",
+      "warn": [
+        "name not kept verbatim: Lightning Bolt"
+      ]
+    },
+    {
+      "id": "fixb_00072",
+      "en": "These burnt corpses appeared to be remains of those struck by lightning, whose attacks leave their victims in fits of Spasms. They seem to appear only in thunderstorms, exposed to the skies, or when a Zombie is hit by a lightning bolt. They also take half the damage amount from shock or lightning attacks.",
+      "ru": "Эти обгорелые трупы, похоже, остались от тех, кого поразила молния; их атаки вызывают у жертв приступы Spasms. Они, судя по всему, появляются только во время гроз под открытым небом или когда молния ударяет в Zombie. Они также получают вдвое меньше урона от шока или молний.",
+      "warn": [
+        "name not kept verbatim: Lightning Bolt"
+      ]
+    },
+    {
+      "id": "fixb_00077",
+      "en": "The most rare ink, it will craft the most powerful spells. Keep in mind, some spells have multiple legendary levels, requiring use of the Arcane Anvil to obtain them.",
+      "ru": "Самые редкие чернила, Legendary Ink, позволяют создавать самые мощные заклинания. Помни: у некоторых заклинаний несколько легендарных уровней, и чтобы получить их, нужен Arcane Anvil.",
+      "warn": [
+        "name not kept verbatim: Rare Ink"
+      ]
+    },
+    {
+      "id": "fixb_00078",
+      "en": "Late game is reached by obtaining netherite and vast quantities of basic resources, and powered by the Arcane Anvil.$(br2)The Arcane Anvil is the most powerful crafting station, used to level up your scrolls, upgrade armor and spell books, and imbue weapons with spells.",
+      "ru": "Поздняя игра наступает, когда ты добудешь незерит и огромное количество базовых ресурсов, и строится она на Arcane Anvil.$(br2)Arcane Anvil — самая мощная станция создания предметов: на ней повышают уровень свитков, улучшают броню и книги заклинаний и наделяют оружие заклинаниями.",
+      "warn": [
+        "name not kept verbatim: Crafting Station"
+      ]
+    },
+    {
+      "id": "fixb_00080",
+      "en": "A simple stick is all it takes to get the crystal ball rolling.",
+      "ru": "Простой палки достаточно, чтобы хрустальный шар закрутился.",
+      "warn": [
+        "name not kept verbatim: Crystal Ball"
+      ]
+    },
+    {
+      "id": "fixb_00084",
+      "en": "A simple train car that holds items, similar to chest minecart.",
+      "ru": "Простой вагон для предметов, похожий на вагонетку с сундуком.",
+      "warn": [
+        "name not kept verbatim: Train Car"
+      ]
+    },
+    {
+      "id": "fixb_00090",
+      "en": "Use this train car to transport fluids, can be loaded with a $(l:fluid_hopper)Fluid Hopper$().",
+      "ru": "Этот вагон перевозит жидкости; загружать его можно с помощью $(l:fluid_hopper)Fluid Hopper$().",
+      "warn": [
+        "name not kept verbatim: Train Car"
+      ]
+    },
+    {
+      "id": "fixb_00091",
+      "en": "A simple train car that can sit one player or mob.",
+      "ru": "Простой вагон, в котором может сидеть один игрок или моб.",
+      "warn": [
+        "name not kept verbatim: Train Car"
+      ]
+    },
+    {
+      "id": "fixb_00095",
+      "en": "With an $(l:base_concepts/upgrades#entity_tracker)Entity Tracker/$ upgrade installed, living creatures within a range of 16 blocks will be automatically tracked, even through walls. When the entity is an aggressive mob you'll get a warning if it targets you. This allows you to prepare for battle (or escape!). You can filter in the GUI the entities which should be tracked with an $(l:base_concepts/entity_filter)Entity Filter/$.",
+      "ru": "С установленным улучшением $(l:base_concepts/upgrades#entity_tracker)Entity Tracker/$ живые существа в радиусе 16 блоков автоматически отслеживаются, даже сквозь стены. Если это агрессивный моб, ты получишь предупреждение, когда он нацелится на тебя. Это позволяет подготовиться к бою (или сбежать!). В GUI с помощью $(l:base_concepts/entity_filter)Entity Filter/$ можно отфильтровать, каких существ следует отслеживать.",
+      "warn": [
+        "name not kept verbatim: Entity Tracker Upgrade"
+      ]
+    },
+    {
+      "id": "fixb_00096",
+      "en": "With a $(l:base_concepts/upgrades#block_tracker)Block Tracker/$ upgrade installed, special blocks within 30 blocks will be tracked, even through walls. The following blocks are tracked:$(li)Any inventories (contents will be shown)$(li)Mob Spawners (spawn time will be shown)$(li)Silverfish Blocks$(li)End Portal Frames$(li)TNT$(li)Tripwire Hooks",
+      "ru": "С установленным улучшением $(l:base_concepts/upgrades#block_tracker)Block Tracker/$ особые блоки в радиусе 30 блоков отслеживаются, даже сквозь стены. Отслеживаются следующие блоки:$(li)Любые инвентари (будет показано содержимое)$(li)Mob Spawners (будет показано время появления)$(li)Silverfish Blocks$(li)End Portal Frames$(li)TNT$(li)Tripwire Hooks",
+      "warn": [
+        "name not kept verbatim: Block Tracker Upgrade"
+      ]
+    },
+    {
+      "id": "fixb_00097",
+      "en": "The $(l:base_concepts/upgrades#coordinate_tracker)Coordinate Tracker/$ upgrade will calculate the shortest path to a selected location, using Minecraft's own pathfinding to accomplish this.$(p)This is very useful when you're lost in a cave and want to get out: open up the options menu (press $(thing)$(k:pneumaticcraft.armor.options)/$) and select $(bold)Navigate to surface/$.",
+      "ru": "Улучшение $(l:base_concepts/upgrades#coordinate_tracker)Coordinate Tracker/$ вычисляет кратчайший путь до выбранной точки, используя для этого встроенный поиск пути Minecraft.$(p)Это очень удобно, когда ты заблудился в пещере и хочешь выбраться: открой меню параметров (нажми $(thing)$(k:pneumaticcraft.armor.options)/$) и выбери $(bold)Navigate to surface/$.",
+      "warn": [
+        "name not kept verbatim: Coordinate Tracker Upgrade"
+      ]
+    },
+    {
+      "id": "fixb_00099",
+      "en": "$(pncr) adds a collection of $(thing)Reinforced Stone/$ block types, which are made with some $(item)Stone/$ and a little $(item)Compressed Iron/$. Many crafting recipes require some form of Reinforced Stone.$(p)Reinforced Stone blocks are also very suitable for building with, and all types have a high blast resistance.",
+      "ru": "$(pncr) добавляет набор типов блоков $(thing)Reinforced Stone/$, которые делают из $(item)Stone/$ и небольшого количества $(item)Compressed Iron/$. Во многих рецептах требуется та или иная форма Reinforced Stone.$(p)Блоки Reinforced Stone также отлично подходят для строительства, и все типы обладают высокой взрывоустойчивостью.",
+      "warn": [
+        "name not kept verbatim: Blast Resistance"
+      ]
+    },
+    {
+      "id": "fixb_00100",
+      "en": "In addition, $(thing)Compressed Stone/$, and its various products, may be useful for aesthetic purposes. Like $(thing)Reinforced Stone/$, it has excellent blast resistance.",
+      "ru": "Кроме того, $(thing)Compressed Stone/$ и его разнообразные производные могут пригодиться в декоративных целях. Как и $(thing)Reinforced Stone/$, он отлично сопротивляется взрывам.",
+      "warn": [
+        "name not kept verbatim: Blast Resistance"
+      ]
+    },
+    {
+      "id": "fixb_00101",
+      "en": "$(li)Vanilla has a $(thing)/forceload/$ command to force one or more chunks to remain always loaded, but this does require op privileges to use$(li)Many mods offer player-usable chunkloading solutions, e.g. $(thing)FTB Chunks/$, $(thing)Chicken Chunks/$, $(thing)Weirding Gadgets/$ and more.$(li)The $(l:programming/programmable_controller)Programmable Controller/$ from this mod offers some limited chunkloading functionality too.",
+      "ru": "$(li)В ванили есть команда $(thing)/forceload/$, которая заставляет один или несколько чанков оставаться загруженными всегда, но для её использования нужны права оператора$(li)Многие моды предлагают игрокам способы загрузки чанков, например $(thing)FTB Chunks/$, $(thing)Chicken Chunks/$, $(thing)Weirding Gadgets/$ и другие.$(li)$(l:programming/programmable_controller)Programmable Controller/$ из этого мода тоже предлагает ограниченную возможность загрузки чанков.",
+      "warn": [
+        "name not kept verbatim: Limited Chunkloading"
+      ]
+    },
+    {
+      "id": "fixb_00104",
+      "en": "The $(item)Creative Compressor/$ is a non-craftable $(l:base_concepts/pressure)air compressor/$.$(p)Simply select the desired pressure in the compressor's GUI, and it will maintain that pressure in all connected pipes and machines.",
+      "ru": "$(item)Creative Compressor/$ — не создаваемый $(l:base_concepts/pressure)воздушный компрессор/$.$(p)Просто выбери нужное давление в GUI компрессора, и он будет поддерживать его во всех подключённых трубах и механизмах.",
+      "warn": [
+        "name not kept verbatim: Air Compressor"
+      ]
+    },
+    {
+      "id": "fixb_00105",
+      "en": "The $(item)Electrostatic Compressor/$ is a $(l:base_concepts/pressure_tiers)tier 2/$ air $(l:base_concepts/pressure)compressor/$, which uses $(thing)lightning/$ for the energy to produce compressed air.$(p)When it is struck by lightning it will instantly produce 200,000mL of air. Seems like a lot, but how often do you see a Charged Creeper sneaking around? You have to have it get struck.",
+      "ru": "$(item)Electrostatic Compressor/$ — $(l:base_concepts/pressure_tiers)уровня 2/$ воздушный $(l:base_concepts/pressure)компрессор/$, который использует энергию $(thing)молнии/$ для получения сжатого воздуха.$(p)Когда в него бьёт молния, он мгновенно вырабатывает 200,000mL воздуха. Кажется, что много, но как часто ты видишь крадущегося Charged Creeper? Нужно, чтобы в него ударила молния.",
+      "warn": [
+        "name not kept verbatim: Air Compressor"
+      ]
+    },
+    {
+      "id": "fixb_00106",
+      "en": "To increase the chance of this happening, you can connect $(item)Iron Bars/$ to this machine which act as a conductor for the lightning bolt.$(p)Advice would be to create a large $(thing)grid/$ of Iron Bars: they can be up 5 blocks away horizontally (circular radius), and up to 5 blocks above or below, but they must all be connected to the $(item)Electrostatic Compressor/$ via each other.",
+      "ru": "Чтобы повысить шанс этого, к механизму можно подключить $(item)Iron Bars/$, которые служат проводником для молнии.$(p)Советуем создать большую $(thing)решётку/$ из Iron Bars: они могут быть на расстоянии до 5 блоков по горизонтали (круговой радиус) и до 5 блоков выше или ниже, но все они должны быть соединены с $(item)Electrostatic Compressor/$ друг через друга.",
+      "warn": [
+        "name not kept verbatim: Lightning Bolt"
+      ]
+    },
+    {
+      "id": "fixb_00107",
+      "en": "To improve the chance of a strike, you can also place up to 10 $(item)Iron Bars/$ directly $(italic)above/$ the compressor to form a $(thing)lightning rod/$. Each bar will slightly improve the strike chance.",
+      "ru": "Чтобы повысить шанс удара, можно также поставить до 10 $(item)Iron Bars/$ прямо $(italic)над/$ компрессором, образовав $(thing)громоотвод/$. Каждый прут немного повышает шанс удара.",
+      "warn": [
+        "name not kept verbatim: Lightning Rod"
+      ]
+    },
+    {
+      "id": "fixb_00108",
+      "en": "$(li)For $(l:logistics/frames#requester)Requester Frames/$, the $(thing)Minimum Order Size/$ tab allows you to configure the minimum amount of items or fluid that will be moved at a time; useful to prevent drones making constant trips with tiny payloads.$(li)Finally, all frames can be configured to be $(thing)invisible/$ to players unless they are holding a Logistics item (frame or configurator). Note: invisible frames pass any player left-clicks on to the block beneath.",
+      "ru": "$(li)Для $(l:logistics/frames#requester)Requester Frames/$ вкладка $(thing)Minimum Order Size/$ позволяет задать минимальное количество предметов или жидкости, которое будет перемещаться за раз; это полезно, чтобы дроны не совершали постоянные рейсы с крошечным грузом.$(li)Наконец, любую рамку можно настроить $(thing)невидимой/$ для игроков, если они не держат предмет Logistics (рамку или Configurator). Примечание: невидимые рамки пропускают любые ЛКМ игроков на блок под ними.",
+      "warn": [
+        "name not kept verbatim: Item Frame"
+      ]
+    },
+    {
+      "id": "fixb_00109",
+      "en": "$(#800)clearBlacklistItemFilter()/$$(p)Clears all stored blacklisted item filters.",
+      "ru": "$(#800)clearBlacklistItemFilter()/$$(p)Очищает все сохранённые фильтры предметов из чёрного списка.",
+      "warn": [
+        "name not kept verbatim: Item Filters"
+      ]
+    },
+    {
+      "id": "fixb_00110",
+      "en": "$(#800)clearWhitelistItemFilter()/$$(p)Clears all stored whitelisted item filters.",
+      "ru": "$(#800)clearWhitelistItemFilter()/$$(p)Очищает все сохранённые фильтры предметов из белого списка.",
+      "warn": [
+        "name not kept verbatim: Item Filters"
+      ]
+    },
+    {
+      "id": "fixb_00112",
+      "en": "If a $(l:base_concepts/upgrades#dispenser)Dispenser Upgrade/$ is inserted into the $(item)Liquid Hopper/$, it will suck any liquid block (1000mB) at the $(9)input/$ side, and it will dispense 1000mB of any stored liquid at the $(6)output/$ side. This can be used for example as a water pump.",
+      "ru": "Если в $(item)Liquid Hopper/$ вставлен $(l:base_concepts/upgrades#dispenser)Dispenser Upgrade/$, он будет засасывать любой жидкий блок (1000mB) на стороне $(9)входа/$ и выливать 1000mB любой хранимой жидкости на стороне $(6)выхода/$. Это можно использовать, например, как водяной насос.",
+      "warn": [
+        "name not kept verbatim: Water Pump"
+      ]
+    },
+    {
+      "id": "fixb_00113",
+      "en": "The $(item)Reinforced Chest/$ is a 36-slot chest which has obsidian-level blast resistance, and keeps its inventory when broken.",
+      "ru": "$(item)Reinforced Chest/$ — сундук на 36 ячеек со взрывоустойчивостью как у обсидиана, который сохраняет содержимое при разрушении.",
+      "warn": [
+        "name not kept verbatim: Blast Resistance"
+      ]
+    },
+    {
+      "id": "fixb_00114",
+      "en": "The $(item)Smart Chest/$ is a 72-slot chest which (like its little brother the $(l:machines/reinforced_chest)Reinforced Chest/$) has obsidian-level blast resistance, and keeps its inventory when broken. However, it has some other very powerful features...",
+      "ru": "$(item)Smart Chest/$ — сундук на 72 ячейки, который (как и его младший брат $(l:machines/reinforced_chest)Reinforced Chest/$) имеет взрывоустойчивость как у обсидиана и сохраняет содержимое при разрушении. Но у него есть и другие очень мощные возможности...",
+      "warn": [
+        "name not kept verbatim: Blast Resistance"
+      ]
+    },
+    {
+      "id": "fixb_00120",
+      "en": "Gun Ammo is used by the $(l:tools/minigun)Minigun/$.$(p)One ammo cartridge holds up to 1000 minigun rounds, depending on the ammo type. Ammo is steadily consumed while the $(item)Minigun/$ is firing, and ammo levels can be seen in the ammo item's tooltip, its durability bar, and (when the minigun is equipped) on the HUD, next to the minigun sight in the centre of the screen.",
+      "ru": "Gun Ammo используется $(l:tools/minigun)Minigun/$.$(p)Один картридж вмещает до 1000 патронов для Minigun, в зависимости от типа боеприпасов. Боеприпасы постепенно расходуются во время стрельбы из $(item)Minigun/$, а их уровень можно увидеть в подсказке предмета, на его полоске прочности и (когда Minigun экипирован) на HUD рядом с прицелом Minigun в центре экрана.",
+      "warn": [
+        "name not kept verbatim: Ammo Type"
+      ]
+    },
+    {
+      "id": "fixb_00121",
+      "en": "Plain $(item)Gun Ammo/$ has no special capabilities on its own, but has a large cartridge of 1000 rounds.$(p)In addition, it is the only ammo type which can be crafted with $(l:tools/minigun_ammo#potions)Potions/$ to gain their effect.",
+      "ru": "Обычный $(item)Gun Ammo/$ сам по себе не обладает особыми свойствами, но имеет большой картридж на 1000 патронов.$(p)Кроме того, это единственный тип боеприпасов, который можно создать вместе с $(l:tools/minigun_ammo#potions)зельями/$, чтобы получить их эффект.",
+      "warn": [
+        "name not kept verbatim: Ammo Type"
+      ]
+    },
+    {
+      "id": "fixb_00124",
+      "en": "The $(item)Module Expansion Card/$ is a pluggable circuit board which you can attach to $(l:tubes/tube_modules)Tube Modules/$ to enhance their functionality in various ways. $(thing)Right-click/$ the card on a Tube Module to apply it.$(p)See the pages for individual tube modules for more information on how the module is enhanced.",
+      "ru": "$(item)Module Expansion Card/$ — съёмная плата, которую можно подключить к $(l:tubes/tube_modules)Tube Modules/$, чтобы по-разному расширить их функциональность. Нажми $(thing)ПКМ/$ картой по модулю трубы, чтобы применить её.$(p)Подробности о том, как улучшается каждый модуль, смотри на страницах отдельных модулей трубы.",
+      "warn": [
+        "name not kept verbatim: Circuit Board"
+      ]
+    },
+    {
+      "id": "fixb_00125",
+      "en": "This module exchanges $(#f00)redstone signals/$ with other Redstone Modules on connected tubes, effectively using the tube as a redstone conduit.$(p)Up to 16 independent channels can be selected via the module GUI, or by right-clicking the module with any $(item)Dye/$.$(p)Right-click the module with a $(item)wrench/$ to toggle it between input and output mode.",
+      "ru": "Этот модуль обменивается $(#f00)сигналами редстоуна/$ с другими Redstone Module на соединённых трубах, фактически используя трубу как проводник редстоуна.$(p)Через интерфейс модуля, или нажав ПКМ по модулю с любым $(item)красителем/$, можно выбрать до 16 независимых каналов.$(p)Нажми ПКМ по модулю $(item)гаечным ключом/$, чтобы переключить его между режимами ввода и вывода.",
+      "warn": [
+        "name not kept verbatim: Redstone Conduit"
+      ]
+    },
+    {
+      "id": "fixb_00139",
+      "en": "Grants more mining speed on blocks with lower blast resistance, up to +10 per level on the lowest blast resistance blocks. For example, grants +1 mining speed per level on blocks like stone, +3 per level on blocks like terracotta, and +9 per level on soft blocks such as ores.",
+      "ru": "Даёт больше скорости добычи на блоках с меньшей взрывоустойчивостью, до +10 за уровень на блоках с самой низкой взрывоустойчивостью. Например, даёт +1 к скорости добычи за уровень на блоках вроде камня, +3 за уровень на блоках вроде терракоты и +9 за уровень на мягких блоках, таких как руды.",
+      "warn": [
+        "name not kept verbatim: Blast Resistance"
+      ]
+    },
+    {
+      "id": "fixb_00148",
+      "en": "Causes thrown tool to return after a short time",
+      "ru": "Брошенный инструмент возвращается через короткое время",
+      "warn": [
+        "name not kept verbatim: Thrown Tool"
+      ]
+    },
+    {
+      "id": "fixb_00149",
+      "en": "The Scythe is an adventurers broadest friend. Prefer venturing through the thick jungles, delving into the deep spider infested caves, or just harvesting your crops? The scythe will always have your back for hacking through foliage. ",
+      "ru": "Scythe — самый широкий друг искателя приключений. Предпочитаешь пробираться сквозь густые джунгли, спускаться в глубокие пещеры, кишащие пауками, или просто собирать урожай? Scythe всегда прикроет тебя, пока ты прорубаешься сквозь заросли. ",
+      "warn": [
+        "name not kept verbatim: Infested Caves"
+      ]
+    },
+    {
+      "id": "fixb_00150",
+      "en": "Disclaimer: Thruul Industries is not responsible for mass vein mining of property.",
+      "ru": "Предупреждение: Thruul Industries не несёт ответственности за массовую добычу жил в чужой собственности.",
+      "warn": [
+        "name not kept verbatim: Vein Mining"
+      ]
+    },
+    {
+      "id": "fixb_00155",
+      "en": "Channels have arrows inside them that show the direction that fluid will travel. Right clicking the sides of channels will switch them between input, output, and none. Right clicking the middle of the channel will set it to output to directly below if there is a valid fluid container underneath. Channels cannot transfer upwards.",
+      "ru": "Внутри Channel есть стрелки, показывающие направление движения жидкости. ПКМ по бокам Channel переключает их между входом, выходом и ничем. ПКМ по середине Channel настраивает выход прямо вниз, если снизу есть подходящая ёмкость для жидкости. Channel не могут передавать жидкость вверх.",
+      "warn": [
+        "name not kept verbatim: Fluid Container"
+      ]
+    },
+    {
+      "id": "fixb_00156",
+      "en": "Faucets are your main way to get fluids out from melters, smelteries, tanks, or any valid fluid container. Simply place it on the block, and right click to pour into a fluid container below.",
+      "ru": "Faucet — основной способ достать жидкости из Melter, Smeltery, баков или любой подходящей ёмкости для жидкостей. Просто поставь его на блок и нажми ПКМ, чтобы вылить жидкость в ёмкость внизу.",
+      "warn": [
+        "name not kept verbatim: Fluid Container"
+      ]
+    },
+    {
+      "id": "fixb_00160",
+      "en": "Multiple levels, increases step height with each level",
+      "ru": "Несколько уровней, высота шага растёт с каждым уровнем",
+      "warn": [
+        "name not kept verbatim: Step Height"
+      ]
+    },
+    {
+      "id": "fixb_00162",
+      "en": "Tool becomes a portable fluid container",
+      "ru": "Инструмент становится переносной ёмкостью для жидкостей",
+      "warn": [
+        "name not kept verbatim: Fluid Container"
+      ]
+    },
+    {
+      "id": "fixb_00163",
+      "en": "Allows the thrown tool to move freely underwater",
+      "ru": "Позволяет брошенному инструменту свободно двигаться под водой",
+      "warn": [
+        "name not kept verbatim: Thrown Tool"
+      ]
+    },
+    {
+      "id": "fixc_00000",
+      "en": "Track all kinds of aquatic life",
+      "ru": "Выслеживает любых водных обитателей",
+      "warn": [
+        "name not kept verbatim: Aquatic Life"
+      ]
+    },
+    {
+      "id": "fixc_00001",
+      "en": "A dull trinket, cannot be worn. Used for crafting.",
+      "ru": "Тусклая безделушка, носить нельзя. Используется для создания предметов.",
+      "warn": [
+        "name not kept verbatim: Dull Trinket"
+      ]
+    },
+    {
+      "id": "fixc_00002",
+      "en": "Allows the wearer to double jump",
+      "ru": "Позволяет владельцу совершать двойной прыжок",
+      "warn": [
+        "name not kept verbatim: Double Jump"
+      ]
+    },
+    {
+      "id": "fixc_00003",
+      "en": "Increases the wearer's step height while sprinting",
+      "ru": "Увеличивает высоту шага владельца при беге",
+      "warn": [
+        "name not kept verbatim: Step Height"
+      ]
+    },
+    {
+      "id": "fixc_00006",
+      "en": "Can be used on Pickaxes to auto smelt destroyed blocks",
+      "ru": "Можно нанести на кирки: добытые блоки будут автоматически переплавляться",
+      "warn": [
+        "name not kept verbatim: Auto Smelt"
+      ]
+    },
+    {
+      "id": "fixc_00013",
+      "en": "Output %2$s if rocket fuel loaded",
+      "ru": "Выдаёт %2$s, если ракета заправлена",
+      "warn": [
+        "name not kept verbatim: Rocket Fuel"
+      ]
+    },
+    {
+      "id": "fixc_00014",
+      "en": "This fishing rod seems to be bad luck fishing.\nEnchanting the item with a Grave Soul seems to worsen this bad luck.",
+      "ru": "Похоже, эта удочка приносит неудачу при рыбалке.\nЗачарование предмета с помощью Grave Soul, кажется, только усугубляет невезение.",
+      "warn": [
+        "name not kept verbatim: Fishing Rod",
+        "name not kept verbatim: Bad Luck"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

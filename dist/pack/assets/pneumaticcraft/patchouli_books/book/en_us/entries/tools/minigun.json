@@ -1,0 +1,22 @@
+{
+  "name": "Minigun",
+  "icon": "pneumaticcraft:minigun",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Minigun/$ — ручное оружие, работающее на $(l:base_concepts/pressure)сжатом воздухе/$ и $(l:tools/minigun_ammo)Gun Ammo/$. Боеприпасы нужно вставить в $(l:tools/minigun_ammo#magazine)магазин Minigun/$ — из инвентаря игрока они расходоваться не будут.$(p)Чтобы стрелять из миниганa, просто удерживай $(thing)ПКМ/$. Ствол начнёт вращаться и откроет огонь, как только наберёт скорость."
+    },
+    {
+      "type": "text",
+      "title": "Улучшение",
+      "text": "Многие характеристики $(item)Minigun/$ (скорость раскрутки, дальность, шанс срабатывания зелья...) можно улучшить в $(l:machines/charging_station)Charging Station/$.$(p)Полная документация по каждому улучшению и его эффектам доступна в интерфейсе улучшений Charging Station."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Minigun",
+      "recipe": "pneumaticcraft:minigun"
+    }
+  ]
+}

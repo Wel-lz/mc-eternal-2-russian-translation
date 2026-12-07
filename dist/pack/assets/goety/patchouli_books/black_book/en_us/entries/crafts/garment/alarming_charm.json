@@ -1,0 +1,19 @@
+{
+  "name": "Alarming Charm",
+  "icon": "goety:alarming_charm",
+  "category": "goety:crafts/garment",
+  "advancement": "goety:goety/kill_a_envioker",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Выслеживая тебя, иллагеры обычно выдают своё приближение рядами клыков под твоими ногами или несущимся на тебя Tormentor. Раз они так коварны, ты придумал амулет, который предупреждает тебя об их появлении."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:alarming_charm"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:alarming_charm": 1
+  }
+}

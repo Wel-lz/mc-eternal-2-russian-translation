@@ -1,0 +1,26 @@
+{
+  "name": "Crones",
+  "icon": "goety:crone_hat",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_crone",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Старше и мудрее, но всё ещё злобные Witch, создающие и использующие куда более сильные зелья, чем их младшие родичи. Говорят, их шляпы помогают получать дополнительные ведьмины зелья."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:crone",
+      "scale": 0.5,
+      "text": "Наносит урон при получении удара."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:crone_hat",
+      "text": "Шляпа Crone — могущественный предмет: в ней есть 25%% шанс не потратить Potion и 10%% шанс не потратить Brew. Она также даёт шанс разлить до трёх дополнительных зелий, если владелец носит Witch Robe, вместо двух, если на нём обычная Witch Hat."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:crone_hat": 2
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Frostborn Focus",
+  "icon": "goety:frostborn_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание призывает $(l:summons/ice_golems)Ice Golem$() — могучего слугу, устойчивого к урону от холода и способного изредка вызывать взрыв мороза."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/frostborn_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/frost_staff)Frost Staff$(), есть шанс призвать дополнительного голема."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:frostborn_focus": 1
+  }
+}

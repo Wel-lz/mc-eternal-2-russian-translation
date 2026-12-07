@@ -1,0 +1,19 @@
+{
+  "name": "Killing Focus",
+  "icon": "goety:killing_focus",
+  "category": "goety:focuses/necromancy",
+  "advancement": "goety:goety/kill_a_apostle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание наносит урон, равный текущему здоровью цели, но и заклинателю наносит 125%% от него. Если у заклинателя хватает здоровья, чтобы выжить, цель получит полный урон; иначе урон нанесётся и цели, и заклинателю в максимально возможной мере, но так, чтобы заклинатель не погиб."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/killing_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:killing_focus": 1
+  }
+}

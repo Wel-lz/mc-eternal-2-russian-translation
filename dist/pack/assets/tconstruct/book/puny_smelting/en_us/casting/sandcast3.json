@@ -1,0 +1,13 @@
+{
+  "title": "Sand Casts",
+  "image": {
+    "file": "tconstruct:book/images/sandcast_partbuilder.png",
+    "width": 172,
+    "height": 74
+  },
+  "text": [
+    {
+      "text": "Sand Cast также можно создать в Part Builder, поместив песок или Blank Sand Cast в слот шаблона. Это необходимо для создания отливок пластин брони."
+    }
+  ]
+}

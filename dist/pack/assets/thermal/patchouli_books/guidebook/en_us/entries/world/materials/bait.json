@@ -1,0 +1,28 @@
+{
+  "name": "Bait",
+  "icon": "thermal:aquachow",
+  "read_by_default": true,
+  "category": "thermal:materials",
+  "flag": "mod:thermal_cultivation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В $(l:thermal:technology/devices/fisher)Aquatic Entangler$(/l) можно использовать разные виды наживки, чтобы повысить или изменить его способность ловить рыбу."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:aquachow_4",
+      "text": "Aqua-Chow — уникальная смесь ингредиентов, перед которой рыба не может устоять; она повышает природную способность Entangler к ловле."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:deep_aquachow_4",
+      "text": "Benthic Aqua-Chow помогает Entangler добывать добычу с большей глубины, повышая шансы на такие предметы, как иглобрюх, ламинария, призмарин, чернильные мешки, губки, а иногда даже трезубцы."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:junk_net",
+      "text": "Junk Net позволяет Entangler собирать хлам: нити, кувшинки, кости, бутылки с водой и кожу. Как гласит поговорка: «Мусор одного — клад другого». Или что-то в этом духе."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Seared Chute",
+  "item": "tconstruct:seared_chute",
+  "text": [
+    {
+      "text": "Seared Chute — твой способ подавать предметы в Smeltery и забирать их оттуда. Лучше всего ставить её там, куда легко подвести воронку.",
+      "paragraph": true
+    }
+  ]
+}

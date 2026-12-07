@@ -1,0 +1,17 @@
+{
+  "name": "Lubricant",
+  "icon": "pneumaticcraft:lubricant_bucket",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:tp_plant",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Lubricant/$ нужен для создания $(l:base_concepts/upgrades#speed)Speed Upgrades/$.$(p)Его делают в $(l:manufacturing/thermopneumatic_processing_plant)Thermopneumatic Processing Plant/$ из $(l:manufacturing/refinery)Diesel/$ (или $(l:renewables/biodiesel)Biodiesel/$) и $(item)Redstone/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:lubricant_bucket",
+      "text": "$(italic)Скользкая штука/$"
+    }
+  ]
+}

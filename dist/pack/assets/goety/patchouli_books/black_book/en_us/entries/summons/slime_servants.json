@@ -1,0 +1,41 @@
+{
+  "name": "Slime Servant",
+  "icon": "minecraft:slime_block",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью $(l:crafts/cores)Animation Core$() на Block of Slime или заклинанием Slimy ты можешь создать верного Slime Servant. Slimeball лечит их, а Block of Slime не только лечит, но и увеличивает их размер до определённого предела."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:slime_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если Block of Slime окружён водой, получившийся Slime выглядит, мягко говоря, тропически: внутри него плавают рыбки, и он гораздо лучше других разновидностей передвигается по воде. Когда его убивают, существа поблизости получают кислород; радиус и количество зависят от размера."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:tropical_slime_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Slime — не единственное, что можно оживить в верных слуг. Animation Core на Magma Block превратит его в Magma Cube Servant. Вместо Block of Slime для лечения используется Magma Cream, а для увеличения размера — Magma Block."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:magma_cube_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/find_crypt",
+      "text": "$(l:crafts/cores)Animation Core$() на Block of Slime или заклинание Slimy внутри Crypt призовут верного эктоплазменного Crypt Slime."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/find_crypt",
+      "entity": "goety:crypt_slime_servant"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Security Station",
+  "icon": "pneumaticcraft:security_station",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:plastic",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Если хочешь защитить территорию от враждебных игроков, используй $(thing)Security Station/$.$(p)Это устройство запрещает любые взаимодействия недоверенных игроков с блоками в своей зоне действия. То есть нельзя открывать инвентари и интерфейсы, а также ставить и ломать блоки."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:security_station",
+      "text": "Звучит здорово, но чтобы настроить $(thing)Security Station/$, нужно кое-что сделать для её безопасности. Дело в том, что $(thing)Security Stations/$ можно $(l:machines/security_station#hacking)взломать/$. Система взлома Security Station во многом вдохновлена $(l:https://www.youtube.com/watch?v=nQ0rPLlU8v4)системой взлома из Deus Ex: Revolution/$."
+    },
+    {
+      "type": "text",
+      "title": "Настройка",
+      "text": "Чтобы настроить $(thing)Security Station/$, нужно разместить $(l:components/network_components)Network Components/$ в сетевой сетке, образовав $(thing)сеть/$. В каждой сети должны быть один $(l:components/network_components#diagnostic)Diagnostic Subroutine/$, один $(l:components/network_components#io_port)Network IO Port/$ и один $(l:components/network_components#registry)Network Registry/$.$(p)Эти три особых узла должны быть соединены друг с другом, для чего служат $(l:components/network_components#node)Network Nodes/$."
+    },
+    {
+      "type": "text",
+      "title": "Взлом отключён",
+      "flag": "!pneumaticcraft:securityStationHacking",
+      "text": "Взлом Security Station отключён в конфиге на этом сервере. Это значит, что никто не сможет взломать твою Security Station после настройки, но её всё равно нужно собрать с правильными компонентами, как описано на предыдущей странице. Однако большинство следующих страниц (кроме $(thing)Allowing Friends/$) здесь неактуальны."
+    },
+    {
+      "type": "text",
+      "title": "Правила",
+      "text": "$(l:machines/security_station#hacking)Хакер/$ начинает с $(thing)Network IO Port/$, и его цель — захватить либо $(thing)Diagnostic Subroutine/$, либо $(thing)Network Registry/$.$(p)Цель $(thing)Diagnostic Subroutine/$ — отследить путь обратно до точки входа хакера, то есть до $(thing)Network IO Port/$."
+    },
+    {
+      "type": "text",
+      "text": "Размещение компонентов $(thing)Network Node/$ стопками повышает $(italic)рейтинг узла/$, то есть и $(thing)хакеру/$, и $(thing)Diagnostic/$ потребуется больше времени на их захват. Но учти: поскольку $(thing)Diagnostic/$ может отслеживать быстрее, чем $(thing)хакер/$ взламывает, это больше мешает хакеру, чем Diagnostic."
+    },
+    {
+      "type": "text",
+      "title": "Инструменты хакера",
+      "text": "Есть пара полезных предметов, которые хакерам стоит попытаться получить; их нельзя создать, они встречаются только в мире (обмен с жителями или добыча из подземелий):$(li)$(l:components/nuke_virus)Nuke Virus/$, мгновенно захватывающий один узел$(li)$(l:components/stop_worm)STOP! Worm/$, способный временно заморозить прогресс отслеживания у Diagnostic."
+    },
+    {
+      "type": "text",
+      "title": "Улучшения",
+      "text": "$(thing)Security Station/$ принимает несколько улучшений:$(li)$(l:base_concepts/upgrades#entity_tracker)Entity Trackers/$ повышают шанс обнаружить $(l:machines/security_station#hacking)хакера/$; отдача убывает, а максимальная защита составляет 99% на одну попытку взлома узла.$(li)$(l:base_concepts/upgrades#range)Range Upgrades/$ увеличивают защищаемый радиус станции на 1 за улучшение, максимум до 16 блоков в каждую сторону (максимальная защищаемая область 33x33x33 блока)."
+    },
+    {
+      "type": "text",
+      "title": "Улучшения (продолж.)",
+      "text": "$(li)$(l:base_concepts/upgrades#security)Security Upgrades/$ увеличивают число $(thing)Security Upgrades/$, которое должно быть у хакеров в их $(l:armor/pneumatic_helmet)Pneumatic Helmet/$, чтобы начать взлом. Учти: хакерам не сообщают, сколько Security Upgrades им нужно, а Security Station наносит небольшой неблокируемый урон любому игроку, который пытается взломать её, но не может из-за нехватки Security Upgrades."
+    },
+    {
+      "type": "text",
+      "title": "Допуск друзей",
+      "text": "Ты можешь добавить дружественных игроков в свою $(thing)Security Station/$, чтобы они могли взаимодействовать в защищённой зоне; для ввода ников игроков используй боковую вкладку $(bold)Shared Users/$.$(p)Здесь же можно убрать игроков, которым ты больше не доверяешь: просто нажми на ник игрока, чтобы удалить его."
+    },
+    {
+      "type": "text",
+      "title": "Если тебя взломали",
+      "text": "Когда кто-то взламывает твою $(thing)Security Station/$, это видно на вкладках $(bold)Problems/$ и $(bold)Status/$, где также показано, $(italic)кто/$ взломал систему. Эти игроки (и только они) теперь могут взаимодействовать с блоками в зоне. Чтобы восстановить защиту, нужно $(italic)перезагрузить/$ $(thing)Security Station/$ кнопкой $(bold)Reboot/$ в интерфейсе. Перезагрузка занимает 60 секунд, и всё это время зона вообще не защищена."
+    },
+    {
+      "type": "text",
+      "title": "Взлом",
+      "anchor": "hacking",
+      "text": "Чтобы взломать чужую $(thing)Security Station/$, тебе нужен $(l:armor/pneumatic_helmet)Pneumatic Helmet/$ хотя бы с одним (а скорее, со многими) установленным $(l:base_concepts/upgrades#security)Security Upgrade/$. После этого появится интерфейс, похожий на тот, что напротив. Руководство по взлому смотри в $(l:https://www.youtube.com/watch?v=Lgmpslbrrwo)этом видео (очень старом, но всё ещё актуальном)/$.$(p)Чтобы захватить узел, нажми по нему $(thing)ЛКМ/$. Чтобы укрепить захваченный узел, нажми по нему $(thing)ПКМ/$; укреплённые узлы Diagnostic захватывает немного дольше."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/hacking.png"
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Tips",
+      "text": "$(li)Хорошо маскируй и защищай свою $(thing)Security Station/$.$(li)Территорию можно защитить несколькими $(thing)Security Stations/$; взломать придётся все.$(li)Подумай об активной обороне, например о $(l:tools/drone)Drones/$ с боевыми программами или о $(l:machines/sentry_turret)Sentry Turrets/$.$(li)Взломанная $(thing)Security Station/$ может излучать $(#f00)сигнал красного камня/$, который запустит дополнительные меры (например, TNT под станцией?)"
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Security Station",
+      "recipe": "pneumaticcraft:security_station"
+    }
+  ]
+}

@@ -1,0 +1,1122 @@
+{
+  "rejected": [],
+  "warned": [
+    {
+      "id": "quest00010",
+      "en": "The Ender Dragon rests upon its lair forged outside of spacetime, located inside the void this beast exists outside of time and seems to play an important role in the balance between The Nether and The Overworld",
+      "ru": "Ender Dragon покоится в своём логове, выкованном за пределами пространства-времени. Этот зверь обитает в пустоте вне времени и, похоже, играет важную роль в равновесии между The Nether и The Overworld",
+      "warn": [
+        "name not kept verbatim: The Ender"
+      ]
+    },
+    {
+      "id": "quest00036",
+      "en": "&5Ars Nouveau&r has many familiars that can be summoned with &eCharms&r in order to automate certain aspects, such as &eSource Berry&r gathering, creating potions, or even generating items from enemies in the form of a Mob Farm.",
+      "ru": "В &5Ars Nouveau&r много фамильяров, которых можно призвать с помощью &eCharms&r, чтобы автоматизировать разные дела: сбор &eSource Berry&r, варку зелий или даже добычу предметов с врагов в виде фермы мобов.",
+      "warn": [
+        "name not kept verbatim: Farm"
+      ]
+    },
+    {
+      "id": "quest00052",
+      "en": "The Shady Wizard is a Villager job from &5Ars Nouveau&r. His main sales are &eTablets&r for the &eRitual Brazier&r and &eFamiliar Tokens&r. His Job Block is the &eArcane Core&r.",
+      "ru": "Shady Wizard — профессия жителей из &5Ars Nouveau&r. Он торгует &eTablets&r для &eRitual Brazier&r и &eFamiliar Tokens&r. Его рабочий блок — &eArcane Core&r.",
+      "warn": [
+        "name not kept verbatim: Villager"
+      ]
+    },
+    {
+      "id": "quest00056",
+      "en": "The &eAmethyst Golem Charm&r can be obtained by using a &eRitual of Awakening&r near &eBudding Amethyst&r. It can grow and harvest &eAmethyst&r that is near its home.",
+      "ru": "&eAmethyst Golem Charm&r можно получить с помощью &eRitual of Awakening&r рядом с &eBudding Amethyst&r. Голем выращивает и собирает &eAmethyst&r возле своего дома.",
+      "warn": [
+        "name not kept verbatim: The Amethyst Golem"
+      ]
+    },
+    {
+      "id": "quest00121",
+      "en": "The &eStarbuncle Token&r is obtained by giving a wild Starbuncle a &eGold Nugget&r. The Starbuncle will collect &eSource Berries&r and place them into chests that are assigned to them. ",
+      "ru": "&eStarbuncle Token&r получают, дав дикому Starbuncle &eGold Nugget&r. Starbuncle собирает &eSource Berries&r и складывает их в закреплённые за ним сундуки. ",
+      "warn": [
+        "name not kept verbatim: The Starbuncle"
+      ]
+    },
+    {
+      "id": "quest00130",
+      "en": "The &eWixie Token&r is obtained by using Dispel on a Witch at less than half health. Right clicking a &eCauldron&r, the Wixie will automatically create a single potion type out of materials in a nearby chest and nearby Source. ",
+      "ru": "&eWixie Token&r получают, применив Dispel к ведьме, у которой осталось меньше половины здоровья. Если ПКМ по &eCauldron&r, Wixie сама сварит один вид зелья из материалов в ближайшем сундуке и ближайшего Source. ",
+      "warn": [
+        "name not kept verbatim: The Wixie"
+      ]
+    },
+    {
+      "id": "quest00136",
+      "en": "For the Potion Brewers!",
+      "ru": "Для зельеваров!",
+      "warn": [
+        "name not kept verbatim: Potion"
+      ]
+    },
+    {
+      "id": "quest00183",
+      "en": "Spell Casting 101",
+      "ru": "Колдовство 101",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "quest00222",
+      "en": "The &eEnchanting Apparatus&r is the other core crafting part of &5Ars Nouveau&r, allowing for the creation of a plethora of items, such as upgrading basic armor into something better suited for Spell Casting.",
+      "ru": "&eEnchanting Apparatus&r — вторая основная станция крафта в &5Ars Nouveau&r. С ней можно создать множество предметов, например улучшить обычную броню до чего-то более подходящего для колдовства.",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "quest00230",
+      "en": "The &eWhirlisprig Token&r is obtained by growing a tree near a wild Whirlisprig. ",
+      "ru": "&eWhirlisprig Token&r получают, вырастив дерево рядом с диким Whirlisprig. ",
+      "warn": [
+        "name not kept verbatim: The Whirlisprig"
+      ]
+    },
+    {
+      "id": "quest00272",
+      "en": "Get Casting",
+      "ru": "Начни колдовать",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "quest00282",
+      "en": "Blind Diversion",
+      "ru": "Слепое отвлечение",
+      "warn": [
+        "name not kept verbatim: Diversion"
+      ]
+    },
+    {
+      "id": "quest00286",
+      "en": "They can be recharged by Casting \"&dRecharge Item&r\", and \"&dErase Item&r\" can be used to clear them.",
+      "ru": "Их можно перезарядить, применив «&dRecharge Item&r», а «&dErase Item&r» очищает их.",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "quest00292",
+      "en": "Saved Casting",
+      "ru": "Сохранённое колдовство",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "quest00298",
+      "en": "\"One thought, only Casting...\"",
+      "ru": "«Одна мысль — только колдовство...»",
+      "warn": [
+        "name not kept verbatim: Casting"
+      ]
+    },
+    {
+      "id": "quest00389",
+      "en": "&eYou only get One Shot",
+      "ru": "&eУ тебя только один выстрел",
+      "warn": [
+        "name not kept verbatim: Shot"
+      ]
+    },
+    {
+      "id": "quest00504",
+      "en": "What's in Stock?",
+      "ru": "Что есть на складе?",
+      "warn": [
+        "name not kept verbatim: Stock"
+      ]
+    },
+    {
+      "id": "quest00511",
+      "en": "For example, only 1 item will result in a Signal Strength of 1, 2 will result as strength of 2, 4 will result in a strength of 3, 8 will result in a strength of 4, etc.",
+      "ru": "Например, 1 предмет даст силу сигнала 1, 2 — силу 2, 4 — силу 3, 8 — силу 4 и так далее.",
+      "warn": [
+        "name not kept verbatim: Strength"
+      ]
+    },
+    {
+      "id": "quest00618",
+      "en": "&dThank The Captain!",
+      "ru": "&dПоблагодари капитана!",
+      "warn": [
+        "name not kept verbatim: Captain"
+      ]
+    },
+    {
+      "id": "quest00623",
+      "en": "&6Hint:&r When you complete this quest, you will be automatically transported! &oIt's a fast blimp and Rats make great pilots!",
+      "ru": "&6Подсказка:&r когда ты выполнишь этот квест, тебя автоматически перенесёт! &oЭто быстрый дирижабль, а Крысы — отличные пилоты!",
+      "warn": [
+        "name not kept verbatim: Rats"
+      ]
+    },
+    {
+      "id": "quest00628",
+      "en": "&eLoading Luggage",
+      "ru": "&eПогрузка багажа",
+      "warn": [
+        "name not kept verbatim: Luggage"
+      ]
+    },
+    {
+      "id": "quest00643",
+      "en": "&6Loading Luggage",
+      "ru": "&6Погрузка багажа",
+      "warn": [
+        "name not kept verbatim: Luggage"
+      ]
+    },
+    {
+      "id": "quest00699",
+      "en": "More Luck",
+      "ru": "Больше удачи",
+      "warn": [
+        "name not kept verbatim: Luck"
+      ]
+    },
+    {
+      "id": "quest00752",
+      "en": "&eTip:&r Horned tank of the Savanna, don’t stand between it and its charge.",
+      "ru": "&eСовет:&r рогатый танк саванны — не вставай между ним и его атакой.",
+      "warn": [
+        "name not kept verbatim: Savanna"
+      ]
+    },
+    {
+      "id": "quest01006",
+      "en": "   &2- &nQuestmaster's Shopping List!&r&2 -",
+      "ru": "   &2- &nСписок покупок Questmaster!&r&2 -",
+      "warn": [
+        "name not kept verbatim: Shopping List"
+      ]
+    },
+    {
+      "id": "quest01185",
+      "en": "Gain the Knowledge of the &aElves of Alfheim&r, and further expand your Botanical possibilities!",
+      "ru": "Получи знания &aэльфов из мира Alfheim&r и расширь свои ботанические возможности!",
+      "warn": [
+        "name not kept verbatim: Knowledge"
+      ]
+    },
+    {
+      "id": "quest01186",
+      "en": "Knowledge Lost to Alftime",
+      "ru": "Знания, утраченные во времена Alftime",
+      "warn": [
+        "name not kept verbatim: Lost"
+      ]
+    },
+    {
+      "id": "quest01190",
+      "en": "Unlike other &bGenerating Flora&r, they will &cDecay&r and vanish after a time.",
+      "ru": "В отличие от другой &bGenerating Flora&r, они &cдеградируют&r и через некоторое время исчезают.",
+      "warn": [
+        "name not kept verbatim: Decay"
+      ]
+    },
+    {
+      "id": "quest01260",
+      "en": "Complete &eThe Sculpter's&r Challenge!",
+      "ru": "Выполни испытание &eThe Sculpter's&r!",
+      "warn": [
+        "name not kept verbatim: Challenge"
+      ]
+    },
+    {
+      "id": "quest01265",
+      "en": "&n&eEntering Expert Mode will fail this Challenge!",
+      "ru": "&n&eВход в Expert Mode провалит это испытание!",
+      "warn": [
+        "name not kept verbatim: Challenge"
+      ]
+    },
+    {
+      "id": "quest01267",
+      "en": "&oThe Normal Mode Challenge!",
+      "ru": "&oИспытание для Normal Mode!",
+      "warn": [
+        "name not kept verbatim: Challenge"
+      ]
+    },
+    {
+      "id": "quest01300",
+      "en": "Challenge Quests are optional Quests that give you a &c&oChallenge&r. These challenges can range from skill based to the &outterly absurd&r. Challenge Quests often require a lot of time to complete! but they have extra &e&ospecial rewards™&r for your trouble!",
+      "ru": "Квесты-испытания — необязательные квесты, которые бросают тебе &c&oвызов&r. Эти испытания бывают как на мастерство, так и &oкрайне абсурдными&r. Они часто требуют уйму времени! Но за труды предусмотрены дополнительные &e&oособые награды™&r!",
+      "warn": [
+        "name not kept verbatim: Challenge"
+      ]
+    },
+    {
+      "id": "quest01301",
+      "en": "What are Challenge Quests?",
+      "ru": "Что такое квесты-испытания?",
+      "warn": [
+        "name not kept verbatim: Challenge"
+      ]
+    },
+    {
+      "id": "quest01352",
+      "en": "&d&l→ &rSpace Travel Technology Unlocked!",
+      "ru": "&d&l→ &rОткрыты технологии космических путешествий!",
+      "warn": [
+        "name not kept verbatim: Space"
+      ]
+    },
+    {
+      "id": "quest01358",
+      "en": "&eCelebratory Sounds",
+      "ru": "&eПраздничные звуки",
+      "warn": [
+        "name not kept verbatim: Sounds"
+      ]
+    },
+    {
+      "id": "quest01386",
+      "en": "Afterwards, use the strider to ride it. Then, select the warped fungus on a stick and ride the strider. Then, once again use the warped fungus on a stick to boost the strider. This will use up one durability on your warped fungus on a stick.",
+      "ru": "После этого используй на Strider, чтобы сесть верхом. Затем выбери Warped Fungus on a Stick и поезжай на Strider. Потом ещё раз используй Warped Fungus on a Stick, чтобы ускорить Strider. При этом потратится 1 единица прочности твоего Warped Fungus on a Stick.",
+      "warn": [
+        "numbers differ: [] vs ['1']"
+      ]
+    },
+    {
+      "id": "quest01396",
+      "en": "&oNether Explorer!",
+      "ru": "&oИсследователь Nether!",
+      "warn": [
+        "name not kept verbatim: Explorer"
+      ]
+    },
+    {
+      "id": "quest01434",
+      "en": "&6Nether Gliding!",
+      "ru": "&6Планирование по Nether!",
+      "warn": [
+        "name not kept verbatim: Gliding"
+      ]
+    },
+    {
+      "id": "quest01440",
+      "en": "&aPollen&r are by-products from 2 certain &6bees&r by making them work in the apiary!",
+      "ru": "&aPollen&r — побочный продукт двух определённых &6пчёл&r, если заставить их работать в Apiary!",
+      "warn": [
+        "numbers differ: ['2'] vs []"
+      ]
+    },
+    {
+      "id": "quest01445",
+      "en": "Complicated bee nests can spawn pretty much anywhere - In the &2jungle&r, in the &6desert&r, &8underground&r and even in The &4Nether&r and The &dEnd&r! ",
+      "ru": "Гнёзда Complicated Bees могут появляться практически где угодно — в &2джунглях&r, в &6пустыне&r, &8под землёй&r и даже в измерениях The &4Nether&r и The &dEnd&r! ",
+      "warn": [
+        "name not kept verbatim: The Nether",
+        "name not kept verbatim: The End"
+      ]
+    },
+    {
+      "id": "quest01488",
+      "en": "You'll quickly realize you have more &ehoney&r than you know what to do with. While food is all good and well, you can also burn your excess &ehoney&r (and certain other &6bee&r products) in the &eHoney&r Generator for more RF!",
+      "ru": "Ты быстро поймёшь, что у тебя &eмёда&r больше, чем ты знаешь, что с ним делать. Еда — это, конечно, хорошо, но излишки &eмёда&r (и некоторых других продуктов &6пчёл&r) можно сжигать в &eHoney&r Generator ради большего количества RF!",
+      "warn": [
+        "name not kept verbatim: Honey Generator"
+      ]
+    },
+    {
+      "id": "quest01511",
+      "en": "Not Your Typical Frame",
+      "ru": "Не совсем обычная рамка",
+      "warn": [
+        "name not kept verbatim: Frame"
+      ]
+    },
+    {
+      "id": "quest01626",
+      "en": "Great way of Collecting Mass Amounts of &6Wood",
+      "ru": "Отличный способ добывать огромные количества &6древесины",
+      "warn": [
+        "name not kept verbatim: Collecting"
+      ]
+    },
+    {
+      "id": "quest01666",
+      "en": "&6My First Contraption",
+      "ru": "&6Моя первая конструкция",
+      "warn": [
+        "name not kept verbatim: Contraption"
+      ]
+    },
+    {
+      "id": "quest01688",
+      "en": "Time to Haunt your own Factory",
+      "ru": "Пора поселить призраков на собственной фабрике",
+      "warn": [
+        "name not kept verbatim: Haunt"
+      ]
+    },
+    {
+      "id": "quest01694",
+      "en": "&eMechanical Harvesters&r will harvest crops placed in their path. When placed on a &dContraption&r, automated crop farms are a possibility.",
+      "ru": "&eMechanical Harvesters&r собирают культуры, оказавшиеся на их пути. Если поставить на &dконструкцию&r, возможны автоматизированные фермы.",
+      "warn": [
+        "name not kept verbatim: Contraption"
+      ]
+    },
+    {
+      "id": "quest01696",
+      "en": "&eStorage Interfaces&r connect the inventory of a &dContraption&r to your storage system!",
+      "ru": "&eStorage Interfaces&r соединяют инвентарь &dконструкции&r с твоей системой хранения!",
+      "warn": [
+        "name not kept verbatim: Contraption"
+      ]
+    },
+    {
+      "id": "quest01779",
+      "en": "They continue to lack an &eIndependent Inventory&r, but they contain their own &eFilter&r and as such can pull items directly from your &bStorage Network&r with the help of an &eImport Bus&r.",
+      "ru": "У них по-прежнему нет &eнезависимого инвентаря&r, зато есть собственный &eфильтр&r, поэтому с помощью &eImport Bus&r они могут брать предметы прямо из твоей &bсети хранения&r.",
+      "warn": [
+        "name not kept verbatim: Filter"
+      ]
+    },
+    {
+      "id": "quest01790",
+      "en": "Crossing the Barrier",
+      "ru": "Преодоление барьера",
+      "warn": [
+        "name not kept verbatim: Barrier"
+      ]
+    },
+    {
+      "id": "quest01836",
+      "en": "To Infinity",
+      "ru": "К бесконечности",
+      "warn": [
+        "name not kept verbatim: Infinity"
+      ]
+    },
+    {
+      "id": "quest01850",
+      "en": "&6Tip:&r &eAnnihilation Planes&r can be &bEnchanted&r, but beware that they may cause an increase in &7Power Consumption&r that overloads an insufficient &7Power Bank&r.",
+      "ru": "&6Совет:&r &eAnnihilation Planes&r можно &bзачаровать&r, но учти: это может повысить &7энергопотребление&r и перегрузить недостаточный &7накопитель энергии&r.",
+      "warn": [
+        "name not kept verbatim: Enchanted"
+      ]
+    },
+    {
+      "id": "quest01881",
+      "en": "Low Battery",
+      "ru": "Низкий заряд",
+      "warn": [
+        "name not kept verbatim: Battery"
+      ]
+    },
+    {
+      "id": "quest01925",
+      "en": "&eAutomated Smelting&r is trivially easy *if* you have the right tools. ",
+      "ru": "&eАвтоматическая плавка&r проста до безобразия, *если* у тебя есть правильные инструменты. ",
+      "warn": [
+        "name not kept verbatim: Smelting"
+      ]
+    },
+    {
+      "id": "quest01932",
+      "en": "Automated Smelting",
+      "ru": "Автоматическая плавка",
+      "warn": [
+        "name not kept verbatim: Smelting"
+      ]
+    },
+    {
+      "id": "quest01946",
+      "en": "Card Collecting",
+      "ru": "Коллекционирование карт",
+      "warn": [
+        "name not kept verbatim: Collecting"
+      ]
+    },
+    {
+      "id": "quest02033",
+      "en": "Advanced Space Trashcan",
+      "ru": "Продвинутая космическая мусорка",
+      "warn": [
+        "name not kept verbatim: Space"
+      ]
+    },
+    {
+      "id": "quest02095",
+      "en": "Accelerating Growth",
+      "ru": "Ускоренный рост",
+      "warn": [
+        "name not kept verbatim: Growth"
+      ]
+    },
+    {
+      "id": "quest02158",
+      "en": "&oBecause Smashing Rocks Can Be Optimized",
+      "ru": "&oПотому что дробить камни тоже можно оптимизировать",
+      "warn": [
+        "name not kept verbatim: Smashing"
+      ]
+    },
+    {
+      "id": "quest02174",
+      "en": "&oThe Furnace That Dreamed Bigger",
+      "ru": "&oПечь, которая мечтала о большем",
+      "warn": [
+        "name not kept verbatim: Furnace"
+      ]
+    },
+    {
+      "id": "quest02206",
+      "en": "&oForged in Flame, Touched by the Nether",
+      "ru": "&oВыкован в пламени, тронут измерением The Nether",
+      "warn": [
+        "name not kept verbatim: Flame"
+      ]
+    },
+    {
+      "id": "quest02222",
+      "en": "&oBecause “Overkill” Sounds Too Negative",
+      "ru": "&oПотому что «Перебор» звучит слишком негативно",
+      "warn": [
+        "name not kept verbatim: Sounds"
+      ]
+    },
+    {
+      "id": "quest02228",
+      "en": "&l&#7FC6FFContain the Essence&r",
+      "ru": "&l&#7FC6FFЗаключи сущность&r",
+      "warn": [
+        "name not kept verbatim: Essence"
+      ]
+    },
+    {
+      "id": "quest02236",
+      "en": "&oThe Spark of Progress",
+      "ru": "&oИскра прогресса",
+      "warn": [
+        "name not kept verbatim: Spark"
+      ]
+    },
+    {
+      "id": "quest02248",
+      "en": "<wave>A Small Piece of Infinity",
+      "ru": "<wave>Крошечный кусочек бесконечности",
+      "warn": [
+        "name not kept verbatim: Infinity"
+      ]
+    },
+    {
+      "id": "quest02269",
+      "en": "&l&#E67E22Fully Charged&r",
+      "ru": "&l&#E67E22Полностью заряжен&r",
+      "warn": [
+        "name not kept verbatim: Charged"
+      ]
+    },
+    {
+      "id": "quest02305",
+      "en": "The Great Dragon Slayer",
+      "ru": "Великий убийца драконов",
+      "warn": [
+        "name not kept verbatim: Dragon"
+      ]
+    },
+    {
+      "id": "quest02306",
+      "en": "&dThe Great Dragon Slayer",
+      "ru": "&dВеликий убийца драконов",
+      "warn": [
+        "name not kept verbatim: Dragon"
+      ]
+    },
+    {
+      "id": "quest02331",
+      "en": "Hungry Hungry Bees",
+      "ru": "Голодные-преголодные пчёлы",
+      "warn": [
+        "name not kept verbatim: Hungry"
+      ]
+    },
+    {
+      "id": "quest02332",
+      "en": "&dHungry Hungry Bees",
+      "ru": "&dГолодные-преголодные пчёлы",
+      "warn": [
+        "name not kept verbatim: Hungry"
+      ]
+    },
+    {
+      "id": "quest02352",
+      "en": "Flooding the Housing Market",
+      "ru": "Затопление рынка жилья",
+      "warn": [
+        "name not kept verbatim: Market"
+      ]
+    },
+    {
+      "id": "quest02353",
+      "en": "&dFlooding the Housing Market",
+      "ru": "&dЗатопление рынка жилья",
+      "warn": [
+        "name not kept verbatim: Market"
+      ]
+    },
+    {
+      "id": "quest02378",
+      "en": "Terror Fangs",
+      "ru": "Клыки ужаса",
+      "warn": [
+        "name not kept verbatim: Fangs"
+      ]
+    },
+    {
+      "id": "quest02379",
+      "en": "&dTerror Fangs",
+      "ru": "&dКлыки ужаса",
+      "warn": [
+        "name not kept verbatim: Fangs"
+      ]
+    },
+    {
+      "id": "quest02404",
+      "en": "They earned by completing Quests, Advancements, Challenges, Collecting Title Fragments and more!",
+      "ru": "Их получают за выполнение квестов, достижений, испытаний, сбор фрагментов титулов и многое другое!",
+      "warn": [
+        "name not kept verbatim: Collecting"
+      ]
+    },
+    {
+      "id": "quest02406",
+      "en": "Here you can claim your Titles and Equip them by pressing the designated Keybind!",
+      "ru": "Здесь ты можешь забрать свои титулы и надеть их, нажав назначенную клавишу!",
+      "warn": [
+        "name not kept verbatim: Titles"
+      ]
+    },
+    {
+      "id": "quest02419",
+      "en": "&eThe Art of Fishing!",
+      "ru": "&eИскусство рыбалки!",
+      "warn": [
+        "name not kept verbatim: Fishing"
+      ]
+    },
+    {
+      "id": "quest02448",
+      "en": "&6Neptune's Blessing",
+      "ru": "&6Благословение Neptune",
+      "warn": [
+        "name not kept verbatim: Blessing"
+      ]
+    },
+    {
+      "id": "quest02455",
+      "en": "&6Ritual of The Depths",
+      "ru": "&6Ритуал глубин",
+      "warn": [
+        "name not kept verbatim: Depths"
+      ]
+    },
+    {
+      "id": "quest02578",
+      "en": "&eI'M A DWARF AND I'M DIGGING A HOLE.. DIGGY DIGGY HOLE I'M DIGGING A HOLE! &r&7You sing to yourself... This song was huge with the Dwarven youth.. about 10 years ago.. gosh you feel old..",
+      "ru": "&eЯ DWARF, И Я КОПАЮ ЯМУ.. КОПАЙ-КОПАЙ ЯМУ, Я КОПАЮ ЯМУ! &r&7Ты напеваешь себе под нос... Эта песня была хитом у молодёжи расы Dwarf... лет 10 назад.. ох, ты чувствуешь себя старым..",
+      "warn": [
+        "name not kept verbatim: Dwarven"
+      ]
+    },
+    {
+      "id": "quest02622",
+      "en": "Press &d(R)&r to Roll! You cannot Dodge while mid-air or in water! A well timed Combat Roll can be the difference between life and death!",
+      "ru": "Нажми &d(R)&r, чтобы перекатиться! Нельзя уклоняться в воздухе или в воде! Вовремя сделанный Combat Roll может решить, жить тебе или умереть!",
+      "warn": [
+        "name not kept verbatim: Dodge"
+      ]
+    },
+    {
+      "id": "quest02649",
+      "en": "The Perfect Sandwich!",
+      "ru": "Идеальный сэндвич!",
+      "warn": [
+        "name not kept verbatim: Sandwich"
+      ]
+    },
+    {
+      "id": "quest02658",
+      "en": "&6Delayed by a Lightning Strike!",
+      "ru": "&6Задержан ударом молнии!",
+      "warn": [
+        "name not kept verbatim: Lightning Strike"
+      ]
+    },
+    {
+      "id": "quest02679",
+      "en": "&6Hint:&r You can combine a Grave Key with certain items (such as an &eEye of Ender&r) to craft an &eEnchanted Key&r which can be used to teleport to your Tombstone by &eHolding Right Click",
+      "ru": "&6Подсказка:&r можно объединить Grave Key с определёнными предметами (например, &eEye of Ender&r), чтобы создать &eEnchanted Key&r, с помощью которого можно телепортироваться к своему Tombstone, &eудерживая ПКМ",
+      "warn": [
+        "name not kept verbatim: Holding"
+      ]
+    },
+    {
+      "id": "quest02730",
+      "en": "&eOptional Challenge",
+      "ru": "&eНеобязательное испытание",
+      "warn": [
+        "name not kept verbatim: Challenge"
+      ]
+    },
+    {
+      "id": "quest02753",
+      "en": "&6It's Shop O' Clock!",
+      "ru": "&6Время шопинга!",
+      "warn": [
+        "name not kept verbatim: Clock"
+      ]
+    },
+    {
+      "id": "quest02805",
+      "en": "The &dWaystone&r is a special block you can place that allows you to teleport to other Waystones at the cost of &dXP",
+      "ru": "&dWaystone&r — особый блок, который можно поставить, чтобы телепортироваться к другим Waystone за &dопыт",
+      "warn": [
+        "name not kept verbatim: Waystones"
+      ]
+    },
+    {
+      "id": "quest02809",
+      "en": "&eTip:&r You can find Waystones by exploring! Upon interacting with one you can teleport to and from it!",
+      "ru": "&eСовет:&r Waystone можно найти, исследуя мир! Взаимодействуя с ним, ты сможешь телепортироваться к нему и от него!",
+      "warn": [
+        "name not kept verbatim: Waystones"
+      ]
+    },
+    {
+      "id": "quest02830",
+      "en": "The &eEnchantment Library&r can be used to store excess &dEnchanted Books&r.",
+      "ru": "&eEnchantment Library&r позволяет хранить лишние &dзачарованные книги&r.",
+      "warn": [
+        "name not kept verbatim: Enchanted"
+      ]
+    },
+    {
+      "id": "quest02862",
+      "en": "&6&oWhat Mom Found At The Market!",
+      "ru": "&6&oЧто мама нашла на рынке!",
+      "warn": [
+        "name not kept verbatim: Market"
+      ]
+    },
+    {
+      "id": "quest02888",
+      "en": "§a✔&r You &lcan&r collect special Titles by Questing!",
+      "ru": "§a✔&r Ты &lможешь&r собирать особые титулы за прохождение квестов!",
+      "warn": [
+        "name not kept verbatim: Titles"
+      ]
+    },
+    {
+      "id": "quest02954",
+      "en": "&4Blood Pact &7(Take Damage To Seal The Deal)",
+      "ru": "&4Кровавый договор &7(Получи урон, чтобы скрепить сделку)",
+      "warn": [
+        "name not kept verbatim: Seal"
+      ]
+    },
+    {
+      "id": "quest03175",
+      "en": "Stronger Curios",
+      "ru": "Аксессуары покрепче",
+      "warn": [
+        "name not kept verbatim: Curios"
+      ]
+    },
+    {
+      "id": "quest03257",
+      "en": "Passenger Princess",
+      "ru": "Принцесса на пассажирском",
+      "warn": [
+        "name not kept verbatim: Princess"
+      ]
+    },
+    {
+      "id": "quest03268",
+      "en": "Nautical Throne",
+      "ru": "Морской трон",
+      "warn": [
+        "name not kept verbatim: Throne"
+      ]
+    },
+    {
+      "id": "quest03275",
+      "en": "Docking Depot",
+      "ru": "Стыковочное депо",
+      "warn": [
+        "name not kept verbatim: Depot"
+      ]
+    },
+    {
+      "id": "quest03380",
+      "en": "&eLOL (Lots of Love) - Mom",
+      "ru": "&eЛЛЛ (Люблю, Люблю, Люблю) — мама",
+      "warn": [
+        "name not kept verbatim: Love"
+      ]
+    },
+    {
+      "id": "quest03385",
+      "en": "Grandma's Love",
+      "ru": "Любовь бабушки",
+      "warn": [
+        "name not kept verbatim: Love"
+      ]
+    },
+    {
+      "id": "quest03490",
+      "en": "The Future of Flying Is Here!",
+      "ru": "Будущее полётов уже здесь!",
+      "warn": [
+        "name not kept verbatim: Flying"
+      ]
+    },
+    {
+      "id": "quest03555",
+      "en": "&eFoliot Decay ",
+      "ru": "&eРаспад Foliot ",
+      "warn": [
+        "name not kept verbatim: Decay"
+      ]
+    },
+    {
+      "id": "quest03602",
+      "en": "Not The Best Toilet Paper",
+      "ru": "Не лучшая туалетная бумага",
+      "warn": [
+        "name not kept verbatim: Paper"
+      ]
+    },
+    {
+      "id": "quest03611",
+      "en": "A Mirror",
+      "ru": "Зеркало",
+      "warn": [
+        "name not kept verbatim: Mirror"
+      ]
+    },
+    {
+      "id": "quest03614",
+      "en": "Above Capacity",
+      "ru": "Сверх вместимости",
+      "warn": [
+        "name not kept verbatim: Capacity"
+      ]
+    },
+    {
+      "id": "quest03656",
+      "en": "Take Flight",
+      "ru": "Взлёт",
+      "warn": [
+        "name not kept verbatim: Flight"
+      ]
+    },
+    {
+      "id": "quest03658",
+      "en": "Into The Depths",
+      "ru": "В глубины",
+      "warn": [
+        "name not kept verbatim: Depths"
+      ]
+    },
+    {
+      "id": "quest03704",
+      "en": "Otherworld Cage",
+      "ru": "Клетка Иного мира",
+      "warn": [
+        "name not kept verbatim: Cage"
+      ]
+    },
+    {
+      "id": "quest03709",
+      "en": "Introduction To The Occult",
+      "ru": "Введение в оккультизм",
+      "warn": [
+        "name not kept verbatim: Occult"
+      ]
+    },
+    {
+      "id": "quest03776",
+      "en": "Dive Into Darkness",
+      "ru": "Погружение во тьму",
+      "warn": [
+        "name not kept verbatim: Darkness"
+      ]
+    },
+    {
+      "id": "quest03777",
+      "en": "Explore The Occult",
+      "ru": "Исследуй оккультизм",
+      "warn": [
+        "name not kept verbatim: Occult"
+      ]
+    },
+    {
+      "id": "quest03778",
+      "en": "&6Explore The Occult",
+      "ru": "&6Исследуй оккультизм",
+      "warn": [
+        "name not kept verbatim: Occult"
+      ]
+    },
+    {
+      "id": "quest03828",
+      "en": "From Below The Depths",
+      "ru": "Из глубин",
+      "warn": [
+        "name not kept verbatim: Depths"
+      ]
+    },
+    {
+      "id": "quest03850",
+      "en": "&7Although &4&onot required&r&7, I recommend completing the &6entire right side &7of the basics before diving deeper into the &5Occult&7.  ",
+      "ru": "&7Хотя это &4&oне обязательно&r&7, я советую пройти &6всю правую часть &7основ, прежде чем глубже погружаться в &5оккультизм&7.  ",
+      "warn": [
+        "name not kept verbatim: Occult"
+      ]
+    },
+    {
+      "id": "quest03853",
+      "en": "Into The Unknown",
+      "ru": "В неизвестность",
+      "warn": [
+        "name not kept verbatim: Unknown"
+      ]
+    },
+    {
+      "id": "quest03854",
+      "en": "The Wider Occult",
+      "ru": "Оккультизм вширь",
+      "warn": [
+        "name not kept verbatim: Occult"
+      ]
+    },
+    {
+      "id": "quest03855",
+      "en": "&6The Wider Occult",
+      "ru": "&6Оккультизм вширь",
+      "warn": [
+        "name not kept verbatim: Occult"
+      ]
+    },
+    {
+      "id": "quest03918",
+      "en": "Otherworld Parrot",
+      "ru": "Попугай из иного мира",
+      "warn": [
+        "name not kept verbatim: Parrot"
+      ]
+    },
+    {
+      "id": "quest03926",
+      "en": "&eTip:&f 1 Combined upgrade per rat (upgrade. combined. rat gems for fuel)",
+      "ru": "&eСовет:&f одно комбинированное улучшение на крысу (улучшение. комбинированное. крысиные самоцветы как топливо)",
+      "warn": [
+        "numbers differ: ['1'] vs []"
+      ]
+    },
+    {
+      "id": "quest03949",
+      "en": "Ill be back.. with Rats",
+      "ru": "Я ещё вернусь... с крысами",
+      "warn": [
+        "name not kept verbatim: Rats"
+      ]
+    },
+    {
+      "id": "quest04004",
+      "en": "One Mans Trash is Another Rats Garbage",
+      "ru": "Что для человека мусор, то для крысы — деликатес",
+      "warn": [
+        "name not kept verbatim: Rats"
+      ]
+    },
+    {
+      "id": "quest04009",
+      "en": "Ratassic Excavator",
+      "ru": "Ратассический экскаватор",
+      "warn": [
+        "name not kept verbatim: Excavator"
+      ]
+    },
+    {
+      "id": "quest04023",
+      "en": "Duck Duck Rat",
+      "ru": "Утка, утка, крыса",
+      "warn": [
+        "name not kept verbatim: Duck"
+      ]
+    },
+    {
+      "id": "quest04033",
+      "en": "Poisonous Resistance",
+      "ru": "Ядостойкость",
+      "warn": [
+        "name not kept verbatim: Resistance"
+      ]
+    },
+    {
+      "id": "quest04085",
+      "en": "Pouch Potato",
+      "ru": "Сумка-картошка",
+      "warn": [
+        "name not kept verbatim: Potato"
+      ]
+    },
+    {
+      "id": "quest04096",
+      "en": "The Barons Biplane Mount for the rat.",
+      "ru": "Скакун-биплан Барона для крысы.",
+      "warn": [
+        "name not kept verbatim: Biplane"
+      ]
+    },
+    {
+      "id": "quest04110",
+      "en": "Plastic Cheese",
+      "ru": "Пластиковый сыр",
+      "warn": [
+        "name not kept verbatim: Cheese"
+      ]
+    },
+    {
+      "id": "quest04113",
+      "en": "Damage Immunity",
+      "ru": "Иммунитет к урону",
+      "warn": [
+        "name not kept verbatim: Immunity"
+      ]
+    },
+    {
+      "id": "quest04136",
+      "en": "When Rats Fly",
+      "ru": "Когда крысы полетят",
+      "warn": [
+        "name not kept verbatim: Rats"
+      ]
+    },
+    {
+      "id": "quest04149",
+      "en": "Basic Battle Tank",
+      "ru": "Базовый боевой танк",
+      "warn": [
+        "name not kept verbatim: Tank"
+      ]
+    },
+    {
+      "id": "quest04160",
+      "en": "Temporary Plague",
+      "ru": "Временная чума",
+      "warn": [
+        "name not kept verbatim: Plague"
+      ]
+    },
+    {
+      "id": "quest04196",
+      "en": "Bucket Bucket",
+      "ru": "Ведро-ведро",
+      "warn": [
+        "name not kept verbatim: Bucket"
+      ]
+    },
+    {
+      "id": "quest04200",
+      "en": "&o&6Upgraded Rocket Production!",
+      "ru": "&o&6Улучшенное производство ракет!",
+      "warn": [
+        "name not kept verbatim: Rocket"
+      ]
+    },
+    {
+      "id": "quest04296",
+      "en": "The Hungry Dynamo",
+      "ru": "Голодное динамо",
+      "warn": [
+        "name not kept verbatim: Hungry"
+      ]
+    },
+    {
+      "id": "quest04471",
+      "en": "&7The Pet Protection Program",
+      "ru": "&7Программа защиты питомцев",
+      "warn": [
+        "name not kept verbatim: Protection"
+      ]
+    },
+    {
+      "id": "quest04625",
+      "en": "The &6Dwarven Depths&r can be a &overy dangerous&r place, monsters have adapted to this harsh enviroment, becoming scarier than their Overworld cousins. The darkness itself claws at your mind. Some foul magic has caused fire resistance to not work..",
+      "ru": "The &6Dwarven Depths&r могут быть &oочень опасным&r местом: монстры приспособились к суровой среде и стали страшнее своих сородичей из Overworld. Сама тьма царапает твой разум. Какая-то мерзкая магия лишила Fire Resistance силы..",
+      "warn": [
+        "name not kept verbatim: The Dwarven Depths"
+      ]
+    },
+    {
+      "id": "quest04640",
+      "en": "Stronger Than Steel!",
+      "ru": "Крепче стали!",
+      "warn": [
+        "name not kept verbatim: Steel"
+      ]
+    },
+    {
+      "id": "quest04652",
+      "en": "&3Flight at Home!&r &7(Dwarven Artifact)",
+      "ru": "&3Полёт на дому!&r &7(артефакт гномов)",
+      "warn": [
+        "name not kept verbatim: Dwarven",
+        "name not kept verbatim: Artifact"
+      ]
+    },
+    {
+      "id": "quest04655",
+      "en": "&dThe Heart of a Dead God &r&7(Dwarven Artifact)",
+      "ru": "&dСердце мёртвого бога &r&7(артефакт гномов)",
+      "warn": [
+        "name not kept verbatim: Dwarven",
+        "name not kept verbatim: Artifact"
+      ]
+    },
+    {
+      "id": "quest04656",
+      "en": "&6Dwarven Magic &r&7(Dwarven Artifact)",
+      "ru": "&6Магия гномов &r&7(артефакт гномов)",
+      "warn": [
+        "name not kept verbatim: Dwarven",
+        "name not kept verbatim: Artifact"
+      ]
+    },
+    {
+      "id": "quest04657",
+      "en": "&6The Darkness Within",
+      "ru": "&6Тьма внутри",
+      "warn": [
+        "name not kept verbatim: Darkness"
+      ]
+    },
+    {
+      "id": "quest04668",
+      "en": "&eA Wild Modpack Dev Appeared!",
+      "ru": "&eДикий разработчик сборки появился!",
+      "warn": [
+        "name not kept verbatim: Wild"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

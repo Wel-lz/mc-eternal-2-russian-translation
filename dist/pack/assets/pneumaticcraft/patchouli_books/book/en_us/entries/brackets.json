@@ -1,0 +1,18 @@
+{
+  "name": "Крепления",
+  "icon": "create:metal_bracket",
+  "category": "pneumaticcraft:compressed_creativity",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Всегда хотел поставить $(item)Wooden$() или $(item)Metal Bracket$() на $(item)Pressure Tube$()? Теперь это возможно!"
+    },
+    {
+      "type": "crafting",
+      "title": "Plastic Brackets",
+      "recipe": "compressedcreativity:crafting/orange_plastic_bracket",
+      "text": "Также можно создать $(item)Plastic Brackets$()! Они работают точно так же, как деревянные и металлические, и бывают всех 16 цветов."
+    }
+  ]
+}

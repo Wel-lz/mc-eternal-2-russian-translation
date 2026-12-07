@@ -1,0 +1,56 @@
+{
+  "name": "Heat Sources",
+  "icon": "pneumaticcraft:vortex_tube",
+  "category": "pneumaticcraft:base_concepts",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Статичные источники тепла/$ — это блоки и жидкости, которые добавляют тепло механизмам или забирают его у них, когда находятся рядом. Если добавить или забрать слишком много тепла, они могут превратиться в другие блоки или жидкости. Учти: добор и добавление тепла отслеживаются вне самого блока, поэтому ломать/заменять блоки, чтобы сбросить отобранное тепло, не получится."
+    },
+    {
+      "type": "text",
+      "title": "Ванильные источники тепла",
+      "text": "Следующие ванильные блоки и жидкости работают как статичные источники тепла: $(li)Air$(li)Ice/Packed Ice/Blue Ice$(li)Snow$(li)Torch$(li)Fire (погаснет)$(li)Magma (остывает до Netherrack)$(li)Water (может замёрзнуть или испариться)$(li)Lava (остывает до Obsidian)$(li)Campfire (погаснет)"
+    },
+    {
+      "type": "text",
+      "title": "Источники тепла из модов",
+      "text": "Несколько блоков из модов тоже работают как статичные источники тепла с разными свойствами, в том числе:$(li)IC2 Steam и Superheated Steam$(li)IC2 Coolant и Hot Coolant$(li)IC2 и Immersive Engineering Uranium Blocks$(li)Quark Blaze Lanterns$(li)Quark Brimstone и Permafrost$(li)Natura Heat Sand$(li)У всех жидкостей из модов есть тепловые свойства (температура задаётся модом)"
+    },
+    {
+      "type": "text",
+      "title": "Добавление своих источников",
+      "text": "(Для создателей сборок) Все тепловые свойства блоков задаются в датапаках. Ты можешь добавить собственные определения или переопределить/удалить стандартные, добавив файлы JSON в $(thing)data/<mod-id>/pneumaticcraft/block_heat_properties/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:vortex_tube",
+      "text": "$(l:machines/vortex_tube)Vortex Tube/$ — это $(thing)динамический источник тепла/$, который преобразует $(l:base_concepts/pressure)давление/$ напрямую в тепло и холод. Для эффективности настоятельно рекомендуется ставить $(l:machines/heat_sink)Heat Sink/$ на неиспользуемую сторону Vortex Tube."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:heat_frame",
+      "text": "$(l:semiblocks/heat_frame)Heat Frame/$ — устройство, которым можно нагревать (или замораживать!) предметы в любом инвентаре. Учти: Heat Frames не поглощают тепло напрямую от $(thing)статичного источника тепла/$, но рядом можно поставить $(l:machines/heat_pipe)Heat Pipe/$, чтобы передавать тепло."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:heat_sink",
+      "text": "$(l:machines/heat_sink)Heat Sink/$ — блок, который эффективно рассеивает тепло (или холод!) блока, к которому он прикреплён, в атмосферу."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:heat_pipe",
+      "text": "$(l:machines/heat_pipe)Heat Pipe/$ — изолированный сердечник из сжатого железа, который передаёт тепло между блоками без теплового контакта с соседними блоками воздуха или жидкости. Это более компактная (и дешёвая) альтернатива передаче тепла через $(item)Compressed Iron Blocks/$. К Heat Pipe также можно напрямую прикреплять $(item)Heat Sinks/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:furnace",
+      "text": "Если подключить ванильную $(item)Furnace/$ к любому динамическому источнику тепла (например, $(l:machines/vortex_tube)Vortex Tube/$, а также блокам вроде $(l:compressors/advanced_air_compressor)Advanced Air Compressor/$, который вырабатывает тепло), тепло будет потребляться Furnace как «топливо», и Furnace можно будет запускать только на тепле, без твёрдого топлива. Это и удобно, и эффективнее."
+    },
+    {
+      "type": "text",
+      "title": "Furnace (прод.)",
+      "text": "Такая «заправка» Furnace начинает работать при 100°C и идёт быстрее при более высоких температурах. Если разместить вокруг Furnace несколько источников тепла, эффект нагрева усилится.$(p)Этот эффект нагрева работает и для ванильных $(item)Blast Furnace/$ и $(item)Smoker/$."
+    }
+  ]
+}

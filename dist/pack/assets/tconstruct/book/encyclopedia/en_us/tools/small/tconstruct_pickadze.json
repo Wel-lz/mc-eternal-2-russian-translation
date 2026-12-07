@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:pickadze",
+  "text": [
+    {
+      "text": "Pickadze — универсальный инструмент для добычи камня и земли, эффективный против разных блоков, но не умеющий использовать уровни добычи."
+    },
+    {
+      "text": "Модификаторы Expander увеличивают высоту добычи, что позволяет эффективно прорубать лестницы.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+0.5 Attack Damage",
+    "115% Attack Modifier",
+    "1.3 Attack Speed",
+    "75% Mining Multiplier",
+    "130% Durability Multiplier",
+    "Makes paths",
+    "Harvest level limited to gold"
+  ]
+}

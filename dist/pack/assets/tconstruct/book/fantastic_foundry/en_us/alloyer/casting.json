@@ -1,0 +1,13 @@
+{
+  "title": "Casting",
+  "image": {
+    "file": "tconstruct:book/images/scorched_casting.png",
+    "width": 109,
+    "height": 75
+  },
+  "text": [
+    {
+      "text": "Настоящие Tinkers всегда используют форму, чтобы случайно не отлить не то, поэтому Scorched Table всегда требует её. Золотые платформы и решётки можно использовать вместо пустого литейного блока."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Assembly Programs",
+  "icon": "pneumaticcraft:assembly_program_laser",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:printed_circuit_board",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Assembly Programs/$ нужно вставить в $(l:manufacturing/assembly_system)Assembly Controller/$, чтобы указать ему, какую операцию выполнять. Их нельзя создать, только получить обменом: либо у $(thing)Mechanic Villagers/$, либо через $(l:tools/amadron_tablet)Amadron Tablet/$."
+    },
+    {
+      "type": "spotlight",
+      "title": "Drill & Laser",
+      "item": "pneumaticcraft:assembly_program_drill_laser",
+      "text": "$(item)Assembly Program: Drill & Laser/$ немного особенный. Он не обрабатывает отдельно рецепты сверления и лазера; вместо этого он даёт один способ выполнить двухэтапные рецепты, где есть шаги сверления $(italic)и/$ лазерной резки, например для $(l:tubes/pressure_tubes#advanced)Advanced Pressure Tubes/$."
+    }
+  ]
+}

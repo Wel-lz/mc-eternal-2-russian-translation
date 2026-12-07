@@ -1,0 +1,17 @@
+{
+  "name": "Тайна Ravager",
+  "icon": "goety:savage_tooth",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты размышлял о Ravager и о том, как Illager их заполучают. Ходят слухи, что они — плод отвратительной тёмной магии. Возможно, ответ на этот вопрос хранят $(l)Woodland Mansion$()."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/read_ravaging_scroll",
+      "text": "Обыщи $(l)Woodland Mansion$() в поисках любых сведений."
+    }
+  ]
+}

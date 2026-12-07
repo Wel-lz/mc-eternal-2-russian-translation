@@ -1,0 +1,17 @@
+{
+  "name": "Detonator",
+  "icon": "thermal:detonator",
+  "read_by_default": true,
+  "category": "thermal:explosives",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Detonator используется, чтобы привести в готовность, а затем подорвать до 16 взрывчатых блоков одновременно! Сначала расставь всю взрывчатку, затем нажми ПКМ по каждому блоку с Detonator. Индикатор станет жёлтым, показывая, что хотя бы 1 заряд приведён в готовность. После этого режим можно переключить на детонацию: индикатор станет зелёным, и ещё один ПКМ подорвёт всю заряженную взрывчатку."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:tools/detonator",
+      "text": "Нажми '$(k:cofh.mode_change_increment)', чтобы сменить режим."
+    }
+  ]
+}

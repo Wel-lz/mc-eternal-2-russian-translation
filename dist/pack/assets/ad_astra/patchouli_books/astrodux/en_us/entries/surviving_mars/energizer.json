@@ -1,0 +1,18 @@
+{
+  "name": "Energizer",
+  "icon": "ad_astra:energizer",
+  "sortnum": 5,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Energizer",
+      "item": "ad_astra:energizer",
+      "text": "Energizer — механизм, который может заряжать предметы и хранить большое количество энергии. Чтобы зарядить предмет, подай энергию на Energizer и кликни по нему ПКМ этим предметом. Он вмещает 2 миллиона энергии — этого хватит, чтобы очень долго питать механизмы. Энергия сохраняется и после разрушения блока."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:energizer"
+    }
+  ]
+}

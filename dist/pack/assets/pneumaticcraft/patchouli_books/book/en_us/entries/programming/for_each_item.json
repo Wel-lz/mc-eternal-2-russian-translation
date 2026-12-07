@@ -1,0 +1,24 @@
+{
+  "name": "Виджет For Each Item",
+  "icon": "pneumaticcraft:textures/progwidgets/for_each_item.png",
+  "category": "pneumaticcraft:widget_flow",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот продвинутый виджет выполняет подпрограмму для каждого подключённого $(l:programming/item_filter)Item Filter/$. Для каждого фильтра он присваивает указанной переменной этот фильтр и переходит к $(l:programming/label)Label/$, соответствующему подключённому виджету $(l:programming/text)Text/$. Когда эта подпрограмма завершается (когда доходит до конца программы, где обычно происходит возврат к $(l:programming/start)Start/$), выполнение возвращается к этому виджету и повторяется для следующего $(thing)Item Filter/$."
+    },
+    {
+      "type": "text",
+      "title": "Разрушение",
+      "text": "Выйти из цикла можно, присвоив предметной переменной, используемой $(thing)For Each Item/$, пустой фильтр (для этого используй виджет $(l:programming/item_assign)Item Assign/$). В следующий раз, когда программа вернётся к $(thing)For Each Item/$, он заметит это и прекратит дальнейший обход фильтров."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/for_each_item.png"
+      ],
+      "text": "$(italic)Виджет For Each Item/$"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Crossover Rail",
+  "icon": "thermal:crossover_rail",
+  "read_by_default": true,
+  "flag": "mod:thermal_locomotion",
+  "category": "thermal:locomotion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Crossover Rail позволяет двум перпендикулярным линиям рельсов пересекаться, не мешая друг другу. Вагонетка, проезжающая по Crossover Rail, продолжит двигаться в том же направлении, откуда приехала."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:crossover_rail"
+    }
+  ]
+}

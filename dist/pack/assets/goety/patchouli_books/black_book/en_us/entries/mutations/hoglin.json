@@ -1,0 +1,21 @@
+{
+  "name": "Hoglin",
+  "icon": "minecraft:crimson_fungus",
+  "advancement": "minecraft:story/enter_the_nether",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Превращение Pig в Piglin остаётся загадкой, а вот чтобы превратить его в Hoglin, нужна лишь горсть Nether Warts и немного дикости."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_pig_to_hoglin"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:hoglin",
+      "scale": 0.5
+    }
+  ]
+}

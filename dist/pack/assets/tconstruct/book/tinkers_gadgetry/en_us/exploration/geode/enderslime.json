@@ -1,0 +1,13 @@
+{
+  "title": "Enderslime Geodes",
+  "image": {
+    "file": "tconstruct:book/images/geodes/enderslime.png",
+    "width": 180,
+    "height": 99
+  },
+  "text": [
+    {
+      "text": "Enderslime Geode можно найти на внешних островах Энда (The End): и под землёй, и парящими сами по себе. Порой трудно отличить жеоду от других камней, плавающих в этом небе."
+    }
+  ]
+}

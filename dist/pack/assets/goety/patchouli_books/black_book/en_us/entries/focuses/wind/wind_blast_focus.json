@@ -1,0 +1,20 @@
+{
+  "name": "Wind Blast Focus",
+  "icon": "goety:wind_blast_focus",
+  "category": "goety:focuses/wind",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wind Blast Focus позволяет призвать перед собой порыв ветра, отбрасывающий существ в твоей линии взгляда. К сожалению, порыв не наносит урона, зато ты можешь сбрасывать существ с уступов — пусть и, признаться, с небольшого расстояния!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/wind_blast_focus",
+      "text": "При сотворении разными посохами порыв ветра может накладывать на цели дополнительные эффекты."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wind_staff)Wind Staff$(), дальность отбрасывания увеличивается."
+    }
+  ]
+}

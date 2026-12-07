@@ -1,0 +1,22 @@
+{
+  "name": "Phantasm Focus",
+  "icon": "goety:phantasm_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Phantoms — настоящая диковинка: существа, летающие между реальностью и нереальностью и являющиеся лишь тем, кто не спит. С этим фокусом ты можешь призывать их и подчинять своей воле."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/phantasm_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/necro_staff)Necro Staff$(), за раз призывается больше фантомов."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:phantasm_focus": 1
+  }
+}

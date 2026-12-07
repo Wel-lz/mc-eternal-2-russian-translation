@@ -1,0 +1,16 @@
+{
+  "name": "Ominous Shackles",
+  "icon": "goety:ominous_shackles",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Villagers трудно перевозить, а привычный способ — посадить их в лодку — выглядит нелепо на суше. С этими оковами возиться с ними придётся куда меньше."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous_shackles",
+      "text": "Применение на Villagers или Wandering Traders превратит их в $(l:mutations/prisoners)Prisoners$()."
+    }
+  ]
+}

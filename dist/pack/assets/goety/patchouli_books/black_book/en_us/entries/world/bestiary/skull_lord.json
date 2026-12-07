@@ -1,0 +1,32 @@
+{
+  "name": "Skull Lords",
+  "icon": "minecraft:skeleton_skull",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_skull_lord",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Осквернение и попытка открыть банку в великой гробнице высвободили разъярённого владыку, когда-то правившего этим строением. Похоже, у него есть частица тёмной магии, которую он не успел завершить при жизни."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:skull_lord"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "К несчастью для искателей сокровищ и магов, тёмному владыке Crypt удалось остаться привязанным к материальному миру, чтобы охранять свои сокровища. Его голова — источник силы и разума, и она защищена, когда он воссоздаёт своё бронированное, но скелетированное тело."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:frozen_blade",
+      "title": "Frozen Blade",
+      "text": "Во время битвы они, похоже, орудуют особым клинком, похожим на Fell Blade Haunted Armor, но гораздо холоднее — настолько, что простой порез от него вызывает быстрое замерзание. Их можно чинить, применяя Cursed Metal Ingot на Anvil"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:cursed_paladin_helmet",
+      "title": "Cursed Paladin Armor",
+      "text": "Гораздо более изящная и улучшенная версия Cursed Knight Armor, дающая больше брони и стойкости."
+    }
+  ]
+}

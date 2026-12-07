@@ -1,0 +1,30 @@
+{
+  "name": "Nether Robes",
+  "icon": "goety:nether_robe",
+  "category": "goety:crafts/garment",
+  "advancement": "goety:goety/read_bygone_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Познав Nether глубже, ты сумел создать мантию, наполняющую владельца его пламенем. Владелец устойчив к огненным атакам и быстрее тушит на себе огонь. Мантии также удешевляют заклинания Nether, а слуги Nether регенерируют за счёт Soul Energy своего призывателя."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:nether_robe"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:nether_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Nether Crown вдвое сокращает время сотворения заклинаний Nether и не даёт слугам, рождённым в The Nether, исчезать со временем, как Vexes."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:nether_robe": 1,
+    "goety:nether_robe_warped": 1,
+    "goety:nether_crown": 2
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Phyto-Gro",
+  "icon": "thermal:phytogro",
+  "read_by_default": true,
+  "category": "thermal:plants",
+  "flag": "|mod:thermal_cultivation,mod:thermal_expansion",
+  "pages": [
+    {
+      "flag": "&mod:thermal_cultivation,!mod:thermal_expansion",
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:phytogro_2",
+      "text": "Phyto-Gro — удобрение, плотно набитое всеми питательными веществами, которые нужны растениям. Его можно применять прямо на растения или рассыпать по области с помощью $(l:thermal:equipment/explosives/phyto_explosives)некоторых взрывчаток$(/l)."
+    },
+    {
+      "flag": "&!mod:thermal_cultivation,mod:thermal_expansion",
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:phytogro_2",
+      "text": "Phyto-Gro — удобрение, плотно набитое всеми питательными веществами, которые нужны растениям. Его можно применять прямо на растения или использовать в механизмах как $(l:thermal:world/materials/catalysts)катализатор$(/l)."
+    },
+    {
+      "flag": "&mod:thermal_cultivation,mod:thermal_expansion",
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:phytogro_2",
+      "text": "Phyto-Gro — удобрение, плотно набитое всеми питательными веществами, которые нужны растениям. Его можно применять прямо на растения, рассыпать по области с помощью $(l:thermal:equipment/explosives/phyto_explosives)некоторых взрывчаток$(/l) или использовать в механизмах как $(l:thermal:world/materials/catalysts)катализатор$(/l)."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:phytogro_4",
+      "text": "$(o)Старейшины деревень рассказывают об утерянной формуле Phyto-Gro, которую можно было насытить соком и редстоун-флюксом, чтобы повысить урожайность далеко за пределы естественной. К сожалению, все попытки воссоздать её закончились неудачей.$()"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:phytogro_8",
+      "B.recipe": "thermal:phytosoil"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Phyto-Soil — земля, пропитанная Phyto-Gro. Она примерно вдвое ускоряет рост растений на ней, а с помощью $(l:thermal:technology/devices/soil_infuser)Phyto-Soil Infuser$(/l) ускорение можно довести до ~5x. Как и обычную землю, её нужно вспахать, чтобы на ней росли культуры. В отличие от обычной грядки, блок Tilled Phyto-Soil нельзя вытоптать, и ему не нужна вода поблизости, чтобы оставаться увлажнённым."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "extraquests.key_value.ignore.tooltip": "Будет ли награда игнорировать прогресс заданий?",
+  "extraquests.timer.questid.tooltip": "Оставьте поле пустым, чтобы сбросить текущий квест"
+}

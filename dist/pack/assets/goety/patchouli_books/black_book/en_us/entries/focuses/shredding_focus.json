@@ -1,0 +1,16 @@
+{
+  "name": "Shredding Focus",
+  "icon": "goety:shredding_focus",
+  "category": "goety:focuses",
+  "advancement": "goety:goety/get_ruby",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призывает перед тобой ряд королевских магических шипов, постоянно наносящих урон, игнорирующий броню (если она не зачарована), всем целям, попавшим в них. Если колдовать сидя, шипы призываются кругом вокруг тебя."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/shredding_focus"
+    }
+  ]
+}

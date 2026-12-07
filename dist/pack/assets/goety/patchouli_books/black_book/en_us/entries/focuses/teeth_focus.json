@@ -1,0 +1,15 @@
+{
+  "name": "Teeth Focus",
+  "icon": "goety:teeth_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призывает могучий зуб над местом, целью или заклинателем (если колдовать с Shift), который обрушивается на землю и призывает вокруг себя пики, подбрасывая существ в воздух и сильно замедляя их на 5 секунд."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/teeth_focus"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Виджет Item Assignment",
+  "icon": "pneumaticcraft:textures/progwidgets/item_assign_piece.png",
+  "category": "pneumaticcraft:widget_other",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Виджет $(thing)Item Assignment/$ — продвинутый виджет, позволяющий сохранить предмет в $(l:programming/variables)переменной/$. Переменные могут быть координатами или предметами; здесь речь о вторых.$(p)Информацию о координатных переменных и общее объяснение переменных смотри в описании виджета $(l:programming/coordinate_operator)Coordinate Operator/$."
+    },
+    {
+      "type": "text",
+      "text": "Чтобы сохранить предмет в заданной $(thing)переменной/$, поставь виджет $(l:programming/item_filter)Item Filter/$ с нужным предметом с $(italic)правой/$ стороны виджета $(thing)Item Assignment/$. Этот предмет будет присвоен переменной, которую ты укажешь, нажав $(thing)ПКМ/$ по виджету $(thing)Item Assignment/$. Из фильтра переносится только сам предмет, настройки фильтра — нет.$(p)Если опустить виджет $(thing)Item Filter/$, переменной будет присвоен предмет, который держит дрон."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/item_assign_piece.png"
+      ],
+      "text": "$(italic)Виджет Item Assignment/$"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Eye of the Void",
+  "icon": "goety:void_eye",
+  "category": "goety:crafts",
+  "advancement": "minecraft:story/enter_the_end",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты и сам не знаешь, что тебя толкнуло, но ты решил покрыть Eye of Ender сущностью Void, и получилось особое око, ведущее к $(l:world/final_terminal)месту силы$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:void_eye",
+      "text": "Похоже, при использовании оно бросает копию глаза, а не расходуется целиком. Однако при этом оно изнашивается."
+    }
+  ]
+}

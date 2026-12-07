@@ -1,0 +1,14 @@
+{
+  "name": "Expanded RF Coil",
+  "icon": "thermal:rf_coil_augment",
+  "category": "thermal:augments",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/rf_coil_augment",
+      "title": "Expanded RF Coil",
+      "text": "Улучшение Expanded RF Coil умножает хранилище и передачу RF на 4."
+    }
+  ]
+}

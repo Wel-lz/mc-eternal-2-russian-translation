@@ -1,0 +1,38 @@
+{
+  "name": "Black Beast",
+  "icon": "minecraft:chain",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_haunting_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Если Wraith как следует вселится в Black Wolf, получится могучее неестественное существо, способное разрывать врагов иссушающими когтями и проклятиями или, если враг вне досягаемости, призывать призраки голов, которые кусают его."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_black_wolf_to_black_beast"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:black_beast",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Зверя можно лечить, скармливая ему мясо, как прирученных волков, и он пассивно лечится, если его владелец носит Wild Robe. Если нажать по нему ПКМ с Taglock Kit, в котором есть помеченное существо, зверь выследит это существо и вернётся к владельцу, расправившись с добычей."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:howling_soul",
+      "text": "После смерти зверь превращается в душу: если нажать ею ПКМ по Black Wolf (верному или нет), душа вселится в него и превратит обратно в изначальную форму."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Моб основан на 'Nightmare Stalker' из мода 'Born In Chaos' автора 'mongoose_artist'."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:howling_soul": 5
+  }
+}

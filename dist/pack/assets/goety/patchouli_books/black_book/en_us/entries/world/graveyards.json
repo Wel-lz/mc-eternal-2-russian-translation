@@ -1,0 +1,23 @@
+{
+  "name": "Кладбища",
+  "icon": "goety:shade_stone_polished",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "По всему миру замечены населённые призраками кладбища, которые, по слухам, прокляты тёмной магией, а некоторые сообщали, что слышали рычание неподалёку. Возможно, в некоторых могилах есть сокровища..."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/graveyard.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/graveyard"
+    }
+  ]
+}

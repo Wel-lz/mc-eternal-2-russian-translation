@@ -1,0 +1,33 @@
+{
+  "name": "Harvesting Drone",
+  "icon": "pneumaticcraft:harvesting_drone",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:pressure_chamber",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Harvesting Drone/$ — специализированный непрограммируемый тип $(l:tools/drone)Drone/$, который выполняет $(l:programming/harvest)сбор урожая и вырубку деревьев/$ в кубе 17x17x17 с центром в блоке, где он развёрнут. Drone $(italic)не/$ подбирает собранные предметы."
+    },
+    {
+      "type": "spotlight",
+      "title": "Автоматическая зарядка",
+      "item": "pneumaticcraft:charging_station",
+      "text": "Как и всем типам Drone, этим дронам для работы нужно $(l:base_concepts/pressure)давление/$, и при нехватке воздуха они автоматически отправляются на поиски $(l:tools/drone#charging)Charging Station с Dispenser Upgrade/$."
+    },
+    {
+      "type": "entity",
+      "entity": "pneumaticcraft:harvesting_drone",
+      "offset": -0.3
+    },
+    {
+      "type": "text",
+      "title": "Использование инструмента",
+      "text": "Если развернуть $(item)Harvesting Drone/$ с помощью $(thing)ПКМ, присев/$, у инвентаря, содержащего (только) $(item)Hoe/$ любого типа, дрон будет использовать эту мотыгу для автоматической пересадки культур и не станет работать без мотыги. Если пересадка тебе не нужна, просто разверни дрон у любого другого блока."
+    },
+    {
+      "type": "crafting",
+      "text": "Заметь, что Harvesting Drone научились рубить деревья мотыгой вместо топора; они у нас такие смышлёные.",
+      "recipe": "pneumaticcraft:harvesting_drone"
+    }
+  ]
+}

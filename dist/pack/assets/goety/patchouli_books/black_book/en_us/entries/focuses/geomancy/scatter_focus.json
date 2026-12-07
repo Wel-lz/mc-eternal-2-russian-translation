@@ -1,0 +1,19 @@
+{
+  "name": "Scatter Focus",
+  "icon": "goety:scatter_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус создаёт вокруг заклинателя мины, которые через секунду взводятся и взрываются (не разрушая блоки), когда рядом проходит неальянсная цель."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/scatter_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/geo_staff)Geo Staff$(), заклинание работает иначе. Вместо того чтобы по умолчанию мгновенно призывать три мины-россыпи, заклинателю нужно непрерывно колдовать, пока вокруг не появится до четырнадцати мин."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Страница проекта на GitHub Pages: https://wel-lz.github.io/mc-eternal-2-russian-translation/
+title: "Русификатор MC Eternal 2"
+tagline: "перевод сборки на русский язык (Minecraft 1.20.1)"
+description: "Русификатор сборки MC Eternal 2 для Minecraft 1.20.1 (Forge): перевод квестов, достижений, навыков, книг и подсказок на русский язык. Скачать и установить."
+lang: ru
+url: "https://wel-lz.github.io"
+baseurl: "/mc-eternal-2-russian-translation"
+theme: jekyll-theme-cayman
+show_downloads: false
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Подтверждение прав на сайт в поисковых системах: вставьте коды и уберите решётки.
+# webmaster_verifications:
+#   google: КОД_ИЗ_GOOGLE_SEARCH_CONSOLE
+#   yandex: КОД_ИЗ_ЯНДЕКС_ВЕБМАСТЕРА

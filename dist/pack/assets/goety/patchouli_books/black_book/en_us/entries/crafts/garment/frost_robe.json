@@ -1,0 +1,28 @@
+{
+  "name": "Frost Robes",
+  "icon": "goety:frost_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Frost Robes наделяют владельца силой всего холодного. Владелец никогда не замерзает, устойчив к атакам Freezing и свободно проходит сквозь Powdered Snow. Мантии также удешевляют заклинания Frost."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:frost_robe"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:frost_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Frost Crown вдвое сокращает время сотворения заклинаний Frost и не даёт некоторым ледяным слугам исчезать со временем, как Vexes."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:frost_robe": 1,
+    "goety:frost_robe_cryo": 1,
+    "goety:frost_crown": 2
+  }
+}

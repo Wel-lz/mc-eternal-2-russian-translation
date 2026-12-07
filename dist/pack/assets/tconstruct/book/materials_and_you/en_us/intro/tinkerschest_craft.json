@@ -1,0 +1,9 @@
+{
+  "title": "Создание Tinker's Chest",
+  "recipe": "tconstruct:tables/tinkers_chest",
+  "description": [
+    {
+      "text": "После создания сундук можно покрасить в любой цвет."
+    }
+  ]
+}

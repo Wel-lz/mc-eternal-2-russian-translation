@@ -1,0 +1,20 @@
+{
+  "name": "Soul Menderer",
+  "icon": "goety:soul_mender",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/craft_dark_ingot",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Soul Menderer — мощное устройство, которое чинит повреждённое оружие и инструменты с помощью Soul Energy. Чтобы активировать Soul Menderer, его нужно поставить на $(l:intro/cursed_cage)Cursed Cage$() с Totem или $(l:crafts/soul_transfer_gem)Transfer Gem$() внутри, после чего он будет медленно чинить предмет внутри себя."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:soul_mender"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:soul_mender": 1
+  }
+}

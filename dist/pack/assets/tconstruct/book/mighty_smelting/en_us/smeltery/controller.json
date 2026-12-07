@@ -1,0 +1,13 @@
+{
+  "title": "Smeltery Controller",
+  "image": {
+    "file": "tconstruct:book/images/scontroller.png",
+    "width": 128,
+    "height": 64
+  },
+  "text": [
+    {
+      "text": "С помощью Melter вылей четыре слитка Copper на Seared Bricks, чтобы получить Smeltery Controller."
+    }
+  ]
+}

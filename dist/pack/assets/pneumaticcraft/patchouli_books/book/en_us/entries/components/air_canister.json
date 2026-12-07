@@ -1,0 +1,17 @@
+{
+  "name": "Air Canister",
+  "icon": "pneumaticcraft:air_canister",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Air Canister/$ — компонент для создания любого предмета или инструмента, в который можно $(l:base_concepts/pressure)закачивать давление/$. Его также можно заряжать и разряжать в $(l:machines/charging_station)Charging Station/$. У $(item)Air Canister/$ объём 3000mL, и его можно зарядить до 10 bar (он не взорвётся).$(p)Любые пневматические предметы, созданные с $(item)Air Canister/$, сохранят воздух из баллона."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Air Canister",
+      "recipe": "pneumaticcraft:air_canister"
+    }
+  ]
+}

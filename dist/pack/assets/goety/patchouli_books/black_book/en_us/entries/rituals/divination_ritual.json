@@ -1,0 +1,60 @@
+{
+  "name": "Ритуал прорицания",
+  "icon": "goety:crystal_ball",
+  "category": "goety:rituals",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)1 Crystal Ball (любой) $(li)16 горящих свечей $(li)1 Skeleton Skull"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/divination_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Слово «некромантия» означает искусство прорицания через духов мёртвых. Используя силу душ, ты можешь проводить ритуалы, раскрывающие тебе местоположение определённых мест."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/ancient_city"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/desert_pyramid"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/jungle_temple"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/pillager_outpost"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/stronghold"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/woodland_mansion"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/nether/fortress"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/nether/bastion_remnant"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:locate/end/end_city"
+    }
+  ]
+}

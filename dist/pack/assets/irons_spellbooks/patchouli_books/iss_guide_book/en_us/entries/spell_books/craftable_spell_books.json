@@ -1,0 +1,54 @@
+{
+  "name": "Простые книги заклинаний",
+  "icon": "irons_spellbooks:iron_spell_book",
+  "category": "irons_spellbooks:root",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Создаваемые книги заклинаний",
+      "text": "Многие Spell Books можно создать из сочетания ванильных и тайных материалов. Каждый следующий уровень увеличивает число слотов книги и часто даёт дополнительные бонусы, повышая силу и количество заклинаний, которые она вмещает."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:copper_spell_book",
+      "recipe2": "irons_spellbooks:iron_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:gold_spell_book",
+      "recipe2": "irons_spellbooks:diamond_spell_book"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:netherite_spell_book",
+      "recipe2": "irons_spellbooks:dragonskin_spell_book"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Именные книги заклинаний",
+      "text": "Именные книги заклинаний спрятаны во многих уголках мира и часто дают бонусы везучим искателям приключений, которые смотрят в нужных местах."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:rotten_spell_book",
+      "text": "Когда-то это, возможно, была более мощная книга, но она истлела, оставив лишь три страницы. И всё же она сильнее большинства книг заклинаний Overworld. Её можно найти в столь же гнилых местах по всему Верхнему миру."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:villager_spell_book",
+      "text": "Обычная книга с толикой благословения — подходящий проводник божественной магии. Заслужи доверие жителей деревень, особенно освобождая пленников у Archevoker, и рано или поздно такая книга окажется у тебя в руках."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blaze_spell_book",
+      "text": "В каждом Blaze, сам того не зная, припрятана такая. Весь фокус в том, чтобы убить его и надеяться, что она не превратится в пепел."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:druidic_spell_book",
+      "text": "В Rotten Spell Book всё ещё теплится мощная магическая энергия. Книгу можно благословить заново, если применить подходящее средство."
+    }
+  ]
+}

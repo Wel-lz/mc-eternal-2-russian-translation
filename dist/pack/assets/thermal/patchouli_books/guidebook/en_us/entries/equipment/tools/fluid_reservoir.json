@@ -1,0 +1,24 @@
+{
+  "name": "Reservoir",
+  "icon": "thermal:fluid_reservoir",
+  "category": "thermal:tools",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вмещает умеренное количество жидкости и позволяет её выливать. Нажми '$(k:cofh.mode_change_increment)', чтобы переключить режим Empty/Fill. Используй, пригнувшись, чтобы включить или выключить автоматическое пополнение большинства других удерживаемых (или надетых) ёмкостей с жидкостью. Его можно наполнять жидкостью и улучшать в Tinker's Workbench."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:fluid_reservoir",
+      "title": "Reservoir",
+      "text": "Его можно зачаровать на $(l:thermal:world/holding)Holding$(/l), чтобы увеличить ёмкость жидкости."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)Expanded Tank Construction$(/l)"
+    }
+  ]
+}

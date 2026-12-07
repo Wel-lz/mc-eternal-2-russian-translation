@@ -1,0 +1,19 @@
+{
+  "name": "Виджет Right Click Entity",
+  "icon": "pneumaticcraft:textures/progwidgets/entity_right_click_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:tools/drone)Drone/$ сделает $(thing)ПКМ/$ предметом из своего первого слота инвентаря по каждой сущности в указанной $(l:programming/area)Area/$ по одному разу. Так можно стричь овец, доить коров, разводить животных и многое другое!$(p)Помни, что все виджеты $(l:programming/area)Area/$, подключённые к этому виджету, должны иметь тип области $(thing)Box/$: это единственная поддерживаемая форма. Однако другие формы можно получить, используя белые и чёрные списки областей."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/entity_right_click_piece.png"
+      ],
+      "text": "$(italic)Тык/$"
+    }
+  ]
+}

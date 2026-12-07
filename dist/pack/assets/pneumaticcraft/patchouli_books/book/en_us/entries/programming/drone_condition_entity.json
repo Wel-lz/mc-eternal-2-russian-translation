@@ -1,0 +1,19 @@
+{
+  "name": "Виджет Drone Condition: Entity",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_drone_entity_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)Condition/$.$(p)Виджет $(thing)Drone Condition: Entity/$ позволяет проверить сущность, которую сейчас несёт этот $(l:tools/drone)Drone/$. Можно добавить необязательный виджет $(l:programming/text)Text/$ с $(l:base_concepts/entity_filter)Entity Filter/$, чтобы отфильтровать проверяемую сущность. Без виджета $(thing)Text/$ условие будет истинным, если несётся $(italic)любая/$ сущность."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_drone_entity_piece.png"
+      ],
+      "text": "$(italic)Виджет Drone Condition: Entity/$"
+    }
+  ]
+}

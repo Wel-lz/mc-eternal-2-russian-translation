@@ -1,0 +1,28 @@
+{
+  "name": "Decoctive Diffuser",
+  "icon": "thermal:device_potion_diffuser",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "|mod:thermal_expansion,mod:thermal_innovation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Decoctive Diffuser — устройство, которое периодически расходует $(l:thermal:technology/potion_fluid)жидкость зелий$(/l), чтобы распространять эффекты зелий на ближайших мобов. Эффекты, полученные таким образом, длятся 1/4 от времени обычного зелья. Когда в зоне действия нет мобов, оно автоматически прекращает работу. В базовом виде диффузор распространяет эффекты зелий в области 9x9x9 с центром на нём; с помощью $(l:thermal:technology/augments/area_radius)улучшений Radial Enhancement$(/l) её можно увеличить до 15x15x15."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_potion_diffuser",
+      "title": "Decoctive Diffuser",
+      "text": "Реагенты, а именно редстоун и светокамень, можно использовать, чтобы увеличить длительность и повысить уровень эффекта (до IV) ценой длительности соответственно. Один предмет-реагент служит 16 операций диффузора."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "При управлении редстоуном диффузор применяет эффекты зелий в момент включения, пока в его радиусе есть мобы. Так он всегда надёжно срабатывает от импульса."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)Expanded Tank Construction$(/l)$(li)$(l:thermal:technology/augments/area_radius)Radial Enhancement$(/l)$(li)$(l:thermal:technology/augments/potion_amplifier)Alchemical Amplifier$(/l)$(li)$(l:thermal:technology/augments/potion_duration)Alchemical Extender$(/l)"
+    }
+  ]
+}

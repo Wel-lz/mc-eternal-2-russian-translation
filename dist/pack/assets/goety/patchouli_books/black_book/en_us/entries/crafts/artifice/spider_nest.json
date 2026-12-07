@@ -1,0 +1,36 @@
+{
+  "name": "Spider Nests",
+  "icon": "goety:spider_nest",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Если окружить кусок сырого мяса множеством Spider Eggs, получится Spider Nest. Клик ПКМ по нему с мясом или подача мяса воронкой заставит его породить верного $(l:summons/spider_servants)Spider Servant$(). В зависимости от окружения, подобно $(l:rituals/dark_altar)алтарям$(), слуга может появиться в виде иного варианта, чем обычный паук."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:spider_nest",
+      "text": "Клик ПКМ по гнезду с Wand или Staff сделает так, что слуга будет появляться, только если поблизости есть подходящая цель. А если кликнуть, присев, переключится режим: слуга будет появляться либо охраняя блок, либо следуя за владельцем."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Cave Spider Servants",
+      "text": "Требования: $(li)Гнездо находится в Mineshaft $(br)$(l)ИЛИ$()$() $(li)8 Podzol $(li)8 грибов любого типа $(li)8 Stone"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Web Spider Servants",
+      "text": "Требования: $(li)16 Leaves $(li)8 Cobwebs"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Icy Spider Servants",
+      "text": "Требования: $(li)Гнездо находится в снежном биоме $(br)$(l)ИЛИ$()$() $(li)16 блоков льда любого типа $(li)8 Snow Blocks $(li)4 $(l:goety:crafts/artifice/freezing_lamp)Freezing Lamps$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Bone Spider Servants",
+      "text": "Требования: $(li)Гнездо находится в Crypt $(br)$(l)ИЛИ$()$() $(li)16 Bone Blocks $(li)4 Skull Piles"
+    }
+  ]
+}

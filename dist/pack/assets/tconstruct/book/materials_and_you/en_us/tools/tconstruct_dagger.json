@@ -1,0 +1,17 @@
+{
+  "tool": "tconstruct:dagger",
+  "text": [
+    {
+      "text": "Dagger — универсальное оружие для быстрого воина. У него низкий урон, но высокая скорость, позволяющая наносить быстрые частые удары. Кинжал можно держать и во второй руке, получая два кинжала."
+    },
+    {
+      "text": "\n"
+    }
+  ],
+  "properties": [
+    "Low Damage",
+    "High Speed",
+    "Able to use in off-hand",
+    "Stacks to 2 when crafting and modifying"
+  ]
+}

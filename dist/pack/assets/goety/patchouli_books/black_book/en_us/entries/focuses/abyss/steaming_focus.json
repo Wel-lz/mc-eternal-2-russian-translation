@@ -1,0 +1,19 @@
+{
+  "name": "Steaming Focus",
+  "icon": "goety:steaming_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание позволяет выпустить поток горячих парящих снарядов в направлении твоего взгляда, нанося урон и отбрасывая существ при попадании."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/steaming_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/abyss_staff)Abyss Staff$(), заклинатель выпускает больше потоков снарядов."
+    }
+  ]
+}

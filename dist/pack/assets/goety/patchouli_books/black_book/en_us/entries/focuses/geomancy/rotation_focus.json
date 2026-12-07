@@ -1,0 +1,15 @@
+{
+  "name": "Rotation Focus",
+  "icon": "goety:rotation_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Простой фокус, поворачивающий блок и меняющий его ориентацию и направление."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/rotation_focus"
+    }
+  ]
+}

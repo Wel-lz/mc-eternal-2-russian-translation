@@ -1,0 +1,45 @@
+{
+  "name": "Bear Servants",
+  "icon": "minecraft:salmon",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Верные и агрессивные, эти медведи — отличные слуги, чтобы рвать и терзать врагов когтями. Также годятся в ездовые, причём без седла, если не обращать внимания на их низкую скорость."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Верного медведя можно призвать с помощью $(l:focuses/wild/mauling_focus)Mauling Focus$() либо ритуалом, который призывает его без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_bear_servant_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bear_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ по верному Bear Servant с рыбой вылечит его. Если призвать медведя-слугу в холодном биоме или с помощью $(l:crafts/staff/frost_staff)Frost Staff$(), появится Polar Bear Servant."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:polar_bear_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Другой способ получить Polar Bear Servant — заставить обычного Polar Bear подчиниться тебе с помощью ритуала обращения."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_polar_bear_to_polar_bear_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Bear Servant, призванные ритуалами, могут размножаться друг с другом, если нажать по ним ПКМ с Honeycomb."
+    }
+  ]
+}

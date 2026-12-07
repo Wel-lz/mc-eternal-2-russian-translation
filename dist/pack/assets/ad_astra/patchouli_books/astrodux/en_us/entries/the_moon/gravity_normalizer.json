@@ -1,0 +1,19 @@
+{
+  "name": "Gravity Normalizer",
+  "icon": "ad_astra:gravity_normalizer",
+  "sortnum": 3,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Gravity Normalizer",
+      "item": "ad_astra:gravity_normalizer",
+      "text": "Gravity Normalizer позволяет создать искусственную гравитацию в герметичной области, подобно Oxygen Distributor. У него есть ползунок для выбора целевой гравитации — от 0-G до 2-G. Gravity Normalizer потребляют много энергии, так что не ставь их, если они не нужны твоей конструкции."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Рецепт Gravity Normalizer",
+      "recipe": "ad_astra:gravity_normalizer"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Начать",
+  "icon": "pneumaticcraft:textures/gui/icon/gui_no_problem.png",
+  "category": "pneumaticcraft:base_concepts",
+  "priority": "true",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Добро пожаловать в PneumaticCraft!$(li)Раздобудь $(thing)Iron/$ и $(thing)Stone/$.  Для начала тебе понадобится примерно по стаку каждого (железа можно чуть меньше).$(li)Брось железо на землю и взорви его. Да, правда.$(li)Собери получившееся $(thing)Compressed Iron/$ (немного пропадёт при взрыве).$(li)Сделай несколько $(l:tubes/pressure_tubes)Pressure Tubes/$.$(li)Сделай немного $(l:base_concepts/building_materials)Reinforced Stone/$.$(li)Построй $(l:manufacturing/pressure_chamber)Pressure Chamber/$."
+    },
+    {
+      "type": "text",
+      "text": "Дальше будут открываться новые разделы этого руководства, в зависимости от $(thing)достижений/$, которые ты получаешь за продвижение по $(pncr). Заглядывай на страницу достижений мода, чтобы узнать, что делать дальше (за открытие некоторых достижений ты также получишь немного $(thing)опыта/$, так что приятный бонус)."
+    }
+  ]
+}

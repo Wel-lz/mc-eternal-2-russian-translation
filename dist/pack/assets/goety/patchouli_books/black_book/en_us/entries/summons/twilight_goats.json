@@ -1,0 +1,28 @@
+{
+  "name": "Twilight Goats",
+  "icon": "minecraft:goat_horn",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Тёмные и свирепые версии обычных коз, эти тёмные предвестники таранят врагов хозяина или насаживают их на рога, а если рогов лишились, кусают."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Сумеречных коз можно призвать с помощью $(l:focuses/wild/hunting_focus)Hunting Focus$() в горах, с помощью $(l:crafts/staff/wind_staff)Wind Staff$() либо ритуалом, который призывает их без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_twilight_goat_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:twilight_goat",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ по верной Twilight Goat с любой съедобной едой вылечит её."
+    }
+  ]
+}

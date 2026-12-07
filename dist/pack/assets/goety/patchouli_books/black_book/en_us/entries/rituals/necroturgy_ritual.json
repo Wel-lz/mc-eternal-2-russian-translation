@@ -1,0 +1,24 @@
+{
+  "name": "Ритуал некротургии",
+  "icon": "goety:rotting_focus",
+  "category": "goety:rituals",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)16 неделевых плит, кроме деревянных $(li)16 блоков Sculk или $(l:goety:crafts/grave_soil)Grave Soil$() $(li)8 непустых цветочных горшков $(li)Проводить ночью"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/necroturgy_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Возведя могилы из Sculk или Grave Soil, ты нашёл способ собирать больше некротургических энергий для ритуалов. Однако Sculk хранит огромное количество некротической энергии, а Grave Soil более хрупкая и после завершения ритуала с большой вероятностью превращается в Dark Dirt."
+    }
+  ]
+}

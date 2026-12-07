@@ -1,0 +1,18 @@
+{
+  "name": "Troop Focus",
+  "icon": "goety:troop_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Изменённый Call Focus: вместо того чтобы хранить отдельного слугу, он хранит вид и тип слуги, позволяя вместо этого призвать всех слуг этого типа."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/troop_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:troop_focus": 1
+  }
+}

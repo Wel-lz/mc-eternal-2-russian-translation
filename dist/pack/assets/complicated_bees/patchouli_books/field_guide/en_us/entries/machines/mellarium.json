@@ -1,0 +1,109 @@
+{
+  "name": "Mellarium",
+  "icon": "complicated_bees:mellarium_base",
+  "category": "complicated_bees:machines",
+  "advancement": "complicated_bees:advanced_products",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Теперь, когда у тебя за плечами чуть больше пчелиного опыта, стоит поискать лучший способ содержать пчёл.$(br2)Mellarium — это апиарий промышленного размера, в который можно ставить особые модули, способные вывести твоё производство на новую скорость."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Mellarium даёт базовый множитель 1.25x к продуктивности, который можно повысить модулями.$(br2)Также важно отметить, что $(l)небазовые блоки Mellarium нельзя ставить в верхний слой$() Mellarium."
+    },
+    {
+      "type": "patchouli:multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "BBB",
+            "BBB",
+            "BBB"
+          ],
+          [
+            "###",
+            "#B#",
+            "###"
+          ],
+          [
+            "###",
+            "#0#",
+            "###"
+          ]
+        ],
+        "mapping": {
+          "B": "complicated_bees:mellarium_base",
+          "#": "#complicated_bees:multiblock/mellarium",
+          "0": "#complicated_bees:multiblock/mellarium"
+        }
+      },
+      "text": "Старайся не строить их на границах чанков и вплотную друг к другу."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_panel",
+      "recipe2": "complicated_bees:mellarium_base"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_frame_housing_1",
+      "title": "Frame Housings",
+      "text": "Frame Housings вмещают рамки в зависимости от уровня: базовый — одну, обычный — две, большой — три. Эти рамки перемножаются, но с убывающей отдачей, вплоть до предела 50,000x."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_frame_housing_2",
+      "recipe2": "complicated_bees:mellarium_frame_housing_3",
+      "title": "Frame Housings"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_mutator",
+      "title": "Mutator",
+      "text": "Расходует один катализатор каждый раз, когда умирает царица, чтобы повысить шанс появления мутировавшего потомства — возможные катализаторы смотри в просмотрщике рецептов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_temp_unit",
+      "title": "Temperature Unit",
+      "text": "С каждым тиком жизненного цикла пчёл есть шанс, что будут израсходованы определённые предметы, чтобы повысить или понизить температуру в Mellarium — возможное топливо смотри в просмотрщике рецептов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_hydroregulator",
+      "title": "Hydroregulator",
+      "text": "С каждым тиком жизненного цикла пчёл есть шанс, что будут израсходованы определённые предметы, чтобы повысить или понизить влажность в Mellarium, с шансом получить остаток — смотри в просмотрщике рецептов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_rain_shield",
+      "title": "Rain Shield",
+      "text": "С помощью силы Heart of the Sea защищает пчёл от непогоды."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_energy_cell",
+      "title": "Energy Cell",
+      "text": "Хранит энергию для модулей, использующих энергию."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_skybox",
+      "title": "Skybox",
+      "text": "Использует энергию, чтобы имитировать для пчёл небо."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_temporal_simulator",
+      "title": "Temporal Simulator",
+      "text": "Использует энергию, чтобы пчёлы не засыпали."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:mellarium_output_hatch",
+      "title": "Output Hatch",
+      "text": "Очень быстро выдаёт предметы в соприкасающиеся инвентари."
+    }
+  ]
+}

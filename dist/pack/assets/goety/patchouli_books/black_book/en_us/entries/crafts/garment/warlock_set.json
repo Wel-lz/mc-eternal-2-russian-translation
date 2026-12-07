@@ -1,0 +1,31 @@
+{
+  "name": "Warlock Set",
+  "icon": "goety:warlock_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Warlocks, как известно, носят грибные коричневые мантии с красивым поясом. С помощью Red Wool, пары Wartful Eggs и Nether Warts ты выяснил, как сделать собственный Warlock Sash, и теперь Wartful Egg больше не вредит тебе."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:warlock_sash"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:warlock_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Warlock Robe даёт владельцу сопротивление магическому урону и 10%% шанс не потратить Wartful Egg или Snap Fungi, а также 25%% шанс, что с полностью выросших Snap Warts выпадет дополнительный Snap Fungi. Sash и Robe также повышают вероятность того, что с пауков выпадут Spider Eggs. Если на владельце негативный эффект, одеяние автоматически расходует любые Wartful Eggs из его инвентаря."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Как и Witches Hat с Robe, Warlock Robes делают всех ведьм и Warlocks нейтральными и готовыми к обмену."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:warlock_robe": 2,
+    "goety:warlock_robe_dark": 2
+  }
+}

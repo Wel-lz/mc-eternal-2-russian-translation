@@ -1,0 +1,24 @@
+{
+  "name": "Reprobate Servant",
+  "icon": "minecraft:crimson_planks",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В последнее время Wandering Trader, похоже, преображаются от удара Lightning, и ты задумался, нельзя ли сделать слугу из Reprobate, как ты это делал с ведьмами. Спустя какое-то время ты выяснил, что немного Soul Energy, Magic Emerald и Mystic Core могут превратить неуклюжего торговца в верного Reprobate."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_trader_to_reprobate"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:reprobate_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ты также можешь торговать со своим Reprobate Servant, отдав ему Emerald, и для этого не нужно надевать особую одежду. Можно торговать и с чужими Reprobate Servant, если ты в союзе с их хозяином (при его наличии) и носишь подходящий наряд."
+    }
+  ]
+}

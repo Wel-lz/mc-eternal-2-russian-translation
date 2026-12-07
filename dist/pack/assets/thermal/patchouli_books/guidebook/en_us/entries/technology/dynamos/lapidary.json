@@ -1,0 +1,24 @@
+{
+  "name": "Lapidary Dynamo",
+  "icon": "thermal:dynamo_lapidary",
+  "category": "thermal:dynamos",
+  "read_by_default": true,
+  "flag": "mod:thermal_expansion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Lapidary Dynamo использует кристаллы и самоцветы для производства RF."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:dynamo_lapidary",
+      "title": "Lapidary Dynamo",
+      "text": "$(o)Возможно, это портал в страну лунных людей, одержимых самоцветами.$()"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/dynamo_output)Auxiliary Reaction Chamber$(/l)$(li)$(l:thermal:technology/augments/dynamo_fuel)Multi-cycle Injectors$(/l)"
+    }
+  ]
+}

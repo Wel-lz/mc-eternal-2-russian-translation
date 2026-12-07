@@ -1,0 +1,18 @@
+{
+  "tool": "tconstruct:slime_chestplate",
+  "text": [
+    {
+      "text": "Надоело ходить? Попробуй полетать на этих футуристических крыльях!"
+    },
+    {
+      "text": "Чтобы создать эти футуристические крылья, просто вылей Enderslime на Elytra. Позже Slimelytra можно чинить с помощью Phantom Membrane.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "High Durability",
+    "No Armor or Defense Slots",
+    "5 Upgrade Slots",
+    "1 Ability Slot"
+  ]
+}

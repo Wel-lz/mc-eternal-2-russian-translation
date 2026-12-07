@@ -1,0 +1,13 @@
+{
+  "title": "Rose Gold Faucet",
+  "text": [
+    {
+      "text": "Более быстрый кран."
+    },
+    {
+      "text": "Создаётся отливкой 1 слитка Molten Rose Gold на Seared Faucet.",
+      "paragraph": true
+    }
+  ],
+  "item": "tinkers_advanced:rose_gold_faucet"
+}

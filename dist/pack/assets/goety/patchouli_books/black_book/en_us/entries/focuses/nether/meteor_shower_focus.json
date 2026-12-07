@@ -1,0 +1,22 @@
+{
+  "name": "Meteor Shower Focus",
+  "icon": "goety:meteor_shower_focus",
+  "category": "goety:focuses/nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Наполнив Arrow Rain Focus силой Nether, ты вызываешь дождь из взрывных лавовых бомб вместо стрел."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/meteor_shower_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/nether_staff)Nether Staff$(), с неба падает больше лавовых бомб."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:meteor_shower_focus": 1
+  }
+}

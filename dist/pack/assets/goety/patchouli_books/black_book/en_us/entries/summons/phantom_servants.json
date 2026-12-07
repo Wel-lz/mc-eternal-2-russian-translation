@@ -1,0 +1,24 @@
+{
+  "name": "Phantom Servants",
+  "icon": "minecraft:phantom_membrane",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хотя phantom обычно появляются, чтобы охотиться на недосыпающих, ты всё же нашёл способ привязать этих существ к своей службе."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:phantom_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если призвать phantom, надев Necro Cape, он станет полупрозрачным и обретёт способность проходить сквозь блоки! Этих существ можно призвать с помощью $(l:focuses/necromancy/phantasm_focus)Phantasm Focus$() либо ритуалом, который призывает их без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_phantom_servant_thrall"
+    }
+  ]
+}

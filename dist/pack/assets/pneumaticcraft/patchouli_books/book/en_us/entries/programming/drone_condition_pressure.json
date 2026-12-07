@@ -1,0 +1,19 @@
+{
+  "name": "Виджет Drone Condition: Pressure",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_drone_pressure_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)Condition/$.$(p)Виджет $(thing)Drone Condition: Pressure/$ позволяет проверить $(l:base_concepts/pressure)давление/$ этого $(l:tools/drone)Drone/$."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_drone_pressure_piece.png"
+      ],
+      "text": "$(italic)Виджет Drone Condition: Pressure/$"
+    }
+  ]
+}

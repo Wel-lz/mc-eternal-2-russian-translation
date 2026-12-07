@@ -1,0 +1,19 @@
+{
+  "tool": "tconstruct:flint_and_brick",
+  "text": [
+    {
+      "text": "Flint and Brick — недорогой инструмент, отлично подходящий для разжигания огня."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "В отличие от большинства других инструментов, он создаётся в Crafting Station или Crafting Table."
+    }
+  ],
+  "properties": [
+    "Creates fires",
+    "Starts with fiery 1",
+    "Repaired using seared or scorched bricks"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Ominous Charm",
+  "icon": "goety:ominous_charm",
+  "category": "goety:crafts/garment",
+  "advancement": "minecraft:adventure/voluntary_exile",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Когда убиваешь Patrol Captain, тебя всегда настигает проклятие Bad Omen — иногда оно полезно, но бывает и досадным, и вредным. Немного поразмыслив, ты придумал амулет, поглощающий предсмертное проклятие капитана и избавляющий тебя от эффекта, даже если амулет достиг максимального, 5-го уровня."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Более того, если на тебе сейчас действует Bad Omen, нажми ПКМ с амулетом в руке (или нажми клавишу Activate Curio, если он надет), и эффект будет поглощён. Если же захочешь наложить на себя Bad Omen из амулета, просто нажми ПКМ с ним (или клавишу Activate Curio, если он надет), пока этого эффекта на тебе нет."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ominous_charm"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ominous_charm": 1
+  }
+}

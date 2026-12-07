@@ -1,0 +1,19 @@
+{
+  "name": "Sensing Focus",
+  "icon": "goety:sensing_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус даёт тебе Tremor Sense: любое существо на земле начинает для тебя светиться. Эффект работает, только если ты тоже стоишь на земле."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/sensing_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Зачарование Potency повышает уровень эффекта Tremor Sense, удваивая радиус с каждым уровнем."
+    }
+  ]
+}

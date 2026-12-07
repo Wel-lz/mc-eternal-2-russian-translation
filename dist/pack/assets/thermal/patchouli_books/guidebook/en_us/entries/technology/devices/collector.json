@@ -1,0 +1,24 @@
+{
+  "name": "Vacuumulator",
+  "icon": "thermal:device_collector",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "|mod:thermal_expansion,mod:thermal_dynamics",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vacuumulator — устройство, которое подбирает предметы в зоне действия. Оно может подбирать шары опыта, если установлено $(l:thermal:technology/augments/xp_storage)улучшение Knowledge Concentrator$(/l). В базовом виде Vacuumulator собирает в области 9x9x9 со смещённым центром. Это можно улучшить с помощью $(l:thermal:technology/augments/area_radius)улучшений Radial Enhancement$(/l)."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_collector",
+      "title": "Vacuumulator",
+      "text": "При управлении сигналом редстоуна Vacuumulator собирает предметы сразу в момент включения. Так он всегда надёжно срабатывает от импульса."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/item_filter)Item Filter$(/l)$(li)$(l:thermal:technology/augments/xp_storage)Knowledge Concentrator$(/l)$(li)$(l:thermal:technology/augments/area_radius)Radial Enhancement$(/l)"
+    }
+  ]
+}

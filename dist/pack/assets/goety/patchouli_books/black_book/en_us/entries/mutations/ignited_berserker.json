@@ -1,0 +1,33 @@
+{
+  "name": "Ignited Berserker",
+  "icon": "cataclysm:dying_ember",
+  "category": "goety:cataclysm/mutations",
+  "advancement": "goety:goety/read_bygone_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Дух древнего берсерка, вселившийся в огненного элементаля, на удивление не закончился катастрофой."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:convert_blazes_to_ignited_berserker"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:ignited_berserker",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Моба The Berserker можно лечить, скармливая ему кости, Blaze Rod или Blaze Powder, и он пассивно лечится, если его владелец носит Necro Cape."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_cataclysm:ignited_soul",
+      "text": "Когда этих огненных ревенантов тушат, они роняют свои горящие ядра, способные вселиться в Blaze и вернуть его из мёртвых."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:ignited_soul": 4
+  }
+}

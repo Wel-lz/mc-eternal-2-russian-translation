@@ -1,0 +1,17 @@
+{
+  "name": "Redprint",
+  "icon": "thermal:redprint",
+  "category": "thermal:technology",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Redprint позволяет легко копировать и вставлять настройки твоих блоков! Чтобы сохранить настройку, нажми ПКМ по настроенному блоку с пустым Redprint. Нажми ПКМ по другим механизмам с настроенным Redprint, чтобы вставить настройку. ПКМ с Shift очищает Redprint. Держи Redprint в слоте второй руки, чтобы автоматически настраивать ставящиеся блоки."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:tools/redprint",
+      "title": "Redprint"
+    }
+  ]
+}

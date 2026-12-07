@@ -1,0 +1,13 @@
+{
+  "title": "Fuel Engraver",
+  "text": [
+    {
+      "text": "Fuel Engraver — устройство для нанесения модификаторов, способное применять улучшения в обход некоторых ограничений."
+    },
+    {
+      "text": "Для работы требуется Fuel Lens; заправлять нужно, расплавляя топливо.",
+      "paragraph": true
+    }
+  ],
+  "item": "tinkers_advanced:fuel_engraver"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Zombie Ravager",
+  "icon": "minecraft:rotten_flesh",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Знаешь, что лучше обычного Ravager? Ravager-нежить! Ну, почти. Как и большая часть нежити, Zombie Ravager горит на солнце и не умеет плавать. Он также медленнее живого собрата, но имеет небольшую прибавку к очкам Armor. В целом, идеальный скакун для Necromancer или для того, кто ненавидит солнечный свет и любит гниющие трупы."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_zombify_ravager"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zombie_ravager",
+      "scale": 0.5
+    }
+  ]
+}

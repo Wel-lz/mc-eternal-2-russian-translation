@@ -1,0 +1,29 @@
+{
+  "name": "Thermopneumatic Plant",
+  "icon": "pneumaticcraft:thermopneumatic_processing_plant",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:refinery",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Thermopneumatic Processing Plant/$ использует $(l:base_concepts/pressure)давление/$ и/или $(l:base_concepts/heat)тепло/$ для переработки материалов. У неё несколько применений:$(li)100mB $(thing)LPG/$ и 1 единица $(item)Coal/$ дают 1000mB $(l:components/plastic)Plastic/$. Для этого нужно тепло, но не давление.$(li)1000mB $(thing)Diesel/$ и 1 единица $(item)Redstone Dust/$ дают 1000mB $(l:components/lubricant)Lubricant/$. Здесь тоже нужно тепло, но не давление."
+    },
+    {
+      "type": "text",
+      "text": "$(li)$(item)Thermopneumatic Processing Plant/$ можно использовать для крекинга более тяжёлых видов топлива, получаемых в $(l:manufacturing/refinery)Refinery/$, в более лёгкие с выходом 80%:$(li)Diesel -> Kerosene$(li)Kerosene -> Gasoline$(li)Gasoline -> LPG$(p)Для этого нужны и тепло, и давление."
+    },
+    {
+      "type": "link",
+      "flag": "mod:crafttweaker",
+      "title": "CraftTweaker",
+      "text": "У $(thing)Thermopneumatic Processing Plant/$ есть поддержка $(l:https://minecraft.curseforge.com/projects/crafttweaker)CraftTweaker/$: рецепты можно добавлять и удалять. Подробности смотри по ссылке ниже.",
+      "url": "https://docs.blamejared.com/1.16/en/mods/PneumaticCraft-Repressurized/ThermoPlant",
+      "link_text": "Документация CraftTweaker"
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Thermopneumatic Processing Plant",
+      "recipe": "pneumaticcraft:thermopneumatic_processing_plant"
+    }
+  ]
+}

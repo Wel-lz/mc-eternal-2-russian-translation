@@ -1,0 +1,23 @@
+{
+  "name": "Infernal Tome",
+  "icon": "goety:infernal_tome",
+  "category": "goety:crafts/equipment",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С еретиков с некоторым шансом выпадает Infernal Tome, а также их можно выменять; её можно прочесть, чтобы воспроизвести их адские песнопения, но при этом пламя будет жечь и тошнить тех, кто недостоин даров Nether..."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:infernal_tome"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Infernal Tome можно чинить бумагой на Anvil (не спрашивай, почему для ремонта книг используется Anvil...)."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:infernal_tome": 1
+  }
+}

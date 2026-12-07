@@ -1,0 +1,23 @@
+{
+  "name": "Batch Composter",
+  "icon": "thermal:device_composter",
+  "category": "thermal:devices",
+  "read_by_default": true,
+  "flag": "|mod:thermal_expansion,mod:thermal_cultivation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Batch Composter — более продвинутая версия Composter. Он компостирует сразу несколько предметов и выдаёт Compost, а не Bone Meal. Он также генерирует опыт, если установлено $(l:thermal:technology/augments/xp_storage)улучшение Knowledge Concentrator$(/l)."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:device_composter",
+      "title": "Batch Composter"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/item_filter)Item Filter$(/l)$(li)$(l:thermal:technology/augments/xp_storage)Knowledge Concentrator$(/l)"
+    }
+  ]
+}

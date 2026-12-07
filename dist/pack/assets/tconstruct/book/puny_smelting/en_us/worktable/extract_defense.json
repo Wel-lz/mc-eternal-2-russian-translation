@@ -1,0 +1,13 @@
+{
+  "title": "Извлечение защиты",
+  "image": {
+    "file": "tconstruct:book/images/worktable/extract_defense.png",
+    "width": 147,
+    "height": 64
+  },
+  "text": [
+    {
+      "text": "Для извлечения модификаторов защиты из зачарованных книг или инструментов нужны Earthslime Crystal и золото. Процесс так же нестабилен и приводит к потере инструмента."
+    }
+  ]
+}

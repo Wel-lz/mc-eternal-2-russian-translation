@@ -1,0 +1,20 @@
+{
+  "name": "Death Scythe",
+  "icon": "goety:death_scythe",
+  "category": "goety:crafts/equipment",
+  "advancement": "goety:goety/kill_a_apostle",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Death Scythe — сильнейшая из своего рода: её лезвия так остры, что удары не только летят по воздуху и достают существ вдали от владельца, но и делают их уязвимее. Она чинит себя за счёт Soul Energy владельца."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:death_scythe"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:death_scythe": 1
+  }
+}

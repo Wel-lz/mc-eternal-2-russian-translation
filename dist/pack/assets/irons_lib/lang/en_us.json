@@ -1,0 +1,13 @@
+{
+  "attribute.name.irons_lib.armor_pierce.desc": "Игнорирует указанное число очков брони врага",
+  "attribute.name.irons_lib.arrow_damage.desc": "Процентное увеличение урона стрелоподобных снарядов",
+  "attribute.name.irons_lib.crit_damage.desc": "Процентное увеличение множителя критического удара",
+  "attribute.name.irons_lib.dodge_chance.desc": "Процентный шанс избежать входящего урона — с шиком",
+  "attribute.name.irons_lib.experience_gained.desc": "Процентное увеличение опыта, выпадающего из мобов и блоков",
+  "attribute.name.irons_lib.healing_received.desc": "Процентное увеличение получаемого лечения",
+  "attribute.name.irons_lib.mining_speed.desc": "Процентное увеличение Mining Speed",
+  "attribute.name.irons_lib.projectile_damage.desc": "Процентное увеличение урона всех снарядов",
+  "block.irons_lib.player_statue.guide.1": "Используй бирку Патрона, чтобы выбрать игрока",
+  "block.irons_lib.player_statue.guide.2": "Присядь и кликни, чтобы изменить позу",
+  "block.irons_lib.player_statue.pose_guide": "Кликни, чтобы задать позу"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Wadjet",
+  "icon": "cataclysm:ancient_spear",
+  "category": "goety:cataclysm/mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью простого Koboleton тебе удалось призвать великого Wadjet и заставить его служить тебе."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:convert_koboleton_to_wadjet_servant"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:wadjet",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Нежить-заклинателя можно лечить, скармливая ей кости; она лечится и сама, если её владелец носит Necro Cape."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_cataclysm:arcane_spirit",
+      "text": "Павшие древние авангардисты роняют свой дух, который может вселиться в Koboleton и вернуть его из мёртвых."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:arcane_spirit": 4
+  }
+}

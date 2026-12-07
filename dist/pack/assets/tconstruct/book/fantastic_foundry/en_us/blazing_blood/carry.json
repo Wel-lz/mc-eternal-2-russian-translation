@@ -1,0 +1,14 @@
+{
+  "title": "Carrying",
+  "image": {
+    "file": "tconstruct:book/images/carry_blaze.png",
+    "width": 128,
+    "height": 73
+  },
+  "text": [
+    {
+      "text": "«Но, Nemea, как мне затащить Blaze в Smeltery?» Будь ты этим ботаном Melvin, ты бы предложил: «Выпей зелье Fire Resistance, а потом используй Piggybackpack или Bonking». Прекрасно, если хочешь поджариться до хруста.",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Watcher Servants",
+  "icon": "cataclysm:laser_gatling",
+  "category": "goety:cataclysm/summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Watcher из Ancient Factory, способные стрелять огненными лазерами и рвать врагов металлическими челюстями, теперь воссозданы с помощью как тайных, так и технологических средств."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:watcher_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Watcher можно лечить, нажимая по ним ПКМ с Iron Ingot."
+    }
+  ]
+}

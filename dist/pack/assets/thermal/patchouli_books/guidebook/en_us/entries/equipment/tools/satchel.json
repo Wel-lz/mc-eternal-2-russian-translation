@@ -1,0 +1,23 @@
+{
+  "name": "Satchel",
+  "icon": "thermal:satchel",
+  "category": "thermal:tools",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Satchel — сумка, в которой можно что-то носить. Всё довольно просто. Нажми '$(k:cofh.mode_change_increment)', чтобы включить режим автосбора: при подборе предметы автоматически убираются в сумку с учётом ограничений Filter. Её можно улучшать в Tinker's Workbench."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:tools/satchel",
+      "title": "Satchel",
+      "text": "Её можно покрасить на Crafting Table любыми обычными красителями и/или защитить с помощью Signalum Security Lock."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/item_filter)Item Filter$(/l)"
+    }
+  ]
+}

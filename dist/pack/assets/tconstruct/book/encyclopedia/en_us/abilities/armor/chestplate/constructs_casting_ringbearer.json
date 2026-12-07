@@ -1,0 +1,13 @@
+{
+  "modifier_id": "constructs_casting:ringbearer",
+  "text": [
+    {
+      "text": "Позволяет носить ещё два кольца."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Максимум 1 уровень",
+    "Требует 1 слот способности"
+  ]
+}

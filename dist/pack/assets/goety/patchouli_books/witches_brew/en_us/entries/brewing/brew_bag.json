@@ -1,0 +1,17 @@
+{
+  "name": "Brew Bag",
+  "icon": "goety:brew_bag",
+  "category": "goety:brewing",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Слишком много варев, чтоб держать в руках?! Ну так сделай для них сумку! Brew Bag! Я так и быть покажу, как её сделать, раз уж я сегодня добрая, но предупреждаю: в сумку влезают только $(bold)метательные варева$()!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:brew_bag",
+      "text": "Нажми клавишу Open Brew Bag (по умолчанию: H), чтобы открыть инвентарь сумки, и клавишу Open Brew Circle (по умолчанию: J), чтобы бросить варево из неё."
+    }
+  ]
+}

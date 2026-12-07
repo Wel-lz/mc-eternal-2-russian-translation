@@ -1,0 +1,24 @@
+{
+  "name": "Глубинный ритуал",
+  "icon": "minecraft:prismarine_bricks",
+  "category": "goety:rituals",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)Altar находится в биоме Deep Ocean ниже уровня моря $(br)$(l)ИЛИ$()$() $(li)4 Sea Lantern $(li)16 Prismarine Blocks (любой) $(li)16 Granite Blocks (любой) $(br)Altar должен быть затоплен$()"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/deep_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Мощь океана пронизывает Altar, позволяя тебе обуздать сами приливы в собственных коварных целях."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Knowledge Concentrator",
+  "icon": "thermal:xp_storage_augment",
+  "category": "thermal:augments",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/xp_storage_augment",
+      "title": "Knowledge Concentrator",
+      "text": "Улучшение Knowledge Concentrator позволяет механизму или устройству собирать опыт из рецептов или мира. Изначально максимальное хранилище составляет 2.5k XP; оно умножается на коэффициент, который дают $(l:thermal:technology/augments/integral_components)Integral Components$(/l)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "После установки в правом нижнем углу интерфейса блока появится маленький значок, напоминающий $(l:thermal:equipment/tools/xp_crystal)Insightful Crystal$(/l). Игрок может забрать опыт, накопленный в механизме, нажав на этот значок."
+    }
+  ]
+}

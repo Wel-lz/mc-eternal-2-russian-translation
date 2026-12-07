@@ -1,0 +1,24 @@
+{
+  "name": "Potion Infuser",
+  "icon": "thermal:potion_infuser",
+  "category": "thermal:tools",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Используется, чтобы наделять эффектами зелий себя, мобов или других игроков. Нажми '$(k:cofh.mode_change_increment)', чтобы включить автоматическое вливание, которое регулярно даёт тебе небольшие дозы. Его можно наполнять $(l:thermal:technology/potion_fluid)жидкостью зелий$(/l) и улучшать в Tinker's Workbench."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:potion_infuser",
+      "title": "Potion Infuser",
+      "text": "Его можно зачаровать на $(l:thermal:world/holding)Holding$(/l), чтобы увеличить ёмкость жидкости."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)Expanded Tank Construction$(/l)$(li)$(l:thermal:technology/augments/potion_amplifier)Alchemical Amplifier$(/l)$(li)$(l:thermal:technology/augments/potion_duration)Alchemical Extender$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Виджет Label",
+  "icon": "pneumaticcraft:textures/progwidgets/label_piece.png",
+  "category": "pneumaticcraft:widget_flow",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот виджет полностью посвящён $(l:programming/flow_control)потоку выполнения программы/$. Метка определяет точку в программе, к которой могут переходить виджеты $(l:programming/jump)Jump/$ и $(l:programming/conditions)Condition/$. К этому виджету нужно подключить виджет $(l:programming/text)Text/$, чтобы дать ему имя. Все переходы и условия, использующие виджет $(thing)Text/$ с этим именем, будут переходить к этой метке."
+    },
+    {
+      "type": "text",
+      "text": "Виджет $(thing)Label/$ можно использовать для создания $(italic)ветви/$ потока выполнения (вместе с $(l:programming/conditions)Conditions/$) или просто для организации разделов программы, чтобы было понятнее, расположив их рядом. Полезный совет: отметь флажок $(bold)Show Flow/$ внизу слева в интерфейсе $(l:programming/programmer)Programmer/$;  он покажет линии, соединяющие виджеты $(thing)Jump/Condition/Label/$ с одинаковым названием."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/label_piece.png"
+      ],
+      "text": "$(italic)Виджет Label/$"
+    }
+  ]
+}

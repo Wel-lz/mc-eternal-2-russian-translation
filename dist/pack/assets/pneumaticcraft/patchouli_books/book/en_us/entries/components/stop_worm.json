@@ -1,0 +1,17 @@
+{
+  "name": "STOP! Worm",
+  "icon": "pneumaticcraft:stop_worm",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это особый компонент, который используется только при попытке взлома $(l:machines/security_station)Security Station/$. Его нельзя создать: он встречается только в добыче из подземелий или (редко) как обмен у жителя."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:stop_worm",
+      "text": "Если применить $(thing)STOP! Worm/$ во время взлома, он временно заморозит $(l:components/network_components#diagnostic)Diagnostic Subroutine/$ станции, не давая ему отслеживать тебя."
+    }
+  ]
+}

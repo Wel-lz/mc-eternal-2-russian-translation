@@ -1,0 +1,6 @@
+{
+  "name": "Nether",
+  "description": "Власть над огненными безднами Nether.",
+  "icon": "goety:fireball_focus",
+  "parent": "goety:focuses"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Frost Nova Focus",
+  "icon": "goety:frost_nova_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты высвобождаешь взрыв мороза в своей позиции (или, если колдовать сидя, в позиции цели), раня и замораживая всех существ поблизости. Взрыв наносит урон от холода и не вредит заклинателю."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/frost_nova_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/frost_staff)Frost Staff$(), радиус взрыва немного увеличится, а цели будут замерзать чуть быстрее."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:frost_nova_focus": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Ice Golems",
+  "icon": "goety:ice_golem_spawn_egg",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Голем из ледникового мороза и снега: он сильнее Snow Golem, но слабее Iron Golem. Он атакует, тыча во врагов ледяными шипастыми руками, и изредка бьёт по земле, вызывая $(l:focuses/frost/frost_nova_focus)ледяную нову$()."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:ice_golem"
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:ice_golem",
+      "text": "Нажми ПКМ с Animation Core по центральному Blue Ice."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Этих существ можно призвать с помощью $(l:focuses/frost/frostborn_focus)Frostborn Focus$() или получить постоянного голема по этой схеме. Их можно лечить, нажимая по ним ПКМ с Ice, Packed Ice или Blue Ice."
+    }
+  ]
+}

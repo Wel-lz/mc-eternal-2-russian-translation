@@ -1,0 +1,33 @@
+{
+  "name": "Ominous Scythe",
+  "icon": "goety:dark_scythe",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ominous Scythe — мощное оружие, способное поражать несколько существ за один удар. Она не только сильно бьёт, но и с каждым ударом даёт владельцу Soul Energy. Если шкала перезарядки атаки у владельца заполнена, коса бьёт существ в большем радиусе, но шкала восстанавливается довольно долго; это можно смягчить, если не держать ничего во второй руке."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark_scythe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Косу можно чинить на наковальне с помощью $(l:intro/magical_components)Cursed Metal Ingot$() или $(l:crafts/pale_steel_ingot)Pale Steel Ingot$(). Её также можно использовать как инструмент, чтобы расчищать траву или собирать урожай на большой площади, а также собирать блоки Sculk без Silk Touch."
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/craft_necro_brazier",
+      "recipe": "goety:dark/dark_metal_scythe"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/craft_necro_brazier",
+      "text": "Улучшенная версия Ominous Scythe, обладающая свойствами другого снаряжения из $(l:crafts/dark_alloy_ingot)Dark Alloy$()."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:dark_scythe": 1,
+    "goety:dark_metal_scythe": 3
+  }
+}

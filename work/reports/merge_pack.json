@@ -1,0 +1,46 @@
+{
+  "rejected": [],
+  "warned": [
+    {
+      "id": "pack00478",
+      "en": "§e▸Drops from Fishing",
+      "ru": "§e▸Выпадает при рыбалке",
+      "warn": [
+        "name not kept verbatim: Fishing"
+      ]
+    },
+    {
+      "id": "pack00498",
+      "en": "Can be Dyed",
+      "ru": "Можно покрасить",
+      "warn": [
+        "name not kept verbatim: Dyed"
+      ]
+    },
+    {
+      "id": "pack00520",
+      "en": "§dAncient Dwarven Technology",
+      "ru": "§dДревняя технология дварфов",
+      "warn": [
+        "name not kept verbatim: Dwarven"
+      ]
+    },
+    {
+      "id": "pack00548",
+      "en": "§7§oBingle bongle dingle dangle yickedy doo yickedy da ping pong lippy tappy too ta.",
+      "ru": "§7§oBingle bongle dingle dangle yickedy doo yickedy da ping pong lippy tappy too ta.",
+      "warn": [
+        "possible untranslated fragment: 'bongle dingle dangle yickedy doo yickedy da ping p'"
+      ]
+    },
+    {
+      "id": "pack00582",
+      "en": "Healing Cheesy Goodness",
+      "ru": "Целебная сырная вкуснотища",
+      "warn": [
+        "name not kept verbatim: Cheesy"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

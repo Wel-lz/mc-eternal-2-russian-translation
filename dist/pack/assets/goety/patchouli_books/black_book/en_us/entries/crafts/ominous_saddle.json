@@ -1,0 +1,17 @@
+{
+  "name": "Ominous Saddle",
+  "icon": "goety:ominous_saddle",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_ravaging_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:mutations/ravaged)Ravager$() — могучий зверь, но у твоего нет серебристой брони и седла. С помощью $(l:intro/magical_components)Cursed Metal$() ты можешь воссоздать бронированное седло. Нажми ПКМ по бедному голому $(l:mutations/ravaged)Ravager$(), и он наденет его, став пригодным для верховой езды и сильнее."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ominous_saddle"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Carrion Flies",
+  "icon": "minecraft:rotten_flesh",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Некоторые мухи, питаясь гниющей плотью мёртвых, могут пропитаться некротической энергией и стать крупнее и свирепее."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Убив существо, они порождают гигантских личинок (больше, если у существа достаточно высокий максимум здоровья), которые делят с ними текущий срок жизни, если он есть, и сами превращаются в Carrion Fly, убив существо. Рой таких мух можно призвать с помощью $(l:focuses/wild/carrion_focus)Carrion Focus$() либо ритуалом, который призывает их без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_carrion_fly_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:carrion_fly"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:carrion_maggot"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "На высоких сложностях они почему-то могут проходить сквозь стены. ПКМ по верной Carrion Fly с мясом вылечит её, а на Carrion Maggot это заставит их окуклиться, прежде чем они превратятся в Carrion Fly."
+    }
+  ]
+}

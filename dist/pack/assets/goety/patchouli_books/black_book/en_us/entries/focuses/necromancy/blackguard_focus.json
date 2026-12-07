@@ -1,0 +1,23 @@
+{
+  "name": "Blackguard Focus",
+  "icon": "goety:blackguard_focus",
+  "category": "goety:focuses/necromancy",
+  "advancement": "goety:goety/read_front_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вдохновившись vanguards, ты придумал способ призывать и вооружать мощных, но медлительных зомби в тяжёлой броне и с булавой."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/blackguard_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/necro_staff)Necro Staff$(), за раз призывается больше blackguards."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blackguard_focus": 1
+  }
+}

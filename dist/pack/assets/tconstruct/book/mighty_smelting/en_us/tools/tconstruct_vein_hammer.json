@@ -1,0 +1,26 @@
+{
+  "tool": "tconstruct:vein_hammer",
+  "text": [
+    {
+      "text": "Vein Hammer — широкий добывающий инструмент. Добывает блоки одного типа в жилах."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Идеален, чтобы добыть все руды в жиле одним ударом."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Предупреждение: Thruul Industries не несёт ответственности за массовую добычу жил в чужой собственности."
+    }
+  ],
+  "properties": [
+    "Advanced mining tool",
+    "Vein mining",
+    "Effective on stone and ores",
+    "Bonus piercing damage"
+  ]
+}

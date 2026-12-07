@@ -1,0 +1,30 @@
+{
+  "name": "Heat Sink",
+  "icon": "pneumaticcraft:heat_sink",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Heat Sink/$ — блок для отвода $(l:base_concepts/heat)тепла/$.$(p)Осторожно: $(item)Heat Sink/$ горячее 60°C или холоднее -60°C обжигает при касании!$(p)$(item)Heat Sinks/$ рассеивают тепло только от блока, с которым соединены напрямую. Чтобы подключить много $(item)Heat Sinks/$, используй $(l:machines/heat_pipe)Heat Pipes/$ для создания дополнительных поверхностей."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/heat_sinks.png"
+      ],
+      "border": "true",
+      "text": "$(italic)$(l:compressors/advanced_liquid_compressor)Advanced Liquid Compressor/$ $(italic)с несколькими Heat Sinks/$"
+    },
+    {
+      "type": "text",
+      "title": "Активное охлаждение",
+      "text": "Эффективность $(item)Heat Sink/$ можно повысить, поместив его в зону действия $(l:tubes/air_grate_module#active_cooling)Air Grate Module/$. Радиус действия модуля отображается, когда ты присоединяешь его к $(l:tubes/pressure_tubes)Pressure Tube/$. Эффективность охлаждения суммируется при использовании нескольких Air Grate Modules."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Heat Sink",
+      "recipe": "pneumaticcraft:heat_sink"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Dark Anvil",
+  "icon": "goety:dark_anvil",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/craft_dark_ingot",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С наковальнями бывает очень досадно иметь дело. Они не только ломаются, но и требуют много опыта, да ещё и имеют предел того, сколько могут взять. С помощью Dark Alloy ты можешь создать куда более совершенную Anvil."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark/dark_anvil"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Dark Anvil может чиниться сама, если поставить её на $(l:intro/cursed_cage)Cursed Cage$(): изредка она забирает у неё большое количество Soul Energy, чтобы починить себя. Использование Dark Anvil не умножает стоимость ремонта предмета на 2, а лишь прибавляет 1. Если уровень стоимости слишком высок, она не запрещает чинить или зачаровывать предметы: стоимость остаётся на предельном уровне, и предмет всё равно можно использовать на наковальне."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:chipped_dark_anvil": 1,
+    "goety:damaged_dark_anvil": 1
+  }
+}

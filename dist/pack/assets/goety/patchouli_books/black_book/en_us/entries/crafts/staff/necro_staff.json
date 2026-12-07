@@ -1,0 +1,22 @@
+{
+  "name": "Necro Staff",
+  "icon": "goety:necro_staff",
+  "category": "goety:crafts/staff",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ectoplasms, выпадающие из Wraiths, навели тебя на мысль. С помощью нескольких $(l:intro/magical_components)Cursed Metal Ingots$() ты улучшил свой $(l:intro/dark_wand)Wand$() и создал посох, достойный Necromancer."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:necro_staff"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Necro Staff усиливает некроургические заклинания: например, позволяет призывать за раз более 1 слуги-нежити."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:necro_staff": 1
+  }
+}

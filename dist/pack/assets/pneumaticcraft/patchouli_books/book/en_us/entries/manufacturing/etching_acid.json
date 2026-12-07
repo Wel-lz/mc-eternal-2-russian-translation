@@ -1,0 +1,16 @@
+{
+  "name": "Etching Acid",
+  "icon": "pneumaticcraft:etching_acid_bucket",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:pressure_chamber",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Etching Acid используется для химического проявления $(l:components/pcb)PCB/$. Etching Acid изготавливается в $(l:manufacturing/pressure_chamber)Pressure Chamber/$ и используется в $(l:manufacturing/etching_tank)Etching Tank/$.$(p)Подробнее о производстве PCB смотри в записи $(l:components/pcb)PCB/$."
+    },
+    {
+      "type": "pneumaticcraft:pressure_chamber",
+      "recipe": "pneumaticcraft:pressure_chamber/etching_acid"
+    }
+  ]
+}

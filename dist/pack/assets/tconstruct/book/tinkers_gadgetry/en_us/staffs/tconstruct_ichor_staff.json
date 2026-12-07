@@ -1,0 +1,13 @@
+{
+  "tool": "tconstruct:ichor_staff",
+  "text": [
+    {
+      "text": "Ichor — редкая штука, но позволяет делать одни из самых сильных посохов. Повышает скорость снаряда ценой скорости натяжения."
+    }
+  ],
+  "properties": [
+    "High Durability",
+    "2 Upgrade Slots",
+    "3 Ability Slots"
+  ]
+}

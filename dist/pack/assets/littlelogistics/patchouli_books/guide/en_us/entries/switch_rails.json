@@ -1,0 +1,23 @@
+{
+  "name": "Switch rails",
+  "icon": "littlelogistics:switch_rail",
+  "category": "littlelogistics:blocks",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для переключения этим стрелочным рельсам нужен redstone-сигнал. Хорошо работают с детекторными рельсами."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Switch Rail",
+      "recipe": "littlelogistics:switch_rail",
+      "text": "Переключает между прямым и левым/правым направлением."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "T-Junction rail",
+      "recipe": "littlelogistics:tee_junction_rail",
+      "text": "Переключает между левым/правым направлением."
+    }
+  ]
+}

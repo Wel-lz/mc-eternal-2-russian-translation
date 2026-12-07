@@ -1,0 +1,6 @@
+{
+  "item.sophisticatedcore.storage.tooltip.empty": "Не содержит предметы или улучшения",
+  "item.sophisticatedcore.storage.tooltip.press_for_contents": "Зажмите <%s> для просмотра содержимого",
+  "item.sophisticatedcore.storage.tooltip.right_click_to_add_to_storage": "Нажмите ПКМ для добавления",
+  "item.sophisticatedcore.storage.tooltip.stack_multiplier": "Множитель стака: %s"
+}

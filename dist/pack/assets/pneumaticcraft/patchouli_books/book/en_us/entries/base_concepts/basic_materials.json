@@ -1,0 +1,38 @@
+{
+  "name": "Простые материалы",
+  "icon": "pneumaticcraft:ingot_iron_compressed",
+  "category": "pneumaticcraft:base_concepts",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(pncr) не генерирует в земле никаких дополнительных руд. Для начала тебе нужны лишь $(item)Iron Ingots/$, которые ты превратишь в $(item)Compressed Iron Ingots$(), используемые во многих рецептах мода.$(p)Для этого брось $(item)Iron Ingots/$ на землю и вызови рядом взрыв. Подойдёт $(item)TNT/$, но сработает и любой другой взрыв."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/compressed_iron.png"
+      ],
+      "text": "$(italic)      Отойди подальше/$"
+    },
+    {
+      "type": "spotlight",
+      "anchor": "compressed_iron_ingot",
+      "item": "pneumaticcraft:ingot_iron_compressed",
+      "text": "Внимание: в качестве побочного эффекта взрыва ты потеряешь около 20% слитков. Чтобы этого избежать, $(item)Compressed Iron Ingots/$ можно также создавать в $(l:manufacturing/pressure_chamber)Pressure Chamber/$. Однако чтобы создать саму $(thing)Pressure Chamber/$, тебе понадобится немного $(item)Compressed Iron Ingots/$, так что небольшие первоначальные потери неизбежны."
+    },
+    {
+      "type": "pneumaticcraft:pressure_chamber",
+      "recipe": "pneumaticcraft:pressure_chamber/compressed_iron_ingot"
+    },
+    {
+      "type": "crafting",
+      "anchor": "compressed_iron_block",
+      "recipe": "pneumaticcraft:compressed_iron_block_from_ingot",
+      "text": "$(item)Block of Compressed Iron/$ — отличный $(l:base_concepts/heat)проводник тепла/$; его можно использовать, чтобы получить больше граней для крепления $(l:machines/heat_sink)Heat Sinks/$ к механизмам, выделяющим тепло. Но смотри также $(l:machines/heat_pipe)Heat Pipes/$."
+    },
+    {
+      "type": "pneumaticcraft:pressure_chamber",
+      "recipe": "pneumaticcraft:pressure_chamber/compressed_iron_block"
+    }
+  ]
+}

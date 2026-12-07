@@ -1,0 +1,64 @@
+{
+  "name": "Spider Servant",
+  "icon": "minecraft:cobweb",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Простые, но ненасытные, эти гигантские членистоногие могут оказаться отличным подспорьем в бою, хотя при ярком свете они совершенно слепы."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В следующих текстах описаны разновидности пауков, которых может обучить Spider Nest."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:spider_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Обычный Spider, обитающий во тьме и верный только тебе. Делает всё, на что способен Spider."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:cave_spider_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Меньший и ядовитый подвид пауков. Если надеть Wild Robe, эти пауки будут накладывать Acid Venom вместо обычного Poison."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:web_spider_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В отличие от своих грубых собратьев, Web Spider не нападают сразу, а выпускают шар паутины, который при попадании на время опутывает врага, после чего бросаются на него на высокой скорости."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:icy_spider_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти леденяще холодные паукообразные замедляют цель каждым укусом и без проблем ходят по Powdered Snow. Если их владелец носит Frost Robe, их укусы вместо этого замораживают цель."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:bone_spider_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Покрытый костями паук, который издалека стреляет по врагам Bone Shard и переходит в ближний бой, лишь если цель рядом."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Каждого верного паука можно лечить, нажимая по нему ПКМ с куском мяса."
+    }
+  ]
+}

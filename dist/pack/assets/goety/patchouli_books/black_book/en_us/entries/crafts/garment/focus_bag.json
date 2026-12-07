@@ -1,0 +1,21 @@
+{
+  "name": "Focus Bag",
+  "icon": "goety:focus_bag",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Тебе трудно носить с собой несколько $(l:focuses)фокусов$(). К счастью, ты придумал кожаную сумку для хранения нескольких фокусов, к которым легко получить доступ: нажми клавишу Focus Bag (по умолчанию: C) или, держа жезл, клавишу Focus Circle (по умолчанию: X). Сумку можно носить на поясе."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus_bag",
+      "text": "Focus Bag вмещает до 10 фокусов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus_pack",
+      "text": "Focus Pack вмещает до 20 фокусов."
+    }
+  ]
+}

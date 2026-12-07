@@ -1,0 +1,22 @@
+{
+  "name": "Overgrowth Focus",
+  "icon": "goety:overgrowth_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью Soul Energy ты вызываешь могучие неподвижные лозы, преграждающие путь твоим целям, а если колдовать сидя (Shift), — могучую цветущую лозу, стреляющую ядовитыми шипами. Если колдовать с Shift, глядя на цель, Poisonous Vine будет призвана рядом с тобой."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/overgrowth_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если сотворить заклинание под водой, вместо этого будут призваны могучие неподвижные водоросли. Отличие лишь внешнее, и их нужно призывать под водой, хотя шипы ядовитых водорослей не страдают от воды. Если носить $(l:crafts/garment/wild_robe)Wild Robe$(), ты сможешь проходить сквозь лозы и водоросли."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:overgrowth_focus": 1
+  }
+}

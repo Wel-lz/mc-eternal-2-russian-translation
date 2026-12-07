@@ -1,0 +1,19 @@
+{
+  "name": "Teleport Widget",
+  "icon": "pneumaticcraft:textures/progwidgets/teleport_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Teleport/$ — более дорогая (по расходу $(l:base_concepts/pressure)воздуха/$) версия виджета $(l:programming/goto)Goto/$, но такая же простая: $(l:tools/drone)Drone/$ телепортируется в ближайшую достижимую точку внутри заданной $(l:programming/area)области/$.$(p)На телепортацию $(item)Drone/$ тратит 10000mL воздуха — это большая часть ёмкости $(item)Drone/$ без улучшений, поэтому рекомендуются $(l:base_concepts/upgrades#volume)Volume Upgrades/$."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/teleport_piece.png"
+      ],
+      "text": "$(italic)Сейчас я здесь. А теперь — там./$"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "name": "Катализаторы",
+  "icon": "goety:brew",
+  "category": "goety:brewing",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вот катализаторы, дающие твоему варёву эффект! Как ты, наверное, заметил, некоторые из этих эффектов незнакомы, и большинство из них достались только старой доброй ведьминой варке!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Но не боись! Старая Бабуля объяснит, что делают некоторые из них, раз уж я сегодня добрая! Если катализатор — яйцо призыва, это значит, что нужно сварить в котле того, кто из него появляется! Ах да, некоторые из этих эффектов занимают больше 1 ёмкости, так что и на это стоит смотреть при варке! Хе-ха-ха!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.absorption"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.aging",
+      "text": "Старая Бабуля любит швырять эти варева в тех сопляков, что топчут её огород, даже если они ходячие трупы! Хотя, похоже, у некоторых негодяев слишком долгая жизнь или иные странности, из-за которых варево на них не действует, вроде тех чудных циклопов из океана!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.arrowmantic",
+      "text": "Эти стрелы жутко раздражают! Вот! Теперь эти стрелы будут раздражать тебя! Ха-ха-ха!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.bats",
+      "text": "Лети, мои красавцы! Лети и сожри лица моих врагов!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.bees",
+      "text": "Гудят шмели, жужжат дали, жалят врагов, мёд на пятки!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.blind_jump",
+      "text": "Телепортирует подвергшегося воздействию в случайное место! Чем выше уровень, тем дальше он может улететь!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.blindness"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.bottling",
+      "text": "Научись варить лучше, сварив варево, которое научит тебя варить лучше!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.brew_dye",
+      "text": "Меняет цвет варева на цвет любых красителей, которые ты бросишь! Только осторожно! Цвет изменится, если добавить ещё один катализатор или краситель!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.chop_tree",
+      "text": "Каменным топором своё варево я варю! Вижу дерево — древесину рублю!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.climbing"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.combust",
+      "text": "ОГОНЬ! ХА-ХА-ХА-ХА-ХА!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.corpse_eater",
+      "text": "Хочешь полакомиться последним вздохом своих жертв? Теперь можешь! И вкусно к тому же!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.corrosion",
+      "text": "Видишь эти блоки? Больше не видишь (кроме Obsidian)! Вижу твою броню, и думаю, ей не помешает немного больше повреждений! Ха-ха-ха!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.cursed",
+      "text": "Проклятье на тебя! Никакого лечения для тебя! Я сложила рифму с тобой! Ну что ты теперь сделаешь?"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.darkness"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.deflective",
+      "text": "Зачем блокировать снаряд, когда можно заставить его лететь обратно в стрелка!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.drought",
+      "text": "Слишком много воды! С этим варевом воды не будет!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.ender_ground",
+      "text": "Учит этих Enderman не исчезать, когда их бьют или обливают водой!"
+    },
+    {
+      "type": "goety:sacrifice",
+      "recipe": "effect.goety.ender_flux",
+      "text": "Знаешь старую байку о том, как кошки, испугавшись, прыгают и царапают потолок? А что, если они вместо этого прыгнут в совершенно новое место, а сюрпризом будет нож в лицо?"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.evil_eye",
+      "text": "Блеск зла привлекает всяких-разных, идеально для вечеринки!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.explode",
+      "text": "Видишь тот дом вон там? Та-дам! Теперь в нём дыра!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.explosive",
+      "text": "Осторожнее, вредя существам с этим эффектом, оборванец! Я слыхала, у них может быть ВЗРЫВНОЙ нрав! Ха-ха-ха!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.extinguish",
+      "text": "Ох... Пламя погасло..."
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.fertility",
+      "text": "Что значит, ты не в настроении? Давай размножайся! Бабуле нужна новая пара Leather Boots!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.fiery_aura",
+      "text": "Не подходи слишком близко! Я для тебя слишком горячая!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.fire_resistance"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.fire_trail",
+      "text": "Поймай меня, если сможешь, если справишься с моими горячими сапогами!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.flammable",
+      "text": "Огонь жалит гораздо сильнее обычного! Прямо как будто ты сделан из травы!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.flame_hands",
+      "text": "Поговори с этими руками, и ты загоришься!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.flaying",
+      "text": "Сдирает с животных кожу, перья и шерсть! Оставляет мясо и плоть, только не думай, что им будет хорошо! Ха-ха-ха!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.flimsy",
+      "text": "Заставляет даже самых крепких дураков гнуться на ветру!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.flood",
+      "text": "Слишком мало воды! С этим варевом вода будет!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.fortunate",
+      "text": "Тьфу! Кому нужны зачарования, когда есть варева! Старой Бабуле нужно побольше алмазов, а Lapis у неё закончился!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.freeze",
+      "text": "Иногда Старой Бабуле хочется покататься на коньках по своему Swamp, по своему ведьмой сделанному замёрзшему пруду!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.freezing",
+      "text": "Эй, детишки! Хотите СТАТЬ Снеговиком? Хе-хе-ха-ха!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.frog_leg",
+      "text": "Зачем прыгать только от земли, когда можно прыгать и от воздуха?"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.frosty_aura",
+      "text": "Не подходи слишком близко! Я для тебя слишком холодная!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.glowing"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.gold_touched",
+      "text": "Хоть они и не целиком золотые, зато золото из них выпадает вовсю!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.gravity_pulse",
+      "text": "Эй, не стесняйся! Эти руки сами себя не ударят! Иди сюда!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.grow_cactus",
+      "text": "Принесу Green Dye на песчаные пляжи моего дома!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.grow_cave_vines",
+      "text": "Эти лозы из пышных пещер хороши, когда висят в моей собственной пещере! К сожалению, эти лозы не светятся!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.growth",
+      "text": "На случай, если мои травки растут недостаточно быстро! Бабуля не собирается удобрять Bone Meal каждого из вас!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.grow_tree",
+      "text": "Что за ведьма без деревьев вокруг? Катализатором может быть любой Sapling!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.haste"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.harvest",
+      "text": "Ведро воды ломает семена! С этим варевом земля сохраняет лакомства!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.health_boost"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.hunger"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.infest",
+      "text": "Заражает некоторые Stone и Stone Bricks этими очаровательными Silverfish!"
+    },
+    {
+      "type": "goety:sacrifice",
+      "recipe": "effect.goety.infest",
+      "text": "Свари Silverfish в котле, если рядом нет блока Infested Stone!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.insect_bane",
+      "text": "Этот эффект отлично подходит для охоты на тех вкусных насекомых, особенно больших!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.insight",
+      "text": "Я становлюсь УМНЕЕ!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.instant_damage"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.instant_health"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.invisibility"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.jump_boost"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.launch",
+      "text": "Вверх, вверх и прочь!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.leaf_shell",
+      "text": "Лучше зажги спички! Эти листья руками не так-то просто сломать!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.leeching",
+      "text": "Удар по хулигану кулаком или палкой исцелит тебя на крошечный процент его максимального здоровья."
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.levitation"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.love",
+      "text": "Пора размножаться!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.luck"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.mossify",
+      "text": "Бабуле иногда нужно вытащить Lush из пещер! И ещё немного Mossy Cobblestone и Bricks!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.mining_fatigue"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.nausea"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.night_vision"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.nyctophobia",
+      "text": "Берите ночник, детишки! Он вам понадобится!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.part_lava",
+      "text": "Забыла взять с собой своего Strider. Видимо, придётся раздвигать лавовые озёра, чтобы добраться до мест!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.part_water",
+      "text": "Забыла дома свой вращающийся клинок, и как теперь пересечь это море? О, хорошо, что у меня с собой варева!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.photosynthesis",
+      "text": "Греетесь на солнышке, мои дорогие! Хорошенько посмотрите на этот огненный шар! Уверена, вы не ослепнете!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.plunge",
+      "text": "Похоже, ты съел слишком много Бабулиных печений! Вот, держи ещё!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.poison"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.pressure",
+      "text": "Кажется, все странно на тебя смотрят? Хорошо, что на самом деле это не больно! А может, и больно? Хе-ха-ха!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.pruning",
+      "text": "Убирайте эти чёртовы летающие Leaves с моего участка!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.pulverize",
+      "text": "Камень в булыжник, булыжник в Gravel, Gravel в Sand! Принеси мне угля и сделай мне стекло!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.purify_buff",
+      "text": "Снимает все неопасные эффекты с этих чёртовых детишек!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.purify_debuff",
+      "text": "Снимает все вредные эффекты с этих чёртовых детишек!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.radiance",
+      "text": "Вот секрет от Старой Бабули! Иногда я чувствую себя моложе после того, как шлёпну сопляка своей старой сандалией!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.raise_dead",
+      "text": "Просыпайтесь, соня! Бабуля не может сама таскать все эти сумки!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.rallying",
+      "text": "Заставь этих сопляков бить сильнее, когда ты рядом с ними!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.regeneration"
+    },
+    {
+      "type": "goety:sacrifice",
+      "recipe": "effect.minecraft.regeneration",
+      "text": "Не задумывался, откуда берутся истории о ведьмах, варящих людей в похлёбку?! Хе-хе-хе-ха-ха!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.repulsive",
+      "text": "Что? Не нравятся мои духи после того, как ты попытался познакомиться со Старой Бабулей?!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.resistance"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.sapped",
+      "text": "Мои кулаки кажутся твёрже только потому, что твоё лицо мягче!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.saturation"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.save_effects",
+      "text": "Идея пришла после поедания тех Эховых осколков! Эффекты держатся даже после выпитого Milk, а, по слухам, и после смерти? Наверняка полезно этим проклятым бессмертным типам, вроде той синей штуки-компаса!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.shear",
+      "text": "У меня слишком старые руки, чтобы стричь этих Овец! Мои варева сделают это за Старую Бабулю!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.shielding",
+      "text": "Похоже, рядом со Старой Бабулей удары становятся чуть менее болезненными!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.slimy",
+      "text": "Слыхала, вы, сопляки, обожаете, когда на вас повсюду слизь! Ну, значит, вам точно понравится бутылочка Старой Бабули!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.slow_falling"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.slowness"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.smiting",
+      "text": "Иногда Старой Бабуле хочется, чтобы её двор был свободен от трупов, особенно ходячих!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.snow",
+      "text": "Когда Бабуле хочется поиграть в снегу!"
+    },
+    {
+      "type": "goety:sacrifice",
+      "recipe": "effect.goety.snow_skin",
+      "text": "Хочешь СТАТЬ снеговиком?! Ну, сначала надо сварить одного!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.speed"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.storms_wrath",
+      "text": "Либо гнев с облаков, либо любовь от самой молнии. Так или иначе, у тебя будет новая причёска!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.strength"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.strip",
+      "text": "Ох нет, я не настолько стеснительна, чтобы сдирать с тебя одежду! Только броню! Могу содрать большую её часть, если мое варево уровнем повыше *подмигивает*."
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.sun_allergy",
+      "text": "Эй, детишки! Хотите СТАТЬ Skeleton? Или Zombie? Или Phantom? Или..."
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.sweet_thorns",
+      "text": "Бабуле хочется испечь Sweet Berry Pie, но мои бедные ноги слишком устали, чтобы идти в Taiga. Ай, сделаю тогда свои Berry Bush!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.swift_swim",
+      "text": "Никто не ждёт, что такая Старая Бабуля, как я, быстро смоется по воде!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.swirling",
+      "text": "Лучше не нападайте толпой на кого-то с этим эффектом, иначе вас порежет, когда он ударит кого-то по лицу!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.thorn_trap",
+      "text": "Ты окружён, сопляк! Лучше остановись, а то получишь полное лицо шипов! Ха-ха-ха!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.transpose",
+      "text": "Стягивает всех существ, включая предметы, к месту, где варево приземлилось или было выпито!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.tripping",
+      "text": "Смотрите под ноги, дети! Можете споткнуться и полететь в случайную сторону! Если уровень выше, будете спотыкаться постоянно!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.unluck"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.venomous_hands",
+      "text": "Мои руки сделаны из Spider! Ха-ха-ха!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.void_touched",
+      "text": "Соприкоснись с пустотой, сопляк! Только смотри, чтобы тебя больше ничто не коснулось!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.water_breathing"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.weakness"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.webbed",
+      "text": "Эти пауки и впрямь работают быстро! Хотя, кажется, они плетут паутину лишь когда варево попадает в существо, а не на твёрдую землю..."
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.goety.wild_rage",
+      "text": "Пусть ненависть течёт сквозь тебя!"
+    },
+    {
+      "type": "goety:catalyst",
+      "recipe": "effect.minecraft.wither"
+    }
+  ]
+}

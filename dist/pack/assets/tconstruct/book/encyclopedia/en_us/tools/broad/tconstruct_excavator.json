@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:excavator",
+  "text": [
+    {
+      "text": "Excavator — широкий землекопный инструмент, эффективный против земли, гравия и песка в области 3x3."
+    },
+    {
+      "text": "Модификаторы Expander поочерёдно увеличивают ширину и высоту.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+1.5 Attack Damage",
+    "120% Attack Multiplier",
+    "1.0 Attack Speed",
+    "30% Mining Multiplier",
+    "375% Durability Multiplier",
+    "Knockback II",
+    "Makes path"
+  ]
+}

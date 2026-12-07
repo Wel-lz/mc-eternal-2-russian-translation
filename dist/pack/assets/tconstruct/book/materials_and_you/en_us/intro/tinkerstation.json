@@ -1,0 +1,14 @@
+{
+  "title": "Tinker Station",
+  "image": {
+    "file": "tconstruct:book/images/tinkerstation.png",
+    "width": 135,
+    "height": 72
+  },
+  "text": [
+    {
+      "text": "Это сюда, то туда, ой, а это задом наперёд. Лучше продолжай мастерить.",
+      "paragraph": true
+    }
+  ]
+}

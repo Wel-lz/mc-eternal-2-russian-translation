@@ -1,0 +1,48 @@
+{
+  "name": "Wraith Servant",
+  "icon": "goety:wraith_servant_spawn_egg",
+  "category": "goety:summons",
+  "advancement": "goety:goety/kill_a_wraith",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти призраки призваны и подчинены твоей волей настолько, что их собственные Ice Bouquet не касаются ни тебя, ни твоих союзников."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wraith_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Этих существ можно призвать с помощью $(l:focuses/necromancy/spooky_focus)Spooky Focus$() либо ритуалом, который призывает их без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_wraith_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Wraith можно лечить, нажимая по ним ПКМ с Ectoplasm."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/kill_a_muck_wraith",
+      "entity": "goety:muck_wraith_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/kill_a_muck_wraith",
+      "text": "Разновидность wraith: эти призраки, извергающие кислотный газ, появляются при призыве в биоме Swamp."
+    },
+    {
+      "type": "patchouli:entity",
+      "advancement": "goety:goety/kill_a_border_wraith",
+      "entity": "goety:border_wraith_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/kill_a_border_wraith",
+      "text": "Разновидность wraith: эти существа, изрыгающие лёд, появляются при призыве внутри $(l:world/crypts)Crypt$()."
+    }
+  ]
+}

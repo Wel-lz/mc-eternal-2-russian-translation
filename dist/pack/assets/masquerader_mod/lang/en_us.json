@@ -1,0 +1,14 @@
+{
+  "advancements.masquerader_mod.ballroom_advancement": "«Модно» опоздать",
+  "advancements.masquerader_mod.ballroom_advancement_desc": "Явись на вечеринку чуть позже положенного",
+  "advancements.masquerader_mod.invitation_advancement": "Костюмированная вечеринка!",
+  "advancements.masquerader_mod.invitation_advancement_desc": "Получи приглашение на закрытое светское мероприятие",
+  "advancements.masquerader_mod.masquerader_advancement": "Порча веселья",
+  "advancements.masquerader_mod.masquerader_advancement_desc": "Вломись на бал и победи Masquerader",
+  "tooltip.masquerader_mod.blank_mask": "В надетом виде не имеет эффекта\nС определёнными предметами и толикой магии эта маска могла бы давать особые способности",
+  "tooltip.masquerader_mod.evoker_mask": "В надетом виде, с пустой рукой, ПКМ по земле вызывает клыки",
+  "tooltip.masquerader_mod.illusioner_mask": "В надетом виде, с пустой рукой, ПКМ в воздух телепортирует по горизонтали в направлении твоего взгляда",
+  "tooltip.masquerader_mod.invitation": "Загадочный конверт неизвестного происхождения\nПКМ, чтобы открыть и увидеть содержимое",
+  "tooltip.masquerader_mod.ravager_mask": "В надетом виде, с пустой рукой, ПКМ в воздух издаёт рёв: ближайших мобов отбрасывает от тебя, а ты ненадолго получаешь прилив сил",
+  "tooltip.masquerader_mod.witch_mask": "В надетом виде, с пустой рукой, ПКМ в воздух даёт полезный эффект зелья, зависящий от ситуации"
+}

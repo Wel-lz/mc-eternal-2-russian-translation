@@ -1,0 +1,24 @@
+{
+  "name": "Небесный ритуал",
+  "icon": "minecraft:feather",
+  "category": "goety:rituals",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)Altar находится на высоте 128 блоков или выше $(br)$(l)ИЛИ$()$() $(li)8 Marble Blocks $(li)16 Jade Tiles $(li)4 Indented Gold Blocks"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/sky_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала, если он стоит ниже требуемой высоты."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если поместить Altar высоко в воздух, ты сможешь использовать сами ветра и небо для усиления своей магии."
+    }
+  ]
+}

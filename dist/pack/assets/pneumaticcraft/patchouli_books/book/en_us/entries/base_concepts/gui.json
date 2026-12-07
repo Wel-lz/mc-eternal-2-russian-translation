@@ -1,0 +1,27 @@
+{
+  "name": "Основы GUI",
+  "icon": "pneumaticcraft:textures/gui/icon/gui_mouse.png",
+  "category": "pneumaticcraft:base_concepts",
+  "pages": [
+    {
+      "type": "text",
+      "text": "У большинства механизмов в $(pncr) есть GUI с несколькими $(thing)боковыми вкладками/$. Некоторые вкладки общие для большинства или всех механизмов, а некоторые уникальны для определённых механизмов. Вот список некоторых общих вкладок:"
+    },
+    {
+      "type": "text",
+      "text": "$(li)$(bold)Redstone behaviour/$: здесь можно выбрать, как механизм реагирует на redstone или когда он должен выдавать redstone.$(li)$(bold)Information /$: вкладка информации показывает (статичные) сведения о том, для чего служит механизм.$(li)$(bold)Upgrades /$: здесь можно прочитать об улучшениях, которые принимает этот механизм, и о том, что они делают в его случае."
+    },
+    {
+      "type": "text",
+      "text": "$(li)$(bold)Pressure Status/$: здесь можно узнать текущее давление в механизме и его объём.$(li)$(bold)Problems /$: если механизм не работает, эта вкладка подскажет, в чём проблема."
+    },
+    {
+      "type": "image",
+      "text": "GUI с 3 боковыми вкладками: Pressure Status, Problems (здесь пусто) и специфичная для механизма Assembly Controller Status",
+      "images": [
+        "pneumaticcraft:textures/patchouli/gui_tabs.png"
+      ],
+      "border": "false"
+    }
+  ]
+}

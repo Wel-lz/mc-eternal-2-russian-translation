@@ -1,0 +1,17 @@
+{
+  "title": "Atom Exchanger",
+  "text": [
+    {
+      "text": "Отличный способ автоматически взаимодействовать со своим инструментом."
+    },
+    {
+      "text": "ПКМ — вставить инструмент или забрать уже вставленный.",
+      "paragraph": true
+    },
+    {
+      "text": "ПКМ с Tool Handle или гаечным ключом переключает режим FE.",
+      "paragraph": true
+    }
+  ],
+  "item": "tinkers_advanced:exchanger"
+}

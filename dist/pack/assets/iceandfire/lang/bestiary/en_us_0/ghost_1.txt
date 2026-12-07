@@ -1,0 +1,45 @@
+<recipe><iceandfire:graveyard_soil 0 minecraft:air 0 iceandfire:ectoplasm 0 minecraft:air 0 iceandfire:ectoplasm 0 minecraft:coarse_dirt 0 iceandfire:ectoplasm 0 minecraft:air 0 iceandfire:ectoplasm 0 minecraft:air 0 5 60 1>
+Призраки также могут появляться
+в мире, когда человека ужасным
+образом убивает другой
+человек.
+
+
+
+
+
+
+
+
+
+
+
+Открытый Cursed Chest призывает
+призрака, способного бродить
+и днём. Graveyard Soil порождает
+призраков ночью, когда всё
+погружено во тьму.
+
+<item><iceandfire:ghost_ingot 10 110 4 1.25>
+
+
+
+
+
+Также с призраков может
+выпасть Phantasmal Ingot. С его
+помощью на Smithing Table меч
+из кости дракона можно
+улучшить, превратив его в
+Phantasmal Blade.
+<item><iceandfire:ghost_sword 10 110 55 1.25>
+
+
+
+
+
+
+Phantasmal Blade и сам по себе
+сильный меч, но он может также
+выпускать призрачные видения,
+проходящие сквозь блоки.

@@ -1,0 +1,4 @@
+{
+  "ars_creo.page.behaviors": "Ars Creo добавляет особое поведение на механизмах Create для блоков из Ars Nouveau, включая Spell Turrets и Source Jars. Basic Spell Turret — выпускает заклинание на механизме при взаимодействии. Timer Turret — выпускает заклинание с заданным интервалом. Enchanted Spell Turret — выпускает заклинание при заходе на каждый новый блок. Source Jar — может расходоваться турелями на механизме.",
+  "ars_creo.page.starbuncle_wheel": "Вырабатывает вращательную силу для Create. Если поставить перед колесом блок золота, RPM вырастут."
+}

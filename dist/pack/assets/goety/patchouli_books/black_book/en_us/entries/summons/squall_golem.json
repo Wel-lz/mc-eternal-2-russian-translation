@@ -1,0 +1,40 @@
+{
+  "name": "Squall Golem",
+  "icon": "goety:jade_block",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_mistral_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Святилища на вершинах, похоже, хранят копию чертежа ветряных големов. И правда, эти големы сильно отличаются от себе подобных: для работы им, судя по всему, нужна внешняя энергия."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:squall_golem",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:squall_golem",
+      "text": "Нажми ПКМ с Animation Core по центральному Jade Block."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Созданный голем будет неактивен, неподвижен и почему-то неуязвим. Для работы голему нужна энергия от блока под названием $(l:goety:crafts/artifice/resonance_crystal)Resonance Crystal$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:resonance_crystal",
+      "text": "Чтобы активировать голема, нужно привязать к нему кристалл, нажав ЛКМ кристаллом по голему. После привязки $(l:goety:crafts/artifice/resonance_crystal)кристалл$() нужно запитать с помощью Wind Blower, дующего на него ветром."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Когда кристалл запитан, он активирует голема. Если кристалл сломать или деактивировать, голем отключится и снова станет неактивным.$(br2)Голем умеет только следовать или стоять на месте, но не бродить, как другие слуги. Повреждённого голема можно чинить с помощью Jade или Jade Block."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Когда голем деактивирован, ПКМ по нему пустой рукой повернёт его под углом к тебе."
+    }
+  ]
+}

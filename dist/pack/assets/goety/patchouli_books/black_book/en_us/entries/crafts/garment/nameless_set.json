@@ -1,0 +1,36 @@
+{
+  "name": "Nameless Set",
+  "icon": "goety:nameless_cape",
+  "category": "goety:crafts/garment",
+  "advancement": "goety:goety/read_forbidden_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Постигнув самые сокровенные пути некромантии, ты создал новый комплект облачения, дабы явить своё мастерство в тёмных искусствах."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:nameless_cape"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:nameless_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Комплект работает так же, как старый Necro Set, но с улучшениями, и не накладывает на владельца дебаффы под солнечным светом."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:haunted_mirror",
+      "title": "Смена цвета",
+      "advancement": "goety:goety/read_haunting_scroll",
+      "text": "Также можно изменить цвет камней и отделки Crown или плаща: нажми ПКМ краской по Haunted Mirror, держа его во второй руке. Чтобы убрать особый цвет, нажми ПКМ по зеркалу ведром воды, тоже держа его во второй руке."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:nameless_cape": 1,
+    "goety:nameless_crown": 2
+  }
+}

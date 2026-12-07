@@ -1,0 +1,481 @@
+{
+  "rejected": [],
+  "warned": [
+    {
+      "id": "bookfr2_00003",
+      "en": "The First Launch",
+      "ru": "Первый запуск",
+      "warn": [
+        "name not kept verbatim: Launch"
+      ]
+    },
+    {
+      "id": "bookfr2_00049",
+      "en": "Preparing to Launch",
+      "ru": "Подготовка к запуску",
+      "warn": [
+        "name not kept verbatim: Launch"
+      ]
+    },
+    {
+      "id": "bookfr2_00058",
+      "en": "Your First Rocket",
+      "ru": "Твоя первая ракета",
+      "warn": [
+        "name not kept verbatim: Rocket"
+      ]
+    },
+    {
+      "id": "bookfr2_00097",
+      "en": "Moving in Space",
+      "ru": "Перемещение в космосе",
+      "warn": [
+        "name not kept verbatim: Space"
+      ]
+    },
+    {
+      "id": "bookfr2_00144",
+      "en": "You can choose your $(l:buildinggadgets2:modes)Exchanging Mode$(/l) by holding the settings key. Each mode is described in its appropriate entry in this book. The default mode is $(l:buildinggadgets2:mode_surface)Surface$(/l). $(br2)When looking at a block in the world, you'll see a ghostly image of the blocks that will be placed over top of existing blocks.  If you're missing the required items or energy to place these blocks, they will have a red overlay. Right click to exchange the blocks as shown.",
+      "ru": "Выбрать $(l:buildinggadgets2:modes)режим обмена$(/l) можно, удерживая клавишу настроек. Каждый режим описан в соответствующей статье этой книги. Режим по умолчанию — $(l:buildinggadgets2:mode_surface)Surface$(/l). $(br2)Когда ты смотришь на блок в мире, ты видишь призрачное изображение блоков, которые встанут поверх существующих.  Если не хватает нужных предметов или энергии для установки этих блоков, они подсвечиваются красным. Кликни ПКМ, чтобы обменять блоки так, как показано.",
+      "warn": [
+        "name not kept verbatim: Exchanging"
+      ]
+    },
+    {
+      "id": "bookfr2_00393",
+      "en": "The Arca is one of the toughest blocks you have encountered, with the preservation of water and extra Obsidian, it's strength and Explosive Resistance is beyond most materials besides Bedrock.",
+      "ru": "Arca — один из самых прочных блоков, что ты встречал: благодаря сохранению воды и дополнительному Obsidian её прочность и сопротивление взрывам превосходят почти все материалы, кроме Bedrock.",
+      "warn": [
+        "name not kept verbatim: Explosive",
+        "name not kept verbatim: Resistance"
+      ]
+    },
+    {
+      "id": "bookfr2_00407",
+      "en": "The Dark Anvil can repair itself when placed on top of a $(l:intro/cursed_cage)Cursed Cage$(), where it would uncommonly take a large amount of Soul Energy from it to mend itself. Using the Dark Anvil does not multiply the repair cost of the item by 2, but will add by 1. Instead of preventing you from repairing/enchanting items if the level cost is too high, the cost will stay at the level limit, allowing the item to be used on the anvil regardless.",
+      "ru": "Dark Anvil может чиниться сама, если поставить её на $(l:intro/cursed_cage)Cursed Cage$(): изредка она забирает у неё большое количество Soul Energy, чтобы починить себя. Использование Dark Anvil не умножает стоимость ремонта предмета на 2, а лишь прибавляет 1. Если уровень стоимости слишком высок, она не запрещает чинить или зачаровывать предметы: стоимость остаётся на предельном уровне, и предмет всё равно можно использовать на наковальне.",
+      "warn": [
+        "name not kept verbatim: the Dark"
+      ]
+    },
+    {
+      "id": "bookfr2_00423",
+      "en": "Unfortunately, the newly Hook Bell does not respond to any Redstone power and can only be rung, by hand or from projectiles shot, from beings like yourself.",
+      "ru": "К сожалению, новый Hook Bell не реагирует на красный камень, и звонить в него можно только вручную или снарядами, выпущенными такими, как ты.",
+      "warn": [
+        "name not kept verbatim: Redstone"
+      ]
+    },
+    {
+      "id": "bookfr2_00426",
+      "en": "The Deep Dark holds a lot of Necrotic energies, as evidence by the abundance of Sculk that doted the underbiome. By infusing a Shade Brazier with Necrotic elements, you've created a device that can channel the dark energies of the biome to create all kinds of items.",
+      "ru": "Deep Dark полон некротических энергий, о чём свидетельствует обилие Sculk, усеивающего этот подбиом. Наполнив Shade Brazier некротическими элементами, ты создал устройство, способное направлять тёмные энергии этого биома для создания всевозможных предметов.",
+      "warn": [
+        "name not kept verbatim: Necrotic"
+      ]
+    },
+    {
+      "id": "bookfr2_00480",
+      "en": "If it has stored any locations, right-clicking on the crystal with an empty hand will show the positions it's connected to, shift-right clicking, however, will remove all positions from the crystal. Breaking the crystal will also remove all recorded locations. When active, it emits Redstone power.",
+      "ru": "Если в нём сохранены какие-либо положения, клик ПКМ по кристаллу пустой рукой покажет, к чему он подключён, а Shift + ПКМ удалит все положения из кристалла. Разрушение кристалла также удалит все записанные положения. Когда он активен, он излучает сигнал красного камня.",
+      "warn": [
+        "name not kept verbatim: Redstone"
+      ]
+    },
+    {
+      "id": "bookfr2_00482",
+      "en": "The Sculk Converter requires a Redstone Signal to absorb Soul Energy and spread Sculk.",
+      "ru": "Sculk Converter требуется сигнал красного камня, чтобы поглощать Soul Energy и распространять Sculk.",
+      "warn": [
+        "name not kept verbatim: Redstone"
+      ]
+    },
+    {
+      "id": "bookfr2_00487",
+      "en": "The Sculk Grower requires a $(l:intro/cursed_cage)Cursed Cage$() on top of it, much like the Sculk Converter. Unlike the Sculk Converter, it will remain active with a constant Redstone signal, and it absorbs Soul Energy in bulk rather than slowly siphoning it. When it absorbs a bulk of Soul Energy, it gains 'Charges' which is used to speed up the growth of the surrounding crops.",
+      "ru": "Sculk Grower нужно поставить на $(l:intro/cursed_cage)Cursed Cage$(), как и Sculk Converter. В отличие от Sculk Converter, он остаётся активным при постоянном сигнале красного камня и поглощает Soul Energy сразу большими порциями, а не вытягивает её по капле. Поглотив большую порцию Soul Energy, он получает «заряды», которые используются для ускорения роста окружающих посевов.",
+      "warn": [
+        "name not kept verbatim: Redstone"
+      ]
+    },
+    {
+      "id": "bookfr2_00488",
+      "en": "Usually, the Sculk Grower grows random crops from a 8 x 4 x 8 Blocks around it, but the Grower can be enchanted with Radius (Though, unlike, say, the Sculk Devourer, the Radius adds rather than multiply). If not supplied with Redstone, the Grower will still grow crops until it runs out of Charges. If there aren't any crops around the Grower(Or the Continuous Growth Config is disabled), its Charges will decay within itself.",
+      "ru": "Обычно Sculk Grower выращивает случайные посевы в области 8 x 4 x 8 блоков вокруг себя, но Grower можно зачаровать на Radius (правда, в отличие, скажем, от Sculk Devourer, Radius здесь прибавляет, а не умножает). Если красный камень не подан, Grower всё равно будет выращивать посевы, пока не кончатся заряды. Если вокруг Grower нет посевов (или отключена настройка Continuous Growth), его заряды будут распадаться внутри него.",
+      "warn": [
+        "name not kept verbatim: Redstone"
+      ]
+    },
+    {
+      "id": "bookfr2_00651",
+      "en": "At first, the Robe seems to be just another recolor of the Dark Robes, but when casting a spell through your wand you've discovered that doing so will give you the Vizier's shield, halving all incoming damage so long as you're spellcasting.",
+      "ru": "Поначалу Robe кажется очередной перекраской Dark Robes, но, сотворяя заклинание жезлом, ты обнаружил, что получаешь щит Vizier, вдвое снижающий весь входящий урон, пока ты колдуешь.",
+      "warn": [
+        "name not kept verbatim: the Dark"
+      ]
+    },
+    {
+      "id": "bookfr2_00685",
+      "en": "The Soul Shield Amulet mimics the Wither's shield when its power has ebbed. Should its wearer be half or less of their maximum health, arrows will bounced off them. Should one be capable of Creative Flight without being in Creative, they will find themselves grounded when the shield is up.",
+      "ru": "Soul Shield Amulet имитирует щит Wither, когда тот ослабел. Если у владельца здоровье не больше половины максимального, стрелы будут отскакивать от него. Если же кто-то способен летать, как в Creative, не находясь в нём, при поднятом щите он окажется прикован к земле.",
+      "warn": [
+        "name not kept verbatim: Flight"
+      ]
+    },
+    {
+      "id": "bookfr2_00697",
+      "en": "The Void Robes imbues the wearer the power of the End. Wearers will have the chance of dodge attacks through teleportation, be immune to Void Touched and can move through Void Blocks freely. The Robes also makes Void Spells cheaper.",
+      "ru": "Void Robes наделяют владельца силой Энда. Владелец с некоторым шансом уклоняется от атак с помощью телепортации, невосприимчив к Void Touched и свободно проходит сквозь Void Blocks. Мантии также удешевляют заклинания Void.",
+      "warn": [
+        "name not kept verbatim: The Void"
+      ]
+    },
+    {
+      "id": "bookfr2_00698",
+      "en": "The Void Crown reduce the amount of time to cast Void spells by half and keeps certain void servants from dying off like Vexes. It also allows the wearer to gaze into Endermen without aggravating them.",
+      "ru": "Void Crown вдвое сокращает время сотворения заклинаний Void и не даёт некоторым слугам Void исчезать со временем, как Vexes. Она также позволяет владельцу смотреть на Endermen, не вызывая у них агрессии.",
+      "warn": [
+        "name not kept verbatim: The Void"
+      ]
+    },
+    {
+      "id": "bookfr2_00771",
+      "en": "You've been confused over the metal found on the shoulderpads and belt of Pillagers and the armor of Ravagers. Are they Silver? Platinum? Odd colored Iron? Desaturated Diamond? After some testing and 'negotiating' you've discovered that it's, in a way, all of them.",
+      "ru": "Ты никак не мог понять, что за металл на наплечниках и поясе Pillagers и на броне Ravagers. Серебро? Платина? Железо странного цвета? Обесцвеченный алмаз? После испытаний и «переговоров» ты выяснил, что это, в некотором роде, всё сразу.",
+      "warn": [
+        "name not kept verbatim: Silver"
+      ]
+    },
+    {
+      "id": "bookfr2_01181",
+      "en": "While the Illagers have their own ominous banner, it would be both fun and useful to have your own banner that signifies your rule. To register your own personal banner, simply place down a banner and right click it with a Wand or Staff that doesn't have a Block based spell (ie, $(l:goety:focuses/geomancy/pulverize_focus)Pulverize$()).",
+      "ru": "У иллагеров есть собственное зловещее знамя, но было бы и весело, и полезно иметь собственное знамя, символизирующее твою власть. Чтобы зарегистрировать личное знамя, просто поставь знамя и нажми по нему ПКМ жезлом или посохом, у которого нет заклинания, работающего с блоками (например, $(l:goety:focuses/geomancy/pulverize_focus)Pulverize$()).",
+      "warn": [
+        "name not kept verbatim: Wand"
+      ]
+    },
+    {
+      "id": "bookfr2_01189",
+      "en": "Much like everything else, all raiders will enter Capturing Mode if their captain is in that mode. In Raids, if all surviving Villagers are Prisoners, the raid is considered a success. The Prisoner can be chained to you if you right-click on them, and can be chained to a captain by right-clicking on them with an empty hand. There's a chance that certain Villagers don't end up being captured and can potentially die like usual.",
+      "ru": "Как и во всём остальном, все рейдеры входят в режим Capturing, если в нём находится их капитан. Во время рейдов налёт считается успешным, если все выжившие Villager стали пленниками. Пленника можно приковать к себе ПКМ, а к капитану — ПКМ пустой рукой. Есть шанс, что некоторые Villager не будут захвачены и могут погибнуть, как обычно.",
+      "warn": [
+        "name not kept verbatim: Prisoner"
+      ]
+    },
+    {
+      "id": "bookfr2_01194",
+      "en": "Food, Breed & Heal",
+      "ru": "Еда, разведение и лечение",
+      "warn": [
+        "name not kept verbatim: Heal"
+      ]
+    },
+    {
+      "id": "bookfr2_01196",
+      "en": "Chest Interaction",
+      "ru": "Взаимодействие с сундуками",
+      "warn": [
+        "name not kept verbatim: Interaction"
+      ]
+    },
+    {
+      "id": "bookfr2_01210",
+      "en": "To free a Prisoner, right-click on them while crouching. Prisoners can also be freed if they have taken enough damage while away from their captor or owner.",
+      "ru": "Чтобы освободить пленника, нажми по нему ПКМ, присев. Пленников также можно освободить, если они получили достаточно урона вдали от своего захватчика или владельца.",
+      "warn": [
+        "name not kept verbatim: Prisoner"
+      ]
+    },
+    {
+      "id": "bookfr2_01211",
+      "en": "Right-clicking on a Prisoner with a Pickaxe of any kind allows them to enter Mining Mode. First, they must be near ores, then they must not be in Following mode in order for them to start mining.",
+      "ru": "ПКМ по пленнику с киркой любого вида переводит его в режим добычи. Сначала он должен оказаться рядом с рудами, а затем не быть в режиме следования, чтобы начать добычу.",
+      "warn": [
+        "name not kept verbatim: Prisoner",
+        "name not kept verbatim: Pickaxe"
+      ]
+    },
+    {
+      "id": "bookfr2_01215",
+      "en": "Right clicking on a Prisoner with a Waystone that leads to an unlocked Chest will cause them to register the chest as a valid container to store their drops. If the chest, they're bounded to, have pickaxes, and a Servant or their Master is nearby, they will take it if they're not holding anything.",
+      "ru": "ПКМ по пленнику с Waystone, ведущим к незапертому сундуку, заставит его запомнить этот сундук как подходящий контейнер для своей добычи. Если в сундуке, к которому он привязан, есть кирки, а рядом находятся слуга или его хозяин, пленник возьмёт кирку, если ничего не держит в руках.",
+      "warn": [
+        "name not kept verbatim: Prisoner"
+      ]
+    },
+    {
+      "id": "bookfr2_01216",
+      "en": "A Prisoner can also register another chest aside from regular ones. When registered to this, Prisoners will try to deposit any loot they have in this above their other chest and will not take items from it.",
+      "ru": "Пленник может запомнить и второй сундук, помимо обычных. Если он привязан к такому сундуку, пленники будут стараться сложить добычу в него, а не в другой сундук, и не будут брать из него предметы.",
+      "warn": [
+        "name not kept verbatim: Prisoner"
+      ]
+    },
+    {
+      "id": "bookfr2_01248",
+      "en": "The Nether is a dimension full of Soul Energy, as shown with the endless amounts of Soul Sand that littered the realm. However, there still needs structure to create Nether related artifacts to focus the abundance into one place. The Blackstone and Basalt can be of any kind.",
+      "ru": "Nether — измерение, полное Soul Energy, о чём говорят бесконечные залежи Soul Sand, усеивающие эти земли. Однако для создания артефактов, связанных с Nether, всё равно нужна структура, которая сосредоточит это изобилие в одном месте. Blackstone и Basalt могут быть любого вида.",
+      "warn": [
+        "name not kept verbatim: The Nether"
+      ]
+    },
+    {
+      "id": "bookfr2_01253",
+      "en": "By using a Dark Altar, you may craft a certain item or summon a creature depending on the blocks and items surrounding the Altar. Unlike other schools of magic, these blocks do $(l)not$() need to be arranged in a certain order for the ritual to function. What matters is the certain amount of certain blocks are $(l)within$() the Altar's $(l)8, by default, block radius.$() Shift right-clicking on the Dark Altar with an empty hand will show the range of affect, doing it again will hide it.",
+      "ru": "С помощью Dark Altar можно создавать определённые предметы или призывать существ в зависимости от блоков и предметов вокруг Altar. В отличие от других школ магии, эти блоки $(l)не$() нужно располагать в определённом порядке. Важно лишь, чтобы нужное количество определённых блоков находилось $(l)в радиусе$() Altar, $(l)по умолчанию 8 блоков.$() Shift + ПКМ по Dark Altar пустой рукой покажет зону действия, повторное нажатие скроет её.",
+      "warn": [
+        "name not kept verbatim: the Dark"
+      ]
+    },
+    {
+      "id": "bookfr2_01272",
+      "en": "Creating a Forge around the Dark Altar allows you to craft certain items and upgrade your magical arsenal.",
+      "ru": "Кузница вокруг Dark Altar позволяет создавать определённые предметы и улучшать твой магический арсенал.",
+      "warn": [
+        "name not kept verbatim: the Dark"
+      ]
+    },
+    {
+      "id": "bookfr2_01291",
+      "en": "Perhaps, with some trickery, magic and a baiting material, you are capable of summoning one for your own purposes, though you shouldn't summon one within the Nether where they're at their most powerful. (Recommended Equipment: Enchanted Armor, Smite Weapons and Efficiency Pickaxe)",
+      "ru": "Возможно, с помощью хитрости, магии и приманки ты сможешь призвать такого для своих целей, хотя призывать его в самом Nether, где он сильнее всего, не стоит. (Рекомендуемое снаряжение: зачарованная броня, оружие с Smite и кирка с Efficiency)",
+      "warn": [
+        "name not kept verbatim: Pickaxe"
+      ]
+    },
+    {
+      "id": "bookfr2_01300",
+      "en": "With $(l:crafts/waystone)Waystones$(), you're able to teleport to areas using Rituals, provided the area is within the same dimension. ",
+      "ru": "С помощью $(l:crafts/waystone)Waystone$() ты можешь телепортироваться в разные места посредством ритуалов, если место находится в том же измерении. ",
+      "warn": [
+        "name not kept verbatim: Waystones"
+      ]
+    },
+    {
+      "id": "bookfr2_01301",
+      "en": "Withered Remains",
+      "ru": "Иссохшие останки",
+      "warn": [
+        "name not kept verbatim: Remains"
+      ]
+    },
+    {
+      "id": "bookfr2_01368",
+      "en": "Servants summoned by either Rituals or Spells tend to share some attributes with each other. For starters, they attack all kinds of Hostile Creatures, they won't attack each other if they share an Summoner, they have a limited lifespan and a limit on how many Servants a Summoner can have.",
+      "ru": "Слуги, призванные ритуалами или заклинаниями, обычно имеют общие свойства. Во-первых, они атакуют всех враждебных существ, не нападают друг на друга, если у них один призыватель, имеют ограниченный срок жизни, а число слуг у призывателя ограничено.",
+      "warn": [
+        "name not kept verbatim: Hostile"
+      ]
+    },
+    {
+      "id": "bookfr2_01396",
+      "en": "Should the Golem fell from battle or command, they will drop their 'skull'. The Skull can be used to revive the Golem in a cheaper manner. However, the Skull remembers it's original creator and master and the revived Golem will only follow their commands.",
+      "ru": "Если голем падёт в бою или по приказу, он роняет свой «череп». Череп позволяет оживить голема дешевле. Однако череп помнит своего изначального создателя и хозяина, и воскрешённый голем будет подчиняться только его приказам.",
+      "warn": [
+        "name not kept verbatim: Skull"
+      ]
+    },
+    {
+      "id": "bookfr2_01552",
+      "en": "The blood of an Apostle courses with Necrotic and Nether Energies. With it, one can either cheat death or create miracles. It appears that an Apostle doesn't possess too much blood and only by slaying them can a sizeable amount be extracted. When slain, the storm will ebb and the meteors will stop falling.",
+      "ru": "Кровь Apostle пронизана некротическими энергиями и энергиями Nether. С её помощью можно либо обмануть смерть, либо творить чудеса. Похоже, у Apostle не так много крови, и существенное количество можно добыть, лишь убив его. Когда он убит, буря утихает, а метеоры перестают падать.",
+      "warn": [
+        "name not kept verbatim: Necrotic"
+      ]
+    },
+    {
+      "id": "bookfr2_01684",
+      "en": "Of Brews & Potion Making",
+      "ru": "О варевах и приготовлении зелий",
+      "warn": [
+        "name not kept verbatim: Potion"
+      ]
+    },
+    {
+      "id": "bookfr2_01686",
+      "en": "$(bold)Duration$()$(br)$(li)$(item)Redstone Dust$()$(li2)Increase Cost - x1.25 $(li)$(item)Prismarine Block$()$(li2)Increase Cost - x1.5 $(li)$(item)Chorus Flower$()$(li2)Increase Cost - x2",
+      "ru": "$(bold)Длительность$()$(br)$(li)$(item)Redstone Dust$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Prismarine Block$()$(li2)Увеличивает стоимость — x1.5 $(li)$(item)Chorus Flower$()$(li2)Увеличивает стоимость — x2",
+      "warn": [
+        "name not kept verbatim: Duration"
+      ]
+    },
+    {
+      "id": "bookfr2_01691",
+      "en": "$(bold)Throwing Velocity$()$(br)$(li)$(item)Snowball$()$(li2)Increase Cost - x1.25 $(li)$(item)Bow$()$(li2)Increase Cost - x1.25 $(li)$(item)Crossbow$()$(li2)Increase Cost - x1.25",
+      "ru": "$(bold)Скорость броска$()$(br)$(li)$(item)Snowball$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Bow$()$(li2)Увеличивает стоимость — x1.25 $(li)$(item)Crossbow$()$(li2)Увеличивает стоимость — x1.25",
+      "warn": [
+        "name not kept verbatim: Throwing",
+        "name not kept verbatim: Velocity"
+      ]
+    },
+    {
+      "id": "bookfr2_01699",
+      "en": "The brewing process goes as follows,$(br2)$()$(l)Capacity -> Catalyst -> Augmentation -> Completion!$()$(br2)Remember these steps brat! Mix them up and your brew will be ruined! Now you might be asking, Granny, what do these words mean? Well shut ya yap and I'll tell ya!",
+      "ru": "Варка идёт так:$(br2)$()$(l)Ёмкость -> Катализатор -> Усиление -> Завершение!$()$(br2)Запомни эти шаги, сопляк! Перепутаешь, и твоё варево пропало! Небось спросишь: Бабуля, а что значат эти слова? А ну закрой рот, и я тебе скажу!",
+      "warn": [
+        "name not kept verbatim: Capacity"
+      ]
+    },
+    {
+      "id": "bookfr2_01700",
+      "en": "Once the Capacity, Catalyst and Augmentation are added in, and your brew isn't bellowing black smokes, your brew is ready for the Completion process! You must right click the Cauldron with the Cauldron Ladle to begin so don't go bottling the brew yet!",
+      "ru": "Когда Ёмкость, Катализатор и Усиление добавлены, а твоё варево не валит чёрным дымом, оно готово к этапу Завершения! Чтобы начать, нужно нажать ПКМ по котлу с Cauldron Ladle, так что не спеши разливать варево по бутылкам!",
+      "warn": [
+        "name not kept verbatim: Capacity"
+      ]
+    },
+    {
+      "id": "bookfr2_01706",
+      "en": "$(bold)Capacity Order$()$(br)$(li)$(item)Henbane Flower$() - +1 $(li)$(item)Nether Wart$() - +2 $(li)$(item)Snap Fungus$() - +2 $(li)$(item)Awakened Emerald$() - +2 $(li)$(item)Concentrated Emerald$() - +2 $(li)$(item)Withered Manuscript$() - +4 $(li)$(item)Ruby of Souls$() - +6",
+      "ru": "$(bold)Порядок ёмкости$()$(br)$(li)$(item)Henbane Flower$() - +1 $(li)$(item)Nether Wart$() - +2 $(li)$(item)Snap Fungus$() - +2 $(li)$(item)Awakened Emerald$() - +2 $(li)$(item)Concentrated Emerald$() - +2 $(li)$(item)Withered Manuscript$() - +4 $(li)$(item)Ruby of Souls$() - +6",
+      "warn": [
+        "name not kept verbatim: Capacity"
+      ]
+    },
+    {
+      "id": "bookfr2_01809",
+      "en": "A Witch's Pole helps reduce the amount of energy needed to make a brew when placed within 8 blocks of a Witch's Cauldron. Only up to 3 Poles will give the effect. If you're using a Taglock Kit or a Waystone on your cauldron, each of them will also increases how the cauldron's reach! Why, with 3 of them, you can have the brew land anywhere! So long as that where is in the same dimension of course.",
+      "ru": "Witch's Pole снижает количество энергии, нужной для варки, если стоит в пределах 8 блоков от Witch's Cauldron. Эффект дают не более 3 Poles. Если у твоего котла есть Taglock Kit или Waystone, каждый из них тоже увеличивает дальность действия котла! С тремя такими можно доставить варево куда угодно! Лишь бы это «куда угодно» было в том же измерении, разумеется.",
+      "warn": [
+        "numbers differ: ['3', '3', '8'] vs ['3', '8']"
+      ]
+    },
+    {
+      "id": "bookfr2_01875",
+      "en": "Scrolls can be found in chests, looted from mobs, or crafted. Each Scroll contains a spell with a level, similar to an enchanted book. Scrolls can be upgraded in the Arcane Anvil by combining them with the corresponding rarity of ink of their next level.",
+      "ru": "Свитки можно найти в сундуках, получить с мобов или создать. В каждом свитке есть заклинание с уровнем, как у зачарованной книги. Свитки можно улучшить на Arcane Anvil, объединив их с чернилами соответствующей редкости следующего уровня.",
+      "warn": [
+        "name not kept verbatim: Scroll"
+      ]
+    },
+    {
+      "id": "bookfr2_01967",
+      "en": "World Interaction Widgets",
+      "ru": "Виджеты взаимодействия с миром",
+      "warn": [
+        "name not kept verbatim: Interaction"
+      ]
+    },
+    {
+      "id": "bookfr2_02036",
+      "en": "A $(l:base_concepts/upgrades#jumping_1)Jumping Upgrade/$ provides you with increased jumping ability at a minor air cost. There are 4 tiers of Jumping Upgrade.$(p)Holding $(thing)$(k:key.sneak)/$ while jumping will reduce the jump height to the equivalent of a single upgrade.",
+      "ru": "$(l:base_concepts/upgrades#jumping_1)Jumping Upgrade/$ увеличивает высоту прыжка за небольшой расход воздуха. Есть 4 уровня Jumping Upgrade.$(p)Если удерживать $(thing)$(k:key.sneak)/$ во время прыжка, высота прыжка уменьшится до уровня одного улучшения.",
+      "warn": [
+        "name not kept verbatim: Holding"
+      ]
+    },
+    {
+      "id": "bookfr2_02049",
+      "en": "In Lua, you can run $(thing)m = peripheral.wrap(<side>)/$, where $(thing)<side>/$ is the side of the computer the peripheral is connected to (top, bottom, left, right, back, front). Then you can use any of the following functions with $(thing)m.<functionName>/$.$(p)Anywhere in the following functions where a '<side>' appears as one of the arguments, 'up', 'down', 'north', 'south', 'east', 'west' are valid.",
+      "ru": "В Lua можно выполнить $(thing)m = peripheral.wrap(<side>)/$, где $(thing)<side>/$ — сторона компьютера, к которой подключена периферия (top, bottom, left, right, back, front). Затем можно использовать любую из следующих функций через $(thing)m.<functionName>/$.$(p)Везде в следующих функциях, где в аргументах встречается '<side>', допустимы 'up', 'down', 'north', 'south', 'east', 'west'.",
+      "warn": [
+        "possible untranslated fragment: 'top, bottom, left, right, back, '"
+      ]
+    },
+    {
+      "id": "bookfr2_02346",
+      "en": "$(li)$(item)Aphorism Tiles/$ can be edited in-place by $(thing)right-clicking/$ with an empty hand.$(li)Markup can be added by using $(thing)Alt + 0-9/a-f/l/m/n/o/r/$ ($(l:https://minecraft.gamepedia.com/Formatting_codes)standard Minecraft codes/$).$(li)Holding $(thing)F1/$ will show some popup help for the editor keybindings.$(li)$(item)Aphorism Tiles/$ can be recolored by $(thing)right-clicking/$ with any dye item. The tile border and background can be colored independently by clicking a corresponding area of the tile.",
+      "ru": "$(li)$(item)Aphorism Tiles/$ можно редактировать на месте, нажав $(thing)ПКМ/$ с пустой рукой.$(li)Разметку можно добавлять с помощью $(thing)Alt + 0-9/a-f/l/m/n/o/r/$ ($(l:https://minecraft.gamepedia.com/Formatting_codes)стандартные коды Minecraft/$).$(li)Если удерживать $(thing)F1/$, появится всплывающая справка по клавишам редактора.$(li)$(item)Aphorism Tiles/$ можно перекрасить, нажав $(thing)ПКМ/$ любым красителем. Рамку и фон плитки можно красить независимо, кликая по соответствующей области плитки.",
+      "warn": [
+        "name not kept verbatim: Holding"
+      ]
+    },
+    {
+      "id": "bookfr2_02366",
+      "en": "An example Lua program:$(br)$(#008)m = peripheral.wrap(\"right\")$(br)m.addArea(100, 64, 100, 120, 4, 120, \"Filled\")$(br)m.setAction(\"dig\")$(br)while not m.isActionDone()$(br)do$(br)  sleep(1)$(br)end$(br)m.clearArea()$(br)m.addArea(80, 65, 80)$(br)m.setAction(\"goto\")$(br)-- wait till done, as above$(br)m.setAction(\"standby\")$(p)/$makes the drone dig out a large area - all blocks in the (100,64,100)->(120,4,120) range - and then return to (80, 65, 80) and go into standby.",
+      "ru": "Пример Lua-программы:$(br)$(#008)m = peripheral.wrap(\"right\")$(br)m.addArea(100, 64, 100, 120, 4, 120, \"Filled\")$(br)m.setAction(\"dig\")$(br)while not m.isActionDone()$(br)do$(br)  sleep(1)$(br)end$(br)m.clearArea()$(br)m.addArea(80, 65, 80)$(br)m.setAction(\"goto\")$(br)-- wait till done, as above$(br)m.setAction(\"standby\")$(p)/$заставляет дрон выкопать большую область (все блоки в диапазоне (100,64,100)->(120,4,120)), а затем вернуться в точку (80, 65, 80) и перейти в режим ожидания.",
+      "warn": [
+        "possible untranslated fragment: 'wait till done, as above '"
+      ]
+    },
+    {
+      "id": "bookfr2_02488",
+      "en": "The Gas Lift can be switched to one of 3 modes:$(li)$(#00f)Pump and allow empty tank/$ extrudes Drill Pipes, pumping fluids when it encounters them.$(li)$(#00f)Pump and leave fluid in filter/$ does the same as above, but will always keep 1000mB of fluid in the tank. This is useful when pumping for a certain fluid, to make sure no other fluid will be pumped.",
+      "ru": "Gas Lift можно переключить в один из 3 режимов:$(li)$(#00f)Pump and allow empty tank/$ выдвигает Drill Pipes и откачивает жидкости, когда натыкается на них.$(li)$(#00f)Pump and leave fluid in filter/$ делает то же самое, но всегда оставляет в баке 1000mB жидкости. Это удобно при откачке определённой жидкости, чтобы никакая другая не попала в бак.",
+      "warn": [
+        "possible untranslated fragment: 'and leave fluid in '"
+      ]
+    },
+    {
+      "id": "bookfr2_02499",
+      "en": "Active Cooling",
+      "ru": "Активное охлаждение",
+      "warn": [
+        "name not kept verbatim: Cooling"
+      ]
+    },
+    {
+      "id": "bookfr2_02615",
+      "en": "$(bold)Tips/$$(li)When compressing $(item)Iron/$, compress $(item)Block of Iron/$, since it will use only 1/9th of the air to move items in & out of the chamber.$(li)If you need to pressurize a large chamber quickly, extra valves can be helpful (assuming you have sufficient compressors to produce the necessary air).",
+      "ru": "$(bold)Советы/$$(li)При сжатии $(item)Iron/$ сжимай $(item)Block of Iron/$: на перемещение предметов в камеру и из неё уйдёт лишь 1/9 воздуха.$(li)Если нужно быстро накачать большую камеру, помогут дополнительные клапаны (при условии, что у тебя достаточно компрессоров для нужного количества воздуха).",
+      "warn": [
+        "name not kept verbatim: Tips"
+      ]
+    },
+    {
+      "id": "bookfr2_02626",
+      "en": "Setup Tips",
+      "ru": "Советы по настройке",
+      "warn": [
+        "name not kept verbatim: Tips"
+      ]
+    },
+    {
+      "id": "bookfr2_02877",
+      "en": "If JEI is installed, you will notice a '+' (Move Items) button if you open the JEI recipe display while the Programmer GUI is open. Clicking it will add $(l:programming/item_filter)Item Filter/$ widgets for each input item in the recipe. If you have a $(l:programming/crafting)Crafting/$ widget in the programming area with no Item Filters attached, Item Filters will be added to the Crafting Widget to quickly & easily set up a recipe. Otherwise, they will be added in a row at the top left of the programming area.",
+      "ru": "Если установлен JEI, то при открытии рецептов JEI с открытым интерфейсом Programmer ты увидишь кнопку «+» (Move Items). Нажатие на неё добавит виджеты $(l:programming/item_filter)Item Filter/$ для каждого входного предмета рецепта. Если в области программирования есть виджет $(l:programming/crafting)Crafting/$ без подключённых Item Filter, фильтры будут добавлены к нему, что позволяет быстро и легко настроить рецепт. В противном случае они будут добавлены рядом в верхнем левом углу области программирования.",
+      "warn": [
+        "name not kept verbatim: Item Filters"
+      ]
+    },
+    {
+      "id": "bookfr2_03120",
+      "en": "A Seismic Sensor can have two results:$(p)$(#008)  No Oil found./$$(p)No Oil is found right under this block. Keep looking.$(p)$(#008)  Found Oil <distance>m below. It contains about <amount> buckets of Oil./$$(p)Oil is found! The clicked block would be a suitable place to put a $(l:machines/gas_lift)Gas Lift/$ to pump the Oil out.",
+      "ru": "У Seismic Sensor может быть два результата:$(p)$(#008)  No Oil found./$$(p)Прямо под этим блоком Oil нет. Продолжай поиски.$(p)$(#008)  Found Oil <distance>m below. It contains about <amount> buckets of Oil./$$(p)Oil найдена! Нажатый блок — подходящее место для $(l:machines/gas_lift)Gas Lift/$, чтобы выкачать Oil.",
+      "warn": [
+        "possible untranslated fragment: 'contains about   buckets of '"
+      ]
+    },
+    {
+      "id": "bookfr2_03136",
+      "en": "Heat Sink Cooling",
+      "ru": "Охлаждение Heat Sink",
+      "warn": [
+        "name not kept verbatim: Cooling"
+      ]
+    },
+    {
+      "id": "bookfr2_03185",
+      "en": "$(thing)Inline modules/$ are a little special, in that:$(li)A Pressure Tube may have only one inline module.$(li)A Pressure Tube with an inline module may not have any other modules.$(li)A Pressure Tube with an inline module may only be connected to on two sides: the two ends of the inline module.$(li)Inline modules may $(italic)only/$ be placed on the open end of a Pressure Tube.",
+      "ru": "$(thing)Встроенные модули/$ имеют особенности:$(li)У Pressure Tube может быть только один встроенный модуль.$(li)У Pressure Tube со встроенным модулем не может быть никаких других модулей.$(li)К Pressure Tube со встроенным модулем можно подключаться только с двух сторон: с двух концов встроенного модуля.$(li)Встроенные модули можно ставить $(italic)только/$ на открытый конец Pressure Tube.",
+      "warn": [
+        "name not kept verbatim: Inline"
+      ]
+    },
+    {
+      "id": "bookfr2_03727",
+      "en": "I've got a whole lot of stuff made out of slime, gunpowder, and all the weirdest stuff that you could possibly think of, I even made armor out of slime! Coming soon in §oTinker's §oGadgetry§r by Melvin.",
+      "ru": "У меня целая куча вещей из слизи, пороха и всякого самого странного, что только можно вообразить, я даже сделал броню из слизи! Скоро в §oTinker's §oGadgetry§r от Melvin.",
+      "warn": [
+        "name not kept verbatim: Tinker's Gadgetry"
+      ]
+    },
+    {
+      "id": "bookfr2_03983",
+      "en": "Dovah ko krif dilos ahrk qah.",
+      "ru": "Dovah ko krif dilos ahrk qah.",
+      "warn": [
+        "possible untranslated fragment: 'ko krif dilos ahrk '"
+      ]
+    },
+    {
+      "id": "bookfr2_04082",
+      "en": "Tool Tips",
+      "ru": "Советы по инструментам",
+      "warn": [
+        "name not kept verbatim: Tips"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

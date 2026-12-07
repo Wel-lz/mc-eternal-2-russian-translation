@@ -1,0 +1,18 @@
+{
+  "name": "Bulwark Focus",
+  "icon": "goety:bulwark_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус сначала призывает четыре магических щита, вращающихся вокруг тебя: каждый поглощает одну атаку, после чего ломается, отбрасывая нападавшего. Через какое-то время щиты исчезают."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/bulwark_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:bulwark_focus": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Blazing Cage",
+  "icon": "goety:blazing_cage",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/read_bygone_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хотя воссоздать Blaze Spawners из крепостей ты не в силах, тебе удалось придумать, как создать подобие, которое исправно порождает верного Blaze, хоть и недёшево."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:blazing_cage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В клетку нужно добавить Magma Block, чтобы призвать Blaze Servant. Как и в случае с Spider Nest, клик ПКМ по гнезду с Wand или Staff сделает так, что слуга будет появляться, только если поблизости есть подходящая цель. А если кликнуть, присев, переключится режим: слуга будет появляться либо охраняя блок, либо следуя за владельцем."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blazing_cage": 1
+  }
+}

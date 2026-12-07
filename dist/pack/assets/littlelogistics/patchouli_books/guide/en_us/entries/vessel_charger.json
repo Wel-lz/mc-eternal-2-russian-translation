@@ -1,0 +1,12 @@
+{
+  "name": "Vehicle Charger",
+  "icon": "littlelogistics:vessel_charger",
+  "category": "littlelogistics:blocks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:vessel_charger",
+      "text": "Зарядное устройство для $(l:energy_tug)Energy Tug$() и $(l:energy_locomotive)Energy Locomotive$(); подключи его к любому кабелю Forge Energy, чтобы подать на него питание. Ставь поверх причала, чтобы заряжать судно при стоянке, или рядом с причальным путём для поездов."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Void Flash Focus",
+  "icon": "goety:void_flash_focus",
+  "category": "goety:focuses/void",
+  "advancement": "goety:goety/kill_an_ender_keeper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вместо того чтобы непрерывно призывать несколько снарядов, это заклинание выпускает огромный шар энергии пустоты, который взрывается магическим пламенем и выпускает несколько самонаводящихся шаров пустоты по ближайшим врагам."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/void_flash_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/void_staff)Void Staff$(), призывается больше снарядов."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:void_flash_focus": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Alchemical Amplifier",
+  "icon": "thermal:potion_amplifier_augment",
+  "category": "thermal:augments",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/potion_amplifier_augment",
+      "title": "Alchemical Amplifier",
+      "text": "Улучшение Alchemical Amplifier повышает силу эффекта хранимого зелья на 1 уровень, но уменьшает его длительность на 25%. При 4 таких улучшениях получаются зелья без длительности, что делает многие из них бесполезными."
+    }
+  ]
+}

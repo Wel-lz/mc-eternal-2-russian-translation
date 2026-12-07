@@ -1,0 +1,42 @@
+{
+  "name": "Твоя первая ракета",
+  "icon": "ad_astra:nasa_workbench",
+  "sortnum": 3,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "NASA Workbench",
+      "item": "ad_astra:nasa_workbench",
+      "text": "Чтобы построить ракету, сначала нужно собрать все детали: носовой конус, пластины, стабилизаторы, баки и двигатель. Затем ракету собирают на NASA Workbench — специальном верстаке, созданном только для ракет."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "NASA Workbench",
+      "recipe": "ad_astra:nasa_workbench"
+    },
+    {
+      "type": "multiblock",
+      "multiblock": {
+        "pattern": [
+          [
+            "   ",
+            " 0 ",
+            "   "
+          ]
+        ],
+        "mapping": {
+          "0": "ad_astra:launch_pad"
+        },
+        "symmetrical": true
+      },
+      "text": "Чтобы установить готовую ракету, нужно построить стартовую площадку Launch Pad."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Launchpad",
+      "recipe": "ad_astra:launch_pad",
+      "text": "Когда Launch Pad построена, поставь ракету в центр. При желании можно подать сигнал на любую часть Launch Pad, чтобы заправленная ракета стартовала автоматически."
+    }
+  ]
+}

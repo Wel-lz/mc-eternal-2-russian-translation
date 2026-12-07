@@ -1,0 +1,6 @@
+{
+  "name": "Технологии",
+  "description": "Совет профи: Alt + Shift + ЛКМ по любому индикатору жидкости или Redstone Flux в механизме очистит его, уничтожив накопленную жидкость/RF.",
+  "icon": "thermal:machine_frame",
+  "sortnum": 1
+}

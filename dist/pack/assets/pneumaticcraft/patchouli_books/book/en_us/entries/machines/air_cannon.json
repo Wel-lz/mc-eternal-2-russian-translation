@@ -1,0 +1,22 @@
+{
+  "name": "Air Cannon",
+  "icon": "pneumaticcraft:air_cannon",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Air Cannon/$ — устройство, с помощью которого можно перебрасывать предметы на довольно большое расстояние по воздуху. В качестве заряда оно использует $(l:base_concepts/pressure)сжатый воздух/$.$(p)Для наведения $(item)Air Cannon/$ тебе также понадобится $(l:tools/gps_tool)GPS Tool/$ (хотя GPS Tool можно убрать и использовать повторно, когда Cannon уже наведена).$(p)$(#f00)Импульс redstone/$ заставляет Cannon выстрелить."
+    },
+    {
+      "type": "text",
+      "title": "Улучшения",
+      "text": "С установленным $(l:base_concepts/upgrades#dispenser)Dispenser Upgrade/$ $(item)Air Cannon/$ ведёт себя как ванильный $(item)Dispenser/$ для некоторых предметов, например TNT или Fire Charges.$(p)С $(l:base_concepts/upgrades#entity_tracker)Entity Tracker Upgrade/$ $(item)Air Cannon/$ не будет выстреливать предметами из своего инвентаря, а вместо этого при срабатывании запустит ближайшую сущность (включая тебя!)."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Air Cannon",
+      "recipe": "pneumaticcraft:air_cannon"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Energy Tug",
+  "icon": "littlelogistics:energy_tug",
+  "category": "littlelogistics:vessels",
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "littlelogistics:energy_tug",
+      "scale": 0.4,
+      "offset": 0.5,
+      "text": "Буксир на Forge Energy; его можно зарядить, когда он стоит у причала с $(l:vessel_charger)Vehicle Charger$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:energy_tug",
+      "text": "У буксира есть дополнительный слот для конденсатора; это пригодится, если у буксира закончилась энергия посреди пути и его нужно перезарядить."
+    }
+  ]
+}

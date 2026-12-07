@@ -1,0 +1,26 @@
+{
+  "name": "Endersent",
+  "icon": "goety:void_frame",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_an_endersent",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Сила этих сущностей превосходит большинство существ, что ты встречал, а их молотоподобными руками шутить не стоит."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:endersent",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В большинстве рассказов о них они что-то охраняют, будь то предмет или местность. Похоже, они обретают силу и способности, когда связаны с Eye of Ender."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:void_shard",
+      "text": "Enchanted Endersent не только роняет свой глаз, но и Void Shard, который можно использовать на Void Shrine."
+    }
+  ]
+}

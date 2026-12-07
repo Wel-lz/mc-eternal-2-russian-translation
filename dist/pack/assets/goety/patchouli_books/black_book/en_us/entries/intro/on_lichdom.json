@@ -1,0 +1,43 @@
+{
+  "name": "Подводные камни жизни Lich",
+  "icon": "minecraft:skeleton_skull",
+  "category": "goety:intro",
+  "advancement": "goety:goety/become_lich",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты наконец стал совершенной нежитью. Как ты, наверное, догадался, у тебя есть и сильные, и слабые стороны нежити. Для начала твой голод больше не растёт и не убывает. При получении повреждений ты тратишь Soul Energy из своего Totem, чтобы залечить все раны (если только ты не горишь)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Во-вторых, на тебя не действуют эффекты Poison, Regeneration, Hunger и Saturation. Ты сгораешь на солнце, если на голове у тебя ничего нет, а от зачарования Smite получаешь больше урона. Кроме того, Villagers тебя ненавидят, если только ты не излечил много из них от зомби-состояния."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "С другой стороны, большинство существ-нежити больше не нападают на тебя, ты никогда не утонешь и можешь находиться на солнце весь день, если носишь Helmet или имеешь Fire Resistance! Быть нежитью также значит, что Potions of Harming лечат тебя, а Potions of Healing вредят — так же, как твоим собратьям-нежити."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Воскрешение через $(l:crafts/artifice/arca)Arca$() срабатывает независимо от количества Soul Energy в ней. Однако если количества Soul Energy меньше обычно необходимого для твоего воскрешения или твоя Arca разрушена, ты утратишь состояние лича после смерти."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ты также можешь вернуть живой облик, нажав клавишу Lich Form (по умолчанию: N). Этот облик почему-то никого не обманывает, зато тебе возвращается прежний вид."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:haunted_mirror",
+      "title": "Смена цвета",
+      "advancement": "goety:goety/read_haunting_scroll",
+      "text": "Цвет твоей Lich Form можно изменить, нажав ПКМ красителем по Haunted Mirror. Чтобы убрать особый цвет, нажми ПКМ по зеркалу ведром воды."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:haunted_mirror",
+      "title": "Legs",
+      "advancement": "goety:goety/read_haunting_scroll",
+      "text": "Ты также можешь добавить или убрать ноги, нажав ПКМ по Haunted Mirror с Bone."
+    }
+  ]
+}

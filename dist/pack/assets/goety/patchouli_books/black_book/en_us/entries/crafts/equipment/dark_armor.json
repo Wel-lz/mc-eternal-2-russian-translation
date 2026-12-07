@@ -1,0 +1,39 @@
+{
+  "name": "Dark Armor",
+  "icon": "goety:dark_helmet",
+  "category": "goety:crafts/equipment",
+  "advancement": "goety:goety/craft_dark_ingot",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Хотя из Dark Alloy можно делать обычные инструменты, для брони, похоже, требуются более... сложные способы создания. Эта броня не похожа ни на одну из тех, что ты создавал: она выглядит искуснее и при этом пугающе, но всё равно даёт защиту и прочность уровня Diamond, а также некоторое сопротивление отбрасыванию."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Как и комплект Black Iron Armor, эта броня тоже даёт скидку на Soul Energy, а также слегка смягчает магический, огненный и взрывной урон."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark/dark_helmet"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark/dark_chestplate"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark/dark_leggings"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:dark/dark_boots"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:dark_helmet": 2,
+    "goety:dark_chestplate": 3,
+    "goety:dark_leggings": 4,
+    "goety:dark_boots": 5
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Snaring Focus",
+  "icon": "goety:snaring_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус на ощупь липкий, но, похоже, не выделяет никакой слизи. Того же не скажешь о существе, которое он может призвать, — $(l:summons/enderling_servants#snareling)нескладной карикатуре на человечество с длинными руками, пастью на груди и светящимся мешком на спине$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/snaring_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/void_staff)Void Staff$(), за раз призывается больше snarelings."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:snaring_focus": 1
+  }
+}

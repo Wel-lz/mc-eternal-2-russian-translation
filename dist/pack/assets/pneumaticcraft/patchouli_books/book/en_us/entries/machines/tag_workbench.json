@@ -1,0 +1,26 @@
+{
+  "name": "Tag Workbench",
+  "icon": "pneumaticcraft:tag_workbench",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:logistics_frame",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Tag Workbench/$ служит для создания $(item)Tag Filters/$, которые фильтруют предметы по их $(l:https://minecraft.gamepedia.com/Tag)тегам предметов/$. Например, можно считать все брёвна одним предметом при фильтрации. Tag Filters можно помещать в фильтры $(l:logistics/frames)Logistic Frame/$ и в виджеты программирования $(l:programming/item_filter)Item Filter/$, используемые Drones, и они будут совпадать с любым предметом, у которого есть тег из списка Tag Filter."
+    },
+    {
+      "type": "text",
+      "title": "Использование",
+      "text": "Нажми ПКМ по верстаку, чтобы открыть его интерфейс.$(li)Вставь любой предмет в крайний левый слот; если у него есть теги предметов, они появятся в левом списке прямо под предметом.$(li)Выбери один или несколько тегов двойным щелчком (или кнопкой '>'), и они добавятся в правый список.$(li)Положи бумагу в средний слот."
+    },
+    {
+      "type": "text",
+      "text": "$(li)Нажми кнопку Book & Quill, чтобы записать выбранные теги. Будет потрачен лист бумаги, а в правом слоте появится $(item)Tag Filter/$.$(p)Слот для бумаги также принимает ранее записанный Tag Filter; это удобно, если нужно отредактировать теги существующего Tag Filter."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Tag Workbench",
+      "recipe": "pneumaticcraft:tag_workbench"
+    }
+  ]
+}

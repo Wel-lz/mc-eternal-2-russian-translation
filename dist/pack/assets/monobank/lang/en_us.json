@@ -1,0 +1,10 @@
+{
+  "monobank.advancement.monobank.description": "Получи Monobank, чтобы надёжно хранить своё богатство",
+  "monobank.advancement.monobank.title": "Беспроигрышная ставка",
+  "monobank.advancement.monobank_full.description": "Заполни Monobank до максимума",
+  "monobank.advancement.monobank_full.title": "Купаюсь в богатстве",
+  "monobank.advancement.replace_lock.description": "Замени замок в Monobank",
+  "monobank.advancement.replace_lock.title": "Замок на замке",
+  "monobank.advancement.unlock.description": "Открой Monobank, введя правильную комбинацию",
+  "monobank.advancement.unlock.title": "Если есть правильный ключ"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Опыты с якорями",
+  "icon": "minecraft:respawn_anchor",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти Respawn Anchor способны возвращать мёртвых в Nether без... кроватных последствий. Ты начинаешь гадать, какими ещё способностями обладают эти блоки..."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/respawn_miniboss",
+      "text": "Что будет, если применить якорь к $(l)разграбленной банке$() властелина склепа или использовать $(l)Crystal Ball$() в их $(l)изначальных местах$()?"
+    }
+  ]
+}

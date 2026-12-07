@@ -1,0 +1,22 @@
+{
+  "name": "Skull Focus",
+  "icon": "goety:skull_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С этим фокусом ты можешь призывать Skulls, населённые духами из-за грани: они следуют за тобой, бросаются на любого ближайшего враждебного моба и взрываются при ударе."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/skull_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/necro_staff)Necro Staff$(), за раз призывается больше черепов."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:skull_focus": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Cryptic Eye",
+  "icon": "goety:cryptic_eye",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/kill_a_wight",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти эссенции, выпадающие из $(l:world/bestiary/wight)жуткого создания$(), похоже, на что-то откликаются. Объединив их с Eye of Ender, ты обнаружил, что вместо ближайшей Stronghold оно ведёт $(l:world/crypts)в совсем другое место$()."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:cryptic_eye",
+      "text": "Похоже, при использовании оно бросает копию глаза, а не расходуется целиком. Однако при этом оно изнашивается."
+    }
+  ]
+}

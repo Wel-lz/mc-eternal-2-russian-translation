@@ -1,0 +1,24 @@
+{
+  "name": "Ледяной ритуал",
+  "icon": "minecraft:packed_ice",
+  "category": "goety:rituals",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)Altar находится в биоме, где идёт снег $(br)$(l)ИЛИ$()$() $(li)16 блоков льда любого вида $(li)8 снежных блоков $(li)4 $(l:goety:crafts/artifice/freezing_lamp)Freezing Lamp$()"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/frost_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если окружить Altar замораживающими кирпичами и блоками, он сможет использовать холод для создания всевозможной магии."
+    }
+  ]
+}

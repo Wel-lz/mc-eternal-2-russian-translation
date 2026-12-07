@@ -1,0 +1,7 @@
+{
+  "name": "Растения",
+  "description": "Культуры и деревья дают разнообразную полезную еду и материалы.",
+  "icon": "thermal:rosin",
+  "parent": "thermal:world",
+  "sortnum": 2
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Terminus Scroll",
+  "icon": "goety:terminus_scroll",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/get_shrouded_blueprint",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Чертёж имеет некоторое сходство со Warred Scroll, из-за чего ты думаешь, что для переписывания его в читаемую схему нужно нечто из похожего творения."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:terminus_scroll"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shrouded_blueprint": 0,
+    "goety:terminus_scroll": 1
+  }
+}

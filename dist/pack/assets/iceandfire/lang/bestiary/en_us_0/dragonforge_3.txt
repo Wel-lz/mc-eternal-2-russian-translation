@@ -1,0 +1,48 @@
+Результат — металл Dragonsteel —
+один из самых прочных и
+универсальных материалов, известных
+человеку. Из него можно создать
+инструменты, броню и драконью
+броню.
+<item><iceandfire:dragonsteel_fire_sword 0 10 40 1>
+<item><iceandfire:dragonsteel_fire_pickaxe 0 26 40 1>
+<item><iceandfire:dragonsteel_fire_axe 0 42 40 1>
+<item><iceandfire:dragonsteel_fire_shovel 0 58 40 1>
+<item><iceandfire:dragonsteel_fire_hoe 0 74 40 1>
+<item><iceandfire:dragonsteel_fire_helmet 0 20 60 1>
+<item><iceandfire:dragonsteel_fire_chestplate 0 35 60 1>
+<item><iceandfire:dragonsteel_fire_leggings 0 50 60 1>
+<item><iceandfire:dragonsteel_fire_boots 0 65 60 1>
+
+
+
+
+
+
+
+
+Помни: кузни можно строить и для
+Ice Dragon, чтобы получать
+Ice Dragonsteel за счёт лютого
+холода их ледяного дыхания.
+<item><iceandfire:dragonforge_ice_brick 0 70 4 1.5>
+<item><iceandfire:dragonforge_ice_input 0 90 4 1.5>
+<item><iceandfire:dragonforge_ice_core 0 110 4 1.5>
+
+
+
+
+
+
+
+
+Fire Dragonsteel поджигает цель на
+срок до 15 секунд и сильно
+отбрасывает её. Ice Dragonsteel
+замораживает цель в гигантском
+блоке льда. Оба вида наносят
+высокий урон и легко справятся с
+большим драконом. Броня из
+Dragonsteel также усиливает защиту
+от атак дыханием дракона.
+

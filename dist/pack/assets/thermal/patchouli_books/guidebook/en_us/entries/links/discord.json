@@ -1,0 +1,19 @@
+{
+  "name": "Discord",
+  "icon": "thermal:signalum_gear",
+  "category": "thermal:links",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:link",
+      "url": "https://discord.com/invite/uRKrnbH",
+      "link_text": "Discord",
+      "text": "Проблемы с техникой? Остались вопросы? Есть предложения? Хочешь дружелюбное место? Хочешь проще узнавать, когда обновляются твои любимые моды Thermal? Заходи к нам в Discord :D"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "thermal:signalum_ingot",
+      "text": "Интересный факт! Signalum получил своё название за способность передавать сигнал редстоуна!"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Rose Gold Basin",
+  "text": [
+    {
+      "text": "Rose Gold Basin быстрее охлаждает предметы при подходящих условиях."
+    },
+    {
+      "text": "Создаётся отливкой 3 слитков Molten Rose Gold на Seared Basin.",
+      "paragraph": true
+    }
+  ],
+  "item": "tinkers_advanced:rose_gold_casting_basin"
+}

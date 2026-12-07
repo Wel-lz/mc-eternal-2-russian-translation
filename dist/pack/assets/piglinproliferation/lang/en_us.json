@@ -1,0 +1,19 @@
+{
+  "enchantment.piglinproliferation.bang.desc": "Удар щитом вызывает мощный взрыв, который наносит урон владельцу и окружающим мобам.",
+  "enchantment.piglinproliferation.turning.desc": "Увеличивает скорость поворота во время рывка, но также снижает урон от удара баклером.",
+  "item.piglinproliferation.buckler.desc.charge_ability": "%ss Несёт вперёд",
+  "item.piglinproliferation.buckler.desc.critical_aura": "Критический удар при столкновении с сущностью",
+  "item.piglinproliferation.buckler.desc.critical_aura_expires": "Теряет критический удар после первого взмаха",
+  "item.piglinproliferation.buckler.desc.details": "[Нажми %s для подробностей]",
+  "item.piglinproliferation.buckler.desc.launch": "Подбрасывает в воздух при столкновении с блоком",
+  "item.piglinproliferation.buckler.desc.on_shield_bash": "При ударе щитом:",
+  "item.piglinproliferation.buckler.desc.shield_bash": "Удар щитом при столкновении с существом",
+  "item.piglinproliferation.buckler.desc.water": "Нельзя использовать под водой",
+  "item.piglinproliferation.travelers_compass.desc.locked": "Привязан к: ",
+  "piglinproliferation.advancements.nether.add_effect_to_fire_ring.description": "Распыли эффекты зелья в воздух, использовав его на Fire Ring",
+  "piglinproliferation.advancements.nether.add_effect_to_fire_ring.title": "Ароматерапия",
+  "piglinproliferation.advancements.nether.obtain_buckler.description": "Получи баклер из сундука бастиона или убив Piglin Brute",
+  "piglinproliferation.advancements.nether.obtain_buckler.title": "Штурмовой щит",
+  "piglinproliferation.advancements.nether.obtain_travelers_compass.description": "Получи Traveler's Compass, обменявшись с Piglin Traveler — он может помочь найти то, что тебе нужно...",
+  "piglinproliferation.advancements.nether.obtain_travelers_compass.title": "Путь в тысячу блоков"
+}

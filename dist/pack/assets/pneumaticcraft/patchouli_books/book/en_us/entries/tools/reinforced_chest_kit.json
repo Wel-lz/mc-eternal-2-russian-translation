@@ -1,0 +1,17 @@
+{
+  "name": "Reinforced Chest Upgrade Kit",
+  "icon": "pneumaticcraft:reinforced_chest_kit",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Reinforced Chest Upgrade Kit/$ — удобный предмет, позволяющий улучшить любой деревянный сундук до $(l:machines/reinforced_chest)Reinforced Chest/$ на месте, сохранив предметы в сундуке. Просто нажми $(thing)ПКМ, присев/$, набором улучшения по любому деревянному сундуку, чтобы улучшить его.$(p)Примечание: $(item)деревянный сундук/$, на который ты применил набор, выпадет обратно в виде предмета."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Reinforced Chest Upgrade Kit.$(p)Обрати внимание: Reinforced Chest должен быть полностью пустым.",
+      "recipe": "pneumaticcraft:reinforced_chest_kit"
+    }
+  ]
+}

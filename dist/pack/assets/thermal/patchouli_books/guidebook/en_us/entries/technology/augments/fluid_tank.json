@@ -1,0 +1,14 @@
+{
+  "name": "Expanded Tank Construction",
+  "icon": "thermal:fluid_tank_augment",
+  "category": "thermal:augments",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/fluid_tank_augment",
+      "title": "Expanded Tank Const.",
+      "text": "Улучшение Expanded Tank Construction увеличивает размер всех хранилищ жидкости в механизме, устройстве, динамо или инструменте в 4 раза."
+    }
+  ]
+}

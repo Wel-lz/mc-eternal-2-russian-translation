@@ -1,0 +1,19 @@
+{
+  "tool": "tconstruct:cleaver",
+  "text": [
+    {
+      "text": "Cleaver — оружие с большим уроном и низкой скоростью."
+    },
+    {
+      "text": "Модификаторы Expander увеличивают площадь размашистой атаки, а Silky даёт стрижку по области.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+3 Attack Damage",
+    "150% Attack Multiplier",
+    "1.0 Attack Speed",
+    "350% Durability Multiplier",
+    "Severing II"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "item.create_jetpack.jetpack.tooltip.action3": "Включение/выключение реактивного ранца",
+  "item.create_jetpack.jetpack.tooltip.action4": "Включить/выключить режим парения",
+  "item.create_jetpack.jetpack.tooltip.summary": "Позволяет левитировать с помощью сжатого воздуха",
+  "item.create_jetpack.netherite_jetpack.tooltip.action3": "Включение/выключение реактивного ранца",
+  "item.create_jetpack.netherite_jetpack.tooltip.action4": "Включить/выключить режим парения",
+  "item.create_jetpack.netherite_jetpack.tooltip.summary": "Позволяет левитировать с помощью сжатого воздуха"
+}

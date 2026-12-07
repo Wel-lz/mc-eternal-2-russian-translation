@@ -1,0 +1,29 @@
+{
+  "name": "Rover",
+  "icon": "ad_astra:tier_1_rover",
+  "sortnum": 5,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Rover",
+      "item": "ad_astra:tier_1_rover",
+      "text": "Rover — наземный транспорт, способный ездить по пересечённой местности лун и планет. Он исключительно быстр, имеет инвентарь на 16 предметов и два места для нескольких пассажиров. Им также можно давить мобов, нанося серьёзный урон. Чтобы пользоваться, заправь Rover топливом (Shift + клик и положи вёдра с топливом в левый входной слот)."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "ad_astra:tier_1_rover",
+      "scale": 0.36
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Рецепт Rover",
+      "recipe": "ad_astra:tier_1_rover"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Radio",
+      "text": "В Rover встроено радио для проигрывания настоящих интернет-радиостанций. Включи его, кликнув по радио в Rover или нажав ($(k:ad_astra.open_radio)). Если в Rover несколько игроков, они тоже услышат то же радио."
+    }
+  ]
+}

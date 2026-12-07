@@ -1,0 +1,19 @@
+{
+  "name": "Standby Widget",
+  "icon": "pneumaticcraft:textures/progwidgets/standby_piece.png",
+  "category": "pneumaticcraft:widget_flow",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "При выполнении этого виджета $(l:tools/drone)Drone/$ выключает пропеллеры и падает с неба. Виджет можно использовать для экономии $(l:base_concepts/pressure)воздуха/$, так как в режиме ожидания Drone не расходует воздух.$(p)При этом $(thing)Drone/$ продолжит выполнять остальные виджеты; как только он дойдёт до любого виджета, требующего реальной работы, $(thing)Drone/$ снова включит пропеллеры."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/standby_piece.png"
+      ],
+      "text": "$(italic)Спящая красавица/$"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Auxiliary Cactus",
+  "icon": "thermal:machine_null_augment",
+  "category": "thermal:augments",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/machine_null_augment",
+      "title": "Auxiliary Cactus",
+      "text": "Улучшение Auxiliary Cactus автоматически уничтожает все лишние побочные продукты. Лишний продукт — тот, который переполнил бы хранилище сверх обычного допустимого переполнения."
+    }
+  ]
+}

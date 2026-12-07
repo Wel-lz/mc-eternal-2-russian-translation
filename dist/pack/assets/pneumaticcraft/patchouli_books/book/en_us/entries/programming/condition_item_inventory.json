@@ -1,0 +1,19 @@
+{
+  "name": "Виджет Condition: Items",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_item_inventory_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)Condition/$.$(p)Виджет $(thing)Condition: Items/$ проверяет в инвентаре наличие определённого количества предметов. Он подсчитывает все подходящие предметы (задаются подключённым $(l:programming/item_filter)Item Filter/$; без фильтра считаются все предметы)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_item_inventory_piece.png"
+      ],
+      "text": "$(italic)Виджет Condition: Items/$"
+    }
+  ]
+}

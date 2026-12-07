@@ -1,0 +1,6 @@
+{
+  "name": "Фокусы",
+  "description": "Фокусы используются для чтения заклинаний, когда вставлены в Wand или Staff.",
+  "icon": "goety:dark_wand",
+  "sortnum": 2
+}

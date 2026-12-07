@@ -1,0 +1,22 @@
+{
+  "name": "Grapple Focus",
+  "icon": "goety:grapple_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Этот фокус позволяет выстрелить крюком-кошкой из лоз и шипов, который цепляется за любую твёрдую поверхность, куда попадёт, и тянет тебя за собой."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/grapple_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wild_staff)Wild Staff$(), крюк летит дальше, а пока ты прицеплен к крюку-кошке, урон от падения полностью отменяется."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grapple_focus": 1
+  }
+}

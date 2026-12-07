@@ -1,0 +1,24 @@
+{
+  "name": "Магический ритуал",
+  "icon": "minecraft:enchanting_table",
+  "category": "goety:rituals",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)16 Bookshelf / источников силы зачарования $(li)1 Enchanting Table $(li)1 Lectern с книгой"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/magic_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если окружить Altar большим количеством книг, это поможет создавать определённые магические предметы."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Slimy Focus",
+  "icon": "goety:slimy_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призывает вокруг тебя верных $(l:summons/slime_servants)Slime Servant$(), готовых исполнять твою волю."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/slimy_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wild_staff)Wild Staff$(), призывается больше Slime Servants. Если колдовать с $(l:crafts/staff/abyss_staff)Abyss Staff$(), будут призваны Tropical Slimes, с $(l:crafts/staff/nether_staff)Nether Staff$() — Magma Cubes, с $(l:crafts/staff/necro_staff)Necro Staff$() — Crypt Slimes."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:slimy_focus": 1
+  }
+}

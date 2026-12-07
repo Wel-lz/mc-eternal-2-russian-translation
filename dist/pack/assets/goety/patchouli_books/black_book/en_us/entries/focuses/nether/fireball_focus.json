@@ -1,0 +1,20 @@
+{
+  "name": "Fireball Focus",
+  "icon": "goety:fireball_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Сила Blazes теперь на кончиках твоих пальцев. Больше не нужно возиться с Dispenser и Fire Charges — теперь Dispenser можешь быть ты сам!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/fireball_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/nether_staff)Nether Staff$(), будет выпущено два дополнительных огненных шара."
+    }
+  ]
+}

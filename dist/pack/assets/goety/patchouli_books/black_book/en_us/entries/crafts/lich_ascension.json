@@ -1,0 +1,28 @@
+{
+  "name": "Ascension to Undeath",
+  "icon": "goety:undeath_potion",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_forbidden_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты успешно воссоздал свиток и наконец разгадал его тайну. Высшее искусство Necroturgy: отринуть смертность и шествовать как король мёртвых."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы стать Lich, нужно сварить особое некроургическое зелье — Potion of Transformation. С помощью крови Apostle, нескольких других ингредиентов и жертвы в виде Villager ты сможешь провести некроургический ритуал и сварить это мерзкое зелье. Ритуал требует огромного количества Soul Energy, куда больше, чем обычно вмещает Totem of Souls."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:undeath_potion"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Однако не стоит пить зелье сразу после создания! Пить его нужно в полнолуние. Также у тебя должна быть готова $(l:crafts/artifice/arca)Arca$(), чтобы привязать к ней свою душу. Выпив зелье, ты умрёшь, но, если всё пройдёт по плану, восстанешь как существо-нежить. (В режиме Hardcore убедись, что твой Totem полон, или держи Totem of Undying во второй руке!)"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:undeath_potion": 2
+  }
+}

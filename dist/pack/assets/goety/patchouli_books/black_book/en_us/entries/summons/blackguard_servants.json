@@ -1,0 +1,25 @@
+{
+  "name": "Blackguard Servant",
+  "icon": "goety:blackguard_servant_spawn_egg",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_front_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "По образцу древних авангардистов ты создал вариант зомби, делающий ставку на устрашение и грубую силу, а не на ловкость. В тяжёлых латных доспехах и с шипастой дубиной эти ужасы нежити жертвуют скоростью ради мощи и силы."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:blackguard_servant",
+      "scale": 0.95
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если у них нет щита, нажми по ним ПКМ с Iron Ingot, чтобы вернуть им щит, пока они не атакуют.$(br)Этих существ можно призвать с помощью $(l:focuses/necromancy/blackguard_focus)Blackguard Focus$() либо ритуалом, который призывает их без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_blackguard_thrall"
+    }
+  ]
+}

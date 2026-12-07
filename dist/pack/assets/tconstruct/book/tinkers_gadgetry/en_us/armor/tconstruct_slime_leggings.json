@@ -1,0 +1,19 @@
+{
+  "tool": "tconstruct:slime_leggings",
+  "text": [
+    {
+      "text": "Slimeshell — наполовину защита, наполовину хранилище: лучшее от обеих способностей Shulker."
+    },
+    {
+      "text": "Чтобы создать эти чудесные штаны, вылей Enderslime на Shulker Shell в Basin. Позже панцирь можно чинить с помощью Chorus.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "High Durability",
+    "No Armor or Defense Slots",
+    "5 Upgrade Slots",
+    "1 Ability Slot",
+    "Shulking"
+  ]
+}

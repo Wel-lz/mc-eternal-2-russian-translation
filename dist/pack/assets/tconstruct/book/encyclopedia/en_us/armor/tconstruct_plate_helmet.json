@@ -1,0 +1,14 @@
+{
+  "tool": "tconstruct:plate_helmet",
+  "text": [
+    {
+      "text": "Plate Helmet — защитный шлем с высокой защитой, малым числом слотов способностей и большим числом слотов защиты."
+    }
+  ],
+  "properties": [
+    "Material controlled stats",
+    "2 Upgrade Slot",
+    "3 Defense Slots",
+    "2 Material Traits"
+  ]
+}

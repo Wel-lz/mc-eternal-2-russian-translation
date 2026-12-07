@@ -1,0 +1,6 @@
+{
+  "name": "Void",
+  "description": "Власть над безднами пустоты.",
+  "icon": "goety:ender_chest_focus",
+  "parent": "goety:focuses"
+}

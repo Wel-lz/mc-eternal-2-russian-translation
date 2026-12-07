@@ -1,0 +1,17 @@
+{
+  "name": "Proxima Centauri",
+  "icon": "ad_astra:/textures/painting/alpha_centauri.png",
+  "sortnum": 1,
+  "category": "ad_astra:the_hot_planets",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Proxima Centauri",
+      "text": "Найдя достаточно Calorite для ракеты четвёртого уровня, ты сможешь покинуть эту солнечную систему и попасть в новую. Первая планета в Proxima Centauri, куда ты отправишься, — Glacio. Glacio жестоко холодна, но на ней есть кислород, так что выжить там можно без скафандра."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "На этом прогресс Ad Astra пока заканчивается. Это руководство будет дополняться по мере появления нового контента. Спасибо, что играешь в Ad Astra!"
+    }
+  ]
+}

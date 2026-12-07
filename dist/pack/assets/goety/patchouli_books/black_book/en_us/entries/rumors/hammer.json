@@ -1,0 +1,17 @@
+{
+  "name": "Storm Calling Hammer",
+  "icon": "minecraft:iron_ingot",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ходят слухи о могучем молоте — изысканной работе мастеров $(l)Illager$(), хранящем внутри себя саму бурю."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/get_stormlander",
+      "text": "Говорят, что некоторые $(l)иллагеры с молотами$() владеют таким молотом или, возможно, его копией, которая проявляет свою силу лишь при ударе $(l)молнии$()."
+    }
+  ]
+}

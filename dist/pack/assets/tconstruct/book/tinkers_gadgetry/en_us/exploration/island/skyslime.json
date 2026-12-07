@@ -1,0 +1,13 @@
+{
+  "title": "Skyslime Islands",
+  "image": {
+    "file": "tconstruct:book/images/islands/skyslime.png",
+    "width": 180,
+    "height": 91
+  },
+  "text": [
+    {
+      "text": "Skyslime Islands можно найти по всему The Overworld: они парят над землёй или в океане. Легенда гласит, что Skyslime были захватчиками из другого мира, но сегодня их в основном встречают рядом с блоками Skyslime Grass. Они мастера выплавки стали."
+    }
+  ]
+}

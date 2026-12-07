@@ -1,0 +1,7 @@
+{
+  "name": "Исследование",
+  "description": "Мир куда более катаклизмичен, чем я помнил...",
+  "icon": "cataclysm:lionfish",
+  "parent": "goety:cataclysm",
+  "sortnum": 6
+}

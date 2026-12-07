@@ -1,0 +1,23 @@
+{
+  "name": "Potion Fluid",
+  "icon": "minecraft:potion",
+  "category": "thermal:technology",
+  "flag": "|mod:thermal_expansion,mod:thermal_innovation",
+  "read_by_default": true,
+  "pages": [
+    {
+      "flag": "!mod:thermal_expansion",
+      "type": "patchouli:text",
+      "text": "Жидкость зелий — это жидкая форма обычных зелий Minecraft. Если использовать бутылку зелья Minecraft на механизме, устройстве или блоке-хранилище, принимающем жидкости зелий, блок наполнится жидкостью зелья, а ты получишь обратно пустую бутылку."
+    },
+    {
+      "flag": "mod:thermal_expansion",
+      "type": "patchouli:text",
+      "text": "Жидкость зелий — это жидкая форма обычных зелий Minecraft. Её можно получить напрямую, варя зелья в $(l:thermal:technology/machines/brewer)Alchemical Imbuer$(/l). Если использовать бутылку зелья Minecraft на механизме, устройстве или блоке-хранилище, принимающем жидкости зелий, блок наполнится жидкостью зелья, а ты получишь обратно пустую бутылку."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "И наоборот, если использовать пустую бутылку на блоке с жидкостью зелья, бутылка наполнится. 250mb жидкости зелья равны одной бутылке зелья Minecraft."
+    }
+  ]
+}

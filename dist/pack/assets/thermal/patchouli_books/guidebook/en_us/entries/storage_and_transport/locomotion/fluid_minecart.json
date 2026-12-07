@@ -1,0 +1,27 @@
+{
+  "name": "Fluid Tank Minecart",
+  "icon": "thermal:fluid_minecart",
+  "read_by_default": true,
+  "flag": "mod:thermal_locomotion",
+  "category": "thermal:locomotion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fluid Tank Minecart можно использовать для хранения жидкостей. Изначально ёмкость вагонетки — 32,000mb, что можно улучшить с помощью улучшений. Она может хранить только одну жидкость за раз. Жидкость можно вручную добавлять в вагонетку и забирать из неё с помощью совместимых ёмкостей, например вёдер."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:fluid_cell_frame",
+      "B.recipe": "thermal:fluid_minecart"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ с вёдрами по Fluid Tank Minecart наполняет или опустошает её по одному ведру за раз. Остерегайся: в Forge сейчас есть баг: если попытаться набрать ведром жидкость, которую нельзя набрать, ведро исчезнет! Следи за новостями: появится Transfer Rail, который откроет интересные возможности для логистики!"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/fluid_tank)Expanded Tank Construction$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Виджет Condition: Light",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_light_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)Condition/$.$(p)Виджет $(thing)Condition: Light/$ позволяет (удалённо) проверять, соответствует ли уровень освещённости блока(ов) в подключённом виджете $(l:programming/area)Area/$ заданному порогу освещённости."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_light_piece.png"
+      ],
+      "text": "$(italic)Виджет Condition: Light/$"
+    }
+  ]
+}

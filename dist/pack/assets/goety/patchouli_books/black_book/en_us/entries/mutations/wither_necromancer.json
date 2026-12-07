@@ -1,0 +1,29 @@
+{
+  "name": "Wither Necromancer",
+  "icon": "goety:nether_staff",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/read_buried_and_bygone_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты обнаружил более могущественную разновидность обычных Necromancer: она пылает огнём Nether, выпускает из земли струи пламени и иссушает врагов. Ритуал проводится не над обычным Skeleton, а над Wither Skeleton."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_wither_skeleton_to_wither_necromancer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Как и обычных Necromancer, их можно научить призывать не только Wither Skeleton. ПКМ с определёнными Necromancy Focus позволяет им призывать другие виды слуг. ПКМ по ним пустой рукой заставит Necromancer призвать для тебя слуг-нежить. Лечатся они так же, как обычные слуги Wither Skeleton."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:wither_necromancer_servant"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:soul_jar{Wither: 1b}",
+      "text": "Если Wither Necromancer падёт, а у тебя есть $(l:crafts/empty_soul_jar)Empty Soul Jar$(), его душа заполнит её; если после этого нажать ПКМ по Wither Skeleton, он воскреснет, использовав этого Wither Skeleton как новое тело."
+    }
+  ]
+}

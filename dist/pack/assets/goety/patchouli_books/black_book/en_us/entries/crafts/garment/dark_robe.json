@@ -1,0 +1,29 @@
+{
+  "name": "Dark Robes",
+  "icon": "goety:dark_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинатели носят такие щегольские мантии, что ты гадаешь: это просто для вида или в них есть нечто особенное? С помощью Dark Fabrics и Magic Fabrics ты не только воспроизвёл их мантии, но и добавил кое-что новое, а заодно обнаружил у них особые свойства."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_robe",
+      "text": "Мантии заклинателей помогают эффективнее направлять магию: на сотворение заклинания уходит 15%% от требуемой Soul Cost."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_hat",
+      "text": "Dark Hat помогает сосредоточиться на заклинаниях и сокращает время их сотворения."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_crown",
+      "text": "Dark Crown тоже сокращает время сотворения заклинаний. Головной убор, более подобающий будущей особе королевской крови."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:dark_robe_fancy": 1
+  }
+}

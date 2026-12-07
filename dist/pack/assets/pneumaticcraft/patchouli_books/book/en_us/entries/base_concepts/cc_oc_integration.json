@@ -1,0 +1,103 @@
+{
+  "name": "Интеграция с компьютерами",
+  "icon": "pneumaticcraft:textures/patchouli/computer.png",
+  "category": "pneumaticcraft:base_concepts",
+  "flag": "|mod:computercraft,mod:opencomputers",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Если установлен $(thing)ComputerCraft/$ или $(thing)Open Computers/$, ты сможешь взаимодействовать почти с каждым механизмом $(pncr) и с $(l:machines/drone_interface)Drone/$.$(p)С любым из перечисленных здесь механизмов можно взаимодействовать как с периферией CC/OC."
+    },
+    {
+      "type": "text",
+      "title": "ComputerCraft",
+      "text": "В Lua можно выполнить $(thing)m = peripheral.wrap(<side>)/$, где $(thing)<side>/$ — сторона компьютера, к которой подключена периферия (top, bottom, left, right, back, front). Затем можно использовать любую из следующих функций через $(thing)m.<functionName>/$.$(p)Везде в следующих функциях, где в аргументах встречается '<side>', допустимы 'up', 'down', 'north', 'south', 'east', 'west'.",
+      "flag": "mod:computercraft"
+    },
+    {
+      "type": "text",
+      "title": "Open Computers",
+      "text": "Чтобы подключить компьютер к механизмам $(pnc), понадобится $(item)Adapter/$; тогда они появятся как компоненты OC, которые видны, если выполнить $(thing)=components.list()/$ в среде Lua OC. После этого можно использовать любую из следующих функций, например $(thing)p = components.air_compressor.getPressure()/$ получит текущее давление подключённого $(item)Air Compressor/$.",
+      "flag": "mod:opencomputers"
+    },
+    {
+      "type": "text",
+      "title": "Общие методы",
+      "text": "Следующие методы общие для $(italic)всех/$ механизмов $(pncr):$(li)$(#800)getPressure(), getPressure(<side>)/$: получает давление механизма. <side> необязателен и полезен только для $(l:machines/vacuum_pump)Vacuum Pump/$, у которого давление зависит от стороны.$(li)$(#800)getDangerPressure()/$: получает давление, при котором механизму грозит взрыв$(li)$(#800)getCriticalPressure()/$: получает жёсткий максимум давления, при котором механизм точно взорвётся"
+    },
+    {
+      "type": "text",
+      "title": "Методы, связанные с теплом",
+      "text": "Следующие методы общие для $(italic)всех/$ механизмов $(pncr), которые поддерживают понятие $(l:base_concepts/heat)тепла/$:$(li)$(#800)getTemperature(), getTemperature(<side>)/$: получает температуру механизма. <side> необязателен и полезен только для $(l:machines/vortex_tube)Vortex Tube/$, у которого температура зависит от стороны."
+    },
+    {
+      "type": "spotlight",
+      "anchor": "air_cannon",
+      "item": "pneumaticcraft:air_cannon",
+      "text": "$(li)$(#800)setExternalControl(<true/false>)/$: если true, это запретит поворачивать пушку обычными способами (установка GPS Tool, изменение числа Range Upgrades и т. д.)$(li)$(#800)setTargetLocation(<x>,<y>,<z>)/$: наводит пушку на заданную точку вместо точки, сохранённой в GPS Tool."
+    },
+    {
+      "type": "text",
+      "title": "Air Cannon (продолжение)",
+      "text": "$(li)$(#800)setRotationAngle(<angle>)/$: поворачивает пушку по горизонтали (рыскание) на указанный угол.$(li)$(#800)setHeightAngle(<angle>)/$: поворачивает пушку по вертикали (тангаж) на указанный угол.$(li)$(#800)isDoneRotating()/$: возвращает true, когда пушка закончила поворот.$(li)$(#800)getMinWorkingPressure()/$: возвращает минимальное давление, необходимое для выстрела из пушки (порог между жёлтым и зелёным в GUI)."
+    },
+    {
+      "type": "text",
+      "title": "Air Cannon (продолжение)",
+      "text": "$(li)$(#800)fire()/$: стреляет из пушки, если хватает давления и загружены предметы. Возвращает true при успехе."
+    },
+    {
+      "type": "spotlight",
+      "anchor": "elevator",
+      "item": "pneumaticcraft:elevator_base",
+      "title": "Elevator",
+      "text": "$(li)$(#800)setExternalControl(<true/false>)/$: если true, переключает $(#f00)режим redstone/$ у Elevator в режим 'Elevator Caller', который также подходит для управления с компьютера. Устанавливать его перед вызовом $(#800)setTargetHeight()/$ не нужно: этот метод сам переключит Elevator на внешнее управление."
+    },
+    {
+      "type": "text",
+      "title": "Elevator (продолжение)",
+      "text": "$(li)$(#800)getMinWorkingPressure()/$: получает минимальное давление, необходимое для подъёма Elevator. Спуск Elevator бесплатен.$(li)$(#800)setTargetHeight(<height>)/$: задаёт целевую высоту Elevator равной переданной (в метрах/блоках, число с плавающей запятой).$(li)$(#800)getTargetHeight()/$: получает целевую высоту Elevator (в метрах/блоках, число с плавающей запятой).$(li)$(#800)getCurrentHeight()/$: получает текущую высоту Elevator (в метрах/блоках, число с плавающей запятой)."
+    },
+    {
+      "type": "text",
+      "title": "Elevator (продолжение)",
+      "text": "$(li)$(#800)getVelocity()/$: получает текущую скорость Elevator в блоках за тик (в секунде 20 тиков). Отрицательные значения означают, что Elevator опускается."
+    },
+    {
+      "type": "spotlight",
+      "anchor": "universal_sensor",
+      "item": "pneumaticcraft:universal_sensor",
+      "text": "$(li)$(#800)getSensorNames()/$: возвращает таблицу всех известных названий датчиков.$(li)$(#800)getSensor()/$: возвращает название выбранного в данный момент датчика."
+    },
+    {
+      "type": "text",
+      "title": "Universal Sensor (продолжение)",
+      "text": "$(li)$(#800)setSensor(<sensorName>), setSensor(<index>), setSensor()/$: задаёт выбранный датчик. <sensorName> — одно из названий, возвращаемых $(#800)getSensorNames()/$. <index> — индекс в таблице, возвращённой $(#800)getSensorNames()/$. При вызове без аргументов $(#800)setSensor()/$ датчик не выбирается (механизм простаивает и не расходует воздух). Возвращает true, если этот датчик возможен с установленными сейчас улучшениями. "
+    },
+    {
+      "type": "text",
+      "title": "Universal Sensor (продолжение)",
+      "text": "$(li)$(#800)setTextField(<text>)/$: некоторые датчики используют текстовое поле для дополнительных параметров (например, датчик 'Entities in range' принимает $(l:base_concepts/entity_filter)строку фильтра сущностей/$). Здесь можно указать нужный текст.$(li)$(#800)getTextField()/$: возвращает текст, который сейчас хранится в $(thing)Universal Sensor/$."
+    },
+    {
+      "type": "text",
+      "title": "Universal Sensor (продолжение)",
+      "text": "$(li)$(#800)isSensorEventBased()/$: есть две категории датчиков: событийные и опрашиваемые. Событийные датчики ждут, пока что-то произойдёт (атака игрока, подбор предметов). Опрашиваемые датчики периодически проверяют состояние (сущности в радиусе, время мира, датчик дождя). Эта функция возвращает true, если выбранный датчик событийный."
+    },
+    {
+      "type": "text",
+      "title": "Universal Sensor (продолжение)",
+      "text": "$(li)$(#800)getSensorValue()/$: если текущий датчик опрашиваемый, возвращает (неинвертированный) сигнал redstone, который он выдал бы. Учти: если задать датчик и сразу получить выход, результат ненадёжен, так как многие опрашиваемые датчики из соображений производительности опрашиваются редко. Поэтому этот метод вызывает событие pull-event; получай выход в ответ на него. Если опрашиваемый датчик не выбран, будет выброшено исключение."
+    },
+    {
+      "type": "text",
+      "title": "Universal Sensor (продолжение)",
+      "text": "$(li)$(#800)getMinWorkingPressure()/$: возвращает минимальное давление, необходимое для работы Universal Sensor (порог между жёлтым и зелёным в GUI).$(li)$(#800)setGPSToolCoordinate(<slotIndex>,<x>,<y>,<z>)/$: записывает переданную точку в GPS Tool, лежащий в указанном слоте (нумерация с 1). Это полезно для датчиков, которым нужна точка."
+    },
+    {
+      "type": "text",
+      "title": "Universal Sensor (продолжение)",
+      "text": "Для событийных датчиков (например, датчика ПКМ игрока) получение значения датчика построено на событиях. Событие получают так: $(#800)<arguments> = os.pullEvent(\"universalSensor\")/$. Обычно аргументы состоят из <eventName, redstoneStrength>. Датчик ПКМ игрока — исключение: он возвращает <eventName, redstoneStrength, interactedX, interactedY, interactedZ>. Это открывает интересные возможности..."
+    }
+  ]
+}

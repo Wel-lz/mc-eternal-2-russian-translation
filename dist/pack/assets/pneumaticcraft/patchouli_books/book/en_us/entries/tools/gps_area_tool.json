@@ -1,0 +1,21 @@
+{
+  "name": "GPS Area Tool",
+  "icon": "pneumaticcraft:gps_area_tool",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:plastic",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)GPS Area Tool/$ — продвинутая версия $(l:tools/gps_tool)GPS Tool/$, способная хранить $(italic)две/$ координаты в мире. Нажми $(thing)ЛКМ/$ по блоку (или воздуху), чтобы изменить первую координату, и $(thing)ПКМ/$ — для второй. Нажав $(thing)ПКМ/$ или $(thing)ЛКМ/$ в воздухе, ты можешь настроить позиции в интерфейсе. Кроме того, можно изменить $(thing)тип области/$, что позволяет просматривать область в разных конфигурациях. "
+    },
+    {
+      "type": "text",
+      "text": "$(item)GPS Area Tool/$ поддерживает $(l:programming/variables#global)глобальные переменные/$, как и обычный $(l:tools/gps_tool#variables)GPS Tool/$.$(p)В $(l:programming/programmer)Programmer/$ нажми $(thing)ЛКМ/$ по фону области программирования с $(item)GPS Area Tool/$, чтобы создать новый пазл $(l:programming/area)Area/$, или нажми $(thing)ЛКМ/$ по существующему пазлу $(l:programming/area)Area/$, чтобы перезаписать его."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание GPS Area Tool",
+      "recipe": "pneumaticcraft:gps_area_tool"
+    }
+  ]
+}

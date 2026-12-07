@@ -1,0 +1,22 @@
+{
+  "name": "Iceology Focus",
+  "icon": "goety:iceology_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты познал одну из ветвей магии иллагеров — Iceology. С этим фокусом ты можешь призвать над целью парящую глыбу льда, которая через небольшое время обрушится на неё и оглушит на несколько секунд."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/iceology_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/frost_staff)Frost Staff$(), время зависания Ice Chunks сокращается."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:iceology_focus": 1
+  }
+}

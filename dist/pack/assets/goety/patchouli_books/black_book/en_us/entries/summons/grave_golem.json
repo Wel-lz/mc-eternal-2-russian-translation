@@ -1,0 +1,49 @@
+{
+  "name": "Grave Golem",
+  "icon": "goety:skull_pile",
+  "category": "goety:summons",
+  "advancement": "goety:goety/read_warred_and_haunting_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Располагая схемами древней боевой машины и способом вселяться в Armor, ты задумался. После нескольких проб и ошибок ты нашёл способ создать совершенного слугу-нежить: Grave Golem."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:grave_golem",
+      "scale": 0.75
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:grave_golem",
+      "text": "Нажми ПКМ с Animation Core по центральному Skull Pile."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Stone Bricks можно заменить другими подобными блоками, например Deepslate Bricks. У голема есть набор способностей: бить руками по земле, стрелять Haunted Skull и призывать Haunt себе на помощь. Голему можно приказать следовать, бродить или стоять на месте с помощью жезла/посоха. Их можно чинить, нажимая по ним ПКМ с Bone Block или костями, а также они могут регенерировать, если призыватель носит Necro Cape."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:dark_mold_block",
+      "text": "Dark Alloy и Crypt Stone используются для создания мощной формы."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "У голема есть и ещё одна особая способность: если его призыватель умирает в пределах 64 блоков от него, предметы и снаряжение призывателя поглощаются големом. Голем светится красновато-оранжевым, показывая, что внутри него хранятся предметы. Чтобы вернуть предметы, призывателю достаточно нажать по голему ПКМ с Shovel. Эти предметы также выпадут, когда голема убьют. Разумеется, для этого призыватель должен действительно выронить свои предметы при смерти. (Предложил JoTurtleGuy21)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:grave_golem_skull",
+      "text": "Если голем падёт в бою или по приказу, он роняет свой «череп». Череп позволяет оживить голема дешевле. Однако череп помнит своего изначального создателя и хозяина, и воскрешённый голем будет подчиняться только его приказам."
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety:grave_golem_revive",
+      "enable_visualize": false
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grave_golem_skull": 6
+  }
+}

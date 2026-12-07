@@ -1,0 +1,25 @@
+{
+  "name": "Heat Pipe",
+  "icon": "pneumaticcraft:heat_pipe",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Heat Pipe/$ — изолированное ядро из сжатого железа, передающее тепло между блоками без теплового контакта с соседними блоками воздуха или жидкости. Это более компактная (и дешёвая) альтернатива передаче тепла через $(thing)Compressed Iron Blocks/$.$(p)Heat Pipes можно скрыть с помощью $(l:tools/camo_applicator)Camouflage Applicator/$."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/heat_sinks.png"
+      ],
+      "border": "true",
+      "text": "$(italic)TODO: изображение heat pipe/$"
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Heat Pipe",
+      "recipe": "pneumaticcraft:heat_pipe"
+    }
+  ]
+}

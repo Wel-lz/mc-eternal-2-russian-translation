@@ -1,0 +1,22 @@
+{
+  "name": "Ghost Fire Focus",
+  "icon": "goety:ghost_fire_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Пламя мёртвых может быть весьма холодным. С помощью ectoplasms ты сумел призвать холодное пламя мёртвых на место или под ноги врагу."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/ghost_fire_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/necro_staff)Necro Staff$(), ледяное пламя призывается сеткой 3x3 вместо 2x2."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ghost_fire_focus": 1
+  }
+}

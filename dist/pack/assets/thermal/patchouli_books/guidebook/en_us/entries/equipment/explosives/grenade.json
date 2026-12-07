@@ -1,0 +1,16 @@
+{
+  "name": "Grenade",
+  "icon": "thermal:explosive_grenade",
+  "read_by_default": true,
+  "category": "thermal:explosives",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Grenade — уменьшенная метательная версия TNT с радиусом 5 блоков!"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:explosive_grenade_4"
+    }
+  ]
+}

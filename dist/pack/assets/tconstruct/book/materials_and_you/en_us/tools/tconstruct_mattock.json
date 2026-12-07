@@ -1,0 +1,18 @@
+{
+  "tool": "tconstruct:mattock",
+  "text": [
+    {
+      "text": "Mattock — универсальный инструмент. Эффективен против брёвен и земли."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "С ним можно создать ферму мечты."
+    }
+  ],
+  "properties": [
+    "Tills dirt",
+    "Effective on dirt and logs"
+  ]
+}

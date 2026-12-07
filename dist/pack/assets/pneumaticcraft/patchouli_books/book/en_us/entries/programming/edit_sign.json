@@ -1,0 +1,24 @@
+{
+  "name": "Виджет Edit Sign",
+  "icon": "pneumaticcraft:textures/progwidgets/edit_sign_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Изменяет текст всех $(item)Signs/$ и/или $(l:machines/aphorism_tile)Aphorism Tiles/$ в подключённой $(l:programming/area)Area/$ на текст, заданный подключёнными виджетами $(l:programming/text)Text/$.$(p)Каждый подключённый виджет $(thing)Text/$ — одна строка; подключив несколько виджетов $(thing)Text/$, можно задать многострочное сообщение."
+    },
+    {
+      "type": "text",
+      "title": "Переменные",
+      "text": "Можно также вставить значение $(l:programming/variables)переменной/$, указав в тексте $(thing)${<var_name>}/$, например:$(p)  $(formula)Counter: ${counter}/$$(p)превратится в $(thing)Counter: 1, 2, 3/$, если переменная $(thing)counter/$ была задана как $(thing)x=1,y=2,z=3/$. Здесь можно использовать и $(l:programming/variables#special)специальные/$, и $(l:programming/variables#global)глобальные переменные/$."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/edit_sign_piece.png"
+      ],
+      "text": "$(italic)Виджет Edit Sign/$"
+    }
+  ]
+}

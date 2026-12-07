@@ -1,0 +1,230 @@
+{
+  "name": "Улучшения",
+  "icon": "pneumaticcraft:volume_upgrade",
+  "category": "pneumaticcraft:base_concepts",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Upgrades/$ — создаваемые предметы, которые можно вставлять в механизмы и некоторые инструменты, чтобы тем или иным образом улучшить их функциональность. Чтобы добавить улучшения в инструменты, понадобится $(l:machines/charging_station)Charging Station/$.$(p)Точный эффект каждого улучшения зависит от устройства; он описан в GUI механизма или (для предметов) в GUI улучшений Charging Station."
+    },
+    {
+      "type": "crafting",
+      "anchor": "volume",
+      "recipe": "pneumaticcraft:volume_upgrade",
+      "text": "Создание Volume Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "dispenser",
+      "recipe": "pneumaticcraft:dispenser_upgrade",
+      "text": "Создание Dispenser Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "inventory",
+      "recipe": "pneumaticcraft:inventory_upgrade",
+      "text": "Создание Inventory Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "item_life",
+      "recipe": "pneumaticcraft:item_life_upgrade",
+      "text": "Создание Item Life Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "entity_tracker",
+      "recipe": "pneumaticcraft:entity_tracker_upgrade",
+      "text": "Создание Entity Tracker Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "block_tracker",
+      "recipe": "pneumaticcraft:block_tracker_upgrade",
+      "text": "Создание Block Tracker Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "speed",
+      "recipe": "pneumaticcraft:speed_upgrade",
+      "text": "Создание Speed Upgrade$(p)$(bold)Совет:/$ можно также использовать $(l:machines/liquid_hopper)Liquid Hopper/$ (или другой бак из мода) с $(l:components/lubricant)Lubricant/$, чтобы создавать сразу несколько улучшений!"
+    },
+    {
+      "type": "crafting",
+      "anchor": "speed2",
+      "recipe": "pneumaticcraft:speed_upgrade_from_glycerol",
+      "text": "Создание Speed Upgrades из $(l:renewables/glycerol)Glycerol/$"
+    },
+    {
+      "type": "crafting",
+      "anchor": "search",
+      "recipe": "pneumaticcraft:search_upgrade",
+      "text": "Создание Search Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "coordinate_tracker",
+      "recipe": "pneumaticcraft:coordinate_tracker_upgrade",
+      "text": "Создание Coordinate Tracker Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "range",
+      "recipe": "pneumaticcraft:range_upgrade",
+      "text": "Создание Range Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "security",
+      "recipe": "pneumaticcraft:security_upgrade",
+      "text": "Создание Security Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "magnet",
+      "recipe": "pneumaticcraft:magnet_upgrade",
+      "text": "Создание Magnet Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "thaumcraft",
+      "flag": "mod:thaumcraft",
+      "recipe": "pneumaticcraft:thaumcraft_upgrade",
+      "text": "Создание Thaumcraft Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "charging",
+      "recipe": "pneumaticcraft:charging_upgrade",
+      "text": "Создание Charging Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "armor",
+      "recipe": "pneumaticcraft:armor_upgrade",
+      "text": "Создание Armor Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "jet_boots_1",
+      "recipe": "pneumaticcraft:jet_boots_upgrade_1",
+      "text": "Создание Jet Boots Upgrade: Tier I"
+    },
+    {
+      "type": "crafting",
+      "anchor": "jet_boots_2",
+      "recipe": "pneumaticcraft:jet_boots_upgrade_2",
+      "text": "Создание Jet Boots Upgrade: Tier II"
+    },
+    {
+      "type": "crafting",
+      "anchor": "jet_boots_3",
+      "recipe": "pneumaticcraft:jet_boots_upgrade_3",
+      "text": "Создание Jet Boots Upgrade: Tier III"
+    },
+    {
+      "type": "crafting",
+      "anchor": "jet_boots_4",
+      "recipe": "pneumaticcraft:jet_boots_upgrade_4",
+      "text": "Создание Jet Boots Upgrade: Tier IV"
+    },
+    {
+      "type": "crafting",
+      "anchor": "jet_boots_5",
+      "recipe": "pneumaticcraft:jet_boots_upgrade_5",
+      "text": "Создание Jet Boots Upgrade: Tier V"
+    },
+    {
+      "type": "crafting",
+      "anchor": "jumping_1",
+      "recipe": "pneumaticcraft:jumping_upgrade_1",
+      "text": "Создание Jumping Upgrade: Tier I"
+    },
+    {
+      "type": "crafting",
+      "anchor": "jumping_2",
+      "recipe": "pneumaticcraft:jumping_upgrade_2",
+      "text": "Создание Jumping Upgrade: Tier II"
+    },
+    {
+      "type": "crafting",
+      "anchor": "jumping_3",
+      "recipe": "pneumaticcraft:jumping_upgrade_3",
+      "text": "Создание Jumping Upgrade: Tier III"
+    },
+    {
+      "type": "crafting",
+      "anchor": "jumping_4",
+      "recipe": "pneumaticcraft:jumping_upgrade_4",
+      "text": "Создание Jumping Upgrade: Tier IV"
+    },
+    {
+      "type": "crafting",
+      "anchor": "night_vision",
+      "recipe": "pneumaticcraft:night_vision_upgrade",
+      "text": "Создание Night Vision Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "scuba",
+      "recipe": "pneumaticcraft:scuba_upgrade",
+      "text": "Создание Scuba Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "flippers",
+      "recipe": "pneumaticcraft:flippers_upgrade",
+      "text": "Создание Flippers Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "standby",
+      "recipe": "pneumaticcraft:standby_upgrade",
+      "text": "Создание Standby Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "minigun",
+      "recipe": "pneumaticcraft:minigun_upgrade",
+      "text": "Создание Minigun Upgrade"
+    },
+    {
+      "type": "crafting",
+      "flag": "mod:toughasnails",
+      "anchor": "air_conditioning",
+      "recipe": "pneumaticcraft:air_conditioning_upgrade",
+      "text": "Создание Air Conditioning Upgrade"
+    },
+    {
+      "type": "crafting",
+      "flag": "mod:mekanism",
+      "anchor": "radiation_shielding",
+      "recipe": "pneumaticcraft:radiation_shielding_upgrade",
+      "text": "Создание Radiation Shielding Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "gilded",
+      "recipe": "pneumaticcraft:gilded_upgrade",
+      "text": "Создание Gilded Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "ender_visor",
+      "recipe": "pneumaticcraft:ender_visor_upgrade",
+      "text": "Создание Ender Visor Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "stomp",
+      "recipe": "pneumaticcraft:stomp_upgrade",
+      "text": "Создание Stomp Upgrade"
+    },
+    {
+      "type": "crafting",
+      "anchor": "chunkloader",
+      "recipe": "pneumaticcraft:chunkloader_upgrade",
+      "text": "Создание Chunkloader Upgrade"
+    }
+  ]
+}

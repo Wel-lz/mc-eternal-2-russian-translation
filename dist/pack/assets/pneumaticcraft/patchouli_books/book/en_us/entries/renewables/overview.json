@@ -1,0 +1,38 @@
+{
+  "name": "Обзор Biodiesel",
+  "icon": "minecraft:book",
+  "category": "pneumaticcraft:renewables",
+  "priority": "true",
+  "advancement": "pneumaticcraft:tp_plant",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это очень краткое руководство по производству возобновляемого $(thing)Biodiesel/$. Следуй описанным здесь шагам, а подробности по отдельным темам смотри на других страницах этого раздела (другие страницы могут быть закрыты достижениями, но откроются по мере выполнения предыдущих шагов)."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:yeast_culture_bucket",
+      "text": "Шаг 1а: сделай $(thing)Yeast Culture/$: возьми грибы и воду и объедини их в $(l:manufacturing/thermopneumatic_processing_plant)Thermopneumatic Processing Plant/$. Нужно, чтобы температура в TPP была между 30°C и 60°C, что может быть легко или сложно в зависимости от биома и высоты."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:sugar",
+      "text": "Шаг 1б (необязательно): когда у тебя будет хотя бы одно ведро Yeast Culture, можно получать её быстрее: вылей её в водоём в мире, брось в него немного сахара и вылей ведро воды в блок рядом с культурой; культура размножится в вылитую тобой воду."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:ethanol_bucket",
+      "text": "Шаг 2: сделай $(thing)Ethanol/$, добавив свою $(thing)Yeast Culture/$ и немного $(thing)Sugar/$ в $(l:manufacturing/thermopneumatic_processing_plant)Thermopneumatic Processing Plant/$. Температурная зависимость здесь очень похожа на шаг 1а."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:vegetable_oil_bucket",
+      "text": "Шаг 3: сделай $(thing)Vegetable Oil/$, отжав $(thing)семена/$ или $(thing)урожай/$ в $(l:manufacturing/thermopneumatic_processing_plant)Thermopneumatic Processing Plant/$ под небольшим давлением."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:biodiesel_bucket",
+      "text": "Шаг 4: смешай свои $(thing)Ethanol/$ и $(thing)Vegetable Oil/$ в $(l:manufacturing/fluid_mixer)Fluid Mixer/$. Поздравляем, ты получил возобновляемое топливо!"
+    }
+  ]
+}

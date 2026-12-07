@@ -1,0 +1,22 @@
+{
+  "name": "Entangling Focus",
+  "icon": "goety:entangling_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Это заклинание призывает опутывающие корни на цель. Если корни успели поймать цель, она не сможет двигаться, пока корни не уйдут обратно в землю. Если колдовать с $(l:crafts/staff/wild_staff)Wild Staff$(), корни будут призваны под 8 ближайшими неальянсными существами."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/entangling_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если носить $(l:crafts/garment/wild_robe)Wild Robe$(), корни будут непрерывно наносить урон пойманной цели."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:entangling_focus": 1
+  }
+}

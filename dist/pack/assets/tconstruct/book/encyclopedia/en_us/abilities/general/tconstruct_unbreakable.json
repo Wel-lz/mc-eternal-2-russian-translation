@@ -1,0 +1,14 @@
+{
+  "modifier_id": "tconstruct:unbreakable",
+  "text": [
+    {
+      "text": "Не позволяет инструменту получать повреждения, кроме особых источников урона, например Tasty."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Максимум 1 уровень",
+    "Требует Reinforced V и Netherite",
+    "Требует 1 слот способности"
+  ]
+}

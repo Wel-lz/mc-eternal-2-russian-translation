@@ -1,0 +1,15 @@
+{
+  "name": "Flux Efficiency",
+  "icon": "thermal:machine_efficiency_augment",
+  "category": "thermal:augments",
+  "read_by_default": true,
+  "flag": "mod:thermal_expansion",
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:augments/machine_efficiency_augment",
+      "title": "Flux Efficiency",
+      "text": "Улучшение Flux Efficiency снижает RF, необходимый на операцию, умножая его на 0.9, но также уменьшает максимальную скорость расхода RF механизма на 10%."
+    }
+  ]
+}

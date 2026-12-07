@@ -1,0 +1,18 @@
+{
+  "name": "Extinct Flame Focus",
+  "icon": "goety_cataclysm:extinct_flame_focus",
+  "category": "goety:cataclysm/focuses/nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Обратившись к силе самого Ignis, ты вызываешь огненные шары, которые через короткое время бросаются в погоню за ближайшими врагами и взрывают их огненным взрывом."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:focus/extinct_flame_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:extinct_flame_focus": 1
+  }
+}

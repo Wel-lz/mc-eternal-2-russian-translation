@@ -1,0 +1,23 @@
+{
+  "name": "Виджет Jump",
+  "icon": "pneumaticcraft:textures/progwidgets/jump_piece.png",
+  "category": "pneumaticcraft:widget_flow",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот виджет полностью посвящён $(l:programming/flow_control)потоку выполнения программы/$. Когда программа доходит до виджета $(thing)Jump/$, она смотрит на подключённый виджет $(l:programming/text)Text/$ и пытается перейти к виджету $(l:programming/label)Label/$ с таким же названием. Если по какой-либо причине это не удаётся, выполнение возвращается к виджету $(l:programming/start)Start/$. (В обычных условиях этого запасного поведения не должно возникать)."
+    },
+    {
+      "type": "text",
+      "text": "Виджет $(thing)Jump/$ можно использовать, чтобы объединять несколько $(italic)ветвей/$ потока выполнения (с помощью двух или более переходов к одному и тому же $(l:programming/label)Label/$) или просто чтобы организовать программу, разделив её на отдельные «подпрограммы». Полезный совет: отметь флажок $(bold)Show Flow/$ внизу слева в интерфейсе $(l:programming/programmer)Programmer/$;  он покажет линии, соединяющие виджеты $(thing)Jump/Condition/Label/$ с одинаковым названием."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/jump_piece.png"
+      ],
+      "text": "$(italic)Почему бы и нет/$"
+    }
+  ]
+}

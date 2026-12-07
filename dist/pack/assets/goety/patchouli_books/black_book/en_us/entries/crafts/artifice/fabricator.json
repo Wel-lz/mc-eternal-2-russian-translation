@@ -1,0 +1,22 @@
+{
+  "name": "Mechanical Fabricator",
+  "icon": "goety_cataclysm:fabricator",
+  "category": "goety:cataclysm/crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С силой прошлых поколений ты можешь воссоздать механизм, который будет штамповать Watcher по твоему приказу!"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:fabricator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В клетку нужно добавить Mechanized Iron Block, чтобы призвать Watcher. Как и в случае с Spider Nest, клик ПКМ по гнезду с Wand или Staff сделает так, что слуга будет появляться, только если поблизости есть подходящая цель. А если кликнуть, присев, переключится режим: слуга будет появляться либо патрулируя блок, либо следуя за владельцем."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:fabricator": 1
+  }
+}

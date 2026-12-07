@@ -1,0 +1,5 @@
+{
+  "item.patchouli.comprehensive_test_book.landing": "То, что, будем надеяться, станет исчерпывающей тестовой книгой для всего Patchouli вместо той свалки случайной лапши из кода, что у нас есть сейчас.",
+  "item.patchouli.guide_book.invalid": "Недействительная книга: %s",
+  "item.patchouli.guide_book.undefined": "Недействительная книга: Отсутствует идентификатор"
+}

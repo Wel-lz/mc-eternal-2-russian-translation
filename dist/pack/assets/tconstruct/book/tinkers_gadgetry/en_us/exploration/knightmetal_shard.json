@@ -1,0 +1,10 @@
+{
+  "title": "Knightmetal Shards",
+  "item": "tconstruct:knightmetal_shard",
+  "text": [
+    {
+      "text": "Как и Steel Shards, Knightmetal Shards в основном добываются со слизей, но в этом случае это Enderslime с ядром из Knightmetal. Аналогично их можно найти в Enderslime Geode, и после сбора они тоже не вырастают заново. Эти металлические осколки также встречаются в Twilight Forest, хотя для многих знание о том, как попасть в это измерение, утрачено.",
+      "paragraph": true
+    }
+  ]
+}

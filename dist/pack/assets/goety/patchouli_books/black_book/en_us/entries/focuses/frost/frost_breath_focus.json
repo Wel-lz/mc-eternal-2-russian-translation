@@ -1,0 +1,19 @@
+{
+  "name": "Frost Breath Focus",
+  "icon": "goety:frost_breath_focus",
+  "category": "goety:focuses/frost",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Холодным дыханием ты заставляешь существ перед собой дрожать до могилы."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/frost_breath_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/frost_staff)Frost Staff$(), увеличивается не только урон, но и местность покрывается снегом и льдом."
+    }
+  ]
+}

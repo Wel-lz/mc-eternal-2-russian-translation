@@ -1,0 +1,19 @@
+{
+  "name": "Виджет Logistics",
+  "icon": "pneumaticcraft:textures/progwidgets/logistics_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот виджет заставляет $(l:tools/drone)Drone/$ вести себя как $(l:logistics/logistics_drone)Logistics Drone/$, но даёт некоторую дополнительную гибкость по сравнению с базовым функционалом Logistic Drone:$(li)Его можно использовать с другими виджетами, например с виджетом $(l:programming/standby)Standby/$ для более экономного расхода воздуха$(li)Можно задать собственную $(l:programming/area)Area/$ (у обычного Logistics Drone область 33x33x33 с центром на самом дроне, и её нельзя изменить)"
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/logistics_piece.png"
+      ],
+      "text": "$(italic)Виджет Logistics/$"
+    }
+  ]
+}

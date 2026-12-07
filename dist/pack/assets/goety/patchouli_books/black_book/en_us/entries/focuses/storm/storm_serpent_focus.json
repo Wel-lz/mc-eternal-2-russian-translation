@@ -1,0 +1,18 @@
+{
+  "name": "Storm Serpent Focus",
+  "icon": "goety_cataclysm:storm_serpent_focus",
+  "category": "goety:cataclysm/focuses/storm",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание призывает призрачных змей, которые бросаются на врагов и взрываются грозовой бурей, делая их уязвимыми для других атак молнией."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:focus/storm_serpent_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:storm_serpent_focus": 1
+  }
+}

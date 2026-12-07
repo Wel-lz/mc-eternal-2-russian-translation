@@ -1,0 +1,368 @@
+{
+  "rejected": [],
+  "warned": [
+    {
+      "id": "skill00001",
+      "en": "Grave Decay I",
+      "ru": "Медленный распад могил I",
+      "warn": [
+        "name not kept verbatim: Decay"
+      ]
+    },
+    {
+      "id": "skill00002",
+      "en": "Grave Decay II",
+      "ru": "Медленный распад могил II",
+      "warn": [
+        "name not kept verbatim: Decay"
+      ]
+    },
+    {
+      "id": "skill00010",
+      "en": "Arrow Piercing",
+      "ru": "Пробивание стрелами",
+      "warn": [
+        "name not kept verbatim: Piercing"
+      ]
+    },
+    {
+      "id": "skill00011",
+      "en": "Boiled Leather",
+      "ru": "Вываренная кожа",
+      "warn": [
+        "name not kept verbatim: Leather"
+      ]
+    },
+    {
+      "id": "skill00012",
+      "en": "Captain of the Guard",
+      "ru": "Капитан стражи",
+      "warn": [
+        "name not kept verbatim: Guard"
+      ]
+    },
+    {
+      "id": "skill00015",
+      "en": "\"Duck!\" \"No, that's a goose.\"",
+      "ru": "«Утка!» — «Нет, это гусь.»",
+      "warn": [
+        "name not kept verbatim: Duck"
+      ]
+    },
+    {
+      "id": "skill00016",
+      "en": "Improved Dodge",
+      "ru": "Улучшенное уклонение",
+      "warn": [
+        "name not kept verbatim: Dodge"
+      ]
+    },
+    {
+      "id": "skill00017",
+      "en": "Improved Evasion",
+      "ru": "Улучшенная увёртливость",
+      "warn": [
+        "name not kept verbatim: Evasion"
+      ]
+    },
+    {
+      "id": "skill00018",
+      "en": "Improved Leather",
+      "ru": "Улучшенная кожа",
+      "warn": [
+        "name not kept verbatim: Leather"
+      ]
+    },
+    {
+      "id": "skill00020",
+      "en": "Piercing Shot",
+      "ru": "Пронзающий выстрел",
+      "warn": [
+        "name not kept verbatim: Shot"
+      ]
+    },
+    {
+      "id": "skill00024",
+      "en": "Beekeepers Can Harvest Both Honey Bottles and Combs at Once",
+      "ru": "Пчеловоды собирают и бутылки с мёдом, и соты за один раз",
+      "warn": [
+        "name not kept verbatim: Harvest",
+        "name not kept verbatim: Honey"
+      ]
+    },
+    {
+      "id": "skill00025",
+      "en": "Knight Shield Blocking Chance +%3$s%%",
+      "ru": "Шанс блока щитом у рыцарей +%3$s%%",
+      "warn": [
+        "name not kept verbatim: Shield",
+        "name not kept verbatim: Blocking"
+      ]
+    },
+    {
+      "id": "skill00049",
+      "en": "Archer Multishot +%3$s%%",
+      "ru": "Мультивыстрел у лучников +%3$s%%",
+      "warn": [
+        "name not kept verbatim: Multishot"
+      ]
+    },
+    {
+      "id": "skill00051",
+      "en": "Farmers Harvest +%3$s%% Crops",
+      "ru": "Фермеры собирают на +%3$s%% больше урожая",
+      "warn": [
+        "name not kept verbatim: Harvest"
+      ]
+    },
+    {
+      "id": "skill00052",
+      "en": "Citizen Graves Take %s More Minutes to Decay",
+      "ru": "Могилы жителей разлагаются на %s мин. дольше",
+      "warn": [
+        "name not kept verbatim: Decay"
+      ]
+    },
+    {
+      "id": "skill00053",
+      "en": "Child Growth Rate +%3$s%%",
+      "ru": "Скорость роста детей +%3$s%%",
+      "warn": [
+        "name not kept verbatim: Growth"
+      ]
+    },
+    {
+      "id": "skill00055",
+      "en": "Knights Force Mobs to Target Them",
+      "ru": "Рыцари заставляют мобов атаковать их",
+      "warn": [
+        "name not kept verbatim: Target"
+      ]
+    },
+    {
+      "id": "skill00058",
+      "en": "Citizen XP Growth +%3$s%%",
+      "ru": "Получение опыта жителями +%3$s%%",
+      "warn": [
+        "name not kept verbatim: Growth"
+      ]
+    },
+    {
+      "id": "skill00060",
+      "en": "Miners Have Fire and Lava Immunity",
+      "ru": "Шахтёры неуязвимы к огню и Lava",
+      "warn": [
+        "name not kept verbatim: Immunity"
+      ]
+    },
+    {
+      "id": "skill00061",
+      "en": "Buildings Can Minimum Stock %3$s%% More",
+      "ru": "Здания могут держать минимальный запас на %3$s%% больше",
+      "warn": [
+        "name not kept verbatim: Stock"
+      ]
+    },
+    {
+      "id": "skill00062",
+      "en": "Enchanter Learns Scroll Recipes to Locate Workers and Summon Guards",
+      "ru": "Зачарователь изучает рецепты свитков для поиска работников и призыва стражи",
+      "warn": [
+        "name not kept verbatim: Scroll"
+      ]
+    },
+    {
+      "id": "skill00066",
+      "en": "Plantations Unlock 1 Additional Field",
+      "ru": "Плантации открывают 1 дополнительное поле",
+      "warn": [
+        "name not kept verbatim: Field"
+      ]
+    },
+    {
+      "id": "skill00073",
+      "en": "Knights Unlock Shield Use",
+      "ru": "Рыцари получают возможность использовать щиты",
+      "warn": [
+        "name not kept verbatim: Shield"
+      ]
+    },
+    {
+      "id": "skill00084",
+      "en": "Deep Pockets",
+      "ru": "Глубокие карманы",
+      "warn": [
+        "name not kept verbatim: Pockets"
+      ]
+    },
+    {
+      "id": "skill00088",
+      "en": "Full Stock!",
+      "ru": "Полный склад!",
+      "warn": [
+        "name not kept verbatim: Stock"
+      ]
+    },
+    {
+      "id": "skill00089",
+      "en": "Gilded Hammer",
+      "ru": "Позолоченный молот",
+      "warn": [
+        "name not kept verbatim: Hammer"
+      ]
+    },
+    {
+      "id": "skill00093",
+      "en": "Hot Boots",
+      "ru": "Горячие сапоги",
+      "warn": [
+        "name not kept verbatim: Boots"
+      ]
+    },
+    {
+      "id": "skill00097",
+      "en": "Magic Compost",
+      "ru": "Волшебный компост",
+      "warn": [
+        "name not kept verbatim: Compost"
+      ]
+    },
+    {
+      "id": "skill00116",
+      "en": "*Shiny Eyes* Uhhh! Those look delicious!",
+      "ru": "*Глаза загораются* Ооо! Выглядят очень аппетитно!",
+      "warn": [
+        "name not kept verbatim: Shiny"
+      ]
+    },
+    {
+      "id": "skill00119",
+      "en": "The Hungry Deliveryman",
+      "ru": "Голодный курьер",
+      "warn": [
+        "name not kept verbatim: Hungry"
+      ]
+    },
+    {
+      "id": "skill00184",
+      "en": "Bring Light into the Darkness",
+      "ru": "Принеси свет во тьму",
+      "warn": [
+        "name not kept verbatim: Darkness"
+      ]
+    },
+    {
+      "id": "skill00263",
+      "en": "Greater Blessing",
+      "ru": "Великое благословение",
+      "warn": [
+        "name not kept verbatim: Blessing"
+      ]
+    },
+    {
+      "id": "skill00276",
+      "en": "Minion Recovery",
+      "ru": "Восстановление приспешников",
+      "warn": [
+        "name not kept verbatim: Recovery"
+      ]
+    },
+    {
+      "id": "skill00279",
+      "en": "Fast Recovery",
+      "ru": "Быстрое восстановление",
+      "warn": [
+        "name not kept verbatim: Recovery"
+      ]
+    },
+    {
+      "id": "skill00294",
+      "en": "Sanguinare Spreader I",
+      "ru": "Распространитель Sanguinare I",
+      "warn": [
+        "name not kept verbatim: Spreader"
+      ]
+    },
+    {
+      "id": "skill00295",
+      "en": "Sanguinare Spreader II",
+      "ru": "Распространитель Sanguinare II",
+      "warn": [
+        "name not kept verbatim: Spreader"
+      ]
+    },
+    {
+      "id": "skill00296",
+      "en": "Sanguinare Spreader III",
+      "ru": "Распространитель Sanguinare III",
+      "warn": [
+        "name not kept verbatim: Spreader"
+      ]
+    },
+    {
+      "id": "skill00358",
+      "en": "Rune Inscriber",
+      "ru": "Начертатель рун",
+      "warn": [
+        "name not kept verbatim: Inscriber"
+      ]
+    },
+    {
+      "id": "skillr3_00002",
+      "en": "Penetrating Shot",
+      "ru": "Пробивной выстрел",
+      "warn": [
+        "name not kept verbatim: Shot"
+      ]
+    },
+    {
+      "id": "skillr3_00003",
+      "en": "Precise Shot",
+      "ru": "Меткий выстрел",
+      "warn": [
+        "name not kept verbatim: Shot"
+      ]
+    },
+    {
+      "id": "skillr3_00004",
+      "en": "Rapid Shot",
+      "ru": "Быстрый выстрел",
+      "warn": [
+        "name not kept verbatim: Shot"
+      ]
+    },
+    {
+      "id": "skillr3_00005",
+      "en": "Trick Shot",
+      "ru": "Хитрый выстрел",
+      "warn": [
+        "name not kept verbatim: Shot"
+      ]
+    },
+    {
+      "id": "skillr3_00006",
+      "en": "Wounding Shot",
+      "ru": "Ранящий выстрел",
+      "warn": [
+        "name not kept verbatim: Shot"
+      ]
+    },
+    {
+      "id": "skillr3_00008",
+      "en": "The Root of all Evil",
+      "ru": "Корень всего зла",
+      "warn": [
+        "name not kept verbatim: Root"
+      ]
+    },
+    {
+      "id": "skillr3_00010",
+      "en": "Stone Cake",
+      "ru": "Каменный торт",
+      "warn": [
+        "name not kept verbatim: Cake"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

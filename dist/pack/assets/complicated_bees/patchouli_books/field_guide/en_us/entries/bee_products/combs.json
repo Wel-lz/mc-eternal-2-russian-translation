@@ -1,0 +1,12 @@
+{
+  "name": "Соты",
+  "icon": "complicated_bees:comb",
+  "category": "complicated_bees:bee_products",
+  "advancement": "complicated_bees:first_bee",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Соты обычно производят пчёлы в каком-нибудь пчелином жилище. Сами по себе они мало что делают, но их можно переработать в $(l:complicated_bees:machines/centrifuge)Centrifuge$() и получить множество продуктов."
+    }
+  ]
+}

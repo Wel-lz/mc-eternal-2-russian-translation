@@ -1,0 +1,25 @@
+{
+  "name": "Reapers",
+  "icon": "goety:spirit_fabric",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_reaper",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призраки в капюшонах, искусно владеющие косами и жаждущие душ."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:reaper"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:grave_dust",
+      "title": "Grave Dust",
+      "text": "Reaper с некоторым шансом роняют Grave Dust, полезную для создания некоторых некромантических предметов."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:grave_dust": 2
+  }
+}

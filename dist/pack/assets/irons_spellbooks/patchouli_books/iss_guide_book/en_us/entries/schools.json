@@ -1,0 +1,74 @@
+{
+  "name": "Школы магии",
+  "icon": "irons_spellbooks:lightning_bottle",
+  "category": "irons_spellbooks:root",
+  "sortnum": 20,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Обзор",
+      "text": "Каждое магическое заклинание принадлежит к определённой школе магии. Каждая школа воплощает свою тему, и в оформлении, и в механике, и у каждой есть Focus: характерный предмет, используемый как ингредиент для создания. Кроме того, каждую школу усиливает специальное снаряжение, так что можно стать великим мастером одной школы или смешивать их и быть мастером на все руки."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:blaze_rod",
+      "title": "Fire",
+      "text": "Школа Fire, чей Focus — Blaze Rod, построена вокруг урона и урона со временем."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:frozen_bone",
+      "title": "Ice",
+      "text": "Школа Ice, чей Focus — Frozen Bones, построена вокруг урона и контроля толпы."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:lightning_bottle",
+      "title": "Lightning",
+      "text": "Школа Lightning, чей Focus — Bottle o' Lightning, построена вокруг сосредоточенного урона."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:divine_pearl",
+      "title": "Holy",
+      "text": "Школа Holy, чей Focus — Divine Pearl, построена вокруг поддержки, исцеления и усиления союзников."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:ender_pearl",
+      "title": "Ender",
+      "text": "Школа The Ender, чей Focus — Ender Pearl, посвящена всему тайному и мистическому: от заклинаний урона до утилитарных и заклинаний мобильности."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blood_vial",
+      "title": "Blood",
+      "text": "Школа Blood, чей Focus — Blood Vial, посвящена злу: здесь ты найдёшь элементы некромантии, иссушения и кровавой магии, а заклинания в основном наносят урон, усиливающий заклинателя."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:emerald",
+      "title": "Evocation",
+      "text": "Школа Evocation, чей Focus — Emerald, посвящена магическим фокусам и колдовству и охватывает самый широкий спектр атакующих, защитных и утилитарных заклинаний."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:poisonous_potato",
+      "title": "Nature",
+      "text": "Школа Nature, чей Focus — Poisonous Potato, сосредоточена на наложении дебаффов на врагов, а урон служит, чтобы их добить."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:eldritch_manuscript",
+      "title": "Eldritch",
+      "text": "Школа Eldritch не похожа на остальные. Это древний и могущественный путь магии, почти забытый; сразу создавать или творить заклинания Eldritch ты не сможешь. Однако обрывки древних рукописей Eldritch всё ещё встречаются по всему миру, и их можно даже собрать воедино с помощью Echo Shard."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:echo_shard",
+      "title": "Eldritch, продолжение",
+      "text": "Восстановленную рукопись можно поглотить, чтобы изучить одно заклинание Eldritch, после чего его можно создавать и творить. После изучения в качестве фокуса используется Echo Shard."
+    }
+  ]
+}

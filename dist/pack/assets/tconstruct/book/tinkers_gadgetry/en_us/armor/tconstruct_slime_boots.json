@@ -1,0 +1,19 @@
+{
+  "tool": "tconstruct:slime_boots",
+  "text": [
+    {
+      "text": "Эти ботинки сочетают силу кролика и слизи, чтобы ты мог без труда скакать повсюду."
+    },
+    {
+      "text": "Чтобы создать эти потрясающие ботинки, вылей Enderslime на Rabbit's Foot. Позже ботинки можно чинить с помощью Rabbit Hide.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "High Durability",
+    "No Armor or Defense Slots",
+    "5 Upgrade Slots",
+    "1 Ability Slot",
+    "Bouncy and Leaping"
+  ]
+}

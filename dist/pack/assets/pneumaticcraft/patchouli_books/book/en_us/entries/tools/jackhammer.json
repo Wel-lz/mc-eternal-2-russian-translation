@@ -1,0 +1,62 @@
+{
+  "name": "Pneumatic Jackhammer",
+  "icon": "pneumaticcraft:jackhammer",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:plastic",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:jackhammer",
+      "text": "$(item)Pneumatic Jackhammer/$ — очень универсальный инструмент для добычи, одинаково эффективно ломающий блоки любого типа за счёт $(l:base_concepts/pressure)давления/$. Скорость добычи и запас воздуха можно улучшить в $(l:machines/charging_station)Charging Station/$ с помощью $(l:base_concepts/upgrades#speed)Speed Upgrades/$ и $(l:base_concepts/upgrades#volume)Volume Upgrades/$ соответственно."
+    },
+    {
+      "type": "text",
+      "title": "Drill Bits",
+      "text": "Только что созданный Jackhammer идёт без $(thing)Drill Bit/$, поэтому почти бесполезен. Нужно вставить его: нажми ПКМ по Jackhammer, чтобы открыть его интерфейс настроек, и поставь бур в верхний правый слот.$(p)Существует четыре типа Drill Bit, по возрастанию мощности и стоимости:$(li)Iron/$$(li)Compressed Iron/$$(li)Diamond/$$(li)Netherite/$"
+    },
+    {
+      "type": "text",
+      "title": "Режимы копания",
+      "text": "Jackhammer поддерживает несколько режимов копания, включая некоторые возможности $(thing)veinminer/$, что позволяет очень легко и быстро выкапывать большие области. Доступные режимы зависят от используемого $(thing)Drill Bit/$; лучшие буры поддерживают больше режимов (помимо повышенной скорости копания).$(p)Чтобы выбрать режим копания, открой интерфейс Jackhammer (ПКМ) и используй кнопку в правом нижнем углу (см. напротив)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/jackhammer_gui.png"
+      ],
+      "text": "$(italic)Интерфейс Jackhammer с установленным Netherite Drill Bit и выбранным режимом копания 3x3/$"
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:enchanted_book",
+      "title": "Зачарование",
+      "text": "Jackhammer нельзя зачаровать обычным способом на $(thing)Enchanting Table/$, но через интерфейс можно вставить Enchanted Book с зачарованием $(thing)Silk Touch/$ или $(thing)Fortune/$. Книга, помещённая в слот для книги (вверху по центру), передаст своё зачарование Jackhammer."
+    },
+    {
+      "type": "text",
+      "title": "Зачарование (продолжение)",
+      "text": "Преимущество в том, что книгу Silk Touch можно легко менять на книгу Fortune и обратно, как тебе нужно.$(p)Если тебе трудно добыть нужные книги (ванильное зачарование книг ужасно случайно), помни, что $(l:manufacturing/pressure_chamber)Pressure Chamber/$ умеет снимать зачарования с инструментов и переносить их на книги."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Jackhammer",
+      "recipe": "pneumaticcraft:jackhammer"
+    },
+    {
+      "type": "pneumaticcraft:thermo_plant",
+      "recipe": "pneumaticcraft:thermo_plant/iron_drill_bit"
+    },
+    {
+      "type": "pneumaticcraft:thermo_plant",
+      "recipe": "pneumaticcraft:thermo_plant/compressed_iron_drill_bit"
+    },
+    {
+      "type": "pneumaticcraft:thermo_plant",
+      "recipe": "pneumaticcraft:thermo_plant/diamond_drill_bit"
+    },
+    {
+      "type": "pneumaticcraft:assembly_system",
+      "recipe": "pneumaticcraft:assembly/netherite_drill_bit"
+    }
+  ]
+}

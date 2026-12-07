@@ -1,0 +1,57 @@
+{
+  "name": "Shade Ossuary",
+  "icon": "goety:shade_ossuary",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Кости и черепа, что неудивительно, хорошо направляют некротические энергии вместе с Shade Stone. С помощью Osseous Focus ты создал оссуарий, который по требованию призывает верных Skeleton Servant."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:shade/shade_ossuary"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы призвать Skeleton Servant, в надгробие нужно добавить Bone Meal. Как и в случае с Spider Nest, клик ПКМ по гнезду с Wand или Staff сделает так, что слуга будет появляться, только если поблизости есть подходящая цель. А если кликнуть, присев, переключится режим: слуга будет появляться либо охраняя блок, либо следуя за владельцем."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В зависимости от окружения, подобно $(l:rituals/dark_altar)алтарям$(), слуга может появиться в виде иного варианта, чем обычный Skeleton."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sunken Skeleton Servants",
+      "text": "Требования: $(li)Надгробие затоплено"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Stray Servants",
+      "text": "Требования: $(li)Надгробие находится в снежном биоме $(br)$(l)ИЛИ$()$() $(li)20 Snow Any $(li)8 Ice Any"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Mossy Skeleton Servants",
+      "text": "Требования: $(li)Надгробие находится в джунглях (Jungle) $(br)$(l)ИЛИ$()$() $(li)20 Vines $(li)8 Leaves"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Rattled Servants",
+      "text": "Требования: $(li)Надгробие открыто для активной грозы $(br)$(l)ИЛИ$()$() $(li)1 Lightning Rod $(li)8 Blocks of Copper"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Skeleton Pillager Servants",
+      "text": "Требования: $(li)Надгробие находится в Pillager Outpost $(br)$(l)ИЛИ$()$() $(li)15 Dark Oak Logs $(li)4 Carved Pumpkins или Targets"
+    },
+    {
+      "type": "patchouli:text",
+      "advancement": "goety:goety/read_bygone_scroll",
+      "title": "Wither Skeleton Servants",
+      "text": "Требования: $(li)Надгробие находится в Nether Fortress $(br)$(l)ИЛИ$()$() $(li)32 Nether Bricks Any $(li)8 Nether Warts"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shade_ossuary": 1
+  }
+}

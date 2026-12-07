@@ -1,0 +1,26 @@
+{
+  "name": "Soul Energy",
+  "icon": "goety:totem_of_roots",
+  "category": "goety:intro",
+  "sortnum": 2,
+  "priority": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты исследовал тайны магических сил иллагеров — Soul Energy — и задумался, как использовать и собирать эту энергию."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:totem_of_roots",
+      "text": "С помощью веточек, Ectoplasm и Lapis Lazuli ты создал свой первый Totem!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Когда ты убиваешь существо, имея Totem на панели быстрого доступа или в слоте аксессуара, он наполняется Soul Energy. Количество зависит от убитого существа, но, учитывая отношение иллагеров к Villagers, нетрудно догадаться, какое существо даёт больше всего Soul Energy."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Soul Energy питает их магию и, похоже, связана с Experience: опыт используется, чтобы зачаровывать предметы и чинить их, если у них есть Mending, а ты понял, что Soul Energy можно применять для более экзотических целей."
+    }
+  ]
+}

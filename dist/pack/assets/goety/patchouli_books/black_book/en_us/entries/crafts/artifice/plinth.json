@@ -1,0 +1,35 @@
+{
+  "name": "Cursed Plinth",
+  "icon": "goety:plinth",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/read_haunting_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Cursed Plinth — низкая каменная плита, на которой големы и $(l:world/bestiary/haunted_armor)Haunted Armors$() могут покоиться, притворяясь статуями. В таком состоянии они восстанавливают 2%% здоровья каждую секунду, с той же скоростью чинят броню и оружие, не издают звуков, не двигаются и не получают урона."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:plinth"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Существо смотрит в ту сторону, куда была поставлена Plinth, поэтому с помощью $(l:focuses/geomancy/rotation_focus)Rotation Focus$() можно повернуть плиту, а с ней и существо. Чтобы привязать голема или Haunted Armor к плите, используй на них $(l:crafts/waystone)Waystone$(), привязанный к пустой Plinth: они дойдут до неё и обратятся в состояние, подобное статуе. Слуга, которому просто велели охранять Plinth, тоже занимает её, как только встанет на неё."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Когда враг подходит к Cursed Plinth ближе чем на 4 блока, слуга выходит из статуеподобного состояния и атакует. Если цели нет в течение пяти секунд, он возвращается на свою Plinth и снова отдыхает. Plinth также можно зачаровать на Radius: каждый уровень добавляет 6 блоков к расстоянию, на котором подходящая цель может быть рядом с ней, чтобы слуга пробудился."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Одна Cursed Plinth может нести одну Haunted Armor и големов поменьше. Большим големам, вроде Squall и Ice Golem, нужен квадрат из 3x3 Plinth, а самым большим — квадрат 5x5. Если плит несколько, слуга отдыхает на средней плите, а Waystone, привязанный к любой плите квадрата, приводит его туда. Квадрат можно собрать из плит разных материалов. Plinth светится, пока чинит слугу на ней."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Cursed Plinths куются одинаково из любого камня, используемого для Pedestals: Stone, Deepslate, Blackstone, Nether Brick, End Stone, Prismarine, Ominous Stone, Highrock, Marble, Crypt Stone и Shade Stone."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:plinth": 1
+  }
+}

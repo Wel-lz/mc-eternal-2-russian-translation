@@ -1,0 +1,24 @@
+{
+  "name": "Inferno Explosives",
+  "icon": "thermal:fire_tnt",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "category": "thermal:explosives",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Inferno Explosives поджигают область и мобов в радиусе действия. Радиус взрывных блоков — 9 блоков, гранат — 5 блоков."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:fire_tnt",
+      "B.recipe": "thermal:fire_grenade_4"
+    },
+    {
+      "flag": "&mod:thermal_innovation,mod:thermal_locomotion",
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:fire_tnt_minecart",
+      "title": "Inferno Explosive Minecart"
+    }
+  ]
+}

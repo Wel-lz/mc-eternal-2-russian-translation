@@ -1,0 +1,11 @@
+{
+  "text": "Cinderslime течёт не в ту сторону, и взрыв у него тоже не в ту сторону.",
+  "entity": [
+    "Power 2 explosion",
+    "Up to 3 Explosion Damage",
+    "Inverted explosion knockback"
+  ],
+  "block": [
+    "Explosion breaks blocks"
+  ]
+}

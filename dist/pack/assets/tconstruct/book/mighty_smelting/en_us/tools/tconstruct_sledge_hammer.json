@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:sledge_hammer",
+  "text": [
+    {
+      "text": "Sledge Hammer — широкий добывающий инструмент. Добывает блоки на большой площади и эффективен против нежити."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Идеален для выработки больших участков и долгих походов за добычей."
+    }
+  ],
+  "properties": [
+    "Advanced mining tool",
+    "3x3 AoE Mining",
+    "Effective on stone and ores",
+    "Starts with Smite II"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Coral Golem",
+  "icon": "minecraft:copper_block",
+  "category": "goety:cataclysm/summons",
+  "advancement": "goety:goety/read_floral_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Чуть менее мощные и более механические родичи Coralssus, эти големы тем не менее — сильные слуги, которых приятно иметь под рукой."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:coral_golem",
+      "scale": 0.5
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety_cataclysm:coral_golem",
+      "text": "Нажми ПКМ с Animation Core по центральному Copper Block."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Кораллы могут быть любого вида. Их можно лечить, нажимая по ним ПКМ с кораллами."
+    }
+  ]
+}

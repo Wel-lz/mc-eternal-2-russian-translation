@@ -1,0 +1,9 @@
+{
+  "enchantment.veinmining.vein_mining.desc": "Разрушает все блоки жилы одной руды руды при добыче.",
+  "tutorial.veinmining.enchantment.crouching": "Присядь, чтобы добывать жилу целиком.",
+  "tutorial.veinmining.enchantment.key": "Удерживай %s, чтобы добывать жилу целиком.",
+  "tutorial.veinmining.enchantment.no_key": "Клавиша для Vein Mining не назначена — задай её в настройках управления.",
+  "tutorial.veinmining.enchantment.standing": "Присядь, чтобы остановить Vein Mining.",
+  "tutorial.veinmining.key.no_configuration": "В твоей конфигурации Vein Mining клавиши не используются.",
+  "tutorial.veinmining.key.no_enchantment": "Чтобы добывать жилу целиком, на инструменте нужно зачарование §3Vein Mining §f."
+}

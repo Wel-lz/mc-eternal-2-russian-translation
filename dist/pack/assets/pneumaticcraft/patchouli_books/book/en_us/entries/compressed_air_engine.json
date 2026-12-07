@@ -1,0 +1,17 @@
+{
+  "name": "Compressed Air Engine",
+  "icon": "compressedcreativity:compressed_air_engine",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Compressed Air Engine$() — механизм, который использует сжатый воздух для создания вращательной силы. Он расходует воздух независимо от давления и состояния работы, так что следи, чтобы воздух не тратился впустую!"
+    },
+    {
+      "type": "crafting",
+      "recipe": "compressedcreativity:crafting/compressed_air_engine",
+      "text": "Создание $(item)Compressed Air Engine$()"
+    }
+  ]
+}

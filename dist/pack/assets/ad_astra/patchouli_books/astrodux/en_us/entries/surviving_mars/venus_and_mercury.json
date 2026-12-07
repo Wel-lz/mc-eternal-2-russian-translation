@@ -1,0 +1,18 @@
+{
+  "name": "Venus и Mercury",
+  "icon": "ad_astra:/textures/environment/venus.png",
+  "sortnum": 8,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Calorite",
+      "item": "ad_astra:calorite_ingot",
+      "text": "Когда у тебя будет достаточно Ostrum, чтобы создать полный комплект Netherite Space Suit и все компоненты ракеты третьего уровня, ты сможешь отправиться на Venus и Mercury. Учти: если попасть на эти планеты без Netherite Space Suit или эффекта Fire Resistance, ты очень быстро погибнешь. Следующий материал, который тебе нужен, — Calorite."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Calorite нужен для создания совершенной ракеты, способной долететь до новой солнечной системы."
+    }
+  ]
+}

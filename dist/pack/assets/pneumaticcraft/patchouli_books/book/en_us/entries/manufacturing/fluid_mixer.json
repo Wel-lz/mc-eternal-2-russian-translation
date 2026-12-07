@@ -1,0 +1,17 @@
+{
+  "name": "Fluid Mixer",
+  "icon": "pneumaticcraft:fluid_mixer",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Fluid Mixer/$ использует $(l:base_concepts/pressure)давление/$, чтобы смешать две жидкости в итоговую жидкость и/или предмет. Основное его применение — производство $(l:renewables/biodiesel)Biodiesel/$.$(p)Fluid Mixer работает быстрее при большем давлении (но и расходует воздух быстрее)."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Fluid Mixer",
+      "recipe": "pneumaticcraft:fluid_mixer"
+    }
+  ]
+}

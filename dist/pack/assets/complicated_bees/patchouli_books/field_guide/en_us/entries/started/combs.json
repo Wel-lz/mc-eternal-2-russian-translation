@@ -1,0 +1,33 @@
+{
+  "name": "Соты и ты",
+  "icon": "complicated_bees:comb",
+  "category": "complicated_bees:started",
+  "advancement": "complicated_bees:apiary",
+  "turnin": "complicated_bees:processing",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Но как достать мёд из сот? Он слишком липкий, чтобы аккуратно выковыривать его вручную, да и у тебя, уверен, найдутся дела получше. Встречай Centrifuge: эта машина очень-очень быстро вращает предметы и разделяет их по плотности — в нашем случае твои соты на мёд, воск и другие возможные добавки."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:centrifuge",
+      "title": "Мощная Centrifuge",
+      "text": "$(o)Не имеет отношения к машинам с похожими названиями."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Однако для такого вращения нужно что-то помощнее, чем горячий воздух от горящих предметов. Тут и пригодится Furnace Generator: берёшь горячий воздух от горящих предметов — и получаешь мощь! (или, как её любят называть другие, Redstone Flux, она же RF)"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:furnace_generator",
+      "title": "Хитрый генератор",
+      "text": "$(o)Умеет кипятить воду!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Просто поставь Furnace Generator рядом с Centrifuge, дай ему топлива — и твоя Centrifuge заработает в два счёта!$(br2)Большинство сот дают мёд и воск, которые тоже на что-то годятся; но некоторые соты, помимо этого, дают особые ресурсы."
+    }
+  ]
+}

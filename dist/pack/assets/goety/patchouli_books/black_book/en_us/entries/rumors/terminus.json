@@ -1,0 +1,18 @@
+{
+  "name": "Мерзкие механизмы",
+  "icon": "minecraft:end_stone",
+  "category": "goety:rumors",
+  "advancement": "goety:goety/read_warred_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В свитках времён войн упоминается могущественная разновидность, сильнее даже Redstone Golem, которую создали и сослали в забытые земли. Там же сказано, что некоторые учёные записали, как создаётся этот зверь, прежде чем их уничтожили, но наверняка что-то да уцелело..."
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/get_shrouded_blueprint",
+      "text": "В свитке сказано, что облик зверя, возможно, происходит от существа из $(l)The End$(), а его секреты таятся в $(l)терминале силы$()."
+    }
+  ]
+}

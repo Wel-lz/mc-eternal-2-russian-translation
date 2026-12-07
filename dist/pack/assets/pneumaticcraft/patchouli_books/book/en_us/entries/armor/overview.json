@@ -1,0 +1,78 @@
+{
+  "name": "Обзор Pneumatic Armor",
+  "icon": "minecraft:written_book",
+  "category": "pneumaticcraft:armor",
+  "priority": "true",
+  "advancement": "pneumaticcraft:printed_circuit_board",
+  "pages": [
+    {
+      "type": "text",
+      "text": "А что, если скрестить $(pncr) с HUD из $(thing)Iron Man/$? Получится $(thing)Pneumatic Armor/$!$(p)Хотя эта броня и вдохновлена игрушкой Тони Старка, это вовсе не значит, что она неуязвима: по умолчанию защита и прочность у неё лишь чуть лучше, чем у соответствующего элемента $(thing)Iron Armor/$. "
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/pneumatic_armor.png"
+      ],
+      "border": "true",
+      "text": "Железный человек из Compressed Iron"
+    },
+    {
+      "type": "text",
+      "text": "Однако эту броню можно сильно улучшать. Чтобы использовать улучшения (и закачать в броню давление), помести её в $(l:machines/charging_station)Charging Station/$.$(p)Улучшения, общие для всех элементов, описаны на следующих страницах. Улучшения для отдельных элементов описаны на страницах каждого элемента брони."
+    },
+    {
+      "type": "text",
+      "text": "Когда ты надеваешь элемент брони, он $(thing)загружается/$ за несколько секунд. Нажми $(thing)$(k:pneumaticcraft.armor.options)/$, чтобы открыть GUI, где можно настроить установленные улучшения и HUD брони. Чем больше улучшений установлено, тем больше параметров появляется в GUI.$(p)Учти: все улучшения можно включать и выключать флажками в GUI, а на каждый флажок можно даже назначить клавишу, чтобы быстро переключать функции вне GUI."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:anvil",
+      "title": "Repairing",
+      "text": "Есть несколько способов поддерживать ценную броню в хорошем состоянии:$(li)Её можно чинить на $(thing)Anvil/$ с помощью Compressed Iron Ingots$(li)Добавь в каждый элемент $(thing)Item Life Upgrades/$, чтобы он чинился сам$(li)Наложи на каждый элемент чары $(thing)Mending/$"
+    },
+    {
+      "type": "text",
+      "title": "Окраска",
+      "text": "Каждый элемент брони можно динамически перекрасить из стандартной серой текстуры; у каждого элемента есть $(thing)основной/$ и $(thing)дополнительный/$ цвета, которые настраиваются независимо, а $(thing)окуляр/$ шлема может иметь собственный цвет.$(p)Чтобы изменить цвета, просто открой экран $(bold)Colors.../$ в главном GUI брони. Для этого не нужны никакие особые улучшения: это встроенная функция!"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:speed_upgrade",
+      "text": "$(l:base_concepts/upgrades#speed)Speed Upgrades/$ сокращают время запуска каждого элемента брони. Кроме того, они уменьшают время захвата цели у $(l:armor/pneumatic_helmet)шлема/$ для $(l:base_concepts/upgrades#entity_tracker)Entity Tracker/$ и $(l:base_concepts/upgrades#block_tracker)Block Tracker/$ и увеличивают скорость бега $(l:armor/pneumatic_leggings)поножей/$, но ценой $(l:base_concepts/pressure)воздуха/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:volume_upgrade",
+      "text": "$(l:base_concepts/upgrades#volume)Volume Upgrades/$ увеличивают $(l:base_concepts/pressure)ёмкость хранилища воздуха/$ каждого элемента брони: заряжаются они дольше, но при использовании давление теряют медленнее. Volume Upgrades ограничены 25 штуками, и чем больше улучшений ты добавляешь, тем меньше отдача от каждого."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:armor_upgrade",
+      "text": "$(l:base_concepts/upgrades#armor)Armor Upgrades/$ повышают защиту и твёрдость каждого элемента брони. С 2 установленными улучшениями каждый элемент не хуже соответствующего элемента $(thing)Diamond Armor/$.  С максимальными 4 улучшениями защита оказывается лучше, чем у $(thing)Diamond Armor/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:item_life_upgrade",
+      "text": "$(l:base_concepts/upgrades#item_life)Item Life Upgrades/$ медленно чинят элемент брони за счёт $(l:base_concepts/pressure)воздуха/$. В каждый элемент можно установить до 5 улучшений: ремонт идёт всё быстрее (но менее экономно по воздуху)."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:gilded_upgrade",
+      "text": "$(l:base_concepts/upgrades#gilded)Gilded Upgrade/$ можно установить в любой элемент брони, и он обманет мобов $(thing)Piglins/$, заставив их поверить, что на тебе $(thing)Gold Armor/$. Ох уж эти глупые Piglins."
+    },
+    {
+      "type": "spotlight",
+      "flag": "mod:mekanism",
+      "title": "Радиация Mekanism",
+      "item": "pneumaticcraft:radiation_shielding_upgrade",
+      "text": "$(l:base_concepts/upgrades#radiation_shielding)Radiation Shielding Upgrade/$ защищает от вредных эффектов радиации Mekanism, как и собственный $(l:https://wiki.aidancbrady.com/wiki/Radiation_Shielding_Unit)Radiation Shielding Unit/$ из Mekanism. Учти: чтобы получить полную защиту, Shielding Upgrade должен стоять в каждом элементе брони."
+    },
+    {
+      "type": "text",
+      "title": "Thaumcraft",
+      "flag": "mod:thaumcraft",
+      "text": "$(l:base_concepts/upgrades#thaumcraft)Thaumcraft Upgrades/$ дают элементу брони такую же скидку на vis, как соответствующая $(thing)Thaumaturge's armor/$.  Кроме того, Thaumcraft Upgrade, установленный в $(l:armor/helmet)шлем/$, работает как $(item)Goggles of Revealing/$: показывает $(thing)узлы ауры/$ и отображает количество $(thing)аспектов/$ в контейнерах."
+    }
+  ]
+}

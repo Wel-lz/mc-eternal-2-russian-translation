@@ -1,0 +1,54 @@
+	За переплёт Bestiary зацепилась
+оборванная записка. В ней
+написано:
+
+<item><iceandfire:manuscript 0 38 20 1>
+
+«Эта рукопись задумана
+как руководство для тех, кто хочет
+узнать о величайших чудесах этого
+сверхъестественного мира. В ней
+рассказано об основах создания
+инструментов, брони и оружия, а
+также о выслеживании, охоте и
+изучении таинственных существ».
+
+    Далее в Bestiary описываются
+сверхъестественные изменения в
+генерации мира, начиная со
+странных руд.
+
+
+Руда Silver Ore с мистическими
+свойствами встречается на тех же
+высотах, что и золото.
+<item><iceandfire:silver_ore 0 115 22 1>
+<item><iceandfire:silver_ingot 0 135 22 1>
+<item><iceandfire:silver_nugget 0 155 22 1>
+
+
+
+
+Её можно переплавить в слитки,
+которые имеют множество применений.
+<item><iceandfire:silver_sword 0 104 50 1>
+<item><iceandfire:silver_pickaxe 0 120 50 1>
+<item><iceandfire:silver_axe 0 136 50 1>
+<item><iceandfire:silver_shovel 0 152 50 1>
+<item><iceandfire:silver_hoe 0 168 50 1>
+<item><iceandfire:armor_silver_metal_helmet 0 110 70 1>
+<item><iceandfire:armor_silver_metal_chestplate 0 125 70 1>
+<item><iceandfire:armor_silver_metal_leggings 0 140 70 1>
+<item><iceandfire:armor_silver_metal_boots 0 155 70 1>
+
+
+
+
+
+
+
+
+
+Благодаря магическим свойствам
+серебряное оружие наносит
+нежити дополнительный урон.

@@ -1,0 +1,18 @@
+{
+  "name": "Shockwave Focus",
+  "icon": "goety:shockwave_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Сотворение заклинания этим фокусом вызывает взрыв Soul Energy в твоей позиции, раня всех существ поблизости и отбрасывая их. Взрыв наносит магический урон и не вредит заклинателю."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/shockwave_focus"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shockwave_focus": 1
+  }
+}

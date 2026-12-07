@@ -1,0 +1,16 @@
+{
+  "name": "Empty Soul Jar",
+  "icon": "goety:empty_soul_jar",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/unlock_necromancer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью Shade Stone ты можешь создать сосуд, который хранит душу определённых слуг и, будучи использованным на определённых существах, воскрешает их."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:empty_soul_jar"
+    }
+  ]
+}

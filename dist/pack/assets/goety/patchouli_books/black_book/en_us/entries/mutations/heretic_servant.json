@@ -1,0 +1,21 @@
+{
+  "name": "Heretic Servant",
+  "icon": "minecraft:blaze_powder",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/craft_unholy_robe",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Обычно, если Villager спит рядом с Nether Portal, у него есть шанс превратиться в Heretic. Если же ты носишь Unholy Hat и Robe рядом с ними, они не только впадут в ересь, но и будут служить тебе верными аколитами."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:heretic_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ты также можешь торговать со своим Heretic Servant, отдав ему Emerald, и для этого не нужно носить соответствующую одежду. Можно торговать и с другими Heretic Servants, если ты союзник их хозяина (при его наличии) и носишь соответствующую одежду."
+    }
+  ]
+}

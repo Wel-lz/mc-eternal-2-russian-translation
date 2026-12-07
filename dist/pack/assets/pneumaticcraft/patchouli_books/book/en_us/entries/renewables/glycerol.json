@@ -1,0 +1,28 @@
+{
+  "name": "Glycerol",
+  "icon": "pneumaticcraft:glycerol",
+  "category": "pneumaticcraft:renewables",
+  "advancement": "pneumaticcraft:ethanol",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Glycerol/$ — побочный продукт производства $(l:renewables/biodiesel)Biodiesel/$, но оказывается, что это весьма полезное вещество само по себе. Его применение описано на следующих страницах."
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:bandage",
+      "text": "$(thing)Bandages/$ позволяют быстро вылечить 3 сердца здоровья. Правда, «быстро» не значит «мгновенно»: чтобы наложить бинт, нужно зажать ПКМ на 2 секунды, а между использованиями действует перезарядка 8 секунд."
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:speed_upgrade_from_glycerol",
+      "text": "Вдвое больше выхода, чем от $(thing)Sugar/$ — что тут может не нравиться? Это сэкономит твой драгоценный $(l:components/lubricant)Lubricant/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:furnace",
+      "title": "Как топливо",
+      "text": "$(thing)Glycerol/$ также служит неплохим топливом: он равен 4 $(thing)Planks/$ или половине куска $(thing)Coal/$."
+    }
+  ]
+}

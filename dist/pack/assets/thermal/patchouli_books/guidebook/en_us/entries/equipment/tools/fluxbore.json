@@ -1,0 +1,23 @@
+{
+  "name": "Fluxbore",
+  "icon": "thermal:flux_drill",
+  "category": "thermal:tools",
+  "read_by_default": true,
+  "flag": "mod:thermal_innovation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Использует RF для эффективной добычи блоков типа камня и земли. Его можно заряжать и улучшать в Tinker's Workbench. Для добычи обсидиана нужен усиленный или более высокий Integral Component. После установки улучшений радиуса нажми '$(k:cofh.mode_change_increment)', чтобы переключать радиусы добычи. Его можно зачаровать на $(l:thermal:world/holding)Holding$(/l), чтобы увеличить ёмкость RF."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:drill_head",
+      "B.recipe": "thermal:flux_drill"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Expanded RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)High-Flux RF Coil$(/l)$(li)$(l:thermal:technology/augments/area_radius)Radial Enhancement$(/l)"
+    }
+  ]
+}

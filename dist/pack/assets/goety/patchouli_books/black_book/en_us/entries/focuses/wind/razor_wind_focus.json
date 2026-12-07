@@ -1,0 +1,22 @@
+{
+  "name": "Razor Wind Focus",
+  "icon": "goety:razor_wind_focus",
+  "category": "goety:focuses/wind",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус заостряет ветер в тонкое острое лезвие, на огромной скорости рассекающее любое неальянсное существо на своём пути."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/razor_wind_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wind_staff)Wind Staff$(), начальная ширина лезвия увеличивается."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:razor_wind_focus": 1
+  }
+}

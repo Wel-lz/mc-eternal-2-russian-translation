@@ -1,0 +1,12 @@
+{
+  "enchantment.ntgl.accelerator.desc": "Увеличивает скорость выпущенных снарядов, заставляя их наносить больше урона",
+  "enchantment.ntgl.collateral.desc": "Заставляет выпущенные пули проходить через несколько существ",
+  "enchantment.ntgl.fire_starter.desc": "Пули поджигают блоки и объекты при попадании",
+  "enchantment.ntgl.lightweight.desc": "Уменьшает вес оружия, повышая скорость прицеливания (ADS)",
+  "enchantment.ntgl.over_capacity.desc": "Увеличивает ёмкость боезапаса оружия",
+  "enchantment.ntgl.puncturing.desc": "Даёт шанс, что пуля нанесёт критический урон",
+  "enchantment.ntgl.quick_hands.desc": "Увеличивает скорость перезарядки оружия.",
+  "enchantment.ntgl.reclaimed.desc": "Даёт шанс, что пуля не будет израсходована при выстреле из оружия",
+  "enchantment.ntgl.trigger_finger.desc": "Увеличивает скорость стрельбы из оружия",
+  "info.ntgl.attachment_help": "Нажмите %s в игре для изменения обвесов"
+}

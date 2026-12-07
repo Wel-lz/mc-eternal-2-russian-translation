@@ -1,0 +1,19 @@
+{
+  "name": "Vex Servants",
+  "icon": "minecraft:vex_spawn_egg",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Твоя собственная стая Vex. Эти Vex ведут себя почти так же, как Vex Evoker, только следуют за тобой и атакуют от твоего имени."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:vex_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В отличие от других, более плотных слуг, Vex не бродят и не перестают следовать за тобой и не принимают оружие/броню, так как оно слишком велико для них."
+    }
+  ]
+}

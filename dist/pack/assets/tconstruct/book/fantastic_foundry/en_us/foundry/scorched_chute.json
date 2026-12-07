@@ -1,0 +1,10 @@
+{
+  "title": "Scorched Chute",
+  "item": "tconstruct:scorched_chute",
+  "text": [
+    {
+      "text": "Scorched Chute — твой способ подавать предметы в Foundry и забирать их оттуда. Лучше всего ставить её там, куда легко подвести воронку.",
+      "paragraph": true
+    }
+  ]
+}

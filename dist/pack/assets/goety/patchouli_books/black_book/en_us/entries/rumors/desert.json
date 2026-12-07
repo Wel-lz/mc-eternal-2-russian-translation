@@ -1,0 +1,17 @@
+{
+  "name": "Прозрение в песках",
+  "icon": "minecraft:sand",
+  "category": "goety:rumors",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты трудился над усилением своих некромантических сил, когда услышал нечто. В пустыне есть нечто, способное приумножить твои знания, — возможно, в тех $(l)пирамидах$()?"
+    },
+    {
+      "type": "patchouli:quest",
+      "trigger": "goety:goety/read_front_scroll",
+      "text": "Шёпот говорил о том, что унесённые духами знания скрыты в песках."
+    }
+  ]
+}

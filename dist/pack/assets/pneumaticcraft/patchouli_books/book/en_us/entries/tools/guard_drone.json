@@ -1,0 +1,45 @@
+{
+  "name": "Guard Drone",
+  "icon": "pneumaticcraft:guard_drone",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:pressure_chamber",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Guard Drone/$ — специализированный непрограммируемый тип $(l:tools/drone)Drone/$, который нужно развернуть у любого блока с инвентарём. Он берёт один предмет для использования в качестве оружия и атакует им любых мобов в зоне досягаемости."
+    },
+    {
+      "type": "spotlight",
+      "title": "Автоматическая зарядка",
+      "item": "pneumaticcraft:charging_station",
+      "text": "Как и всем типам Drone, этим дронам для работы нужно $(l:base_concepts/pressure)давление/$, и при нехватке воздуха они автоматически отправляются на поиски $(l:tools/drone#charging)Charging Station с Dispenser Upgrade/$."
+    },
+    {
+      "type": "text",
+      "title": "Range",
+      "text": "$(thing)Guard Drone/$ выбирает целью любых враждебных мобов в пределах 16 блоков по горизонтали от места развёртывания, 8 блоков вверх и 5 блоков вниз.$(p)Вертикальный радиус меньше, чтобы дрон не замечал мобов в пещерах глубоко внизу и не телепортировался к ним, тратя воздух и оставляя тебя гадать, что случилось с твоим Drone."
+    },
+    {
+      "type": "spotlight",
+      "title": "Оружие",
+      "item": "minecraft:netherite_sword",
+      "text": "$(thing)Guard Drone/$ всё равно, что лежит в инвентаре, так что позаботься о том, чтобы положить туда полезное оружие ближнего боя. Если оружие сломается, а замены в инвентаре нет, дрон продолжит сражаться безоружным, и это крайне неэффективно."
+    },
+    {
+      "type": "spotlight",
+      "title": "Дальний бой",
+      "item": "pneumaticcraft:minigun_upgrade",
+      "text": "Дрон можно также оснастить $(l:base_concepts/upgrades#minigun)Minigun Upgrade/$, и тогда в инвентарь нужно класть $(l:tools/minigun_ammo)Minigun Ammo/$."
+    },
+    {
+      "type": "entity",
+      "entity": "pneumaticcraft:guard_drone",
+      "offset": -0.3
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Guard Drone",
+      "recipe": "pneumaticcraft:guard_drone"
+    }
+  ]
+}

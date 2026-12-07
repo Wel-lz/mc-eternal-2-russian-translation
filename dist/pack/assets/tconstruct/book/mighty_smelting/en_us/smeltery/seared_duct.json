@@ -1,0 +1,14 @@
+{
+  "title": "Seared Duct",
+  "item": "tconstruct:seared_duct",
+  "text": [
+    {
+      "text": "Seared Duct — способ вытянуть из Smeltery определённую жидкость. Жидкость выбирается так: помести Copper Can или ведро с жидкостью в слот фильтра протока.",
+      "paragraph": true
+    },
+    {
+      "text": "Жидкость, выбранная для фильтрации, будет показана в центре протока.",
+      "paragraph": true
+    }
+  ]
+}

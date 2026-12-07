@@ -1,0 +1,34 @@
+{
+  "name": "Первые шаги",
+  "icon": "complicated_bees:scoop",
+  "category": "complicated_bees:started",
+  "priority": true,
+  "turnin": "complicated_bees:first_bee",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Для начала нужно найти пчелиные гнёзда. Ванильные генерируются только в лесах, но ульи, добавленные в Complicated Bees, могут генерироваться практически где угодно: в джунглях, в пустыне, под землёй и даже в Nether и End!"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "complicated_bees:textures/gui/patchouli/started/hiveloc_1.png",
+        "complicated_bees:textures/gui/patchouli/started/hiveloc_2.png",
+        "complicated_bees:textures/gui/patchouli/started/hiveloc_3.png"
+      ],
+      "title": "Bee Nests",
+      "border": true,
+      "text": "Пчелиные гнёзда ещё и светятся, так что ночью их, возможно, найти проще!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:scoop",
+      "title": "Всемогущий Scoop",
+      "text": "Но будь осторожен: чтобы собрать пчёл, понадобится специальный инструмент Scoop — иначе ты раздавишь пчёл и они ужалят тебя в отместку за разорение их дома."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Просто сломай Bee Nest с помощью Scoop, и ты получишь принцессу, пару трутней, а может, даже пару сот!"
+    }
+  ]
+}

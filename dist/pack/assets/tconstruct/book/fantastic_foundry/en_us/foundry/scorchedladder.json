@@ -1,0 +1,10 @@
+{
+  "title": "Scorched Ladder",
+  "item": "tconstruct:scorched_ladder",
+  "text": [
+    {
+      "text": "Scorched Ladder позволяет легко забираться на Foundry или выбираться из неё, не нарушая конструкцию. Полезно, если планируешь позже построить её больше!",
+      "paragraph": true
+    }
+  ]
+}

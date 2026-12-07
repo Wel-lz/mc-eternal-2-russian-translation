@@ -1,0 +1,73 @@
+{
+  "name": "Pneumatic Helmet",
+  "icon": "pneumaticcraft:pneumatic_helmet",
+  "category": "pneumaticcraft:armor",
+  "advancement": "pneumaticcraft:printed_circuit_board",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Pneumatic Helmet/$ — один из четырёх элементов $(thing)Pneumatic Armor/$.$(p)Долгое время это был единственный доступный элемент."
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:pneumatic_helmet",
+      "text": "Создание Pneumatic Helmet"
+    },
+    {
+      "type": "spotlight",
+      "anchor": "entity_tracker",
+      "item": "pneumaticcraft:entity_tracker_upgrade",
+      "text": "С установленным улучшением $(l:base_concepts/upgrades#entity_tracker)Entity Tracker/$ живые существа в радиусе 16 блоков автоматически отслеживаются, даже сквозь стены. Если это агрессивный моб, ты получишь предупреждение, когда он нацелится на тебя. Это позволяет подготовиться к бою (или сбежать!). В GUI с помощью $(l:base_concepts/entity_filter)Entity Filter/$ можно отфильтровать, каких существ следует отслеживать."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:block_tracker_upgrade",
+      "text": "С установленным улучшением $(l:base_concepts/upgrades#block_tracker)Block Tracker/$ особые блоки в радиусе 30 блоков отслеживаются, даже сквозь стены. Отслеживаются следующие блоки:$(li)Любые инвентари (будет показано содержимое)$(li)Mob Spawners (будет показано время появления)$(li)Silverfish Blocks$(li)End Portal Frames$(li)TNT$(li)Tripwire Hooks"
+    },
+    {
+      "type": "text",
+      "title": "Block Tracker (продолжение)",
+      "text": "Поскольку некоторые из этих блоков встречаются довольно часто (инвентари в домах игроков, Silverfish Blocks в Fortress), HUD автоматически перестаёт показывать метку, если достигнуто определённое количество блоков определённого типа. Но информацию об отслеживаемом блоке всё равно можно получить, наведя на него прицел. Также можно выбрать, какие блоки отслеживать, сняв галочки в GUI настроек."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:coordinate_tracker_upgrade",
+      "text": "Улучшение $(l:base_concepts/upgrades#coordinate_tracker)Coordinate Tracker/$ вычисляет кратчайший путь до выбранной точки, используя для этого встроенный поиск пути Minecraft.$(p)Это очень удобно, когда ты заблудился в пещере и хочешь выбраться: открой меню параметров (нажми $(thing)$(k:pneumaticcraft.armor.options)/$) и выбери $(bold)Navigate to surface/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:search_upgrade",
+      "text": "Знакома проблема поиска нужного предмета на базе, где очень-очень много сундуков? Тогда тебе нужен $(l:base_concepts/upgrades#item_searcher)Search Upgrade/$. В GUI можно искать предмет: либо найди нужный предмет полосой прокрутки, либо введи его название в строку поиска. Когда найдёшь предмет, помести его в слот Target."
+    },
+    {
+      "type": "text",
+      "title": "Item Searcher (продолжение)",
+      "text": "Теперь любой выбранный предмет, лежащий на земле или в любом инвентаре в радиусе 16 блоков, будет $(thing)светиться зелёным/$. Размер свечения зависит от доли предметов в этом месте от общего числа найденных.$(p)Учти: тебе также нужны улучшения $(l:base_concepts/upgrades#entity_tracker)Entity Tracker/$ (для предметов на земле) и/или $(l:base_concepts/upgrades#block_tracker)Block Tracker/$ (для предметов в инвентарях) в шлеме."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:dispenser_upgrade",
+      "text": "$(l:base_concepts/upgrades#dispenser)Dispenser Upgrade/$ вместе с $(l:base_concepts/upgrades#entity_tracker)Entity Tracker Upgrade/$ позволяет следить за $(l:tools/drone)Drone/$ и отлаживать их. Просто нажми $(thing)$(k:pneumaticcraft.helmet.debugging.drone)/$, глядя на $(item)Drone/$. У анимации отслеживания появится красная рамка. Теперь открой окно параметров шлема, нажав $(thing)$(k:pneumaticcraft.armor.options)/$, и перейди на панель $(bold)Drone Debugging/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:range_upgrade",
+      "text": "$(l:base_concepts/upgrades#range)Range Upgrade/$ увеличивает дальность $(l:base_concepts/upgrades#entity_tracker)Entity Tracker/$ и $(l:base_concepts/upgrades#block_tracker)Block Tracker/$ на 5 блоков за каждое улучшение. Для Entity Tracker ограничений нет, а для Block Tracker принимается до 5 улучшений.$(p)Учти: это улучшение увеличивает расход воздуха шлемом."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:night_vision_upgrade",
+      "text": "$(l:base_concepts/upgrades#night_vision)Night Vision Upgrade/$ делает то, что написано: позволяет видеть в темноте за совсем небольшой $(l:base_concepts/pressure)расход воздуха/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:scuba_upgrade",
+      "text": "$(l:base_concepts/upgrades#scuba)SCUBA Upgrade/$ позволяет дышать под водой, используя воздух из запаса шлема. В придачу он даёт маску для лица, благодаря которой под водой видно гораздо чётче; виды могут быть просто потрясающими в сочетании с $(l:base_concepts/upgrades#night_vision)Night Vision Upgrade/$."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:ender_visor_upgrade",
+      "text": "$(l:base_concepts/upgrades#ender_visor)Ender Visor Upgrade/$ основан на передовых исследованиях $(thing)тыкв/$ и позволяет по желанию избегать агрессии мобов $(thing)Enderman/$, избавляя от визуальных неудобств, которые обычно возникают, если засунуть голову в настоящую тыкву."
+    }
+  ]
+}

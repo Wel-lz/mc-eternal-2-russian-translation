@@ -1,0 +1,7 @@
+{
+  "shieldexp.advancements.get_diamond_shield.description": "Создай Diamond Shield",
+  "shieldexp.advancements.get_diamond_shield.title": "Алмаз нерушим",
+  "shieldexp.advancements.get_netherite_shield.description": "Создай Netherite Shield",
+  "shieldexp.advancements.get_netherite_shield.title": "Непоколебимое изделие",
+  "shieldexp.tooltip.instructions.parry": "Подними щит прямо перед ударом, чтобы парировать атаку!"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "The Prowler",
+  "icon": "cataclysm:mech_eye",
+  "category": "goety:cataclysm/summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Механическое существо, слишком высокотехнологичное, чтобы ты смог воссоздать его имеющимися инструментами. К счастью, сила Soul Energy позволяет силе давно умерших помочь воссоздать это механическое чудо под твоей властью."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:the_prowler",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_prowler_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Их можно лечить, нажимая по ним ПКМ с Iron Ingot или Block of Iron."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety_cataclysm:mechanized_core",
+      "text": "Будучи уничтоженными, эти разрушительные машины роняют свою сложную схему, которая может содержать чертежи и технологию для повторной сборки."
+    },
+    {
+      "type": "multiblock",
+      "multiblock_id": "goety_cataclysm:prowler",
+      "text": "Нажми ПКМ с Mechanized Core по центральному Mechanized Iron Block."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety_cataclysm:mechanized_core": 4
+  }
+}

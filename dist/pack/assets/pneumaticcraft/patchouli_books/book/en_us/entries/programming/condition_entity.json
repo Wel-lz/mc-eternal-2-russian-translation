@@ -1,0 +1,23 @@
+{
+  "name": "Виджет Condition: Entity",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_entity_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)Condition/$.$(p)Виджет $(thing)Condition: Entity/$ позволяет подсчитывать сущностей в подключённом виджете $(l:programming/area)Area/$. Их можно фильтровать, подключив необязательный виджет $(l:programming/text)Text/$, используемый как $(l:base_concepts/entity_filter)Entity Filter/$."
+    },
+    {
+      "type": "text",
+      "text": "Помни, что все виджеты $(l:programming/area)Area/$, подключённые к этому виджету, должны иметь тип области $(thing)Box/$: это единственная поддерживаемая форма. Однако другие формы можно получить, используя белые и чёрные списки областей."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_entity_piece.png"
+      ],
+      "text": "$(italic)Виджет Condition: Entity/$"
+    }
+  ]
+}

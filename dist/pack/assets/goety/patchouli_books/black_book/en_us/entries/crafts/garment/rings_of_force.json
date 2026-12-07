@@ -1,0 +1,22 @@
+{
+  "name": "Ring of Force",
+  "icon": "goety:ring_of_force",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание Telekinesis — штука занятная, но что, если хочется ранить того, кого держишь, не колотя его постоянно о землю?"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ring_of_force"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если сотворить заклинание с этим кольцом на пальце, удерживаемое существо будет медленно терять дыхание и задыхаться, пока не погибнет или ты не отпустишь его."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ring_of_force": 1
+  }
+}

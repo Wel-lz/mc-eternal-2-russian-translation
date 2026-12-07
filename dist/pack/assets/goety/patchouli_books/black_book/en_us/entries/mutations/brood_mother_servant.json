@@ -1,0 +1,28 @@
+{
+  "name": "Brood Mother",
+  "icon": "minecraft:cobweb",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью реагентов и тёмной магии ты сумел превратить паука в ужасную Brood Mother."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_spider_to_brood_mother"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:brood_mother_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Brood Mothers не только годятся как мощные ездовые скакуны, но и могут выпускать несколько паутинных выстрелов и откладывать яйца пауков, из которых вылупляются верные пауки-слуги. Появляющийся слуга бывает разных видов в зависимости от того, где лежит яйцо."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Паука можно лечить, скармливая ему мясо, как и других пауков-слуг, и он пассивно лечится, если его владелец носит Wild Robe."
+    }
+  ]
+}

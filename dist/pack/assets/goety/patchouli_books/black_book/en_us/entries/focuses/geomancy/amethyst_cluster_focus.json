@@ -1,0 +1,19 @@
+{
+  "name": "Amethyst Cluster Focus",
+  "icon": "goety_cataclysm:amethyst_cluster_focus",
+  "category": "goety:cataclysm/focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинатель выпускает вокруг себя россыпь аметистов, подобно убитому им крабу."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_cataclysm:focus/amethyst_cluster_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/geo_staff)Geo Staff$(), будет выпущено больше аметистов."
+    }
+  ]
+}

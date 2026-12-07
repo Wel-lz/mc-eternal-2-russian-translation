@@ -1,0 +1,17 @@
+{
+  "name": "PCB Blueprint",
+  "icon": "pneumaticcraft:pcb_blueprint",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)PCB Blueprint/$ — особый компонент, необходимый для создания $(l:manufacturing/uv_light_box)UV Light Box/$.$(p)Его нельзя создать обычным способом, его нужно получить обменом, обычно через $(l:tools/amadron_tablet)Amadron Tablet/$, а возможно, и у $(l:base_concepts/villagers)жителей-механиков/$."
+    },
+    {
+      "type": "pneumaticcraft:amadron_trade",
+      "recipe": "pneumaticcraft:amadron/pcb_blueprint",
+      "text": "Обмен на $(item)PCB Blueprint/$."
+    }
+  ]
+}

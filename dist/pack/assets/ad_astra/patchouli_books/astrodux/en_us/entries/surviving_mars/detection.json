@@ -1,0 +1,18 @@
+{
+  "name": "Detection",
+  "icon": "ad_astra:oxygen_sensor",
+  "sortnum": 7,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Oxygen Sensor",
+      "item": "ad_astra:oxygen_sensor",
+      "text": "Oxygen Sensor — блок, который подаёт сигнал красного камня, когда обнаруживает кислород. Shift + ПКМ инвертирует сигнал. Несмотря на название, тип обнаружения можно сменить, кликнув ПКМ с гаечным ключом Wrench. Можно выбрать обнаружение кислорода, безопасной температуры и нормальной гравитации."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:oxygen_sensor"
+    }
+  ]
+}

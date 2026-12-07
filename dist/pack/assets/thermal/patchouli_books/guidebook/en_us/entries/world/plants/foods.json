@@ -1,0 +1,74 @@
+{
+  "name": "Еда",
+  "icon": "thermal:pbj_sandwich",
+  "read_by_default": true,
+  "flag": "mod:thermal_cultivation",
+  "category": "thermal:plants",
+  "pages": [
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:carrot_cake",
+      "text": "Торт, тщательно приготовленный из моркови, с огромным содержанием каротина. При употреблении даёт эффект Night Vision."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:chocolate_cake",
+      "text": "Восхитительный, вкуснейший десерт, достойный почтительного поклонения. Сытнее обычного торта."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:potion_cake",
+      "text": "Зельевое наслаждение! Наделяет того, кто его съест, эффектами зелья, использованного при выпечке."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:spice_cake",
+      "text": "Сытная, восхитительная сладость, созданная из специй Sadiroot. При употреблении снимает негативные эффекты состояний."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:stuffed_pumpkin",
+      "text": "Пухлая тыква, набитая обильной начинкой. Невероятно сытная, и её просто очень много."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:cheese_wheel",
+      "text": "Створоженные сливки, полученные свёртыванием казеина химозином. Кто не любит сыр? Можно разделить на дольки."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:green_bean_pie",
+      "text": "Огромная гора разнообразных овощей. Классика времён сбора урожая в форме пирога."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:pbj_sandwich_2",
+      "text": "Клейковина, собранная в комки липкой вкусноты. Если и есть более удачное сочетание вкусов, его пока не открыли."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:stuffed_pepper",
+      "text": "Перец, набитый пармезаном и отборным мясом. Невероятно сытный и вкусный!"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:sushi_maki_8",
+      "text": "Солёные морепродукты, обёрнутые водорослями и круглозёрным рисом, часто подаются с соевым соусом. Питательно и быстро есть. Только не говори Direwolf20."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:spring_salad",
+      "text": "Приготовлено из даров весны, чтобы придать твоей походке пружинистость. При употреблении повышает высоту прыжка."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:hearty_stew",
+      "text": "Бодрящий бульон, сваренный из луковичных овощей. При употреблении повышает максимальное здоровье."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:xp_stew",
+      "text": "Бодрящий баклажанный эликсир, пузырящийся непомерным приростом опыта. При употреблении повышает получаемый опыт."
+    }
+  ]
+}

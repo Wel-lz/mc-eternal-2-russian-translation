@@ -1,0 +1,24 @@
+{
+  "name": "Beeswax",
+  "icon": "complicated_bees:beeswax",
+  "category": "complicated_bees:bee_products",
+  "advancement": "complicated_bees:apiary",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Beeswax — самый распространённый компонент сот: его можно нанести на медь, чтобы она больше не окислялась, или создать из него разнообразные декоративные блоки."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:wax_block"
+    },
+    {
+      "type": "patchouli:smelting",
+      "recipe": "complicated_bees:smooth_wax"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:wax_bricks"
+    }
+  ]
+}

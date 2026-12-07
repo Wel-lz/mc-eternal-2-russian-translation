@@ -1,0 +1,23 @@
+{
+  "name": "Flight Focus",
+  "icon": "goety:flying_focus",
+  "category": "goety:focuses/wind",
+  "advancement": "minecraft:end/elytra",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Силой грациозного дракона и управлением Elytra ты сумел усовершенствовать Launching Focus, позволив себе по-настоящему летать с помощью жезла или посоха (удерживая правую кнопку мыши)."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/flying_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wind_staff)Wind Staff$(), ты полетишь быстрее."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:flying_focus": 1
+  }
+}

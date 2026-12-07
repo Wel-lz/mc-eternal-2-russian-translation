@@ -1,0 +1,32 @@
+{
+  "name": "Кабели",
+  "icon": "ad_astra:desh_cable",
+  "sortnum": 6,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Кабели",
+      "item": "ad_astra:desh_cable",
+      "text": "Кабели позволяют передавать энергию на большие расстояния. Есть два варианта: из Steel и из Desh — у Desh выше скорость передачи. С помощью Wrench кабели можно настроить так, чтобы они тянулись в нужных направлениях или отключались от узлов сети."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:steel_cable",
+      "recipe2": "ad_astra:desh_cable"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:wrench"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Cable ducts",
+      "text": "Кабели не являются сплошными блоками. Поэтому они не герметизируют конструкцию, из-за чего Oxygen Distributor и Gravity Normalizer не будут работать. Cable Duct — цельный блок, который работает точно так же, как кабели, но не пропускает утечки."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:cable_duct"
+    }
+  ]
+}

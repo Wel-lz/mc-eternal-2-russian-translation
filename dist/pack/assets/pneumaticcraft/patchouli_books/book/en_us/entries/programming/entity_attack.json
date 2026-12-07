@@ -1,0 +1,40 @@
+{
+  "name": "Виджет Entity Attack",
+  "icon": "pneumaticcraft:textures/progwidgets/attack_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:tools/drone)Drone/$ будет атаковать любое живое существо в области.$(p)Помни, что все виджеты $(l:programming/area)Area/$, подключённые к этому виджету, должны иметь тип области $(thing)Box/$: это единственная поддерживаемая форма. Однако другие формы можно получить, используя несколько виджетов Area на стороне белого (справа) или чёрного (слева) списка."
+    },
+    {
+      "type": "text",
+      "title": "Фильтрация сущностей",
+      "text": "Какие существа могут быть атакованы, можно указать, используя виджеты $(l:programming/text)Text/$ как $(l:base_concepts/entity_filter)Entity Filter/$. Например, если хочешь, чтобы $(thing)Drone/$ атаковал всех игроков, подключи виджет $(thing)Text/$ с $(#600)@player/$ $(italic)справа/$ от виджета $(thing)Entity Attack/$.$(p)Если не хочешь, чтобы атаковали тебя самого, подключи $(italic)слева/$ виджет $(thing)Text/$ с ником своего игрока."
+    },
+    {
+      "type": "spotlight",
+      "item": "minecraft:diamond_sword",
+      "title": "Атаки в ближнем бою",
+      "text": "$(l:tools/drone)Drones/$ экипируют и используют для атаки любое оружие ближнего боя из своего инвентаря. Если у $(thing)Drone/$ в инвентаре несколько видов оружия, он возьмёт самое мощное. $(p)Чтобы снабдить Drone оружием, можно использовать виджет $(l:programming/inventory_import)Inventory Import/$, что настоятельно рекомендуется: его безоружная атака в ближнем бою слаба."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:minigun_upgrade",
+      "text": "Вставь $(l:base_concepts/upgrades#minigun)Minigun Upgrade/$ в $(l:tools/drone)Drone/$, чтобы дать ему $(l:tools/minigun)Minigun/$. Если снабдить его $(l:tools/minigun_ammo)Gun Ammo/$ (с помощью виджета $(l:programming/inventory_import)Inventory Import/$), $(thing)Drone/$ будет использовать этот Minigun для дальних атак.$(p)Радиус по умолчанию — 16 блоков; его можно увеличить, вставив до 16 $(l:base_concepts/upgrades#range_upgrade)Range Upgrades/$, до максимального радиуса 32 блока."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:micromissiles",
+      "text": "Drones также умеют стрелять $(l:tools/micromissiles)Micromissiles/$: если $(thing)Drone/$ держит $(item)Micromissile/$ в момент выполнения этого виджета, он выпустит ракету в текущую цель. Любой подключённый $(l:base_concepts/entity_filter)фильтр сущностей/$ дрон копирует в собственный фильтр сущностей Micromissile."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/attack_piece.png"
+      ],
+      "text": "$(italic)Я вернусь/$"
+    }
+  ]
+}

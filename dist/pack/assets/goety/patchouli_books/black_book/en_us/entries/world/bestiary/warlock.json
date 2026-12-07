@@ -1,0 +1,21 @@
+{
+  "name": "Warlocks",
+  "icon": "goety:snap_fungus",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_warlock",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Родичи Witch, Warlock — враждебные существа, атакующие призывом Wartling на врагов. Если цель подходит близко, они подбрасывают в воздух горсть Snap Fungus, которые могут попасть в цель."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:warlock",
+      "text": "Они устойчивы к магии, как и их родичи Witch."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если Villager находится под Crying Obsidian, есть шанс, что он превратится в Warlock."
+    }
+  ]
+}

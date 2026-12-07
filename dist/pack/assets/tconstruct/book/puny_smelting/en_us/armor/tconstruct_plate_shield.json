@@ -1,0 +1,19 @@
+{
+  "tool": "tconstruct:plate_shield",
+  "text": [
+    {
+      "text": "Блестящий прямоугольный щит для блестящих прямоугольных приключений."
+    },
+    {
+      "text": "Мощный щит, способный блокировать даже сильнейшие атаки. Отливается из металла или керамики на Shield Core.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Higher Block Potential",
+    "Low speed while shielding",
+    "2 Upgrade Slots",
+    "3 Defense Slots",
+    "2 Material Traits"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Виджет Condition: Block",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_block_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)Condition/$.$(p)Виджет $(thing)Condition: Block/$ позволяет проверять $(l:programming/area)область/$ на наличие определённых блоков. С его помощью можно, например, проверить, есть ли в области выросшие культуры. Какие блоки считаются подходящими, можно задать, подключив $(l:programming/item_filter)Item Filter/$."
+    },
+    {
+      "type": "text",
+      "text": "Дрон проверяет, можно ли добыть блок с Шёлковым касанием; если можно, он проверяет, подходит ли добытый с Шёлковым касанием блок под Item Filter. Если нельзя, для фильтрации используется добыча с блока.$(p)Например, можно задать фильтр Wheat, и он сработает, как только культура начнёт давать wheat (то есть вырастет полностью)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_block_piece.png"
+      ],
+      "text": "$(italic)Виджет Condition: Block/$"
+    }
+  ]
+}

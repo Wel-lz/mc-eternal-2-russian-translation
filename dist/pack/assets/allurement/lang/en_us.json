@@ -1,0 +1,12 @@
+{
+  "enchantment.allurement.alleviating.desc": "Восполняет здоровье при получении опыта.",
+  "enchantment.allurement.ascension_curse.desc": "Заставляет проклятый предмет всплывать вверх при выбрасывании",
+  "enchantment.allurement.fleeting_curse.desc": "Заставляет находящиеся рядом существа отталкивать проклятый предмет при выбрасывании",
+  "enchantment.allurement.launch.desc": "Подбрасывает цель вверх, а не отбрасывает прочь",
+  "enchantment.allurement.obedience.desc": "Не даёт лошадям разбредаться",
+  "enchantment.allurement.reeling.desc": "Притягивает цели к владельцу при попадании стрелы",
+  "enchantment.allurement.reforming.desc": "Очень медленно восстанавливает прочность предметов, пока они используются",
+  "enchantment.allurement.shockwave.desc": "При получении урона от падения создаёт ударную волну, которая наносит урон находящимся рядом существам",
+  "enchantment.allurement.spread_of_ailments.desc": "Применяет активные эффекты игрока к его стрелам.",
+  "enchantment.allurement.vengeance.desc": "Накапливает входящий урон, перенаправляя его в следующую атаку."
+}

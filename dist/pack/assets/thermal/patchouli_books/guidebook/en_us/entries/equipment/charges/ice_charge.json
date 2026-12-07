@@ -1,0 +1,17 @@
+{
+  "name": "Ice Charge",
+  "icon": "thermal:ice_charge",
+  "category": "thermal:charges",
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ice Charge позволяет класть снег на блоки, превращать воду в лёд, а лаву в обсидиан. Последние два можно сделать и вёдрами в Crafting Table. Если выстрелить им из раздатчика, он полетит по прямой, наложит на мобов эффект $(l:thermal:world/mobs/blizz)Chilled$(/l) и заморозит небольшую область."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:ice_charge_3",
+      "title": "Ice Charge"
+    }
+  ]
+}

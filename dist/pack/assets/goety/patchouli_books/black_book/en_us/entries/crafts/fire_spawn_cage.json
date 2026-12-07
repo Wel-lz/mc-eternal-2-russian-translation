@@ -1,0 +1,20 @@
+{
+  "name": "Fire Spawn Cage",
+  "icon": "goety:flame_capture",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Если не строить базу вокруг Monster Spawner, ходить к нему туда-сюда довольно утомительно. Жаль, что нельзя просто взять это тайное устройство и носить с собой. Если только..."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:flame_capture",
+      "text": "Клетка может захватить пылающее ядро Spawner, разрушив при этом блок."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Когда клетка захватит ядро Spawner, её можно применить (ПКМ) на пустую $(l:intro/cursed_cage)Cursed Cage$(): она превратится в копию исходного Spawner, что упростит Cursed Infusion и фермы мобов! Правда, при этом предмет будет уничтожен."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Dark Manors",
+  "icon": "minecraft:dark_oak_log",
+  "category": "goety:world",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Illager довольно прогрессивны по сравнению со своими пассивными родичами. Некоторые построили особняки-усадьбы вне своих Mansion, чтобы изучать мир и его стороны."
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/dark_manor.png"
+      ],
+      "border": true
+    },
+    {
+      "type": "goety:ritual",
+      "advancement": "goety:goety/get_crystal_ball",
+      "recipe": "goety:locate/dark_manor"
+    }
+  ]
+}

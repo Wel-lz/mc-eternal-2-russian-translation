@@ -1,0 +1,33 @@
+{
+  "name": "Witches Set",
+  "icon": "goety:witch_hat",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ведьмы известны своими огромными щегольскими шляпами. Ты выяснил, как сделать собственную Witch Hat из Dark Fabrics, и обнаружил, что в ней появляется небольшой шанс не потратить зелье."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:witch_hat"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:witch_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ты также нашёл способ воспроизвести силы ведьмы, создав собственные Witches Robes. Эта мантия — по сути переносная Brewing Stand (её можно открыть клавишей по умолчанию V, пока мантия надета). Она также даёт сопротивление магическим атакам."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если носить Witches Hat вместе с Witches Robes, мантия не только быстрее варит зелья, но и делает ведьм и Warlocks нейтральными к владельцу. Ты также можешь торговать с ведьмами и Warlocks, нажав по ним ПКМ с Emerald, но только если они не агрессивны и ничего не держат. В отличие от грубых Piglins, эти двое не подберут брошенные в них Emeralds — отдавать нужно из рук в руки."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:witch_hat": 1,
+    "goety:witch_hat_hedge": 1,
+    "goety:witch_robe": 2,
+    "goety:witch_robe_hedge": 2
+  }
+}

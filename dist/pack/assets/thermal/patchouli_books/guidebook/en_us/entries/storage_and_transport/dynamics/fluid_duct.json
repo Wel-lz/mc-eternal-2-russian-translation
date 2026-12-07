@@ -1,0 +1,23 @@
+{
+  "name": "Fluiduct",
+  "icon": "thermal:fluid_duct",
+  "read_by_default": true,
+  "flag": "mod:thermal_dynamics",
+  "category": "thermal:ducts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Fluiducts перемещают жидкости. Одна сеть труб может одновременно хранить и передавать только одну жидкость. Windowed Fluiducts позволяют видеть жидкость внутри. Чтобы откачивать жидкость из $(l:thermal:technology/devices/introduction)устройств$(/l) и других блоков, которые не выдают жидкость автоматически, требуется насадка Servo."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:fluid_duct_4",
+      "B.recipe": "thermal:fluid_duct_windowed_4"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с насадками",
+      "text": "$(li)Filter$(li)Servo$(li)Turbo-Servo"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Reprobates",
+  "icon": "minecraft:crimson_planks",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_reprobate",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "В отличие от Witch, эти язычники бросают целый бочонок зелий, смешавшихся в кислотную лужу. Говорят, они также поставляют эти зелья тёмным силам."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:reprobate",
+      "text": "Они устойчивы к магии, как и их родичи Witch."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если Wandering Trader поразит молния, он превратится в Reprobate."
+    }
+  ]
+}

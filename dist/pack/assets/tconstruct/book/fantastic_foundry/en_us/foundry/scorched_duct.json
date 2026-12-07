@@ -1,0 +1,14 @@
+{
+  "title": "Scorched Duct",
+  "item": "tconstruct:scorched_duct",
+  "text": [
+    {
+      "text": "Scorched Duct — способ вытянуть из Foundry определённую жидкость. Жидкость выбирается так: помести Copper Can или ведро с этой жидкостью в слот фильтра протока.",
+      "paragraph": true
+    },
+    {
+      "text": "Жидкость, выбранная для фильтрации, будет показана в центре протока.",
+      "paragraph": true
+    }
+  ]
+}

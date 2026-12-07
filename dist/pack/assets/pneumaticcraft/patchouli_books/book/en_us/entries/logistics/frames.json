@@ -1,0 +1,55 @@
+{
+  "name": "Logistics Frames",
+  "icon": "pneumaticcraft:logistics_frame_passive_provider",
+  "category": "pneumaticcraft:logistics",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Logistics Frames/$ — прикрепляемые устройства, которые ставятся на инвентари или баки, чтобы пометить их как часть $(thing)Logistics System/$.$(p)Установленные рамки можно настроить, нажав $(thing)ПКМ/$ с $(l:tools/logistics_configurator)Logistics Configurator/$, а убрать — нажав $(thing)присесть + ПКМ/$ с Configurator. Рамки также можно настроить в руке, кликнув ПКМ по предмету."
+    },
+    {
+      "type": "text",
+      "text": "Можно настроить следующие свойства рамок:$(li)Все рамки поддерживают $(thing)фильтрацию/$, чтобы управлять тем, какие предметы/жидкости они будут отдавать или принимать. Смотри также $(l:tools/tag_filter)Tag Filters/$.$(li)Боковая вкладка $(thing)Filter/$ позволяет настроить, сопоставляются ли предметы по $(thing)NBT предмета/$ или по $(thing)ID мода/$, а также применяется ли фильтр как белый список (по умолчанию) или как чёрный."
+    },
+    {
+      "type": "text",
+      "text": "$(li)Для $(l:logistics/frames#requester)Requester Frames/$ вкладка $(thing)Minimum Order Size/$ позволяет задать минимальное количество предметов или жидкости, которое будет перемещаться за раз; это полезно, чтобы дроны не совершали постоянные рейсы с крошечным грузом.$(li)Наконец, любую рамку можно настроить $(thing)невидимой/$ для игроков, если они не держат предмет Logistics (рамку или Configurator). Примечание: невидимые рамки пропускают любые ЛКМ игроков на блок под ними."
+    },
+    {
+      "type": "crafting",
+      "anchor": "active_provider",
+      "title": "Active Provider Frame",
+      "recipe": "pneumaticcraft:logistics_frame_active_provider",
+      "text": "$(item)Active Provider Frame/$ отдаёт предметы/жидкости в $(l:logistics/frames#requester)Requester Frames/$, $(l:logistics/frames#storage)Storage Frames/$ и $(l:logistics/frames#default_storage)Default Storage Frames/$."
+    },
+    {
+      "type": "crafting",
+      "anchor": "passive_provider",
+      "title": "Passive Provider Frame",
+      "recipe": "pneumaticcraft:logistics_frame_passive_provider",
+      "text": "$(item)Passive Provider Frame/$ отдаёт предметы/жидкости только в $(l:logistics/frames#requester)Requester Frames/$."
+    },
+    {
+      "type": "crafting",
+      "anchor": "storage",
+      "title": "Storage Frame",
+      "recipe": "pneumaticcraft:logistics_frame_storage",
+      "text": "$(item)Storage Frames/$ могут принимать предметы/жидкости от $(l:logistics/frames#active_provider)Active Provider Frames/$ и отдавать предметы в $(l:logistics/frames#requester)Requester Frames/$."
+    },
+    {
+      "type": "crafting",
+      "anchor": "default_storage",
+      "title": "Default Storage Frame",
+      "recipe": "pneumaticcraft:logistics_frame_default_storage",
+      "text": "$(item)Default Storage Frames/$ могут принимать предметы/жидкости от $(l:logistics/frames#active_provider)Active Provider Frames/$ и отдавать ресурсы в $(l:logistics/frames#requester)Requester Frames/$ и $(l:logistics/frames#storage)Storage Frames/$. У них приоритет ниже, чем у Storage Frames, которые всегда используются первыми, если это возможно."
+    },
+    {
+      "type": "crafting",
+      "anchor": "requester",
+      "title": "Requester Frame",
+      "recipe": "pneumaticcraft:logistics_frame_requester",
+      "text": "$(item)Requester Frames/$ могут запрашивать предметы/жидкости из любого другого инвентаря с рамкой. Для таких рамок используй GUI настройки, чтобы указать рамке, какое количество каждого предмета или жидкости нужно стараться держать $(thing)в запасе/$."
+    }
+  ]
+}

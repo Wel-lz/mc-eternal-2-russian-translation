@@ -1,0 +1,36 @@
+{
+  "name": "Lunarians",
+  "icon": "ad_astra:moon_stone_bricks",
+  "sortnum": 7,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Lunarian",
+      "item": "ad_astra:moon_stone_bricks",
+      "text": "По всей Луне раскинуты большие обитаемые подземные деревни. В них живёт инопланетная разновидность земных жителей, называющая себя Lunarian. В отличие от земных собратьев, Lunarian не нуждаются в кислороде и переносят ледяную среду Луны."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "ad_astra:lunarian",
+      "default_rotation": 45
+    },
+    {
+      "type": "patchouli:text",
+      "text": "У Lunarian другие обмены, чем у земных жителей: они торгуют материалами с планет, скафандрами и предметами Oxygen Gear."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Wandering Trader",
+      "item": "ad_astra:lunarian_wandering_trader_spawn_egg",
+      "text": "Странствующие торговцы Lunarian появляются на каждой луне и планете. У них есть много обменов, связанных с ракетами, которые могут спасти тебе жизнь: Launch Pad, кислород, топливо, факелы душ и вода. Они принимают изумруды, которые часто встречаются в различных структурах на луне и планетах."
+    },
+    {
+      "type": "patchouli:entity",
+      "name": "Wandering Trader",
+      "entity": "ad_astra:lunarian_wandering_trader",
+      "default_rotation": 45,
+      "scale": 0.8
+    }
+  ]
+}

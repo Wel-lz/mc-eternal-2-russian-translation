@@ -1,0 +1,23 @@
+{
+  "name": "Виджет Drop Item",
+  "icon": "pneumaticcraft:textures/progwidgets/item_drop_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Заставляет $(l:tools/drone)Drone/$ выбрасывать предметы из своего инвентаря в подключённой $(l:programming/area)Area/$. Нажав $(thing)ПКМ/$ по виджету $(thing)Drop Item/$, можно указать, сколько предметов разрешено выбросить на каждую позицию области. Также можно переключать режимы $(thing)Random/$ и $(thing)Straight/$: в первом предмет выбрасывается с небольшим случайным смещением (как у обычного $(item)Dropper)/$, а во втором — прямо вниз."
+    },
+    {
+      "type": "text",
+      "text": "Можно также подключить $(l:programming/item_filter)Item Filter/$. С фильтром будут выбрасываться только предметы, разрешённые фильтром.$(p)Виджет завершает выполнение, когда в инвентаре $(item)Drone/$ не остаётся подходящих предметов или когда $(item)Drone/$ обойдёт все позиции в области."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/item_drop_piece.png"
+      ],
+      "text": "$(italic)Виджет Drop Item/$"
+    }
+  ]
+}

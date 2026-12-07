@@ -1,0 +1,20 @@
+{
+  "name": "Solar Panel",
+  "icon": "ad_astra:solar_panel",
+  "sortnum": 1,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Solar Panel",
+      "item": "ad_astra:solar_panel",
+      "text": "Solar Panel — улучшенная версия Coal Generator: вырабатывает больше энергии за тик и не требует топлива. Выработка зависит от расстояния планеты до солнца и от тумана. Поэтому эффективнее ставить солнечные панели ближе к солнцу. На орбите панели вырабатывают ещё больше энергии, потому что атмосфера не задерживает свет."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Solar Panel",
+      "text": "Загляни в интерфейс, чтобы узнать, сколько энергии вырабатывается в текущем мире.",
+      "recipe": "ad_astra:solar_panel"
+    }
+  ]
+}

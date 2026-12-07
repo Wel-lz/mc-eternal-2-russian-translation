@@ -1,0 +1,20 @@
+{
+  "advancements.all_fossils_found": "Гордость палеонтолога",
+  "advancements.all_fossils_found.description": "Соберите все окаменелости!",
+  "advancements.artifact": "Всё обретает смысл",
+  "advancements.artifact.description": "Создай Unidentified Artifact из осколков. Теперь начинается самое интересное — опознание!",
+  "advancements.fossil_found": "Древнее сокровище",
+  "advancements.fossil_found.description": "Раскопай окаменелость внутри Fossiliferous Dirt",
+  "advancements.fossiliferous_dirt.description": "Используй Brush на блоке Fossiliferous Dirt, чтобы раскрыть его секреты",
+  "advancements.growth_totem.description": "Найдите росток жизни среди мертвецов",
+  "advancements.netherite_brush.description": "Порой путь к величию вымощен сомнительными решениями — но никогда не пылью.",
+  "advancements.netherite_brush.title": "Безумные вложения",
+  "advancements.shards": "Разбитые знания",
+  "advancements.shards.description": "Найди Artifact Shard",
+  "advancements.vase": "Разгромный успех",
+  "advancements.vase.description": "Получите добычу из сломанной вазы",
+  "enchantment.betterarcheology.penetrating_strike.desc": "Частично игнорирует эффекты зачарований Protection",
+  "enchantment.betterarcheology.seas_bounty.desc": "Позволяет выловить более широкий выбор сокровищ из глубин",
+  "enchantment.betterarcheology.soaring_winds.desc": "Использует ветер, чтобы дать стартовый импульс при использовании Elytra",
+  "enchantment.betterarcheology.tunneling.desc": "Также ломает блок под тем, который вы добываете"
+}

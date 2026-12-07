@@ -1,0 +1,22 @@
+{
+  "name": "Hunter's Bow",
+  "icon": "goety:hunters_bow",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Лук, подходящий для охоты на дичь: любое животное, убитое выпущенной из него стрелой, оставит больше добычи, чем даже от оружия с Looting III."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:hunters_bow"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Лук можно чинить на наковальне, объединив его с любым луком."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:hunters_bow": 1
+  }
+}

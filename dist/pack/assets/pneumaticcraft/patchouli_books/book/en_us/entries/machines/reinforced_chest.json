@@ -1,0 +1,17 @@
+{
+  "name": "Reinforced Chest",
+  "icon": "pneumaticcraft:reinforced_chest",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Reinforced Chest/$ — сундук на 36 ячеек со взрывоустойчивостью как у обсидиана, который сохраняет содержимое при разрушении."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Reinforced Chest",
+      "recipe": "pneumaticcraft:reinforced_chest"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Transfer Gems",
+  "icon": "goety:soul_transfer",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:intro/cursed_cage)Cursed Cages$() — штука хорошая, но тебе уже надоело постоянно вставлять в них и вынимать драгоценный тотем."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:soul_transfer",
+      "text": "К счастью, с помощью силы Activated Emeralds ты нашёл способ передавать Soul Energy из $(l:crafts/artifice/arca)Arca$() в $(l:intro/cursed_cage)Cursed Cage$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Просто нажми ПКМ по $(l:crafts/artifice/arca)Arca$() с Transfer Gem, и он привяжется к ней и к её владельцу. Затем положи Transfer Gem в $(l:intro/cursed_cage)Cursed Cage$(), и во время работы он будет вытягивать Soul Energy из $(l:crafts/artifice/arca)Arca$()."
+    }
+  ]
+}

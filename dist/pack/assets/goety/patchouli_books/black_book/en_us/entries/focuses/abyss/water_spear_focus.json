@@ -1,0 +1,15 @@
+{
+  "name": "Water Spear Focus",
+  "icon": "goety_cataclysm:water_spear_focus",
+  "category": "goety:cataclysm/focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание выпускает копьё из воды под высоким давлением, отскакивающее от поверхностей. Если колдовать с Abyss Staff, копий будет два."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_cataclysm:focus/water_spear_focus"
+    }
+  ]
+}

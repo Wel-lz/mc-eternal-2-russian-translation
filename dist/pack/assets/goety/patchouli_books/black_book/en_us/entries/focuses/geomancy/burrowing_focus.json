@@ -1,0 +1,23 @@
+{
+  "name": "Burrowing Focus",
+  "icon": "goety:burrowing_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Фокус выпускает луч магической энергии, способный добывать саму породу и камень; более прочные материалы добываются дольше."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/burrowing_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Зачарование Potency увеличивает скорость добычи, а на высоких уровнях позволяет заклинанию добывать блоки, требующие алмазных или незеритовых инструментов."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/geo_staff)Geo Staff$(), заклинание будет добывать область 3x3, если блоки можно добыть киркой или лопатой."
+    }
+  ]
+}

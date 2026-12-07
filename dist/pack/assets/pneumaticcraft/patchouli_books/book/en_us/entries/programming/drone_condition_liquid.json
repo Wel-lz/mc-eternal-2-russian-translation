@@ -1,0 +1,19 @@
+{
+  "name": "Виджет Drone Condition: Fluid",
+  "icon": "pneumaticcraft:textures/progwidgets/condition_drone_liquid_piece.png",
+  "category": "pneumaticcraft:widget_cond",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Это виджет $(l:programming/conditions)Condition/$.$(p)Виджет $(thing)Drone Condition: Fluid/$ позволяет проверить в баке этого $(l:tools/drone)Drone/$ наличие определённого количества жидкости. Он учитывает только жидкость, разрешённую подключённым $(l:programming/liquid_filter)Fluid Filter/$ (без фильтра считается любая жидкость)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/condition_drone_liquid_piece.png"
+      ],
+      "text": "$(italic)Виджет Drone Condition: Fluid/$"
+    }
+  ]
+}

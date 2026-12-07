@@ -1,0 +1,17 @@
+{
+  "name": "Mechanical Visor Upgrade",
+  "icon": "compressedcreativity:mechanical_visor_upgrade",
+  "category": "pneumaticcraft:compressed_creativity",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Mechanical Visor$() — улучшение, позволяющее смотреть механические характеристики механизмов, подобно $(item)Engineer's Goggles$().$(br2)Если установить $(l:base_concepts/upgrades#block_tracker)Block Tracker Upgrade$(), появится возможность иметь отдельный виджет для твоей брони и видеть подсказки прямо в мире!"
+    },
+    {
+      "type": "crafting",
+      "recipe": "compressedcreativity:crafting/mechanical_visor_upgrade",
+      "text": "Создание $(item)Mechanical Visor$()"
+    }
+  ]
+}

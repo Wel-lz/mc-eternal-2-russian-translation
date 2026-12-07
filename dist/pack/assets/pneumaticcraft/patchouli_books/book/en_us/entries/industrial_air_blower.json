@@ -1,0 +1,21 @@
+{
+  "name": "Industrial Air Blower",
+  "icon": "compressedcreativity:industrial_air_blower",
+  "category": "pneumaticcraft:machines",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Industrial Air Blower$() — более продвинутая версия обычного Air Blower.$(br)Он поддерживает более высокое давление и может достигать более высокой скорости обработки, но недостатки — более высокий расход воздуха и меньшая дальность.$(br2)Ещё одна особенность: при определённых температурах он создаёт воздушный поток Smoking или Blasting."
+    },
+    {
+      "type": "text",
+      "text": "Можно установить разные $(l:pneumaticcraft:industrial_air_blower_meshes)Meshes$(), чтобы изменить это поведение.$(br2)По умолчанию $(item)Industrial Air Blower$() создаёт воздушный поток Smoking при температуре выше 100°C и Blasting при температуре выше 300°C"
+    },
+    {
+      "type": "crafting",
+      "recipe": "compressedcreativity:crafting/industrial_air_blower",
+      "text": "Создание $(item)Industrial Air Blower$()$(br2)"
+    }
+  ]
+}

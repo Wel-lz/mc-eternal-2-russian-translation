@@ -1,0 +1,47 @@
+{
+  "name": "Quick-Growing Vines",
+  "icon": "minecraft:vine",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти толстые разумные лозы могут преграждать путь любому существу, пытающемуся пройти."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:quick_growing_vine{ActiveTick:15,Animation:1}",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если призвать или посадить их под водой, они вырастут не лозами, а водной ламинарией."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:quick_growing_kelp{ActiveTick:15,Animation:1}",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Чудовищные и ядовитые, эти растительные существа стреляют ядовитыми иглами во врагов своего хозяина."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:poison_quill_vine{ActiveTick:15,Animation:1}",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Как и их простые родичи, эти ядовитые растения, призванные под водой, дают водную разновидность, но в отличие от сухопутных собратьев, их иглы не замедляются водой."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:poison_anemone{ActiveTick:15,Animation:1}",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Этих растений можно лечить с помощью Bone Meal. Если они уже полностью здоровы, есть шанс, что вместо этого появится новое семя."
+    }
+  ]
+}

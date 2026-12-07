@@ -1,0 +1,71 @@
+{
+  "name": "Shade Gravestone",
+  "icon": "goety:shade_gravestone",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Shade Stone и проклятый металл отлично направляют некротические энергии. С помощью доработок и Rotting Focus тебе удалось создать особое надгробие, которое по требованию призывает верных Zombie Servant."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:shade/shade_gravestone"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы призвать Zombie Servant, в надгробие нужно добавить Iron Nugget. Как и в случае с Spider Nest, клик ПКМ по гнезду с Wand или Staff сделает так, что слуга будет появляться, только если поблизости есть подходящая цель. А если кликнуть, присев, переключится режим: слуга будет появляться либо охраняя блок, либо следуя за владельцем."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В зависимости от окружения, подобно $(l:rituals/dark_altar)алтарям$(), слуга может появиться в виде иного варианта, чем обычный Zombie."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Drowned Servants",
+      "text": "Требования: $(li)Надгробие затоплено"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Husk Servants",
+      "text": "Требования: $(li)Надгробие находится в пустыне (Desert) $(br)$(l)ИЛИ$()$() $(li)15 Sands $(li)1 Block of Gold"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Frozen Zombie Servants",
+      "text": "Требования: $(li)Надгробие находится в снежном биоме $(br)$(l)ИЛИ$()$() $(li)20 Snow Any $(li)8 Ice Any"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Jungle Zombie Servants",
+      "text": "Требования: $(li)Надгробие находится в джунглях (Jungle) $(br)$(l)ИЛИ$()$() $(li)20 Vines $(li)8 Leaves"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Frayed Servants",
+      "text": "Требования: $(li)Надгробие открыто для активной грозы $(br)$(l)ИЛИ$()$() $(li)1 Lightning Rod $(li)8 Blocks of Copper"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Zombie Vindicator Servants",
+      "text": "Требования: $(li)Надгробие находится в Woodland Mansion $(br)$(l)ИЛИ$()$() $(li)15 Dark Oak Logs $(li)1 Anvil"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Zombified Piglin Servants",
+      "text": "Требования: $(li)Надгробие находится в Nether $(br)$(l)ИЛИ$()$() $(li)25 Netherracks $(li)2 Fires"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Zombified Piglin Brute Servants",
+      "text": "Требования: $(li)Надгробие находится в Bastion Remnant $(br)$(l)ИЛИ$()$() $(li)25 Blackstone Any $(li)8 Blocks of Gold $(li)1 Ancient Debris"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Zombie Villager Servants",
+      "text": "Требования: $(li)Надгробие находится в деревне (Village) $(br)$(l)ИЛИ$()$() $(li)14 Dirt Paths"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:shade_gravestone": 1
+  }
+}

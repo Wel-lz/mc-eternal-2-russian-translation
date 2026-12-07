@@ -1,0 +1,19 @@
+{
+  "name": "Smack Stone Focus",
+  "icon": "goety:smack_stone_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Слышал выражение «убить двух зайцев одним выстрелом»? Хотя эти камни слишком хрупки, чтобы поразить больше одной цели, они не только мешают цели прыгать и летать, но и наносят ей больше урона, если она не на земле."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/smack_stone_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/geo_staff)Geo Staff$(), будет выпущено три камня вместо одного."
+    }
+  ]
+}

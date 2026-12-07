@@ -1,0 +1,25 @@
+{
+  "name": "Haunted Glasses",
+  "icon": "goety:haunted_glass",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью эктоплазмы ты создал стекло, которое неосязаемо только для тебя и твоих соратников, позволяя вам проходить сквозь него, как сквозь воздух. Существа и предметы пройти не могут, а стекло можно затемнить, чтобы не пропускало даже свет."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:haunted_glass",
+      "recipe2": "goety:haunted_glass_tinted"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Функцию стекла можно и инвертировать: тогда пройти не смогут все, кроме тебя и твоих соратников."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:haunted_glass_mob",
+      "recipe2": "goety:haunted_glass_mob_tinted"
+    }
+  ]
+}

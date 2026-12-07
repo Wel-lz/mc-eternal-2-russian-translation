@@ -1,0 +1,12 @@
+{
+  "title": "Scorched Blocks",
+  "item": {
+    "tag": "tconstruct:scorched_blocks"
+  },
+  "text": [
+    {
+      "text": "Эти блоки можно использовать для любой части Foundry, как полы или стены. Они также пригодятся для украшения базы.",
+      "paragraph": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Cold Frame",
+  "icon": "complicated_bees:cold_frame",
+  "category": "complicated_bees:frames",
+  "advancement": "complicated_bees:frame",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Blue Ice помогает снизить температуру окружающей среды, не тая, — правда, пчёлы от него обычно гибнут быстрее."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "complicated_bees:cold_frame"
+    }
+  ]
+}

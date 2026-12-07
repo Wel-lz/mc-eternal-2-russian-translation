@@ -1,0 +1,9 @@
+{
+  "block.ftbquests.chest.input_desc": "Положите вещи сюда, чтобы выполнить задание",
+  "block.ftbquests.chest.output_desc": "Награды и лишние предметы будут лежать тут",
+  "item.ftbquests.book.tooltip": "Щёлкните ПКМ, чтобы открыть окно квеста",
+  "item.ftbquests.custom_icon.tooltip": "Щёлкните ПКМ, чтобы установить иконку и использовать этот предмет из инвентаря в качестве иконки в квестах",
+  "item.ftbquests.lootcrate.tooltip_1": "Щёлкните ПКМ, чтобы открыть",
+  "item.ftbquests.lootcrate.tooltip_2": "Присядьте и щёлкните ПКМ, чтобы открыть все в руке",
+  "item.ftbquests.task_screen_configurator.tooltip": "Shift + ПКМ по блоку Task Screen, чтобы привязать"
+}

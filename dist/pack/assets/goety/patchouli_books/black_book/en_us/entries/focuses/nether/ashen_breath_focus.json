@@ -1,0 +1,15 @@
+{
+  "name": "Ashen Breath Focus",
+  "icon": "goety_cataclysm:ashen_breath_focus",
+  "category": "goety:cataclysm/focuses/nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вместо жаркого пламени ты выдыхаешь на врагов короткую струю горящего пепла, наносящую больше урона и ослепляющую врагов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_cataclysm:focus/ashen_breath_focus"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Blazing Blood",
+  "image": {
+    "file": "tconstruct:book/images/manyullyn_alloy.png",
+    "width": 179,
+    "height": 69
+  },
+  "text": [
+    {
+      "text": "Итак, Tinker, ты пытаешься делать сплавы получше, а Lava оказалась слишком слабой? Почему бы не превратить в жидкость сущность живых Blaze и не подпитать свои желания?",
+      "paragraph": true
+    }
+  ]
+}

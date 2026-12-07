@@ -1,0 +1,24 @@
+{
+  "name": "Blaze Servants",
+  "icon": "minecraft:blaze_rod",
+  "advancement": "goety:goety/read_bygone_scroll",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Что заставило Blaze восстать против своих создателей? Расшифровка рукописи показала возможные недостатки, но ничего определённого. Так или иначе, ты нашёл способ создавать собственных Blaze, которые действительно выполняют приказы и защищают хозяина."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:blaze_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ по верному Blaze Servant с Blaze Powder или Blaze Rod вылечит его."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_blaze_servant_thrall"
+    }
+  ]
+}

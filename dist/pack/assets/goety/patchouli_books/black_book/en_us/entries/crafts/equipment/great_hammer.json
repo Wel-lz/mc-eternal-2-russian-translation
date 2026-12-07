@@ -1,0 +1,22 @@
+{
+  "name": "Great Hammer",
+  "icon": "goety:great_hammer",
+  "category": "goety:crafts/equipment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "И кузнецы, и воины используют Great Hammer за его силу в ковке и в бою. Если шкала перезарядки атаки у владельца заполнена, молот бьёт существ в большом радиусе, но шкала восстанавливается довольно долго; это можно смягчить, если не держать ничего во второй руке."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:great_hammer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Молот может добывать область 3x3, но добывает медленнее кирок. Поскольку молот используется при ковке, клик ПКМ им по Block of Iron превратит его в блок Damaged Anvil. Молот можно чинить на Anvil с помощью Iron Ingot."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:great_hammer": 1
+  }
+}

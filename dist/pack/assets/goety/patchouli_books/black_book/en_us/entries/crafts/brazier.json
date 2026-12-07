@@ -1,0 +1,55 @@
+{
+  "name": "Braziers",
+  "icon": "goety:shade_brazier",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Если ты тёмный маг, это не значит, что нельзя быть изящным. Эти жаровни — модный способ добавить освещения: зажжённые, они сжигают любого глупца, что встанет на них. Жаровни можно потушить кликом ПКМ и так же зажечь снова."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:shade/shade_brazier",
+      "recipe2": "goety:stone_brazier"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:deepslate_brazier",
+      "recipe2": "goety:brick_brazier"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:blackstone_brazier",
+      "recipe2": "goety:nether_brick_brazier"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:marble/marble_brazier",
+      "recipe2": "goety:ominous/ominous_stone_brazier"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Как и факелы с кострами, эти жаровни могут гореть и огнём Soul Fire."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:shade/shade_soul_brazier",
+      "recipe2": "goety:stone_soul_brazier"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:deepslate_soul_brazier",
+      "recipe2": "goety:brick_soul_brazier"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:blackstone_soul_brazier",
+      "recipe2": "goety:nether_brick_soul_brazier"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:marble/marble_soul_brazier",
+      "recipe2": "goety:ominous/ominous_stone_soul_brazier"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Philosopher's Mace",
+  "icon": "goety:philosophers_mace",
+  "category": "goety:crafts/equipment",
+  "advancement": "goety:goety/kill_a_apostle",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Philosopher's Mace — совершенное оружие и инструмент: она не только разбивает врагов вдребезги, но и добывает блоки, как кирка или лопата. Когда цель получает удар булавой, на неё накладывается эффект Gold Touch, из-за которого после смерти из неё выпадают Gold Nuggets."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:philosophers_mace"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Netherite, использованный при ковке этого оружия и инструмента, сделал булаву огнеупорной и не даёт ей уничтожиться в огне или лаве."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:philosophers_mace": 1
+  }
+}

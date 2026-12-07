@@ -1,0 +1,16 @@
+{
+  "name": "Wind Blower",
+  "icon": "goety:wind_blower",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Сила Wind Core позволяет создавать мощные воздуходувки, которые отталкивают всех существ перед собой, кроме самых крепких. Если присесть, отталкивание на тебя ослабевает, и ты можешь идти против ветра. Мощность воздуходувки зависит от получаемого сигнала красного камня: чем он выше, тем сильнее."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:wind_blower",
+      "recipe2": "goety:marble_wind_blower"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Necromancer",
+  "icon": "goety:necro_cape",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/unlock_necromancer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Свиток содержит указания о том, как даровать разум, или пробудить его, у давно умерших, что позволяет создавать из Skeleton и подчинять Necromancer из числа нежити."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_skeleton_to_necromancer"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Necromancer можно научить призывать не только Zombie. ПКМ с определёнными Necromancy Focus позволяет им призывать другие виды слуг."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Они принимают только фокусы, призывающие нежить, которую они пока не умеют призывать сами. Они могут принять Rotting Focus, Osseous Focus, Spooky Focus, Reaping Focus, Vanguard Focus и Blackguard Focus."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "ПКМ по ним пустой рукой заставит Necromancer призвать для тебя слуг-нежить. Лечатся они так же, как обычные слуги Skeleton."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:necromancer_servant"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_stray_to_cairn_necromancer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:cairn_necromancer_servant"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_mossy_skeleton_to_mossy_necromancer"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:mossy_necromancer_servant"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:soul_jar",
+      "text": "Если Necromancer падёт, а у тебя есть $(l:crafts/empty_soul_jar)Empty Soul Jar$(), его душа заполнит её; если после этого нажать ПКМ по Skeleton, Necromancer воскреснет, использовав этого Skeleton как новое тело. Ходят слухи, что если накормить его банкой другого некроманта, его сила возрастёт..."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:soul_jar": 6
+  }
+}

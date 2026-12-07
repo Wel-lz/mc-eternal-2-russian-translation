@@ -1,0 +1,12 @@
+{
+  "name": "Vehicle Chain",
+  "icon": "littlelogistics:spring",
+  "category": "littlelogistics:items",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "littlelogistics:spring",
+      "text": "Соединяет суда или вагоны между собой. Кликай ПКМ по транспорту по очереди, чтобы собрать состав. В составе может быть только один буксир/локомотив, и петель быть не должно. Рвётся, если транспорт слишком далеко друг от друга."
+    }
+  ]
+}

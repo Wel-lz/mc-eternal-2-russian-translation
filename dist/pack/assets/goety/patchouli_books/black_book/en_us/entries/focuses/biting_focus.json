@@ -1,0 +1,15 @@
+{
+  "name": "Biting Focus",
+  "icon": "goety:biting_focus",
+  "category": "goety:focuses",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призывает перед тобой ряд магических Fangs, наносящих урон, игнорирующий броню цели (если она не зачарована). Если колдовать сидя, Fangs призываются кругом вокруг тебя."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/biting_focus"
+    }
+  ]
+}

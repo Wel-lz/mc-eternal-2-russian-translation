@@ -1,0 +1,27 @@
+{
+  "name": "Guardian Servant",
+  "icon": "minecraft:prismarine_bricks",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эти биомеханические циклопы призываются из своих монументов, чтобы служить тебе. Хотя им не нужно дышать, чтобы выжить, лучше не давать им барахтаться на суше."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:guardian_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Этих существ можно призвать с помощью $(l:focuses/abyss/guardian_focus)Guardian Focus$() либо ритуалом, который призывает их без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_guardian_servant_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Guardian можно лечить, нажимая по ним ПКМ с рыбой."
+    }
+  ]
+}

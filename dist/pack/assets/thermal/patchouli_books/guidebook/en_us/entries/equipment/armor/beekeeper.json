@@ -1,0 +1,28 @@
+{
+  "name": "Beekeeper's Suit",
+  "icon": "thermal:beekeeper_chestplate",
+  "category": "thermal:armor",
+  "read_by_default": true,
+  "flag": "mod:thermal_cultivation",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Beekeeper Suit защитит тебя от любых укусов и уколов, с которыми ты можешь столкнуться, ценой прочности. Например, от кактусов, ягодных кустов и, конечно, пчелиных жал. Учти: чтобы быть $(o)полностью$() защищённым, нужен полный комплект! $(o)Пчел$()иное внимание: прочность тратится, даже если на тебе полный комплект."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:beekeeper_fabric",
+      "text": "Ткань для всей экипировки пчеловода."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:armor/beekeeper_helmet",
+      "B.recipe": "thermal:armor/beekeeper_chestplate"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:armor/beekeeper_leggings",
+      "B.recipe": "thermal:armor/beekeeper_boots"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Cairn Necromancers",
+  "icon": "goety:crypt_stone",
+  "category": "goety:world/bestiary",
+  "advancement": "goety:goety/kill_a_cairn_necromancer",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Давно умершие чиновники, восставшие в нежизни, чтобы поддерживать и охранять Crypt вместе со своими слугами-нежитью. Похоже, они — ответвление древних Necromancer пустыни, использующее силу холода."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:cairn_necromancer",
+      "text": "Призывает нескольких Stray и стреляет Ice Spikes."
+    }
+  ]
+}

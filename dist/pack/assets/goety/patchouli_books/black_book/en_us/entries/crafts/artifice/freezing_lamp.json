@@ -1,0 +1,15 @@
+{
+  "name": "Freezing Lamps",
+  "icon": "goety:freezing_lamp",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Redstone Lamp, наполненная вечной стужей, которая медленно замораживает пространство вокруг. Если на неё подать сигнал, лампа гаснет и перестаёт работать."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:freezing_lamp"
+    }
+  ]
+}

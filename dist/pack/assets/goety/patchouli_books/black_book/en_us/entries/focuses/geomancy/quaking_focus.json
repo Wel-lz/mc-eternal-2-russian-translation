@@ -1,0 +1,19 @@
+{
+  "name": "Quaking Focus",
+  "icon": "goety:quaking_focus",
+  "category": "goety:focuses/geomancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинатель вызывает перед собой подземные толчки, ранящие неальянсных существ и подбрасывающие их в воздух. Если колдовать сидя, толчки возникнут вокруг заклинателя."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/quaking_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/geo_staff)Geo Staff$(), толчки пойдут дугой и будут отключать щиты. При колдовстве сидя радиус увеличивается."
+    }
+  ]
+}

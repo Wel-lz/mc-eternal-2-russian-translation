@@ -1,0 +1,24 @@
+{
+  "name": "Warlock Servant",
+  "icon": "goety:warlock_sash",
+  "category": "goety:mutations",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Клятвопреступник на службе может вызвать удивлённые взгляды, но тем не менее ты выяснил, как этого добиться. С помощью адского воздуха Nether можно превратить Villager в верного Warlock."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:convert_villager_to_warlock"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:warlock_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ты также можешь торговать со своим Warlock Servant, отдав ему Emerald, и для этого не нужно надевать особую одежду. Можно торговать и с чужими Warlock Servant, если ты в союзе с их хозяином (при его наличии) и носишь подходящий наряд."
+    }
+  ]
+}

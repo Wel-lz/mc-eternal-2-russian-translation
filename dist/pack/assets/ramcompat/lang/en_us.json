@@ -1,0 +1,13 @@
+{
+  "tooltip.relics.frost_robe.ability.freeze.description": "Каждый раз, когда владелец получает урон, есть шанс применить способность «Frost Spikes» и наложить на атакующего накапливающийся эффект обморожения.",
+  "tooltip.relics.frost_robe.ability.freeze.stat.duration.value": "%1$s секунд за удар.",
+  "tooltip.relics.frost_robe.ability.icicle.description": "Разбрасывает в случайном направлении случайное количество сосулек, наносящих целям урон.",
+  "tooltip.relics.frost_robe.ability.icicle.stat.chance.title": "Шанс появления сосульки:",
+  "tooltip.relics.frost_robe.ability.warming.description": "Предотвращает обморожение и позволяет ходить по блокам Powder Snow.",
+  "tooltip.relics.frost_robe.description": "+1 очко опыта за каждую активацию способности «Frost Spikes».\n+1 очко опыта за каждое попадание сосулькой от способности «Frost Spikes».",
+  "tooltip.relics.stink_gland.ability.dash.description": "Совершает рывок в направлении взгляда, оставляя за собой зловонное облако, которое накладывает эффект тошноты и заставляет ближайших мобов атаковать цель.",
+  "tooltip.relics.stink_gland.ability.defense.description": "Когда уровень здоровья владельца на некоторое время падает ниже 20%, повсюду разливается зловонный миазм, накладывающий эффект тошноты и заставляющий ближайших мобов атаковать цели.",
+  "tooltip.relics.stink_gland.description": "+1 очко опыта за каждую секунду работы способности «Biological Protection».\n+1 очко опыта за каждую активацию «Foul Dash».",
+  "tooltip.relics.tendon_lump.ability.tendon.description": "Выпускает сухожилие в случайную ближайшую цель; оно отскакивает между ближайшими целями и наносит им урон. Дополнительно применяет модификаторы атаки, если в руке владельца находится Tendon Whip.",
+  "tooltip.relics.tendon_lump.description": "+1 очко опыта за каждую активацию способности «Tendon»."
+}

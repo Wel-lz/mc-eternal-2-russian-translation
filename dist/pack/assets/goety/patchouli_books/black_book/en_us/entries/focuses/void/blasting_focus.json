@@ -1,0 +1,22 @@
+{
+  "name": "Blasting Focus",
+  "icon": "goety:blasting_focus",
+  "category": "goety:focuses/void",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Несмотря на название, фокус ничего не взрывает. Зато он призывает $(l:summons/enderling_servants#blastling)существ, выпускающих залпы сокрушительной слизи$()."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/blasting_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/void_staff)Void Staff$(), за раз призывается больше blastlings."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:blasting_focus": 1
+  }
+}

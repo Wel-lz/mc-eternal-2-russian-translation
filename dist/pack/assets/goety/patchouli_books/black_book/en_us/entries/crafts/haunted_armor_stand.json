@@ -1,0 +1,30 @@
+{
+  "name": "Haunted Armor Stand",
+  "icon": "goety:haunted_armor_stand",
+  "category": "goety:crafts",
+  "advancement": "goety:goety/read_haunting_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Haunted Armor Stand немного отличается от обычной подставки для брони: в отличие от неё, у этой есть руки, в которые можно вложить оружие или предметы. Поскольку она сделана из Haunted Planks, подставка огнеупорна."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:haunted/haunted_armor_stand"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "goety:animation_core",
+      "title": "Haunted Armor",
+      "text": "Но по-настоящему особенной подставку делает вот что: если она полностью одета в броню, ПКМ по ней с Animation Core превратит её в преданного Haunted Armor."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Haunted Armors можно лечить, нажав по ним ПКМ с Ectoplasm."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:haunted_armor_stand": 1
+  }
+}

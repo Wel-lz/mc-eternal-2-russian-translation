@@ -1,0 +1,23 @@
+{
+  "name": "Vertical Wall",
+  "sortnum": 1,
+  "category": "buildinggadgets2:modes",
+  "icon": "buildinggadgets2:textures/book/mode/vertical_wall.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Vertical Wall строит стену вверх или вниз от верха или низа блока, на который ты смотришь. $(br2)Если смотришь на боковую грань блока, он строит вокруг него."
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Vertical Wall",
+      "images": [
+        "buildinggadgets2:textures/book/images/vertwall2.png",
+        "buildinggadgets2:textures/book/images/vertwall4.png",
+        "buildinggadgets2:textures/book/images/vertwall3.png"
+      ],
+      "border": true,
+      "text": "Переключай картинки выше, чтобы увидеть разные варианты"
+    }
+  ]
+}

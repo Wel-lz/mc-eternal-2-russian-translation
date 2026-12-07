@@ -1,0 +1,94 @@
+{
+  "rejected": [],
+  "warned": [
+    {
+      "id": "ponder00068",
+      "en": "When powered by Redstone, it breaks the connection",
+      "ru": "Когда на него подан сигнал редстоуна, соединение разрывается",
+      "warn": [
+        "name not kept verbatim: Redstone"
+      ]
+    },
+    {
+      "id": "ponder00094",
+      "en": "Controlling Deployers with Redstone",
+      "ru": "Управление Deployer с помощью редстоуна",
+      "warn": [
+        "name not kept verbatim: Redstone"
+      ]
+    },
+    {
+      "id": "ponder00095",
+      "en": "When powered by Redstone, Deployers will not activate",
+      "ru": "Когда на Deployer подан сигнал редстоуна, он не активируется",
+      "warn": [
+        "name not kept verbatim: Redstone"
+      ]
+    },
+    {
+      "id": "ponder00100",
+      "en": "When powered by Redstone, Display Links stop sending updates",
+      "ru": "Когда на Display Link подан сигнал редстоуна, они перестают отправлять обновления",
+      "warn": [
+        "name not kept verbatim: Redstone"
+      ]
+    },
+    {
+      "id": "ponder00156",
+      "en": "When powered by Redstone, it reverses the transmission",
+      "ru": "Когда на него подан сигнал редстоуна, он меняет направление передачи на обратное",
+      "warn": [
+        "name not kept verbatim: Redstone"
+      ]
+    },
+    {
+      "id": "ponder00158",
+      "en": "With the Kinetic Input, the height of the pulleys' hose can be controlled",
+      "ru": "С помощью кинетического входа можно управлять высотой шланга Pulley",
+      "warn": [
+        "name not kept verbatim: Kinetic"
+      ]
+    },
+    {
+      "id": "ponder00159",
+      "en": "Fill and Drain speed of the pulley depends entirely on the fluid networks' throughput",
+      "ru": "Скорость наполнения и осушения у Pulley целиком зависит от пропускной способности сети жидкостей",
+      "warn": [
+        "name not kept verbatim: Drain"
+      ]
+    },
+    {
+      "id": "ponder00161",
+      "en": "Fill and Drain level of Hose Pulleys",
+      "ru": "Уровень наполнения и осушения у Hose Pulley",
+      "warn": [
+        "name not kept verbatim: Drain"
+      ]
+    },
+    {
+      "id": "ponder00246",
+      "en": "Contraption Fluid Exchange",
+      "ru": "Обмен жидкостью с Contraption",
+      "warn": [
+        "name not kept verbatim: Exchange"
+      ]
+    },
+    {
+      "id": "ponder00251",
+      "en": "Contraption Storage Exchange",
+      "ru": "Обмен предметами с Contraption",
+      "warn": [
+        "name not kept verbatim: Exchange"
+      ]
+    },
+    {
+      "id": "ponder00696",
+      "en": "Accelerate Crop Growth with the Spreader",
+      "ru": "Ускорение роста посевов с помощью Spreader",
+      "warn": [
+        "name not kept verbatim: Growth"
+      ]
+    }
+  ],
+  "pending_chunks": []
+}

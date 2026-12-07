@@ -1,0 +1,7 @@
+{
+  "name": "Взрывчатка",
+  "description": "Бросать весело, ловить — не очень.",
+  "icon": "thermal:explosive_grenade",
+  "parent": "thermal:equipment",
+  "sortnum": 4
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Necrotic Brazier",
+  "icon": "goety:necro_brazier",
+  "category": "goety:crafts/artifice",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Deep Dark полон некротических энергий, о чём свидетельствует обилие Sculk, усеивающего этот подбиом. Наполнив Shade Brazier некротическими элементами, ты создал устройство, способное направлять тёмные энергии этого биома для создания всевозможных предметов."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:necro_brazier"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Necrotic Brazier горит зелёным пламенем, которое, кажется, не вредит нежити, и может гореть только в Deep Dark. Для создания одного предмета жаровня принимает несколько предметов, которые можно положить руками или бросить сверху. Если она в процессе создания, предметы, брошенные на неё, она не принимает."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Necrotic Brazier медленно забирает Soul Energy у окружающих $(l:crafts/artifice/soul_candlestick)Soul Candlesticks$(), и лишь набрав достаточно, завершает создание и выдаёт результат, поглотив все положенные в неё предметы. Если сломать все $(l:crafts/artifice/soul_candlestick)Candlesticks$(), если от них не хватает Soul Energy или если попытаться положить предмет в Brazier или достать из неё, она выплюнет все свои предметы, а потраченная Soul Energy пропадёт."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:necro_brazier": 1
+  }
+}

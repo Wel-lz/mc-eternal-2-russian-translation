@@ -1,0 +1,19 @@
+{
+  "name": "Виджет Go To Location",
+  "icon": "pneumaticcraft:textures/progwidgets/goto_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(thing)Go to Location/$ довольно прост: $(l:tools/drone)Drone/$ полетит в ближайшую достижимую точку в указанной $(l:programming/area)Area/$.$(p)Этот виджет завершается, $(ttcolor)$(t:You can configure the widget to be 'done' immediately; right-click for the setup GUI)когда Drone достиг области/$ или когда эта область недостижима."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/goto_piece.png"
+      ],
+      "text": "$(italic)Виджет Go To Location/$"
+    }
+  ]
+}

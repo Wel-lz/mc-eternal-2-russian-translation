@@ -1,0 +1,6 @@
+{
+  "name": "Abyss",
+  "description": "Власть над приливами и волнами.",
+  "icon": "goety:steaming_focus",
+  "parent": "goety:focuses"
+}

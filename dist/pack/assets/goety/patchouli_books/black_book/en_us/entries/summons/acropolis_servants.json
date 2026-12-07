@@ -1,0 +1,79 @@
+{
+  "name": "Acropolis Servants",
+  "icon": "cataclysm:lacrima",
+  "category": "goety:cataclysm/summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Зверинец морских созданий из святилища Scylla, которых тебе удалось призвать и подчинить своей воле."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:urchinkin_servant"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_urchinkin_servant_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Покрытые ядовитыми шипами, эти крошечные существа могут сильно досаждать, особенно если их призыватель носит Wild Robe: тогда их иглы отравляют даже нежить."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:symbiocto_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:convert_drowned_servant_to_drowned_host"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Необычный вид осьминогов, состоящий в симбиозе с Drowned: он цепляется им на голову и стреляет мощными чернильными выстрелами по врагам свои и хозяина. Если Symbiocto не прикреплён к Drowned, ему можно приказать прикрепиться к другому. Или, если пожелаешь, нажми по нему ПКМ пустой рукой, присев, и он прикрепится к тебе. ПКМ пустой рукой без приседания — чтобы открепить его."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:cindaria_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_cindaria_servant_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти величественные существа не только метают в врагов водяные копья, но и их ближняя атака поражает несколько целей и наносит огромный урон."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:hippocamtus",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_hippocamtus_servant_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Стражи Acropolis, эти морские воины не только атакуют врагов с большего расстояния, но и парируют удары, оглушая противника настолько, что успевают несколько раз быстро пронзить его копьём."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:clawdian",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_clawdian_servant_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Эти мощные громилы превосходят многих врагов и слуг своего калибра, хотя у них печальная привычка бросаться с обрывов, как и у их собратьев Aptrgangr. Издалека ракообразный хватает землю и швыряет её в цель. Он также обладает гидрокинезом и может призывать волны на врагов."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Этих существ можно лечить, надев Abyss Robe или покормив их рыбой."
+    }
+  ]
+}

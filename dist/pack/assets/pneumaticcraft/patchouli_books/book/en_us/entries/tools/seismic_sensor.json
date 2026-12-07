@@ -1,0 +1,21 @@
+{
+  "name": "Seismic Sensor",
+  "icon": "pneumaticcraft:seismic_sensor",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Seismic Sensor — предмет начала игры, используемый для поиска $(l:base_concepts/oil)Oil/$. В отличие от большинства инструментов, сенсор не требует $(l:base_concepts/pressure)давления/$ для работы. При нажатии $(thing)ПКМ/$ он показывает, найдена ли Oil где-то прямо под блоком, по которому ты нажал."
+    },
+    {
+      "type": "text",
+      "text": "У Seismic Sensor может быть два результата:$(p)$(#008)  No Oil found./$$(p)Прямо под этим блоком Oil нет. Продолжай поиски.$(p)$(#008)  Found Oil <distance>m below. It contains about <amount> buckets of Oil./$$(p)Oil найдена! Нажатый блок — подходящее место для $(l:machines/gas_lift)Gas Lift/$, чтобы выкачать Oil."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Seismic Sensor",
+      "recipe": "pneumaticcraft:seismic_sensor"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "tool": "tconstruct:javelin",
+  "text": [
+    {
+      "text": "Javelin — гибридное оружие ближнего и дальнего боя: им можно и бить вблизи, и метать во врагов на расстоянии."
+    }
+  ],
+  "properties": [
+    "+3 Attack Damage",
+    "1.1 Attack Speed",
+    "Sums stats of all parts",
+    "Throwing"
+  ]
+}

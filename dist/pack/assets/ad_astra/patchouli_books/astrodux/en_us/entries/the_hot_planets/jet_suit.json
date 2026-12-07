@@ -1,0 +1,28 @@
+{
+  "name": "Jet Suit",
+  "icon": "ad_astra:jet_suit_helmet",
+  "sortnum": 0,
+  "category": "ad_astra:the_hot_planets",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Jet Suit",
+      "item": "ad_astra:jet_suit_helmet",
+      "text": "Jet Suit — улучшенная версия Netherite Space Suit: больше защиты, дополнительный запас кислорода и полёт. Её дорого создавать, но она даёт высокоскоростной полёт, делая путешествия лёгкими."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "У неё два режима полёта: подъём ($(k:jump)) и ускорение ($(k:jump) + $(k:sprint)). Подъём поднимает владельца вверх, а ускорение похоже на элитры, которые постоянно разгоняются фейерверками. Jet Suit работает на энергии и для полёта должен быть заряжен. Зарядить его можно в Energizer, кликнув по нему ПКМ с Jet Suit. Включить или отключить костюм можно клавишей ($(k:ad_astra.toggle_suit_flight))."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:jet_suit_helmet",
+      "recipe2": "ad_astra:jet_suit"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:jet_suit_pants",
+      "recipe2": "ad_astra:jet_suit_boots"
+    }
+  ]
+}

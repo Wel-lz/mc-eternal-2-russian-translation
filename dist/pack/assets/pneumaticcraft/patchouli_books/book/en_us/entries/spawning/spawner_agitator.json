@@ -1,0 +1,23 @@
+{
+  "name": "Spawner Agitator",
+  "icon": "pneumaticcraft:spawner_agitator",
+  "category": "pneumaticcraft:spawning",
+  "advancement": "pneumaticcraft:root",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Если поставить на обычный $(item)Spawner/$, этот предмет $(thing)возбуждает/$ спавнер:$(li)Спавнер продолжает порождать мобов, даже когда рядом нет игроков$(li)Порождённые существа не исчезают, когда игроки покидают область$(p)Кому ферма мобов?$(p)Чтобы убрать его, нажми $(thing)ПКМ, присев/$, с $(l:logistics/logistics_configurator)Logistics Configurator/$ или другим возбудителем."
+    },
+    {
+      "type": "text",
+      "flag": "mod:apotheosis",
+      "title": "Apotheosis",
+      "text": "$(thing)Apotheosis/$ — мод, который добавляет (среди прочего) мощную настройку обычных спавнеров. Он настолько меняет устройство спавнеров, что Spawner Agitator не может полностью с ними взаимодействовать. Поскольку у тебя установлен Apotheosis, функциональность Spawner Agitator ограничена предотвращением исчезновения мобов, когда игроки далеко; чтобы мобы появлялись, когда рядом нет игроков, используй возможности Apotheosis."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Spawner Agitator",
+      "recipe": "pneumaticcraft:spawner_agitator"
+    }
+  ]
+}

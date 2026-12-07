@@ -1,0 +1,18 @@
+{
+  "name": "Wayfarer's Belt",
+  "icon": "goety:wayfarers_belt",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Wayfarer's Belt позволяет владельцу не только двигаться чуть быстрее, но и подниматься на один блок без прыжка. Belt также увеличивает высоту прыжка и вдвое снижает урон от падения с высоты."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:wayfarers_belt"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:wayfarers_belt": 1
+  }
+}

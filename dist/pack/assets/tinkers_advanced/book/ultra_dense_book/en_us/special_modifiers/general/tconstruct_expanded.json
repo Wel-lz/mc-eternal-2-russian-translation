@@ -1,0 +1,10 @@
+{
+  "modifier_id": "tconstruct:expanded",
+  "text": [
+    {
+      "text": "Помимо обычного действия на Matter Manipulator, модификатор Expanded даёт Ionized Cannon +0.75 к Effect Range и +7.5 к Attack Range, а Electron Tuner — +66.7% к размеру Slash."
+    }
+  ],
+  "more_text_space": true,
+  "effects": []
+}

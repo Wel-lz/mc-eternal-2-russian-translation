@@ -1,0 +1,17 @@
+{
+  "name": "Ice Flame Trap",
+  "icon": "goety:ice_bouquet_trap",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/kill_a_wraith",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью эктоплазмы, выпадающей из Wraith, ты можешь обуздать их мистическое негорящее пламя и построить механизм, сжигающий любое живое существо на нём. Это пламя, похоже, высасывает Soul Energy при сжигании существа сверху, а Activated Emerald позволяет передать энергию тому, кто поставил блок."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:ice_bouquet_trap",
+      "text": "Механизм активируется сигналом красного камня. Огонь не вредит тому, кто его поставил."
+    }
+  ]
+}

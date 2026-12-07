@@ -1,0 +1,7 @@
+{
+  "name": "Призывы",
+  "description": "Ещё больше слуг для тёмного мага.",
+  "icon": "cataclysm:draugr_head",
+  "parent": "goety:cataclysm",
+  "sortnum": 3
+}

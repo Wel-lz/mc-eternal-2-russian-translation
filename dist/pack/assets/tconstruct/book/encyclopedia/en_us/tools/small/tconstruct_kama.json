@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:kama",
+  "text": [
+    {
+      "text": "Kama — точный жатвенный инструмент, эффективный против растений, паутины и шерсти."
+    },
+    {
+      "text": "Модификаторы Expander увеличивают круговой радиус действия инструмента.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+1 Attack Damage",
+    "50% Attack Modifier",
+    "1.6 Attack Speed",
+    "Shears plants and animals",
+    "Small AOE Attack",
+    "Harvest plants",
+    "Tills dirt"
+  ]
+}

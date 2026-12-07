@@ -1,0 +1,48 @@
+{
+  "name": "Сетевые компоненты",
+  "icon": "pneumaticcraft:network_api",
+  "category": "pneumaticcraft:components",
+  "advancement": "pneumaticcraft:plastic",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Эти компоненты в основном нужны для сборки $(l:programming/security_station)Security Station/$, но некоторые также используются как компоненты для создания, а $(l:components/network_components#network_storage)Network Storage/$ и $(l:components/network_components#network_api)Network API/$ можно использовать для хранения программ $(l:tools/drone)Drone/$."
+    },
+    {
+      "type": "crafting",
+      "anchor": "diagnostic",
+      "text": "$(item)Diagnostic Subroutine/$ — обязательный компонент $(l:machines/security_station)Security Station/$.$(br)Он отвечает за отслеживание $(l:machines/security_station#hacking)попыток взлома/$ вплоть до хакера.  Если взломаны все $(item)Diagnostic Subroutines/$, твоя $(item)Security Station/$ скомпрометирована.",
+      "recipe": "pneumaticcraft:diagnostic_subroutine"
+    },
+    {
+      "type": "crafting",
+      "anchor": "io_port",
+      "text": "$(item)Network IO Port/$  — обязательный компонент $(l:machines/security_station)Security Station/$.$(br)Это точка входа для попыток взлома твоей $(item)Security Station/$.",
+      "recipe": "pneumaticcraft:network_io_port"
+    },
+    {
+      "type": "crafting",
+      "anchor": "registry",
+      "text": "$(item)Network Registry/$  — обязательный компонент $(l:machines/security_station)Security Station/$.$(br)Это цель для хакеров; если взломаны $(italic)все/$ Registries, твоя $(item)Security Station/$ скомпрометирована.",
+      "recipe": "pneumaticcraft:network_registry"
+    },
+    {
+      "type": "crafting",
+      "anchor": "node",
+      "text": "$(item)Network Node/$ — универсальный компонент $(l:machines/security_station)Security Station/$, используемый для прокладки путей между обязательными компонентами.",
+      "recipe": "pneumaticcraft:network_node"
+    },
+    {
+      "type": "crafting",
+      "anchor": "network_api",
+      "text": "$(item)Network API/$ можно использовать для хранения программ $(l:tools/drone)Drone/$. Для программирования нужны $(l:programming/puzzle_pieces)Puzzle Pieces/$; с его помощью можно запускать программы в $(l:programming/programmable_controller)Programmable Controller/$ или через виджет $(l:programming/external_program)External Program/$.",
+      "recipe": "pneumaticcraft:network_api"
+    },
+    {
+      "type": "crafting",
+      "anchor": "network_storage",
+      "text": "$(item)Network Data Storage/$ можно использовать для хранения программ $(l:tools/drone)Drone/$. Для программирования $(italic)не/$ нужны $(l:programming/puzzle_pieces)Puzzle Pieces/$, поэтому запускать программы с его помощью нельзя; зато он удобен, если хочешь хранить библиотеку программ или обмениваться программами с другими игроками.",
+      "recipe": "pneumaticcraft:network_data_storage"
+    }
+  ]
+}

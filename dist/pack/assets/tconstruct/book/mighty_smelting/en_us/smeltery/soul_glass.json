@@ -1,0 +1,14 @@
+{
+  "title": "Seared Soul Glass",
+  "item": "tconstruct:seared_soul_glass",
+  "text": [
+    {
+      "text": "Иногда смотреть недостаточно, иногда хочется почувствовать жидкости в Smeltery. С Soul Glass можно сделать окно, через которое можно пройти!",
+      "paragraph": true
+    },
+    {
+      "text": "Стекло нельзя использовать для пола Smeltery.",
+      "paragraph": true
+    }
+  ]
+}

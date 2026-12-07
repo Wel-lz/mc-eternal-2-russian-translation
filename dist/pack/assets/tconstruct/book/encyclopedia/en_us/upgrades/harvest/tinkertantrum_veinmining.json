@@ -1,0 +1,13 @@
+{
+  "modifier_id": "tinkertantrum:veinmining",
+  "text": [
+    {
+      "text": "Включает Vein Mining для инструмента. Более высокие уровни не улучшат Vein Mining сильнее, чем это может зачарование."
+    }
+  ],
+  "more_text_space": false,
+  "effects": [
+    "Работает в точности как зачарование Vein Mining (потому что это оно и есть)",
+    "Один уровень"
+  ]
+}

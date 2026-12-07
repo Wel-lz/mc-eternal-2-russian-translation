@@ -1,0 +1,30 @@
+{
+  "name": "Ancient Remnant",
+  "icon": "cataclysm:remnant_skull",
+  "category": "goety:cataclysm/mutations",
+  "advancement": "goety:goety/read_terminus_scroll",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "С помощью могущественных материалов и магии ты можешь превратить Modern Remnant в силу, столь же мощную, как и его прародитель."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:convert_modern_remnant_to_ancient_remnant_servant"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:ancient_remnant",
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety_cataclysm:ancient_plating"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Мёртвого монарха можно лечить, скармливая ему кости, и он пассивно лечится, если его владелец носит Necro Cape. Во второй фазе он способен пассивно лечиться даже в огне и без задержки в секунду."
+    }
+  ]
+}

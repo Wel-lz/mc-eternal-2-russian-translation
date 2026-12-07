@@ -1,0 +1,40 @@
+{
+  "name": "Programmable Controller",
+  "icon": "pneumaticcraft:programmable_controller",
+  "category": "pneumaticcraft:programming",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Programmable Controller умеет почти всё то же, что и $(l:tools/drone)Drone/$. Программу можно написать в $(l:programming/programmer)Programmer/$ и записать либо в $(item)Drone/$, либо в $(l:components/network_components#network_api)Network API/$. Любой из этих предметов затем можно вставить в $(item)Programmable Controller/$. Если хватает $(l:base_concepts/pressure)давления/$, $(item)Programmable Controller/$ выполнит программу точно так же, как если бы она была записана в $(item)Drone/$. "
+    },
+    {
+      "type": "text",
+      "text": "Но есть и отличия:$(li)$(item)Programmable Controller/$ использует миниатюрную версию $(item)Drone/$ — $(thing)миниатюрного дрона/$. Это не настоящая сущность, поэтому поиск пути не используется, и $(thing)миниатюрный дрон/$ может проходить сквозь стены. Благодаря этому он менее нагружает сервер и в целом надёжнее.$(li)При выполнении программы $(item)Programmable Controller/$ расходует воздух со скоростью 10mL/тик (тогда как Drone — всего 1mL/тик)."
+    },
+    {
+      "type": "text",
+      "text": "$(li)$(item)Programmable Controller/$ не может выполнять следующие виджеты: Computer Piece, Entity Attack, Drone Condition: Entity, Entity Export, Entity Import, Teleport, Standby, Suicide.$(p)$(item)Programmable Controller/$ лучше всего подходит для масштабных задач, например для раскопок больших территорий или строительства крупных сооружений."
+    },
+    {
+      "type": "text",
+      "title": "Работа с предметами и жидкостями",
+      "text": "Любые предметы и жидкости, собранные $(thing)миниатюрным дроном/$, можно забирать и вставлять через стороны блока $(item)Programmable Controller/$.$(p)По умолчанию у «дрона» один слот инвентаря и бак на 16000mB. Размер инвентаря можно увеличить с помощью $(l:base_concepts/upgrades#inventory)Inventory Upgrades/$ (максимум 35), при этом каждое улучшение также увеличивает бак на 1000mB."
+    },
+    {
+      "type": "text",
+      "title": "Работа с предметами и жидкостями (продолжение)",
+      "text": "По умолчанию верхняя и боковые грани $(item)Programmable Controller/$ работают с предметами, а нижняя грань служит для вставки и извлечения программируемых предметов, но это можно изменить на вкладке $(bold)Side Configuration/$ в интерфейсе.$(p)Со жидкостями можно работать через любые грани $(item)Programmable Controller/$."
+    },
+    {
+      "type": "text",
+      "title": "Зарядка предметов",
+      "text": "Programmable Controller способен $(thing)заряжать/$ предмет в руках миниатюрного дрона, то есть предмет в слоте 0 инвентаря дрона. Это относится как к предметам с давлением, например $(l:tools/jackhammer)Jackhammer/$, так и к предметам на $(thing)Forge Energy/$. Для зарядки используются воздух и/или FE из собственных буферов Programmable Controller. По умолчанию зарядка отключена; включи её в интерфейсе контроллера (боковая вкладка $(thing)Held Item Charging/$)."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Programmable Controller",
+      "recipe": "pneumaticcraft:programmable_controller"
+    }
+  ]
+}

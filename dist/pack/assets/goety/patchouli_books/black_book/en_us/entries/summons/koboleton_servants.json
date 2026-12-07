@@ -1,0 +1,24 @@
+{
+  "name": "Koboleton Servant",
+  "icon": "cataclysm:koboleton_bone",
+  "category": "goety:cataclysm/summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Слуги Ancient Remnant, призванные из своей Cursed Pyramid на службу тебе; их разоружающие способности полезны лишь против таких, как ты."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety_cataclysm:koboleton_servant",
+      "scale": 0.5
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety_cataclysm:thrall/summon_koboleton_servant_thrall"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Koboleton можно лечить, скармливая им кости; они лечатся и сами, если их владелец носит Necro Cape."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:cleaver",
+  "text": [
+    {
+      "text": "Cleaver — оружие с большим уроном и медленным замахом."
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Долой их головы!",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Strong Weapon",
+    "Slow Swinging",
+    "Starts with Severing II"
+  ]
+}

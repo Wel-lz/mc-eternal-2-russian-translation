@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:travelers_leggings",
+  "text": [
+    {
+      "text": "Дорогааая, где мои штааааааааааны?"
+    },
+    {
+      "text": "Выходить в мир без штанов — не лучшая идея. Почему бы не взять пару штанов, чтобы согреться и легче путешествовать!",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Lower Armor",
+    "Lower Durability",
+    "2 Upgrade Slots",
+    "2 Defense Slots",
+    "1 Ability Slot",
+    "2 Material Traits",
+    "Insulated"
+  ]
+}

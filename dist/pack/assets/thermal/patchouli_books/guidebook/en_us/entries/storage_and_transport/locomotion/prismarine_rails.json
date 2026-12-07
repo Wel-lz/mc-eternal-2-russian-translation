@@ -1,0 +1,27 @@
+{
+  "name": "Prismarine Rails",
+  "icon": "thermal:prismarine_rail",
+  "read_by_default": true,
+  "flag": "mod:thermal_locomotion",
+  "category": "thermal:locomotion",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Prismarine Rails работают точно так же, как обычные, только их можно затапливать и ставить под воду. Однако существо в обычной вагонетке всё равно будет выброшено, если оно полностью погружено в воду. Этого можно избежать с помощью $(l:thermal:storage_and_transport/locomotion/underwaterminecart)подводных вагонеток$(/l). Prismarine Rails также излучают свет уровня 8."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:prismarine_rail",
+      "B.recipe": "thermal:prismarine_crossover_rail"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:prismarine_powered_rail",
+      "B.recipe": "thermal:prismarine_activator_rail"
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:prismarine_detector_rail"
+    }
+  ]
+}

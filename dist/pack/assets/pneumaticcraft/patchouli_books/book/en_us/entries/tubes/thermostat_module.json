@@ -1,0 +1,30 @@
+{
+  "name": "Thermostat Module",
+  "icon": "pneumaticcraft:thermostat_module",
+  "category": "pneumaticcraft:tubes",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "Этот модуль трубы измеряет температуру блока, на который направлен, и выдаёт сигнал редстоуна на настроенном канале (чтобы выдать сигнал, используй $(l:tubes/redstone_module)Redstone Module/$ в режиме вывода), если температура выше заданного порога."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:module_expansion_card",
+      "text": "Применение $(l:tubes/module_expansion_card)Module Expansion Card/$ к Thermostat Module открывает расширенный интерфейс, дающий гораздо больше контроля над выдачей $(#f00)сигнала редстоуна/$. По умолчанию можно задать пороговый уровень: ниже него сигнал выключен, а выше — полностью включён (или наоборот). Если включить переключатель $(bold)Advanced Config/$ в интерфейсе, контроля станет ещё больше (см. на обороте)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/patchouli/thermostat_gui.png"
+      ],
+      "text": "$(italic)<0°C = 0 редстоуна, >1000°C = 15 редстоуна, 0-1000°C = интерполяция (например, 200°C = 3 редстоуна)/$",
+      "anchor": "img"
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Thermostat Module",
+      "recipe": "pneumaticcraft:thermostat_module"
+    }
+  ]
+}

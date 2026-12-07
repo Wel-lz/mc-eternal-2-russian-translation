@@ -1,0 +1,36 @@
+{
+  "name": "Ритуал шабаша",
+  "icon": "minecraft:crying_obsidian",
+  "category": "goety:rituals",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Требования: $(li)8 Crying Obsidian $(li)16 Obsidian $(li)4 Soul Fire"
+    },
+    {
+      "type": "patchouli:image",
+      "images": [
+        "goety:textures/gui/entries/sabbath_ritual.png"
+      ],
+      "border": true,
+      "text": "Пример расположения ритуала."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "До тебя дошли слухи о могущественном существе, обитающем в Nether. Говорят, шабаш Nether Cultist встретился с созданием, которое они называли «Apostle», в круге из Obsidian, где оно явилось им и открыло секреты."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:summon_apostle2"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:summon_apostle"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Возможно, с помощью хитрости, магии и приманки ты сможешь призвать такого для своих целей, хотя призывать его в самом Nether, где он сильнее всего, не стоит. (Рекомендуемое снаряжение: зачарованная броня, оружие с Smite и кирка с Efficiency)"
+    }
+  ]
+}

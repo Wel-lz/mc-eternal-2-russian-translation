@@ -1,0 +1,15 @@
+{
+  "name": "Overgrown Roots",
+  "icon": "goety:overgrown_roots",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Большинство корней и растений в природе слишком слабы и хрупки для некоторых видов дикой магии. К счастью, ты придумал прочные корни, способные выдержать такие магические силы."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:overgrown_roots"
+    }
+  ]
+}

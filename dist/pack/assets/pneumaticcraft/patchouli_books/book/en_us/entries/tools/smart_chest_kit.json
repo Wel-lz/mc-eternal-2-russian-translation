@@ -1,0 +1,21 @@
+{
+  "name": "Smart Chest Upgrade Kit",
+  "icon": "pneumaticcraft:smart_chest_kit",
+  "category": "pneumaticcraft:tools",
+  "advancement": "pneumaticcraft:printed_circuit_board",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Smart Chest Upgrade Kit/$ — удобный предмет, позволяющий улучшить любой деревянный сундук или $(l:machines/reinforced_chest)Reinforced Chest/$ до $(l:machines/smart_chest)Smart Chest/$ на месте, сохранив предметы в сундуке. Просто нажми $(thing)ПКМ, присев/$, набором улучшения по любому подходящему сундуку, чтобы улучшить его."
+    },
+    {
+      "type": "text",
+      "text": "$(p)Примечание: если применить к $(item)Reinforced Chest/$, ты получишь обратно Reinforced Chest в виде выпавшего предмета. Если применить к $(item)деревянному сундуку/$, ты получишь обратно этот сундук в виде выпавшего предмета."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание Smart Chest Upgrade Kit.$(p)Обрати внимание: Smart Chest должен быть полностью пустым и ненастроенным.",
+      "recipe": "pneumaticcraft:smart_chest_kit"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "tool": "tconstruct:broad_axe",
+  "text": [
+    {
+      "text": "Broad Axe — высокоэффективный инструмент для рубки деревьев. Способен срубить дерево одним махом. "
+    },
+    {
+      "text": "\n"
+    },
+    {
+      "text": "Идеален, чтобы быстро вырубать целые леса."
+    }
+  ],
+  "properties": [
+    "Advanced chopping tool",
+    "Able to destroy a whole tree in one chop",
+    "Able to strip a whole tree in one interaction"
+  ]
+}

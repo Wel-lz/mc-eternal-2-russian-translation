@@ -1,0 +1,22 @@
+{
+  "name": "Osseous Focus",
+  "icon": "goety:osseous_focus",
+  "category": "goety:focuses/necromancy",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Skeletons могут сильно досаждать тем, у кого не хватает терпения носить с собой Shield. Теперь у тебя есть сила призвать одного и приказать ему превращать остальных в подушечки для иголок."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/osseous_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/necro_staff)Necro Staff$(), за раз призывается больше скелетов."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:osseous_focus": 1
+  }
+}

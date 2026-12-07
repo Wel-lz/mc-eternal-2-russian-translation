@@ -1,0 +1,9 @@
+{
+  "tooltip.titanium.facing_handler.test2": "Это второй тест",
+  "tooltip.titanium.redstone.no_redstone": "Режим редстоуна: работа без сигнала редстоуна",
+  "tooltip.titanium.redstone.once": "Режим редстоуна: работа по импульсу",
+  "tooltip.titanium.redstone.redstone": "Режим редстоуна: работа с сигналом редстоуна",
+  "tooltip.titanium.tank.can_drain_from_item": "Можно слить жидкость из предмета",
+  "tooltip.titanium.tank.can_fill_from_item": "Можно заполнить жидкостью из предмета",
+  "tooltip.titanium.tank.no_action": "Нельзя ни заполнить, ни слить из предмета"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Soul Absorber",
+  "icon": "goety:soul_absorber",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/get_arca",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Получив $(l:crafts/artifice/arca)Arca$(), ты задумался, что делать со своим старым Totem of Souls. Можно убрать его подальше, но ты прикинул: нельзя ли как-то перелить всю Soul Energy из него в твою Arca?"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "С помощью Soul Absorber ты можешь высасывать энергию души не только из своего Totem of Souls, но и из других предметов вроде Totems of Evoker и Soul Sand, чтобы отправлять её в свою $(l:crafts/artifice/arca)Arca$(). Soul Absorber будет медленно истощать Totem of Souls, а другие предметы просто сгорают и исчезают, как только он впитает их Soul Energy."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:soul_absorber"
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:soul_absorber": 2
+  }
+}

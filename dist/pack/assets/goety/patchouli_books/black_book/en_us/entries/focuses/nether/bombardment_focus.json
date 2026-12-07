@@ -1,0 +1,24 @@
+{
+  "name": "Bombardment Focus",
+  "icon": "goety:bombardment_focus",
+  "category": "goety:focuses/nether",
+  "advancement": "minecraft:story/enter_the_nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Улучшенная версия скромного заклинания Fireball. Теперь ты можешь выпускать шквал огненных шаров и взмывать вверх, как Blazes."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/bombardment_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Зачарование фокуса на Duration увеличит число залпов, которые ты можешь выпустить."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/nether_staff)Nether Staff$(), ты выпускаешь на два огненных шара больше за залп."
+    }
+  ]
+}

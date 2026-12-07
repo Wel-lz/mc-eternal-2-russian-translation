@@ -1,0 +1,8 @@
+{
+  "title": "Herbicide",
+  "text": "Был бы отличен для сбора урожая, если бы не уничтожал заодно и сам урожай.",
+  "block": [
+    "Removes most plants, including leaves",
+    "Replaces grass with dirt"
+  ]
+}

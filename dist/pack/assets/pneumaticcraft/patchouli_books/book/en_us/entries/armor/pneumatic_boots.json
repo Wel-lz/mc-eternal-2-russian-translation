@@ -1,0 +1,52 @@
+{
+  "name": "Pneumatic Boots",
+  "icon": "pneumaticcraft:pneumatic_boots",
+  "category": "pneumaticcraft:armor",
+  "advancement": "pneumaticcraft:printed_circuit_board",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Pneumatic Boots/$ — один из четырёх элементов $(thing)Pneumatic Armor/$.$(p)Ботинки дают встроенную защиту от падения за скромное количество воздуха (пропорциональное поглощённому урону от падения).$(p)Кроме того, ты бесплатно получаешь помощь при подъёме на 1 блок (без затрат воздуха).  Учти: это именно помощь при подъёме, а не автопрыжок, и эту функцию можно переключать."
+    },
+    {
+      "type": "crafting",
+      "recipe": "pneumaticcraft:pneumatic_boots",
+      "text": "Создание Pneumatic Boots"
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:jet_boots_upgrade_1",
+      "text": "Если ты когда-нибудь мечтал парить в воздухе, не заботясь ни о чём на свете (кроме того, сколько у тебя осталось давления), тебе подойдёт $(l:base_concepts/upgrades#jet_boots_1)Jet Boots Upgrade/$.  Есть 5 уровней Jet Boots Upgrade: чем выше уровень, тем быстрее полёт и больше расход воздуха."
+    },
+    {
+      "type": "text",
+      "title": "Jet Boots (продолжение)",
+      "text": "Когда улучшение активно, просто удерживай клавишу $(k:pneumaticcraft.boots.jet_boots), чтобы лететь в ту сторону, куда смотришь.$(p)$(thing)Jet Boots/$ — $(bold)большой/$ потребитель воздуха; настоятельно рекомендуется добавить в ботинки несколько $(l:base_concepts/upgrades#volume)Volume Upgrades/$ (и в $(l:armor/pneumatic_chestplate)нагрудник/$ — с $(l:base_concepts/upgrades#charging)Charging Upgrades/$).$(p)Также по возможности советуем использовать $(l:machines/aerial_interface)Aerial Interface/$ и хорошую инфраструктуру зарядки на базе."
+    },
+    {
+      "type": "text",
+      "title": "Jet Boots (продолжение)",
+      "text": "С $(l:base_concepts/upgrades#jet_boots_3)Jet Boots Upgrades: Tier III/$ или лучше тебе также станет доступен режим $(thing)Builder Mode/$: он даёт более «креативное» (но медленное) управление полётом и ускоряет копание в воздухе.$(p)Его можно включать и выключать в GUI брони (и назначить на клавишу переключения)."
+    },
+    {
+      "type": "text",
+      "title": "Jet Boots (продолжение)",
+      "text": "С $(l:base_concepts/upgrades#jet_boots_4)Jet Boots Upgrades: Tier IV/$ или лучше тебе также становятся доступны $(thing)Flight Stabilizers/$: они мгновенно останавливают тебя, когда ты отпускаешь клавишу тяги (ценой воздуха, пропорциональной скорости, с которой ты двигался).$(p)Как и Builder Mode, их тоже можно включать и выключать в GUI брони (и назначить на клавишу переключения)."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:dispenser_upgrade",
+      "text": "Добавив в ботинки до 4 $(l:base_concepts/upgrades#dispenser)Dispenser Upgrades/$, ты получишь возможность выполнить $(bold)пневматический удар ногой/$.  Он наносит умеренный урон сущностям (и не только живым!), но и сильно отбрасывает их, за скромное количество воздуха.$(p)Нажми $(thing)$(k:pneumaticcraft.boots.kick)/$, чтобы ударить."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:flippers_upgrade",
+      "text": "С установленным $(l:base_concepts/upgrades#flippers)Flippers Upgrade/$ ты получишь умеренную прибавку к скорости плавания. Дополнительного расхода воздуха нет, так что под водой это куда более дешёвая альтернатива Jet Boots."
+    },
+    {
+      "type": "spotlight",
+      "item": "pneumaticcraft:stomp_upgrade",
+      "text": "С установленным и активным $(l:base_concepts/upgrades#stomp)Stomp Upgrade/$ ты можешь обрушивать разрушение на врагов. Если ты ударишься о землю достаточно быстро, чтобы получить урон (даже если этот урон поглотят ботинки), мобы поблизости получат ранения, пропорциональные скорости твоего приземления. За каждого раненого таким образом моба тратится немного воздуха."
+    }
+  ]
+}

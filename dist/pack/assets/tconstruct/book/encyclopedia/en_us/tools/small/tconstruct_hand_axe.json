@@ -1,0 +1,17 @@
+{
+  "tool": "tconstruct:hand_axe",
+  "text": [
+    {
+      "text": "Hand Axe — точный рубящий инструмент, эффективный против дерева, растений и листвы."
+    },
+    {
+      "text": "Модификаторы Expander увеличивают круговой радиус действия топора.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+6 Attack Damage",
+    "0.9 Attack Speed",
+    "Strips wood"
+  ]
+}

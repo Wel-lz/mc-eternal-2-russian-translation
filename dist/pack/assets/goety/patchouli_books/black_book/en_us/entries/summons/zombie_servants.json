@@ -1,0 +1,107 @@
+{
+  "name": "Zombie Servant",
+  "icon": "minecraft:zombie_head",
+  "category": "goety:summons",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Zombie — самая распространённая нежить, выползающая из тьмы, и неудивительно, что призывать и контролировать их несложно, будь то заклинанием или ритуалом."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В следующих текстах описаны разновидности зомби, которых может призвать некромант."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Этих существ можно призвать с помощью $(l:focuses/necromancy/rotting_focus)Rotting Focus$() либо ритуалом, который призывает их без ограничения срока жизни."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:thrall/summon_zombie_thrall"
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zombie_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Zombie Servant просты в действиях: убивают всех, кто навредил тебе, и любых враждебных существ, а следуют за тобой, как прирученные волки, только выше и вонючее. "
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:husk_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Zombie Servant можно призывать или превращать в разные варианты. Если применить Rotting Focus в пустыне под открытым небом, будет призван Husk Servant."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:drowned_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Попытка призвать Zombie под водой призовёт вместо него Drowned Servant. Drowned Servant могут принимать Trident и атакуют так же, как обычный Drowned."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zombie_villager_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Обычный Zombie Villager, только более верный и менее излечимый. Если призвать зомби в деревне, появится Zombie Villager Servant."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:frozen_zombie_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если призвать Zombie в холодной снежной местности или с помощью $(l:crafts/staff/frost_staff)Frost Staff$(), появится Frozen Zombie Servant. Frozen Zombie Servant замедляют цели кулаками или бросаемыми снежками. Как и Stray, они не получают урон от Freezing."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:jungle_zombie_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "В биоме Jungle есть шанс призвать вместо него Jungle Zombie Servant, а с $(l:crafts/staff/wild_staff)Wild Staff$() — 100%%. Их атаки накладывают Poison, но если призыватель носит $(l:crafts/garment/wild_robe)Wild Robe$(), они накладывают Acid Venom."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:frayed_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Под открытой грозой есть 50%% шанс призвать Frayed Servant вместо обычного Zombie, а с $(l:crafts/staff/storm_staff)Storm Staff$() — 100%%. При атаке они накладывают Spasms и получают на 50%% меньше урона от шока или молний."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zombie_vindicator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если призвать зомби в особняках Illager, появятся верные Zombie Vindicator. Похоже, многие Vindicator погребены в своих домах, всё ещё сжимая топоры."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zpiglin_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "The Nether полон Zombified Piglin, поэтому неудивительно, что заклинание, прочитанное в этом мерзком измерении, призывает верного тебе. Огнестойкий и пугает Piglin, как и любой другой своего рода."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:zpiglin_brute_servant"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Грубые стражи бастионов редко, а то и никогда не покидают свой дом, и большинство из них обожжены окружающей лавой. Тем не менее при чтении заклинания в их цитаделях есть шанс призвать зомбифицированную версию."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Zombie Servant всех вариантов принимают любую броню, но лишь мечи или топоры."
+    }
+  ]
+}

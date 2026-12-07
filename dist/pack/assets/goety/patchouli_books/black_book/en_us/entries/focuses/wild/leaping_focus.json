@@ -1,0 +1,23 @@
+{
+  "name": "Leaping Focus",
+  "icon": "goety:leaping_focus",
+  "category": "goety:focuses/wild",
+  "advancement": "goety:goety/read_floral_scroll",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Заклинание призывает $(l:summons/leapleaves)Leapleaves$() — могучего слугу, способного высоко прыгать и мощно обрушиваться на врагов своего призывателя."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/leaping_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wild_staff)Wild Staff$(), есть шанс призвать дополнительного leapleaf."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:leaping_focus": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Necromancer Set",
+  "icon": "goety:necro_cape",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Власть над Zombies и Skeletons звучит чудесно, но с Necro Cape твои некроургические способности усиливаются ещё больше. Пока он надет, стрелы твоих скелетов проходят сквозь союзных существ, а зомби могут превращать диких зомби в новых слуг, подчиняющихся тебе."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:necro_cape"
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:necro_crown"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Necro Crown не даёт твоей армии нежити распадаться, как Vexes, и вдвое сокращает время сотворения заклинаний Necromancy. Будь осторожен: если носить Necro Crown при дневном свете вместе с Cape, владелец получит Weakness и Hunger."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:necro_cape": 1,
+    "goety:necro_crown": 2
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Storm",
+  "description": "Больше власти над бурями.",
+  "icon": "goety_cataclysm:death_laser_focus",
+  "parent": "goety:cataclysm/focuses"
+}

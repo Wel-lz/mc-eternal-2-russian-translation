@@ -1,0 +1,23 @@
+{
+  "name": "Geo Robes",
+  "icon": "goety:geo_robe",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Эта простая шаманская мантия из шкур и магических тканей вдвое снижает Soul Cost геомантских заклинаний."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:geo_robe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Аметисты — мощные проводники геомантской магии. Если создать и надеть это ожерелье, время сотворения геомантских заклинаний сократится вдвое."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:amethyst_necklace"
+    }
+  ]
+}

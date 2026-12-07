@@ -1,0 +1,20 @@
+{
+  "name": "Night Beacon",
+  "icon": "goety:night_beacon",
+  "category": "goety:crafts/artifice",
+  "advancement": "goety:goety/gain_night_beacon",
+  "secret": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Night Beacon — древнее устройство, о котором рассказывают Villager Legends. Говорят, пиглины поставили его на Nether Portal, и из-за него в Overworld воцарилась вечная ночь."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Но легенды говорят и о его уничтожении. Быть может, то, что ты получил, — копия этого тайного устройства, которое, как и в древних преданиях, способно принести в мир вечную ночь."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:night_beacon": 0
+  }
+}

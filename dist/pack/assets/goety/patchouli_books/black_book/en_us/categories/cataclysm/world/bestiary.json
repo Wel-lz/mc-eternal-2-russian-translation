@@ -1,0 +1,7 @@
+{
+  "name": "Bestiary",
+  "description": "Описания катаклизмических созданий, населяющих этот мир.",
+  "icon": "cataclysm:netherite_effigy",
+  "parent": "goety:cataclysm/world",
+  "sortnum": 1
+}

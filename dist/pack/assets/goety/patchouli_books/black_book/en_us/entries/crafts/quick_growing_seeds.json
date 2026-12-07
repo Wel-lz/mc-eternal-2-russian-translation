@@ -1,0 +1,27 @@
+{
+  "name": "Quick Growing Seeds",
+  "icon": "goety:quick_growing_seed",
+  "category": "goety:crafts",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Используя бамбук, чтобы укрепить лозы и ламинарию, и немного костной муки, ты сделал семена, из которых быстро вырастает $(l:summons/quick_growing_vines)крепкая разумная лоза$() (или ламинария, если посадить под водой), способная преградить путь существу."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:quick_growing_seed"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если сажать, присев, лоза будет бездействовать и начнёт расти, лишь когда рядом появится подходящий враг или цель."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:poison_quill_seed"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если смешать семя с ядом пещерного паука и трупными цветами, прорастут Poison Quill Vines, стреляющие ядовитыми шипами во врагов. Как и Quick Growing Seeds, при посадке сидя они бездействуют и начинают расти, когда рядом враг."
+    }
+  ]
+}

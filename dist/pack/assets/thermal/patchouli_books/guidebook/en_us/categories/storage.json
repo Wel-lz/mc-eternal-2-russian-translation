@@ -1,0 +1,8 @@
+{
+  "name": "Хранение",
+  "description": "Они вмещают кучу всего. Технически можно переместить предметы цепочкой таких блоков, но трубы для этого ГОРАЗДО лучше.",
+  "icon": "thermal:energy_cell",
+  "parent": "thermal:storage_and_transport",
+  "flag": "mod:thermal_expansion",
+  "sortnum": 1
+}

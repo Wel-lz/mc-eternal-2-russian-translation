@@ -1,0 +1,27 @@
+{
+  "name": "Redstone Flux Cell",
+  "icon": "thermal:energy_cell",
+  "read_by_default": true,
+  "flag": "mod:thermal_expansion",
+  "category": "thermal:storage",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Redstone Flux Cell используется для хранения и распределения Redstone Flux (RF). Каждую сторону можно настроить на вход/выход энергии, а саму ячейку — на автоматический вход/выход. Изначально RF Cell имеет ёмкость 1,000,000RF и максимальную скорость входа/выхода 1,000rf/t, что можно улучшить с помощью улучшений. Выдаёт сигнал компаратора, пропорциональный заполненности."
+    },
+    {
+      "type": "thermal:double_crafting_page",
+      "A.recipe": "thermal:energy_cell_frame",
+      "B.recipe": "thermal:energy_cell"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Скорость передачи RF Cell можно точно настроить. В интерфейсе по обе стороны от индикатора RF находятся скорости входа и выхода. Их можно задавать вручную кнопками '+' и '-', чтобы точно управлять скоростью передачи RF. ЛКМ/ПКМ меняет скорость на 50/10 rf за тик. Ctrl + клик меняет скорость на 5/1. Shift + клик меняет её на 1000/100. Ctrl + Shift + клик меняет её на 10k/1k."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Совместимость с улучшениями",
+      "text": "$(li)$(l:thermal:technology/augments/integral_components)Integral Components$(/l)$(li)$(l:thermal:technology/augments/rf_coil)Expanded RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_storage)Stabilized RF Coil$(/l)$(li)$(l:thermal:technology/augments/rf_coil_xfer)High-Flux RF Coil$(/l)"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "immersive_aircraft.tooltip.no_target": "Требуется сборка на полу!",
+  "item.immersive_aircraft.airship.description": "Медленный, но лёгкий в маневрировании.",
+  "item.immersive_aircraft.bamboo_hopper.description": "Самолёт с тремя сиденьями и понтонами для безопасной посадки на воду.",
+  "item.immersive_aircraft.biplane.description": "Быстрый и достаточно надёжный. Убедитесь, что ваша взлётно-посадочная полоса достаточно длинная.",
+  "item.immersive_aircraft.bomb_bay.description": "Сбрасывает TNT, не разрушает блоки, но наносит тяжёлый урон.",
+  "item.immersive_aircraft.cargo_airship.description": "Медленный и прожорливый на топливо, зато вмещает целое хранилище.",
+  "item.immersive_aircraft.gyrodyne.description": "Вертолёт с мускульным приводом. Хорошенько толкните его, и он взлетит!",
+  "item.immersive_aircraft.heavy_crossbow.description": "Heavy Crossbow с мощным ударом, требует стрел.",
+  "item.immersive_aircraft.quadrocopter.description": "Идеален для строительства, и это всё.",
+  "item.immersive_aircraft.rotary_cannon.description": "Скорострельная пушка, использует Gatling Round в качестве боеприпасов",
+  "item.immersive_aircraft.telescope.description": "Более громоздкая версия подзорной трубы.",
+  "item.immersive_aircraft.warship.description": "Летающая крепость, медленная, но тяжело вооружённая."
+}

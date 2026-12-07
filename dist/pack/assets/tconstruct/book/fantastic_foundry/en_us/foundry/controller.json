@@ -1,0 +1,11 @@
+{
+  "title": "Foundry Controller",
+  "image": {
+    "file": "tconstruct:book/images/fcontroller.png"
+  },
+  "text": [
+    {
+      "text": "Если вылить один блок Obsidian из Alloyer на Scorched Bricks, ты получишь этот мистический Foundry Controller."
+    }
+  ]
+}

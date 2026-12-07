@@ -1,0 +1,10 @@
+{
+  "title": "Cobalt Shards",
+  "item": "tconstruct:cobalt_shard",
+  "text": [
+    {
+      "text": "Cobalt Shards нельзя получить со слизей, они встречаются только в Ichor Geode. В основном они полезны как альтернативный источник руды.",
+      "paragraph": true
+    }
+  ]
+}

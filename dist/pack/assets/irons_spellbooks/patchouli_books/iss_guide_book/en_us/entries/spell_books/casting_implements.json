@@ -1,0 +1,34 @@
+{
+  "name": "Casting Implements",
+  "icon": "irons_spellbooks:graybeard_staff",
+  "category": "irons_spellbooks:root",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Casting Implements",
+      "text": "Casting Implements — предметы, которые можно использовать (ПКМ), чтобы сотворить активное заклинание. Чаще всего они ещё и дают пассивные бонусы, позволяя играть настоящим волшебником."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:graybeard_staff",
+      "text": "Простой палки достаточно, чтобы хрустальный шар закрутился."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:artificer_cane",
+      "text": "Иногда для следующего уровня магии не хватает лишь стиля."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "irons_spellbooks:ice_staff",
+      "text": "Говорят, обломки мистического морозного посоха разбросаны по Overworld. Возможно, в башне Cryomancer припрятаны исследования, которые расскажут больше."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "irons_spellbooks:blood_staff",
+      "text": "Древний скипетр с непревзойдёнными способностями призыва; его можно получить, только забрав у владельца-нежити."
+    }
+  ]
+}

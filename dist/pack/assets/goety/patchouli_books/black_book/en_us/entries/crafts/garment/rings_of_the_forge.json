@@ -1,0 +1,22 @@
+{
+  "name": "Ring of the Forge",
+  "icon": "goety:ring_of_the_forge",
+  "category": "goety:crafts/garment",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Призванные Zombie и Skeleton Servants с небольшим шансом появляются в собственной броне. С этим кольцом шанс повышается до 100%%."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:ring_of_the_forge"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если включена опция 'illagerServantTrainArmor', это кольцо даёт броню только что обученным иллагерам."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:ring_of_the_forge": 1
+  }
+}

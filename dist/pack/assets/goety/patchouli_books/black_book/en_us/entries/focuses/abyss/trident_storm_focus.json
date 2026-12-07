@@ -1,0 +1,22 @@
+{
+  "name": "Trident Storm Focus",
+  "icon": "goety:trident_storm_focus",
+  "category": "goety:focuses/abyss",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Силы глубин позволяют тебе вызвать тридентов, которые падают вокруг тебя и сметают врагов направленными ударами молний."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/trident_storm_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/abyss_staff)Abyss Staff$(), вокруг тебя будет призвано больше тридентов, в более затейливых узорах."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:trident_storm_focus": 1
+  }
+}

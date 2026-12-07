@@ -1,0 +1,17 @@
+{
+  "name": "Liquid Compressor",
+  "icon": "pneumaticcraft:liquid_compressor",
+  "category": "pneumaticcraft:compressors",
+  "advancement": "pneumaticcraft:pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Liquid Compressor/$ — простой генератор, который производит $(l:base_concepts/pressure)сжатый воздух/$. Для этого он сжигает жидкое топливо; чтобы узнать, какое топливо можно использовать и насколько оно эффективно, открой вкладку $(bold)Available Fuels/$ в GUI Liquid Compressor. Учти: туда входят и высокотемпературные жидкости, например лава."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание $(item)Liquid Compressor/$",
+      "recipe": "pneumaticcraft:liquid_compressor"
+    }
+  ]
+}

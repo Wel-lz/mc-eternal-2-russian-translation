@@ -1,0 +1,19 @@
+{
+  "name": "Виджет Emit Redstone",
+  "icon": "pneumaticcraft:textures/progwidgets/emit_redstone_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "С помощью этого виджета можно заставить $(l:tools/drone)Drone/$ излучать $(#f00)сигнал красного камня/$. Стороны, с которых он излучается, указываются по $(thing)ПКМ/$ по виджету в окне настройки. Уровень излучаемого сигнала задаётся подключением виджета $(l:programming/text)Text/$ с числом (от 0 до 15)."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/emit_redstone_piece.png"
+      ],
+      "text": "$(italic)Виджет Emit Redstone/$"
+    }
+  ]
+}

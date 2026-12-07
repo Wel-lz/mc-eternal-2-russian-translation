@@ -1,0 +1,29 @@
+{
+  "name": "Виджет Entity Import",
+  "icon": "pneumaticcraft:textures/progwidgets/entity_import_piece.png",
+  "category": "pneumaticcraft:widget_interact",
+  "advancement": "pneumaticcraft:programmer",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(l:tools/drone)Drone/$ полетит к ближайшей сущности в указанной $(l:programming/area)Area/$, подходящей под (необязательный) $(l:base_concepts/entity_filter)Entity Filter/$ в подключённом виджете $(l:programming/text)Text/$, и подберёт её для перевозки.$(p)Это относится и к игрокам, хотя игроки легко могут сбежать от $(item)Drone/$, $(thing)присев/$, чтобы слезть. Впрочем, когда тебя возит летающая сущность, которой ты управляешь, в этом есть свои плюсы..."
+    },
+    {
+      "type": "text",
+      "title": "Шары опыта",
+      "text": "Drones также могут с помощью этого виджета импортировать $(thing)шары опыта/$; фильтр сущностей $(item)@orb/$ подходит для шаров опыта. Импортированные шары превращаются в $(l:base_concepts/memory_essence)Memory Essence/$ и сохраняются во внутреннем баке дрона; затем виджетом $(l:programming/liquid_export)Liquid Export/$ их можно перекачать в Fluid Tank."
+    },
+    {
+      "type": "text",
+      "title": "Ограничения области",
+      "text": "Помни, что все виджеты $(l:programming/area)Area/$, подключённые к этому виджету, должны иметь тип области $(thing)Box/$: это единственная поддерживаемая форма. Однако другие формы можно получить, используя белые и чёрные списки областей."
+    },
+    {
+      "type": "image",
+      "images": [
+        "pneumaticcraft:textures/progwidgets/entity_import_piece.png"
+      ],
+      "text": "$(italic)Похищение пришельцами/$"
+    }
+  ]
+}

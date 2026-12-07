@@ -1,0 +1,13 @@
+{
+  "modifier_id": "constructs_casting:improvable",
+  "text": [
+    {
+      "text": "Обменивает 1 слот способности на 2 слота даров."
+    }
+  ],
+  "more_text_space": true,
+  "effects": [
+    "Без ограничения уровня",
+    "Требует 1 слот способности"
+  ]
+}

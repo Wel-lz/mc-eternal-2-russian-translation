@@ -1,0 +1,22 @@
+{
+  "name": "Fire Blast Focus",
+  "icon": "goety:fire_blast_focus",
+  "category": "goety:focuses/nether",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты высвобождаешь огненный взрыв в своей позиции, раня и поджигая всех существ поблизости. Взрыв наносит урон от огня и не вредит ни заклинателю, ни его союзникам."
+    },
+    {
+      "type": "goety:ritual",
+      "recipe": "goety:focus/fire_blast_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/nether_staff)Nether Staff$(), радиус взрыва немного увеличивается."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "goety:fire_blast_focus": 1
+  }
+}

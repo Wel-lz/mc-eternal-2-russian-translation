@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:broad_axe",
+  "text": [
+    {
+      "text": "Broad Axe может срубить один столбец дерева, то есть 6 блоков по вертикали."
+    },
+    {
+      "text": "Модификаторы Expander поочерёдно увеличивают ширину и глубину.",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "+5 Attack Damage",
+    "165% Attack Multiplier",
+    "0.6 Attack Speed",
+    "30% Mining Multiplier",
+    "425% Durability Multiplier",
+    "Strips wood"
+  ]
+}

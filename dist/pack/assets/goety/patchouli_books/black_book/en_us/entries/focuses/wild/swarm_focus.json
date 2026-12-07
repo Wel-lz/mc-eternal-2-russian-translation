@@ -1,0 +1,19 @@
+{
+  "name": "Swarm Focus",
+  "icon": "goety:swarm_focus",
+  "category": "goety:focuses/wild",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ты вызываешь на цели рой насекомых, наносящий урон; после смерти цели из трупа поднимается верный рой насекомых, самостоятельно атакующий других целей."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "goety:focus/swarm_focus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Если колдовать с $(l:crafts/staff/wild_staff)Wild Staff$(), цели будут отравлены."
+    }
+  ]
+}

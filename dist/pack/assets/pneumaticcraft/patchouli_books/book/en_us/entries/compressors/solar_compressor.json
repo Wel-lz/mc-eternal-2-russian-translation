@@ -1,0 +1,29 @@
+{
+  "name": "Solar Compressor",
+  "icon": "pneumaticcraft:solar_compressor",
+  "category": "pneumaticcraft:compressors",
+  "advancement": "pneumaticcraft:advanced_pressure_tube",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)Solar Compressor/$ вырабатывает $(l:base_concepts/pressure)сжатый воздух/$ и $(l:base_concepts/heat)тепло/$ из $(thing)солнечного света/$. Для работы ему нужен свободный обзор на прямой солнечный свет. Это значит, что он не работает в помещении, ночью и во время гроз."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание $(item)Solar Compressor/$.",
+      "recipe": "pneumaticcraft:solar_compressor"
+    },
+    {
+      "type": "text",
+      "text": "Пока $(item)Solar Compressor/$ вырабатывает сжатый воздух, он также вырабатывает тепло, пропорциональное количеству выработанного воздуха. Чтобы раскрыть весь потенциал $(item)Solar Compressor/$, нужно правильно управлять теплом: при слишком малом тепле компрессор почти не вырабатывает сжатый воздух, а при слишком большом перегревается и ломается, и его придётся чинить вручную с помощью $(l:components/solar_cell)Solar Cells/$."
+    },
+    {
+      "type": "text",
+      "text": "$(l:machines/heat_sink)Heat Sinks/$, $(l:machines/heat_pipe)Heat Pipes/$ и $(l:tubes/air_grate_module)Air Grates Modules/$ — лучшие инструменты для управления теплом, вырабатываемым $(item)Solar Compressor/$, и его отвода. $(l:machines/vortex_tube)Vortex Tubes/$ тоже полезны для управления теплом, так как с их помощью можно вырабатывать дополнительное тепло, чтобы достичь максимальной эффективности. При правильной настройке даже $(item)Solar Compressors/$ на $(l:base_concepts/upgrades#speed)максимальной скорости/$ могут достичь теплового равновесия при максимальной эффективности."
+    },
+    {
+      "type": "text",
+      "text": "У компрессора есть встроенная тепловая изоляция, которая включается, когда он не может вырабатывать сжатый воздух, и не даёт ему приобретать или терять тепло в простое.$(br2)Компрессор достигает максимальной эффективности при $(thing)350°C/$ и перегревается при $(thing)425°C/$."
+    }
+  ]
+}

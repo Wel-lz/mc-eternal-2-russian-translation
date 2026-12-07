@@ -1,0 +1,21 @@
+{
+  "name": "Maverick Servant",
+  "icon": "goety:wicked_boline",
+  "category": "goety:mutations",
+  "advancement": "goety:goety/craft_unholy_robe",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Похоже, Maverick столь преданы Nether, что подчиняются лишь тем, кто тоже беззаветно ему предан. Однако если надеть комплект Unholy рядом с торговцем, стоящим под блоком Crying Obsidian, новообращённый увидит в тебе повелителя Nether и подчинится твоим приказам."
+    },
+    {
+      "type": "patchouli:entity",
+      "entity": "goety:maverick_servant",
+      "scale": 0.75
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ты также можешь торговать со своим Maverick Servant, отдав ему Emerald, и для этого не нужно надевать особую одежду. Можно торговать и с чужими Maverick Servant, если ты в союзе с их хозяином (при его наличии) и носишь подходящий наряд."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Посохи",
+  "description": "Путь тёмного мага к чтению заклинаний.",
+  "icon": "goety:necro_staff",
+  "parent": "goety:crafts",
+  "sortnum": 4
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Ремесло",
+  "description": "Ещё больше катаклизмических предметов и блоков для создания!",
+  "icon": "goety_cataclysm:mechanized_iron_block",
+  "parent": "goety:cataclysm",
+  "sortnum": 5
+}

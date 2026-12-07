@@ -1,0 +1,26 @@
+{
+  "name": "UV Light Box",
+  "icon": "pneumaticcraft:uv_light_box",
+  "category": "pneumaticcraft:manufacturing",
+  "advancement": "pneumaticcraft:pcb_blueprint",
+  "pages": [
+    {
+      "type": "text",
+      "text": "$(item)UV Light Box/$ — механизм, в котором можно засвечивать $(l:components/pcb)PCB/$ УФ-светом в определённых местах (их определяет $(l:components/pcb_blueprint)Blueprint/$, лежащий поверх PCB).$(p)Засветка занимает максимум 10 минут; меньше, если добавить в механизм $(l:base_concepts/upgrades#speed)Speed Upgrades/$."
+    },
+    {
+      "type": "text",
+      "text": "После полных 10 минут вероятность того, что $(item)PCB/$ успешно протравится в $(l:manufacturing/etching_acid)Etching Acid/$, составит 100%. Но PCB можно засвечивать и меньшее время, тогда шанс успешного травления будет ниже.$(p)Учти, что засветка идёт быстрее, пока общий прогресс мал, и замедляется к концу."
+    },
+    {
+      "type": "text",
+      "title": "Автоматизация порога",
+      "text": "Порог завершения можно настроить вручную ползунком в интерфейсе, но его можно задавать и сигналом красного камня: установи режим красного камня $(thing)Interpolate Threshold/$. В этом режиме порог равен 25% + 5% за каждый уровень сигнала (хотя сигнал 0 отключает механизм, так что фактически 30%-100%).$(p)Это может пригодиться, если нужно задать порог сразу для многих lightbox."
+    },
+    {
+      "type": "crafting",
+      "text": "Создание UV Light Box",
+      "recipe": "pneumaticcraft:uv_light_box"
+    }
+  ]
+}

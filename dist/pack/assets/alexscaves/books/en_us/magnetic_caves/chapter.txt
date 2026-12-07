@@ -1,0 +1,26 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Добро пожаловать в Magnetic Caves...
+
+    • {Введение|magnetic_caves/general.json}
+    • {Ресурсы|magnetic_caves/resources.json}
+    • Обитатели
+        • {Teletor|magnetic_caves/teletor.json}
+        • {Magnetron|magnetic_caves/magnetron.json}
+        • {Boundroid|magnetic_caves/boundroid.json}
+        • {Ferrouslime|magnetic_caves/ferrouslime.json}
+        • {Notor|magnetic_caves/notor.json}
+    • {Применение|magnetic_caves/utilities.json}
